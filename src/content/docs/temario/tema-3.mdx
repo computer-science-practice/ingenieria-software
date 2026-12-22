@@ -1,0 +1,244 @@
+---
+title: 'Tema 3. Ciclos de vida: cascada, iterativo e incremental, ágil'
+description: Qué es un ciclo de vida, cómo elegirlo según el proyecto, cómo funcionan la cascada y el ciclo iterativo e incremental, y qué proponen el manifiesto ágil y el desarrollo lean.
+sidebar:
+  label: '3. Ciclos de vida: cascada, iterativo e incremental, ágil'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Hay dos formas extremas de hacer la aplicación de reservas. Una: pasar meses averiguándolo todo,
+dibujarlo todo, programarlo todo y enseñársela al ayuntamiento al cabo de un año. Otra: enseñarle al
+mes una versión que solo reserva pistas de tenis, preguntar qué le parece y seguir. Las dos tienen
+defensores, y las dos funcionan bien en unos proyectos y mal en otros.
+
+Este tema explica esas dos formas de recorrer un proyecto, la cascada y el ciclo iterativo e
+incremental, cuándo conviene cada una y qué añaden los métodos ágiles.
+
+## Qué es un ciclo de vida
+
+<Explica concepto="ciclo-de-vida">
+
+Las [[actividades-del-desarrollo|actividades]] del tema 2 están en todos los proyectos. Lo que cambia
+es cuándo se hace cada una. El **ciclo de vida** de un proyecto son las etapas por las que pasa y el
+orden en que las recorre.
+
+Es lo primero que distingue un [[metodo-de-desarrollo|método]] de otro. Un método puede pedir
+analizar los requisitos a fondo antes de programar nada; otro, programar en cuanto se entiende una
+parte, sin dibujar ningún modelo. Los dos analizan y los dos programan, pero en un orden muy distinto.
+
+</Explica>
+
+## Qué ciclo de vida conviene
+
+<Explica concepto="objetivo-y-solucion">
+
+No todos los proyectos son iguales. Para elegir, hay muchos factores: el riesgo, la duración, el coste,
+la complejidad, la tecnología, cuántos departamentos afecta. Una forma sencilla de resumirlos, que
+propone Robert Wysocki en sus libros de gestión de proyectos, es hacerse dos preguntas: ¿está claro
+qué se quiere conseguir? ¿Se sabe cómo será la solución?
+
+| | Solución conocida | Solución por descubrir |
+|---|---|---|
+| **Objetivo claro** | 1. Adaptar las nóminas a una ley ya publicada | 2. La aplicación de reservas |
+| **Objetivo poco claro** | 3. Ver para qué le sirve a la organización un programa que ya tiene | 4. Un proyecto de investigación |
+
+- En el **grupo 1** se sabe qué hacer y cómo. Vale un método sencillo, aunque tolere mal los cambios,
+  porque no va a haber muchos.
+- En el **grupo 2** el objetivo está claro, pero cómo debe funcionar exactamente se irá descubriendo.
+  Hace falta un método que deje cambiar las ideas a medida que avanza el proyecto. Hoy la mayoría de
+  los proyectos de software están aquí.
+- Los **grupos 3 y 4** son raros en el desarrollo de software: en el 3 hay solución, pero se busca el
+  problema; en el 4, ni lo uno ni lo otro, y a menudo se acaba resolviendo otro problema.
+
+La regla práctica es: grupo 1, cascada; grupo 2, un ciclo iterativo e incremental o ágil.
+
+</Explica>
+
+## La cascada
+
+<Explica concepto="ciclo-en-cascada">
+
+El **ciclo de vida en cascada** recorre las etapas una sola vez y en orden, como el agua que cae de un
+escalón al siguiente:
+
+1. **Requisitos:** qué tiene que hacer el producto.
+2. **Análisis y diseño:** cómo es el producto, por fuera y por dentro.
+3. **Implementación:** escribir el código y los manuales.
+4. **Pruebas:** comprobar que el producto cumple los requisitos; los usuarios lo validan.
+5. **Mantenimiento:** el producto en uso, corrigiendo los defectos que aparecen.
+
+Cada etapa empieza cuando acaba la anterior y usa lo que esta produjo. Se organiza como una cadena de
+montaje: el [[analista-funcional|analista funcional]] produce requisitos, el
+[[analista-organico|analista orgánico]] los convierte en diseños, el
+[[programador|programador]] en código. Cada etapa la hacen especialistas, que pueden ser equipos
+distintos.
+
+Se suele citar como su origen un artículo de Winston Royce de 1970, que la describía... y avisaba de
+que, aplicada tal cual a proyectos grandes, era arriesgada. Para suavizarla se puede revisar la etapa
+anterior al acabar cada una y corregir lo encontrado, pero el carácter secuencial no cambia.
+
+Su ventaja es que es sencilla de aplicar y de controlar. Su inconveniente, que tolera mal los cambios.
+
+</Explica>
+
+<Explica concepto="analisis-y-diseno">
+
+La segunda etapa junta dos cosas que conviene distinguir:
+
+- El **análisis** describe **qué** hace el sistema, visto desde fuera: "un socio puede anular una
+  reserva hasta dos horas antes".
+- El **diseño** describe **cómo** lo hace por dentro: "la anulación la hace el servidor, que avisa a la
+  aplicación móvil".
+
+El análisis no habla de tecnología. Por eso el mismo análisis podría servir para una aplicación web o
+para una de escritorio, y los modelos de los temas 11 a 17 son de análisis.
+
+</Explica>
+
+<Explica concepto="coste-de-corregir-tarde">
+
+El gran problema de la cascada es que no hay nada que probar hasta casi el final. Durante meses todo es
+teoría: documentos y diagramas revisados, pero ningún programa que enseñar a un usuario. Y un error
+cuesta más cuanto más tarde se descubre, porque hay más trabajo hecho sobre él:
+
+- Un error en los requisitos descubierto mientras se escriben se corrige en una frase.
+- El mismo error descubierto en las pruebas obliga a cambiar el diseño, el código y las propias
+  pruebas.
+
+Si en las pruebas se descubre que una reserva dura hora y media y no una hora, hay que cambiar las
+pantallas, el cálculo de huecos libres y los precios. En la cascada, los errores de las primeras
+etapas son justo los que se descubren más tarde.
+
+Además, el ayuntamiento lleva un año pagando sin poder usar nada: no recupera nada de lo invertido
+hasta el final.
+
+</Explica>
+
+## El ciclo iterativo e incremental
+
+<Explica concepto="iterativo-e-incremental">
+
+El **ciclo de vida iterativo e incremental** divide el proyecto en **iteraciones** cortas. Cada
+iteración es un pequeño proyecto completo: tiene sus requisitos, su análisis y diseño, su
+implementación y sus pruebas. Y es **incremental** porque cada iteración termina con un producto que
+funciona, con algo más que el anterior:
+
+| Iteración | Qué se puede hacer al acabarla |
+|---|---|
+| 1 | Reservar pistas de tenis |
+| 2 | Reservar también pistas de pádel y anular |
+| 3 | Pagar con tarjeta |
+| 4 | Recibir un aviso si llueve |
+
+Así resuelve los dos problemas de la cascada:
+
+- **Hay información real desde el principio.** Al acabar la primera iteración, los usuarios prueban un
+  programa de verdad. Si la reserva dura hora y media, se descubre al mes, no al año. Si la
+  arquitectura elegida no funciona, también.
+- **Siempre hay un producto que se puede usar.** El ayuntamiento puede empezar a usar las reservas de
+  tenis mientras se hace el resto, e incluso decidir parar cuando el producto sea suficiente.
+
+Cada iteración se planifica con lo aprendido en la anterior. Suelen ir primero lo más arriesgado y lo
+que más valor da al cliente, y el cliente puede elegir qué entra en cada iteración. El peso de cada
+actividad cambia con el tiempo: las primeras iteraciones dedican más esfuerzo a los requisitos y al
+análisis; las últimas, a las pruebas.
+
+</Explica>
+
+<Explica concepto="iteracion-de-duracion-fija">
+
+Las iteraciones suelen durar entre una y seis semanas, y todas lo mismo: es la **iteración de duración
+fija** (en inglés, *time-boxing*). Si no da tiempo a todo lo previsto, se deja trabajo fuera, pero la
+iteración no se alarga. Así se puede medir cuánto hace el equipo en una iteración y prever el resto.
+
+Por ejemplo, con iteraciones de dos semanas:
+
+1. En las tres primeras se han terminado 9, 11 y 10 funciones: de media,
+   $\dfrac{9 + 11 + 10}{3} = 10$ por iteración.
+2. Quedan 40 funciones por hacer: harán falta unas $\dfrac{40}{10} = 4$ iteraciones más.
+3. Con dos semanas cada una, el proyecto acabará dentro de unas $4 \cdot 2 = 8$ semanas.
+
+</Explica>
+
+<Explica concepto="cascada-disfrazada">
+
+Un error frecuente es llamar iteraciones a las etapas de la cascada: una "iteración de requisitos",
+luego una "de diseño", luego una "de programación". Ninguna termina con un producto que funcione, así
+que no hay incremento ni información real: es la cascada de siempre con otro nombre. En una iteración
+de verdad hay un poco de todas las etapas.
+
+</Explica>
+
+<Explica concepto="modelo-en-espiral">
+
+Una variante muy citada es el **modelo en espiral**, que describió Barry Boehm en un artículo de 1988.
+Cada vuelta de la espiral empieza preguntando cuál es el mayor riesgo del proyecto y dedica la vuelta
+a reducirlo, con un prototipo, un estudio o construyendo esa parte. Si lo más arriesgado es que el pago
+con tarjeta no funcione con el banco del ayuntamiento, la primera vuelta prueba solo eso.
+
+</Explica>
+
+## Ágil y lean
+
+<Explica concepto="manifiesto-agil">
+
+En 2001, diecisiete autores de métodos de desarrollo "ligeros" se reunieron y firmaron el **Manifiesto
+ágil** (*Manifesto for Agile Software Development*). Dice que, por su experiencia, valoran más:
+
+- **a las personas y cómo se relacionan** que a los procesos y las herramientas;
+- **el software que funciona** que la documentación exhaustiva;
+- **colaborar con el cliente** que negociar el contrato;
+- **responder al cambio** que seguir un plan.
+
+Y aclara que lo segundo también tiene valor, pero que valoran más lo primero. No es un rechazo de la
+documentación ni de los planes, sino una cuestión de prioridad.
+
+El manifiesto no habla de ciclos de vida, pero sus valores encajan con el iterativo e incremental:
+cada iteración deja software que funciona, el cliente ve el producto a menudo y se puede cambiar de
+planes de una iteración a la siguiente. Por eso casi todos los métodos ágiles son iterativos e
+incrementales. Y como en ellos un cambio cuesta poco, dan menos importancia a analizarlo todo antes de
+empezar.
+
+Puede parecer que ir contra los procesos choca con el enfoque sistemático del tema 1, pero los métodos
+ágiles sí tienen un proceso definido: lo que pasa es que se centra en cómo colaboran las personas más
+que en roles y documentos.
+
+</Explica>
+
+<Explica concepto="desarrollo-lean">
+
+El **desarrollo lean** lleva al software las ideas con que Toyota organizó sus fábricas: parar la línea
+en cuanto aparece un defecto, en vez de seguir fabricando piezas malas, y producir solo lo que la
+etapa siguiente necesita, en el momento en que lo necesita (*just in time*). Mary y Tom Poppendieck
+las adaptaron al software en un libro de 2003, en siete principios:
+
+1. **Eliminar lo que no aporta.** ¿Alguien espera este documento? ¿Alguien se quejaría si no se
+   actualizara? Si no, sobra.
+2. **Amplificar el aprendizaje:** iteraciones cortas y opiniones frecuentes de los usuarios.
+3. **Decidir lo más tarde posible:** justo antes de que no decidir salga más caro, cuando más
+   información hay.
+4. **Entregar lo antes posible.**
+5. **Dar poder al equipo:** las decisiones técnicas y los plazos los asume el equipo, no un jefe que lo
+   decide todo.
+6. **Construir con integridad:** que el software se pueda seguir cambiando con facilidad.
+7. **Ver el conjunto:** no mejorar una etapa a costa de empeorar otra.
+
+Encajan con el manifiesto ágil, pero miran más allá del equipo de desarrollo: a toda la organización.
+
+</Explica>
+
+## Para practicar
+
+1. Un banco tiene que cambiar el cálculo de un impuesto según una norma ya publicada, con todas sus
+   fórmulas. ¿En qué grupo está el proyecto? ¿Qué ciclo de vida usarías?
+2. Clasifica como análisis o diseño: "el sistema guarda las reservas de los últimos tres años"; "las
+   reservas se guardan en una base de datos en un servidor del ayuntamiento"; "un socio no puede tener
+   más de dos reservas a la vez".
+3. Un equipo dice que trabaja de forma iterativa: la primera iteración, de un mes, recoge los
+   requisitos; la segunda dibuja los diagramas; la tercera programa. ¿Qué está mal?
+4. Un equipo ha terminado 12, 14 y 13 funciones en sus tres primeras iteraciones de tres semanas, y le
+   quedan 52. ¿Cuántas semanas más necesitará, aproximadamente?
+5. ¿Qué principio lean se incumple en cada caso? El equipo escribe un manual de 80 páginas que nadie
+   ha pedido; se decide la tecnología el primer día, cuando aún no se sabe qué hará el sistema.

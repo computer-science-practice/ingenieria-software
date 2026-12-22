@@ -1,0 +1,245 @@
+---
+title: 'Topic 3. Life cycles: waterfall, iterative and incremental, agile'
+description: What a life cycle is, how to choose one for a project, how waterfall and the iterative and incremental cycle work, and what the Agile Manifesto and lean development propose.
+sidebar:
+  label: '3. Life cycles: waterfall, iterative and incremental, agile'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+There are two extreme ways of building the booking app. One: spend months finding everything out,
+drawing everything, programming everything and showing it to the council a year later. The other:
+after one month, show it a version that only books tennis courts, ask what it thinks and carry on.
+Both have their supporters, and both work well in some projects and badly in others.
+
+This topic explains those two ways of going through a project, waterfall and the iterative and
+incremental cycle, when each one suits, and what agile methods add.
+
+## What a life cycle is
+
+<Explica concepto="ciclo-de-vida">
+
+The [[actividades-del-desarrollo|activities]] from topic 2 are in every project. What changes is when
+each one is done. A project's **life cycle** is the stages it goes through and the order in which it
+follows them.
+
+It is the first thing that sets one [[metodo-de-desarrollo|method]] apart from another. One method may
+ask for the requirements to be analysed in depth before anything is programmed; another, to program
+as soon as one part is understood, without drawing any model. Both analyse and both program, but in a
+very different order.
+
+</Explica>
+
+## Which life cycle suits
+
+<Explica concepto="objetivo-y-solucion">
+
+Not all projects are alike. Many factors matter when choosing: risk, duration, cost, complexity,
+technology, how many departments are affected. A simple way to sum them up, proposed by Robert Wysocki
+in his project management books, is to ask two questions: is it clear what is to be achieved? Is it
+known what the solution will look like?
+
+| | Known solution | Solution to discover |
+|---|---|---|
+| **Clear goal** | 1. Adapting payroll to a law already published | 2. The booking app |
+| **Unclear goal** | 3. Seeing what use the organisation can make of a program it already has | 4. A research project |
+
+- In **group 1** it is known what to do and how. A simple method will do, even if it handles changes
+  badly, because there will not be many.
+- In **group 2** the goal is clear, but exactly how it should work will be discovered along the way.
+  It needs a method that lets ideas change as the project advances. Today most software projects are
+  here.
+- **Groups 3 and 4** are rare in software development: in 3 there is a solution, but the problem is
+  being looked for; in 4, neither, and often a different problem ends up being solved.
+
+The rule of thumb is: group 1, waterfall; group 2, an iterative and incremental or agile cycle.
+
+</Explica>
+
+## Waterfall
+
+<Explica concepto="ciclo-en-cascada">
+
+The **waterfall life cycle** goes through the stages once and in order, like water falling from one
+step to the next:
+
+1. **Requirements:** what the product has to do.
+2. **Analysis and design:** what the product is like, outside and inside.
+3. **Implementation:** writing the code and the manuals.
+4. **Testing:** checking the product meets the requirements; users validate it.
+5. **Maintenance:** the product in use, fixing the defects that appear.
+
+Each stage starts when the previous one ends and uses what it produced. It is organised like an
+assembly line: the [[analista-funcional|functional analyst]] produces requirements, the
+[[analista-organico|technical analyst]] turns them into designs, the [[programador|programmer]] into
+code. Each stage is done by specialists, who may be different teams.
+
+Its origin is usually traced to a 1970 paper by Winston Royce, which described it... and warned that,
+applied as it stood to large projects, it was risky. To soften it, the previous stage can be reviewed
+at the end of each one and what was found corrected, but its sequential nature does not change.
+
+Its advantage is that it is simple to apply and to control. Its drawback, that it handles changes
+badly.
+
+</Explica>
+
+<Explica concepto="analisis-y-diseno">
+
+The second stage joins two things worth telling apart:
+
+- **Analysis** describes **what** the system does, seen from outside: "a member can cancel a booking up
+  to two hours before".
+- **Design** describes **how** it does it inside: "the server handles the cancellation and notifies the
+  mobile app".
+
+Analysis does not talk about technology. That is why the same analysis could serve for a web app or a
+desktop one, and the models in topics 11 to 17 are analysis models.
+
+</Explica>
+
+<Explica concepto="coste-de-corregir-tarde">
+
+The big problem with waterfall is that there is nothing to try out until almost the end. For months
+everything is theory: reviewed documents and diagrams, but no program to show a user. And an error
+costs more the later it is discovered, because more work has been built on it:
+
+- A requirements error discovered while they are being written is fixed in one sentence.
+- The same error discovered in testing forces changes to the design, the code and the tests
+  themselves.
+
+If testing reveals that a booking lasts an hour and a half and not an hour, the screens, the free-slot
+calculation and the prices all have to change. In waterfall, errors from the first stages are
+precisely the ones discovered last.
+
+Besides, the council has been paying for a year without being able to use anything: it gets nothing
+back on its investment until the end.
+
+</Explica>
+
+## The iterative and incremental cycle
+
+<Explica concepto="iterativo-e-incremental">
+
+The **iterative and incremental life cycle** divides the project into short **iterations**. Each
+iteration is a small complete project: it has its requirements, its analysis and design, its
+implementation and its tests. And it is **incremental** because each iteration ends with a working
+product, with a little more than the previous one:
+
+| Iteration | What can be done when it ends |
+|---|---|
+| 1 | Book tennis courts |
+| 2 | Also book padel courts and cancel |
+| 3 | Pay by card |
+| 4 | Get a warning if it rains |
+
+That way it solves waterfall's two problems:
+
+- **There is real information from the start.** At the end of the first iteration, users try out a
+  real program. If a booking lasts an hour and a half, that is discovered after a month, not a year.
+  If the chosen architecture does not work, so is that.
+- **There is always a usable product.** The council can start using tennis bookings while the rest is
+  being built, and even decide to stop when the product is good enough.
+
+Each iteration is planned with what was learned in the previous one. The riskiest work and what gives
+the client most value usually go first, and the client can choose what goes into each iteration. The
+weight of each activity changes over time: the first iterations put more effort into requirements and
+analysis; the last ones, into testing.
+
+</Explica>
+
+<Explica concepto="iteracion-de-duracion-fija">
+
+Iterations usually last between one and six weeks, and all of them the same: this is the **timeboxed
+iteration** (*time-boxing*). If there is not time for everything planned, work is left out, but the
+iteration is not extended. That way how much the team does in an iteration can be measured and the
+rest predicted.
+
+For example, with two-week iterations:
+
+1. In the first three, 9, 11 and 10 features were finished: on average,
+   $\dfrac{9 + 11 + 10}{3} = 10$ per iteration.
+2. There are 40 features left: about $\dfrac{40}{10} = 4$ more iterations will be needed.
+3. At two weeks each, the project will finish in about $4 \cdot 2 = 8$ weeks.
+
+</Explica>
+
+<Explica concepto="cascada-disfrazada">
+
+A common mistake is to call the waterfall stages iterations: a "requirements iteration", then a
+"design" one, then a "programming" one. None ends with a working product, so there is no increment
+and no real information: it is the same old waterfall under another name. A real iteration has a bit
+of every stage.
+
+</Explica>
+
+<Explica concepto="modelo-en-espiral">
+
+A widely cited variant is the **spiral model**, described by Barry Boehm in a 1988 paper. Each turn of
+the spiral starts by asking what the project's biggest risk is and spends the turn reducing it, with a
+prototype, a study or by building that part. If the riskiest thing is that card payment will not work
+with the council's bank, the first turn tests only that.
+
+</Explica>
+
+## Agile and lean
+
+<Explica concepto="manifiesto-agil">
+
+In 2001, seventeen authors of "lightweight" development methods met and signed the **Agile Manifesto**
+(*Manifesto for Agile Software Development*). It says that, from their experience, they value more:
+
+- **people and how they interact** than processes and tools;
+- **working software** than comprehensive documentation;
+- **collaborating with the client** than negotiating the contract;
+- **responding to change** than following a plan.
+
+And it makes clear that the second items have value too, but they value the first ones more. It is
+not a rejection of documentation or plans, but a matter of priority.
+
+The manifesto does not talk about life cycles, but its values fit the iterative and incremental one:
+each iteration leaves working software, the client sees the product often and plans can change from
+one iteration to the next. That is why almost all agile methods are iterative and incremental. And
+since a change costs little in them, they give less importance to analysing everything before
+starting.
+
+Going against processes may seem to clash with the systematic approach of topic 1, but agile methods
+do have a defined process: it just focuses on how people collaborate rather than on roles and
+documents.
+
+</Explica>
+
+<Explica concepto="desarrollo-lean">
+
+**Lean development** brings to software the ideas with which Toyota organised its factories: stop the
+line as soon as a defect appears, instead of carrying on making bad parts, and produce only what the
+next stage needs, when it needs it (*just in time*). Mary and Tom Poppendieck adapted them to software
+in a 2003 book, in seven principles:
+
+1. **Eliminate waste.** Is anyone waiting for this document? Would anyone complain if it were not
+   updated? If not, it is not needed.
+2. **Amplify learning:** short iterations and frequent feedback from users.
+3. **Decide as late as possible:** just before not deciding becomes more expensive, when most
+   information is available.
+4. **Deliver as fast as possible.**
+5. **Empower the team:** technical decisions and deadlines are taken on by the team, not by a boss who
+   decides everything.
+6. **Build integrity in:** keep the software easy to go on changing.
+7. **See the whole:** do not improve one stage at the expense of another.
+
+They fit the Agile Manifesto, but they look beyond the development team: at the whole organisation.
+
+</Explica>
+
+## Practice
+
+1. A bank has to change the calculation of a tax according to a regulation already published, with
+   all its formulas. Which group is the project in? Which life cycle would you use?
+2. Classify as analysis or design: "the system keeps bookings for the last three years"; "bookings are
+   stored in a database on a council server"; "a member cannot have more than two bookings at once".
+3. A team says it works iteratively: the first one-month iteration gathers the requirements; the
+   second draws the diagrams; the third programs. What is wrong?
+4. A team finished 12, 14 and 13 features in its first three three-week iterations, and has 52 left.
+   About how many more weeks will it need?
+5. Which lean principle is broken in each case? The team writes an 80-page manual nobody asked for;
+   the technology is chosen on day one, when it is not yet known what the system will do.

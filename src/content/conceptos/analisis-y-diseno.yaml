@@ -1,0 +1,13 @@
+nombre: { es: "Análisis y diseño", en: "Analysis and design" }
+tipo: definicion
+definicion:
+  es: "El análisis describe qué hace el sistema, visto desde fuera. El diseño describe cómo lo hace por dentro: de qué partes está hecho y cómo se relacionan."
+  en: "Analysis describes what the system does, seen from outside. Design describes how it does it inside: what parts it is made of and how they relate."
+ejemplo:
+  es: "\"Un socio puede anular una reserva hasta dos horas antes\" es análisis. \"La anulación la hace el servidor, que avisa a la aplicación móvil\" es diseño."
+  en: "\"A member can cancel a booking up to two hours before\" is analysis. \"The server handles the cancellation and notifies the mobile app\" is design."
+alias: { es: ["análisis", "diseño"], en: ["analysis", "design"] }
+relacionados: [ciclo-en-cascada, analista-funcional, analista-organico]
+errores:
+  - es: "Meter decisiones técnicas en el análisis, como qué base de datos se usa: eso ya es diseño."
+    en: "Putting technical decisions into the analysis, such as which database is used: that is already design."

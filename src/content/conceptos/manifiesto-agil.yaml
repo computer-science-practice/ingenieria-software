@@ -1,0 +1,13 @@
+nombre: { es: "Manifiesto ágil", en: "Agile Manifesto" }
+tipo: definicion
+definicion:
+  es: "La declaración de 2001 que reúne los valores de los métodos ágiles: las personas y su relación, más que los procesos y las herramientas; el software que funciona, más que la documentación exhaustiva; colaborar con el cliente, más que negociar contratos; responder al cambio, más que seguir un plan."
+  en: "The 2001 statement that gathers the values of agile methods: people and how they interact, over processes and tools; working software, over comprehensive documentation; customer collaboration, over contract negotiation; responding to change, over following a plan."
+ejemplo:
+  es: "Ante una petición nueva a mitad del proyecto, un equipo ágil la habla con el cliente y la mete en una iteración próxima, en vez de remitirse al contrato."
+  en: "Faced with a new request halfway through the project, an agile team discusses it with the client and puts it in an upcoming iteration, instead of pointing to the contract."
+alias: { es: ["ágil", "métodos ágiles", "agilidad", "métodos ligeros", "desarrollo ágil"], en: ["agile", "agile methods", "agility", "lightweight methods", "agile development"] }
+relacionados: [iterativo-e-incremental, desarrollo-lean]
+errores:
+  - es: "Leer el manifiesto como \"sin documentación ni plan\": dice que se valora más lo primero, no que lo segundo no valga nada."
+    en: "Reading the manifesto as \"no documentation and no plan\": it says the first is valued more, not that the second is worthless."

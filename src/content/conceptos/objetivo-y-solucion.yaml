@@ -1,0 +1,13 @@
+nombre: { es: "Objetivo y solución: cuatro tipos de proyecto", en: "Goal and solution: four kinds of project" }
+tipo: definicion
+definicion:
+  es: "Una clasificación de los proyectos según si el objetivo está claro y si se sabe cómo será la solución. Objetivo y solución claros: cascada. Objetivo claro y solución por descubrir, como la mayoría de los proyectos de software: un ciclo iterativo o ágil."
+  en: "A classification of projects by whether the goal is clear and whether it is known what the solution will look like. Clear goal and solution: waterfall. Clear goal and a solution still to discover, like most software projects: an iterative or agile cycle."
+ejemplo:
+  es: "Adaptar las nóminas a un cambio de ley que ya está publicado tiene objetivo y solución claros. La aplicación de reservas tiene un objetivo claro, pero nadie sabe aún cómo debe funcionar exactamente."
+  en: "Adapting payroll to a change in the law that is already published has a clear goal and solution. The booking app has a clear goal, but nobody yet knows exactly how it should work."
+alias: { es: ["tipos de proyecto", "elegir el ciclo de vida", "Wysocki"], en: ["kinds of project", "choosing the life cycle", "Wysocki"] }
+relacionados: [ciclo-de-vida, ciclo-en-cascada, iterativo-e-incremental]
+errores:
+  - es: "Elegir la cascada porque el objetivo está claro: también hace falta saber cómo será la solución."
+    en: "Choosing waterfall because the goal is clear: it is also necessary to know what the solution will look like."

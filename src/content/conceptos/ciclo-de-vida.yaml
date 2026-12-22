@@ -1,0 +1,10 @@
+nombre: { es: "Ciclo de vida", en: "Life cycle" }
+tipo: definicion
+definicion:
+  es: "Las etapas por las que pasa un proyecto de desarrollo y el orden en que se recorren. Es lo primero que distingue a un método de otro."
+  en: "The stages a development project goes through and the order in which they are followed. It is the first thing that sets one method apart from another."
+ejemplo:
+  es: "En cascada, se programa cuando el diseño entero está terminado; en un ciclo iterativo, cada pocas semanas se hace un poco de todo."
+  en: "In waterfall, programming starts when the whole design is finished; in an iterative cycle, a little of everything is done every few weeks."
+alias: { es: ["ciclo de vida del software", "modelo de proceso", "modelo de ciclo de vida"], en: ["software life cycle", "process model", "life cycle model"] }
+relacionados: [ciclo-en-cascada, iterativo-e-incremental, metodo-de-desarrollo]

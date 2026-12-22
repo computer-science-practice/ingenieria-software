@@ -1,0 +1,13 @@
+nombre: { es: "Ciclo de vida en cascada", en: "Waterfall life cycle" }
+tipo: definicion
+definicion:
+  es: "El ciclo de vida que recorre las etapas una sola vez y en orden: requisitos, análisis y diseño, implementación, pruebas y mantenimiento. Cada etapa empieza cuando acaba la anterior, y cada una la hacen especialistas."
+  en: "The life cycle that goes through the stages once and in order: requirements, analysis and design, implementation, testing and maintenance. Each stage starts when the previous one ends, and each is done by specialists."
+ejemplo:
+  es: "Los usuarios ven la aplicación de reservas por primera vez en las pruebas, al cabo de un año: si algo no es lo que querían, ya es tarde."
+  en: "Users see the booking app for the first time during testing, a year later: if something is not what they wanted, it is too late."
+alias: { es: ["cascada", "ciclo de vida clásico", "modelo en cascada", "Royce"], en: ["waterfall", "classic life cycle", "waterfall model", "Royce"] }
+relacionados: [ciclo-de-vida, analisis-y-diseno, coste-de-corregir-tarde, objetivo-y-solucion]
+errores:
+  - es: "Pensar que en cascada no se puede volver atrás nunca: se puede revisar la etapa anterior al terminar cada una, pero volver cuesta caro."
+    en: "Thinking waterfall never allows going back: the previous stage can be reviewed at the end of each one, but going back is expensive."

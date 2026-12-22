@@ -1,0 +1,10 @@
+nombre: { es: "Iteración de duración fija", en: "Timeboxed iteration" }
+tipo: definicion
+definicion:
+  es: "Una iteración que dura siempre lo mismo, normalmente entre una y seis semanas. Si no da tiempo a todo, se deja fuera trabajo, no se alarga la iteración; así se puede medir cuánto hace el equipo en cada una y prever el resto."
+  en: "An iteration that always lasts the same, usually between one and six weeks. If there is not time for everything, work is left out rather than the iteration being extended; that way how much the team does in each one can be measured and the rest predicted."
+ejemplo:
+  es: "Si en las tres primeras iteraciones de dos semanas se han hecho 9, 11 y 10 funciones, es razonable esperar unas 10 en la siguiente."
+  en: "If 9, 11 and 10 features were done in the first three two-week iterations, about 10 is a reasonable expectation for the next one."
+alias: { es: ["time-boxing", "timeboxing", "caja de tiempo"], en: ["time-boxing", "timebox"] }
+relacionados: [iterativo-e-incremental]

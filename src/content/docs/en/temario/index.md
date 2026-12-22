@@ -12,7 +12,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 
 1. [What software engineering is](tema-1/)
 2. [Activities and roles in a project](tema-2/)
-3. Life cycles: waterfall, iterative and incremental, agile
+3. [Life cycles: waterfall, iterative and incremental, agile](tema-3/)
 4. Development methods: the Unified Process, Scrum and Métrica 3
 5. Reuse and abstraction: patterns, components, services, models, tools and standards
 

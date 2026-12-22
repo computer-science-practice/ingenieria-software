@@ -1,0 +1,7 @@
+nombre: { es: "Cascada disfrazada de iterativo", en: "Waterfall disguised as iterative" }
+tipo: definicion
+definicion:
+  es: "El error de llamar iteraciones a las etapas de la cascada: una iteración de requisitos, luego otra de diseño, luego otra de programación. Ninguna deja un producto que funcione, así que no hay incremento."
+  en: "The mistake of calling the waterfall stages iterations: one iteration of requirements, then one of design, then one of programming. None leaves a working product, so there is no increment."
+alias: { es: ["falso iterativo", "iteraciones por etapas"], en: ["fake iterative", "iterations by stage"] }
+relacionados: [iterativo-e-incremental, ciclo-en-cascada]

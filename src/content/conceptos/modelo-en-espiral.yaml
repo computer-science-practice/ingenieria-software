@@ -1,0 +1,10 @@
+nombre: { es: "Modelo en espiral", en: "Spiral model" }
+tipo: definicion
+definicion:
+  es: "Un ciclo de vida iterativo, descrito por Barry Boehm en un artículo de 1988, en el que cada vuelta empieza analizando los riesgos y decide qué hacer para reducir el mayor: un prototipo, un estudio o una parte del sistema."
+  en: "An iterative life cycle, described by Barry Boehm in a 1988 paper, in which each turn starts by analysing the risks and decides what to do to reduce the biggest one: a prototype, a study or part of the system."
+ejemplo:
+  es: "Si el mayor riesgo es que el pago con tarjeta no funcione con el banco del ayuntamiento, la primera vuelta prueba solo eso."
+  en: "If the biggest risk is that card payment will not work with the council's bank, the first turn tests only that."
+alias: { es: ["espiral", "Boehm", "dirigido por el riesgo", "prototipo", "prototipado"], en: ["spiral", "Boehm", "risk-driven", "prototype", "prototyping"] }
+relacionados: [iterativo-e-incremental, gestion-del-proyecto]

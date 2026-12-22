@@ -1,0 +1,10 @@
+nombre: { es: "Coste de corregir tarde", en: "Cost of late correction" }
+tipo: regla
+definicion:
+  es: "Un error cuesta más cuanto más tarde se descubre, porque para entonces hay más trabajo hecho sobre él que rehacer. Un error en los requisitos descubierto en las pruebas obliga a cambiar el diseño, el código y las pruebas."
+  en: "An error costs more the later it is discovered, because by then more work built on it has to be redone. A requirements error discovered in testing forces changes to the design, the code and the tests."
+ejemplo:
+  es: "Si la reserva en realidad dura hora y media y se descubre al final, hay que cambiar las pantallas, el cálculo de huecos libres y los precios."
+  en: "If a booking really lasts an hour and a half and this is discovered at the end, the screens, the free-slot calculation and the prices all have to change."
+alias: { es: ["coste de un error", "retroalimentación", "feedback"], en: ["cost of an error", "feedback"] }
+relacionados: [ciclo-en-cascada, iterativo-e-incremental]

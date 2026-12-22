@@ -12,7 +12,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 1. [Qué es la ingeniería del software](tema-1/)
 2. [Actividades y roles de un proyecto](tema-2/)
-3. Ciclos de vida: cascada, iterativo e incremental, ágil
+3. [Ciclos de vida: cascada, iterativo e incremental, ágil](tema-3/)
 4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3
 5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
 

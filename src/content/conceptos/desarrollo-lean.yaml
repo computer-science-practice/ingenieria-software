@@ -1,0 +1,13 @@
+nombre: { es: "Desarrollo lean", en: "Lean software development" }
+tipo: definicion
+definicion:
+  es: "La aplicación al software de la producción de Toyota (no fabricar lo que nadie necesita todavía, parar en cuanto aparece un defecto). Mary y Tom Poppendieck la resumieron en siete principios: eliminar lo que no aporta, amplificar el aprendizaje, decidir lo más tarde posible, entregar lo antes posible, dar poder al equipo, construir con integridad y ver el conjunto."
+  en: "Applying Toyota's production system to software (do not make what nobody needs yet, stop as soon as a defect appears). Mary and Tom Poppendieck summed it up in seven principles: eliminate waste, amplify learning, decide as late as possible, deliver as fast as possible, empower the team, build integrity in and see the whole."
+ejemplo:
+  es: "Un documento que nadie lee ni echaría de menos si no se actualizara es desperdicio: el primer principio dice que se deje de hacer."
+  en: "A document that nobody reads and nobody would miss if it were not updated is waste: the first principle says to stop producing it."
+alias: { es: ["lean", "Toyota", "justo a tiempo", "just in time", "desperdicio", "Poppendieck"], en: ["lean", "Toyota", "just in time", "waste", "Poppendieck"] }
+relacionados: [manifiesto-agil]
+errores:
+  - es: "Entender \"decidir lo más tarde posible\" como dejar las decisiones para cuando ya no hay remedio: es decidir justo antes de que no decidir salga más caro, con toda la información que se pueda."
+    en: "Taking \"decide as late as possible\" as leaving decisions until it is too late: it means deciding just before not deciding becomes more expensive, with as much information as possible."

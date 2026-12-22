@@ -1,0 +1,13 @@
+nombre: { es: "Ciclo de vida iterativo e incremental", en: "Iterative and incremental life cycle" }
+tipo: definicion
+definicion:
+  es: "El ciclo de vida que divide el desarrollo en iteraciones cortas, cada una un pequeño proyecto completo (requisitos, análisis, diseño, implementación y pruebas). Es incremental porque cada iteración deja un producto que funciona, con algo más que el anterior."
+  en: "The life cycle that divides development into short iterations, each a small complete project (requirements, analysis, design, implementation and testing). It is incremental because each iteration leaves a working product, with a little more than the previous one."
+ejemplo:
+  es: "En la primera iteración se pueden reservar pistas de tenis; en la segunda, también de pádel; en la tercera, se paga con tarjeta."
+  en: "In the first iteration tennis courts can be booked; in the second, padel courts too; in the third, payment by card works."
+alias: { es: ["iterativo", "incremental", "iteración", "incremento", "desarrollo iterativo"], en: ["iterative", "incremental", "iteration", "increment", "iterative development"] }
+relacionados: [iteracion-de-duracion-fija, cascada-disfrazada, ciclo-en-cascada, coste-de-corregir-tarde]
+errores:
+  - es: "Pensar que iterativo quiere decir sin planificar: se planifica al principio de cada iteración, con lo aprendido en la anterior."
+    en: "Thinking iterative means unplanned: planning happens at the start of each iteration, with what was learned in the previous one."
