@@ -1,0 +1,12 @@
+# Un socio y una reserva concretos, para comprobar que el modelo sirve.
+entidades:
+  carmen:
+    nombre: "carmen: Socio|carmen: Member"
+    en: [0, 0]
+    objeto: true
+    atributos: ["dni = 12345678Z|idCard = 12345678Z", "nombre = \"Carmen Ruiz\"|name = \"Carmen Ruiz\"", "fechaAlta = 3/2/2025|joinDate = 3/2/2025", "telefono = [600111222, 912345678]|phone = [600111222, 912345678]"]
+  r1:
+    nombre: "r1: Reserva|r1: Booking"
+    en: [1, 0]
+    objeto: true
+    atributos: ["dia = 14/6/2025|day = 14/6/2025", "horaInicio = 18:00|startTime = 18:00", "importe = 15 €|amount = 15 €"]

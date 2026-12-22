@@ -1,0 +1,13 @@
+nombre: { es: "Atributo de una clase del dominio", en: "Attribute of a domain class" }
+tipo: definicion
+definicion:
+  es: "Un dato de cada ejemplar de la clase, escrito nombre: Tipo y, si no es exactamente uno, con su multiplicidad entre corchetes: [0..1] si es opcional, [*] o [1..*] si puede tener varios valores. Sin multiplicidad se entiende que es obligatorio y de un solo valor."
+  en: "A piece of data about each instance of the class, written name: Type and, if it is not exactly one, with its multiplicity in square brackets: [0..1] if it is optional, [*] or [1..*] if it can have several values. Without a multiplicity it is taken to be mandatory and single-valued."
+ejemplo:
+  es: "telefono: Telefono [1..*] (al menos uno), correo: Correo [0..1] (opcional), nombre: String (exactamente uno)."
+  en: "phone: Phone [1..*] (at least one), email: Email [0..1] (optional), name: String (exactly one)."
+alias: { es: ["atributos", "atributo opcional", "atributo multivaluado", "multiplicidad de un atributo"], en: ["attributes", "optional attribute", "multivalued attribute", "attribute multiplicity"] }
+relacionados: [clase-del-dominio, tipos-de-los-atributos, { id: programacion-orientada-objetos/atributo, nombre: { es: "Atributo", en: "Attribute" } }, { id: diseno-bases-datos/atributo-opcional, nombre: { es: "Atributo opcional", en: "Optional attribute" } }, { id: diseno-bases-datos/atributo-multivalor, nombre: { es: "Atributo multivalor", en: "Multivalued attribute" } }]
+errores:
+  - es: "Dar por hecho que todos los atributos son obligatorios: hay que preguntar si todo ejemplar tiene ese dato siempre."
+    en: "Taking for granted that all attributes are mandatory: you have to ask whether every instance always has that data."

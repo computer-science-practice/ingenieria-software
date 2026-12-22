@@ -1,0 +1,18 @@
+# Las primeras clases del dominio de las reservas, con sus atributos; las asociaciones llegan en el tema 15.
+entidades:
+  polideportivo:
+    nombre: Polideportivo|SportsCentre
+    en: [0, 0]
+    atributos: ["nombre: String|name: String", "direccion: Direccion|address: Address", "horaApertura: Hora|openingTime: Time"]
+  pista:
+    nombre: Pista|Court
+    en: [1, 0]
+    atributos: ["numero: Nat|number: Nat", "deporte: Deporte|sport: Sport", "cubierta: Boolean|indoor: Boolean"]
+  socio:
+    nombre: Socio|Member
+    en: [0, 1]
+    atributos: ["dni: Dni|idCard: IdCard", "nombre: String|name: String", "fechaAlta: Fecha|joinDate: Date", "telefono: Telefono [1..*]|phone: Phone [1..*]", "correo: Correo [0..1]|email: Email [0..1]"]
+  reserva:
+    nombre: Reserva|Booking
+    en: [1, 1]
+    atributos: ["dia: Fecha|day: Date", "horaInicio: Hora|startTime: Time", "importe: Importe|amount: Amount"]

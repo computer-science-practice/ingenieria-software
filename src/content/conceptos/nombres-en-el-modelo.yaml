@@ -1,0 +1,10 @@
+nombre: { es: "Nombres en el modelo del dominio", en: "Names in the domain model" }
+tipo: regla
+definicion:
+  es: "Para que los nombres se puedan conservar en el código: clases en singular y con la primera letra en mayúscula; atributos y roles en minúscula; sin espacios, uniendo las palabras con mayúscula (fechaAlta); sin tildes ni eñes. Lo importante es seguir el mismo criterio en todo el modelo."
+  en: "So that names can be kept in the code: classes in the singular and with a capital first letter; attributes and roles in lower case; no spaces, joining words with a capital (joinDate); no accents or special letters. What matters is following the same convention throughout the model."
+ejemplo:
+  es: "Socio, Polideportivo, fechaAlta, horaInicio, numero (sin tilde)."
+  en: "Member, SportsCentre, joinDate, startTime, number."
+alias: { es: ["convenciones de nombres", "camelCase"], en: ["naming conventions", "camelCase"] }
+relacionados: [clase-del-dominio, regla-del-cartografo, { id: diseno-bases-datos/nombres-en-el-diagrama, nombre: { es: "Nombres en el diagrama", en: "Names in the diagram" } }]

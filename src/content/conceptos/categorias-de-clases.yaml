@@ -1,0 +1,13 @@
+nombre: { es: "Categorías de clases del dominio", en: "Categories of domain class" }
+tipo: definicion
+definicion:
+  es: "Una lista de tipos de concepto que suelen aparecer en casi cualquier dominio y que se repasa para encontrar clases que se habían pasado por alto: personas y organizaciones, los papeles que tienen, lugares, cosas, descripciones de catálogo, hechos que ocurren en un momento o duran un tiempo (con sus líneas), contenedores y lo que contienen, y registros y documentos."
+  en: "A list of kinds of concept that appear in almost any domain and that is gone through to find classes that had been missed: people and organisations, the roles they play, places, things, catalogue descriptions, events that happen at a moment or last a time (with their lines), containers and what they contain, and records and documents."
+ejemplo:
+  es: "Repasando la lista en las reservas: lugares (Polideportivo, Pista), papeles (Socio, Monitor), hechos (Reserva, Inscripcion), descripciones (Tarifa), registros (Pago)."
+  en: "Going through the list for bookings: places (SportsCentre, Court), roles (Member, Instructor), events (Booking, Enrolment), descriptions (Price), records (Payment)."
+alias: { es: ["categorías de clases conceptuales", "lista de categorías", "identificar clases", "momento o intervalo", "descripción"], en: ["conceptual class categories", "category list", "finding classes", "moment-interval", "description"] }
+relacionados: [clase-del-dominio, regla-del-cartografo, lista-de-comprobacion, { id: programacion-orientada-objetos/identificar-las-clases, nombre: { es: "Identificar las clases", en: "Identifying classes" } }]
+errores:
+  - es: "Confundir una cosa con su descripción: la pista 3 es una cosa; \"pista de pádel cubierta, 15 € la hora\" es una descripción que comparten muchas pistas."
+    en: "Confusing a thing with its description: court 3 is a thing; \"indoor padel court, 15 € an hour\" is a description many courts share."

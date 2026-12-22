@@ -1,0 +1,13 @@
+nombre: { es: "Modelo del dominio", en: "Domain model" }
+tipo: definicion
+definicion:
+  es: "Un diagrama de clases con perspectiva conceptual: los conceptos del mundo real que importan al sistema, sus atributos y cómo se relacionan, junto con las restricciones que no caben en el dibujo. No muestra piezas del programa: ni pantallas, ni bases de datos, ni operaciones, ni visibilidad."
+  en: "A class diagram with a conceptual perspective: the real-world concepts that matter to the system, their attributes and how they relate, together with the constraints that do not fit in the drawing. It does not show parts of the program: no screens, databases, operations or visibility."
+ejemplo:
+  es: "Polideportivo, Pista, Socio y Reserva, con sus datos y sus asociaciones; no hay ninguna clase PantallaDeReserva ni TablaReservas."
+  en: "SportsCentre, Court, Member and Booking, with their data and associations; there is no BookingScreen or BookingsTable class."
+alias: { es: ["modelo conceptual", "modelo de dominio", "diagrama de clases del dominio"], en: ["conceptual model", "domain class diagram"] }
+relacionados: [clase-del-dominio, usos-de-uml, analisis-orientado-a-objetos, { id: diseno-bases-datos/diseno-conceptual, nombre: { es: "Diseño conceptual", en: "Conceptual design" } }]
+errores:
+  - es: "Meter clases de software en el modelo del dominio, como Ventana, BaseDeDatos o GestorDeReservas: describe el problema, no el programa."
+    en: "Putting software classes in the domain model, such as Window, Database or BookingManager: it describes the problem, not the program."

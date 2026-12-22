@@ -1,0 +1,207 @@
+---
+title: 'Tema 14. Del enunciado a las clases'
+description: 'El modelo del dominio: qué es, cómo se encuentran sus clases a partir de un enunciado, cómo se nombran y cómo se describen sus atributos.'
+sidebar:
+  label: '14. Del enunciado a las clases'
+  order: 14
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Los casos de uso dicen qué hace el sistema. Pero para hacerlo, el sistema tiene que **recordar**
+cosas: qué pistas hay, quién es socio, qué reservas se han hecho. Los temas 14 a 17 tratan de cómo se
+modelan esos conceptos y sus datos con un diagrama de clases de UML. Si has estudiado
+[[diseno-bases-datos/diseno-conceptual|diseño conceptual]] de bases de datos, mucho te sonará; aquí se
+ve con los ojos del análisis orientado a objetos.
+
+## El modelo del dominio
+
+<Explica concepto="modelo-del-dominio">
+
+El **dominio** es la parte del mundo de la que trata el sistema: aquí, los polideportivos, sus pistas,
+sus socios y sus reservas. El **modelo del dominio** es un diagrama de clases que describe los
+conceptos de ese mundo que importan al sistema, sus datos, cómo se relacionan y las reglas que deben
+cumplir.
+
+Es un modelo con perspectiva **conceptual**, como se vio en el tema 11: habla del problema, no del
+programa. Por eso, aunque use la misma notación que un diagrama de clases de diseño, deja fuera muchas
+cosas:
+
+- **Clases de software**, como pantallas, botones, bases de datos o "gestores": no existen en el
+  polideportivo.
+- **Operaciones**: el comportamiento ya lo describen los casos de uso y los contratos.
+- **Visibilidad** (público, privado…): es una decisión de diseño.
+
+</Explica>
+
+<Explica concepto="clase-del-dominio">
+
+Una **clase del dominio** es un concepto del que el sistema necesita recordar ejemplares. Igual que
+una [[programacion-orientada-objetos/clase|clase]] de un programa, describe lo que tienen en común sus
+ejemplares, y cada ejemplar tiene su propia **identidad**: dos pistas iguales, del mismo deporte y en
+el mismo polideportivo, siguen siendo dos pistas.
+
+Se dibuja como una caja con el nombre arriba y los **atributos** debajo. La tercera parte de la caja,
+la de las operaciones, no se usa en el modelo del dominio. Estas son las primeras clases de las
+reservas:
+
+<Diagrama nombre="tema-14/clases" />
+
+Todavía no están relacionadas entre sí: las asociaciones llegan en el tema 15.
+
+</Explica>
+
+<Explica concepto="nombres-en-el-modelo">
+
+UML no pone reglas a los nombres, pero conviene elegir unos que luego se puedan conservar en el código.
+En la asignatura se siguen estas:
+
+- Clases en **singular**, con la primera letra en **mayúscula**: Socio, no Socios ni socio.
+- Atributos en **minúscula**: nombre, cubierta.
+- **Sin espacios**: las palabras se juntan poniendo en mayúscula la primera letra de cada una a
+  partir de la segunda: fechaAlta, horaInicio, TarifaReducida.
+- **Sin tildes ni eñes**, que muchos lenguajes no aceptan: numero, direccion.
+
+Lo importante no es esta convención concreta, sino seguir una misma en todo el modelo.
+
+</Explica>
+
+## Encontrar las clases
+
+El punto de partida es un **enunciado**: lo que se sabe del dominio, por las entrevistas, los casos de
+uso y los documentos. Por ejemplo:
+
+> El ayuntamiento tiene diez polideportivos, cada uno con su nombre, su dirección y su hora de
+> apertura. Cada polideportivo tiene varias pistas numeradas; de cada una interesa el deporte y si es
+> cubierta. Los vecinos pueden hacerse socios dando su DNI, su nombre, al menos un teléfono y, si
+> quieren, un correo; se guarda la fecha de alta. Los socios reservan una pista para un día y una hora
+> de inicio, y pagan el importe según la tarifa del deporte y la franja horaria.
+
+Un primer paso es subrayar los **sustantivos**: ayuntamiento, polideportivo, nombre, dirección, hora
+de apertura, pista, deporte, vecino, socio, DNI, teléfono, correo, fecha de alta, reserva, día, hora,
+importe, tarifa, franja horaria. Cada uno es una clase candidata o un atributo candidato. Después hay
+que decidir:
+
+- ¿Interesa al sistema? El ayuntamiento es uno solo y no hay nada que recordar de él: fuera.
+- ¿Es un concepto con ejemplares o un dato de otro? El nombre es un dato del polideportivo.
+- ¿Son dos palabras para lo mismo? Vecino y socio no lo son: un vecino que no es socio no reserva.
+
+<Explica concepto="categorias-de-clases">
+
+Los sustantivos no bastan: algunas clases no aparecen con un nombre claro en el enunciado. Para no
+olvidarlas, ayuda repasar una lista de **categorías de clases** que aparecen en casi cualquier
+dominio:
+
+| Categoría | En las reservas |
+|---|---|
+| Personas y organizaciones | Vecino |
+| Papeles que tienen | Socio, Monitor |
+| Lugares | Polideportivo, Pista |
+| Cosas | Material que se presta (raquetas, balones) |
+| Descripciones de catálogo | Tarifa: el precio de un deporte en una franja |
+| Hechos que ocurren en un momento o duran un tiempo | Reserva, Inscripcion en un curso |
+| Líneas de un hecho | Cada sesión de un curso |
+| Contenedores y su contenido | Polideportivo y sus pistas |
+| Registros y documentos | Pago, Recibo |
+
+Repasando la lista aparece Tarifa, que en el enunciado era solo una palabra suelta, y se ve que de
+cada una interesa el deporte, la franja y el precio. La categoría de las **descripciones** es la que
+más se olvida: no es lo mismo una cosa concreta (la pista 3) que la descripción que comparten muchas
+(el precio de la hora de pádel por la tarde).
+
+Otra fuente de ideas son los modelos de sistemas parecidos que ya existan. No se pueden copiar tal
+cual, porque si sirvieran tal cual no haría falta un sistema nuevo, pero dan un buen punto de partida.
+
+</Explica>
+
+<Explica concepto="regla-del-cartografo">
+
+Para decidir qué entra y cómo se llama se usa la **regla del cartógrafo**. Un buen mapa:
+
+- usa los **nombres del lugar**: si en los polideportivos dicen "bono", la clase es Bono, no
+  TarjetaPrepago, aunque al programador le suene mejor;
+- deja **fuera lo que no interesa** para su propósito: si el sistema no gestiona nóminas, el sueldo de
+  los monitores no aparece, aunque exista;
+- **no inventa** nada que no esté en el terreno.
+
+</Explica>
+
+## Atributos
+
+<Explica concepto="atributo-de-una-clase">
+
+Un **atributo** es un dato de cada ejemplar de la clase. Se escribe con su nombre, dos puntos y su
+tipo: `nombre: String`. Si no es exactamente un valor, se añade su **multiplicidad** entre corchetes:
+
+| Multiplicidad | Significado | Ejemplo |
+|---|---|---|
+| (ninguna) | Exactamente uno: obligatorio | `nombre: String` |
+| `[0..1]` | Uno o ninguno: opcional | `correo: Correo [0..1]` |
+| `[1..*]` | Uno o más | `telefono: Telefono [1..*]` |
+| `[*]` | Cualquier número, también ninguno | `apodo: String [*]` |
+
+Para cada atributo hay que preguntarse si **todos** los ejemplares lo tienen **siempre**. Si algún
+socio puede no dar correo, el correo es opcional. Equivocarse aquí sale caro: si el modelo dice que es
+obligatorio, el programa no dejará dar de alta a quien no lo tenga.
+
+</Explica>
+
+<Explica concepto="tipos-de-los-atributos">
+
+El **tipo** dice qué valores puede tomar el atributo. UML trae unos pocos (Integer, String,
+Boolean…), pero en el análisis se puede usar cualquier tipo cuyo nombre deje claro qué es. Los más
+frecuentes son:
+
+- **Números:** Nat (naturales: 0, 1, 2…), Int (enteros) y Real.
+- **Textos:** String.
+- **Sí o no:** Boolean.
+- **Tiempo:** Fecha (14/6/2025), Hora (18:00), Momento (14/6/2025 a las 18:00), Duracion (90 min).
+- **Cantidades con unidad:** Importe (15 €), Longitud (20 m), Temperatura.
+- **Otros valores:** Direccion, Telefono, Dni, Color.
+
+Conviene elegir el tipo más preciso. `importe: Real` no dice si 15 son euros o céntimos; `importe:
+Importe` sí. Y `numero: Nat` dice que una pista no puede tener el número −2.
+
+</Explica>
+
+<Explica concepto="clase-o-atributo">
+
+A veces no está claro si algo es una clase o un atributo. El deporte de una pista, por ejemplo:
+
+- Si solo interesa su nombre ("pádel"), es un **atributo** de Pista.
+- Si de cada deporte interesan datos propios (la duración de la franja, el material que se presta) o
+  se relaciona con otras clases (las tarifas, los cursos), es una **clase**.
+
+La pregunta clave es si tiene **identidad** y **vida propia** en el dominio. Un número de teléfono no
+la tiene: es solo un valor. Un socio sí: dos socios con el mismo nombre siguen siendo dos.
+
+</Explica>
+
+## Probar el modelo con objetos
+
+<Explica concepto="diagrama-de-objetos">
+
+Un modelo del dominio se puede probar con un caso real dibujando un **diagrama de objetos**: en lugar de
+clases, ejemplares concretos, con el nombre subrayado (`carmen: Socio`) y cada atributo con su valor.
+
+<Diagrama nombre="tema-14/objetos" />
+
+Carmen tiene dos teléfonos, lo que el modelo permite (`[1..*]`), y no tiene correo, lo que también
+permite (`[0..1]`). Si al dibujar un caso real algo no cabe, el modelo está mal: por ejemplo, si un
+socio quisiera dar dos correos. Es una forma barata de encontrar errores antes de programar.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Qué tiene de malo este modelo del dominio? Clases: Socio, PantallaDeReserva, Pista,
+   BaseDeDatosDeReservas. Socio tiene la operación `reservar()` y el atributo privado `-dni`.
+2. Corrige los nombres: `Socios`, `fecha de alta`, `NúmeroDePista`, `HORA_INICIO`.
+3. Busca las clases y los atributos de este enunciado: "Los polideportivos organizan cursos (natación,
+   yoga…). Cada curso tiene un nombre, una fecha de inicio, un número máximo de plazas y un precio, y
+   lo da un monitor, del que se guarda el nombre y el teléfono".
+4. Escribe con su tipo y multiplicidad: el apodo de un monitor (puede no tener), los idiomas que habla
+   (al menos uno) y su fecha de nacimiento.
+5. ¿Clase o atributo? a) El color de las camisetas de un equipo. b) La franja horaria de una tarifa, si
+   solo interesa su hora de inicio y de fin. c) El monitor de un curso.

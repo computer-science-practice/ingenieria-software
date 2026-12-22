@@ -1,0 +1,10 @@
+nombre: { es: "Tipos de los atributos", en: "Attribute types" }
+tipo: definicion
+definicion:
+  es: "El tipo dice qué valores puede tomar un atributo. Los más frecuentes: números (Nat, Int, Real), textos (String), sí o no (Boolean), datos de tiempo (Fecha, Hora, Momento, Duracion), cantidades con unidad (Importe, Longitud) y otros valores sin identidad propia (Direccion, Telefono, Color). Se pueden usar tipos propios si su nombre deja claro qué son."
+  en: "The type says what values an attribute can take. The most frequent: numbers (Nat, Int, Real), text (String), yes or no (Boolean), time data (Date, Time, DateTime, Duration), quantities with a unit (Amount, Length) and other values without identity of their own (Address, Phone, Colour). Custom types can be used if their name makes clear what they are."
+ejemplo:
+  es: "importe: Importe en lugar de importe: Real, porque 15 no dice si son euros o céntimos."
+  en: "amount: Amount rather than amount: Real, because 15 does not say whether it is euros or cents."
+alias: { es: ["tipo de un atributo", "Nat", "String", "Fecha", "Importe"], en: ["attribute type", "Nat", "String", "Date", "Amount"] }
+relacionados: [atributo-de-una-clase, clase-o-atributo, { id: diseno-bases-datos/elegir-los-tipos, nombre: { es: "Elegir los tipos", en: "Choosing the types" } }]

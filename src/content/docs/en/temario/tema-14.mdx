@@ -1,0 +1,210 @@
+---
+title: 'Topic 14. From the problem statement to the classes'
+description: 'The domain model: what it is, how its classes are found from a problem statement, how they are named and how their attributes are described.'
+sidebar:
+  label: '14. From the problem statement to the classes'
+  order: 14
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Use cases say what the system does. But to do it, the system has to **remember** things: what courts
+there are, who is a member, what bookings have been made. Topics 14 to 17 are about how those concepts
+and their data are modelled with a UML class diagram. If you have studied
+[[diseno-bases-datos/diseno-conceptual|conceptual design]] of databases, much of it will sound
+familiar; here it is seen through the eyes of object-oriented analysis.
+
+## The domain model
+
+<Explica concepto="modelo-del-dominio">
+
+The **domain** is the part of the world the system deals with: here, the sports centres, their
+courts, their members and their bookings. The **domain model** is a class diagram that describes the
+concepts of that world that matter to the system, their data, how they relate and the rules they must
+follow.
+
+It is a model with a **conceptual** perspective, as seen in topic 11: it talks about the problem, not
+the program. That is why, although it uses the same notation as a design class diagram, it leaves out
+many things:
+
+- **Software classes**, such as screens, buttons, databases or "managers": they do not exist at the
+  sports centre.
+- **Operations**: behaviour is already described by the use cases and the contracts.
+- **Visibility** (public, private…): it is a design decision.
+
+</Explica>
+
+<Explica concepto="clase-del-dominio">
+
+A **domain class** is a concept of which the system needs to remember instances. Like a program's
+[[programacion-orientada-objetos/clase|class]], it describes what its instances have in common, and
+each instance has its own **identity**: two identical courts, for the same sport and at the same
+sports centre, are still two courts.
+
+It is drawn as a box with the name at the top and the **attributes** below. The third part of the box,
+for operations, is not used in the domain model. These are the first classes for bookings:
+
+<Diagrama nombre="tema-14/clases" />
+
+They are not yet related to each other: associations arrive in topic 15.
+
+</Explica>
+
+<Explica concepto="nombres-en-el-modelo">
+
+UML sets no rules for names, but it is wise to choose ones that can later be kept in the code. The
+subject follows these:
+
+- Classes in the **singular**, with a **capital** first letter: Member, not Members or member.
+- Attributes in **lower case**: name, indoor.
+- **No spaces**: words are joined by capitalising the first letter of each from the second one on:
+  joinDate, startTime, ReducedPrice.
+- **No accents or special letters**, which many languages do not accept. In the Spanish version this
+  means writing numero, direccion.
+
+What matters is not this particular convention, but following the same one throughout the model.
+
+</Explica>
+
+## Finding the classes
+
+The starting point is a **problem statement**: what is known about the domain, from the interviews,
+the use cases and the documents. For example:
+
+> The council has ten sports centres, each with its name, its address and its opening time. Each
+> sports centre has several numbered courts; for each one, the sport and whether it is indoor matter.
+> Residents can become members by giving their ID card number, their name, at least one phone and, if
+> they wish, an email; the join date is stored. Members book a court for a day and a start time, and
+> pay the amount according to the price for the sport and the time slot.
+
+A first step is to underline the **nouns**: council, sports centre, name, address, opening time, court,
+sport, resident, member, ID card, phone, email, join date, booking, day, time, amount, price, time slot.
+Each is a candidate class or a candidate attribute. Then you have to decide:
+
+- Does it matter to the system? There is only one council and nothing to remember about it: out.
+- Is it a concept with instances or a piece of data about another? The name is data about the sports
+  centre.
+- Are they two words for the same thing? Resident and member are not: a resident who is not a member
+  does not book.
+
+<Explica concepto="categorias-de-clases">
+
+Nouns are not enough: some classes do not appear with a clear name in the statement. So as not to
+forget them, it helps to go through a list of **categories of class** that appear in almost any
+domain:
+
+| Category | For bookings |
+|---|---|
+| People and organisations | Resident |
+| Roles they play | Member, Instructor |
+| Places | SportsCentre, Court |
+| Things | Equipment lent (rackets, balls) |
+| Catalogue descriptions | Price: the price of a sport in a time slot |
+| Events that happen at a moment or last a time | Booking, Enrolment in a course |
+| Lines of an event | Each session of a course |
+| Containers and their contents | Sports centre and its courts |
+| Records and documents | Payment, Receipt |
+
+Going through the list, Price appears, which in the statement was just a loose word, and it becomes
+clear that for each one the sport, the slot and the price matter. The **descriptions** category is
+the one most often forgotten: a specific thing (court 3) is not the same as the description many share
+(the price of an hour of padel in the afternoon).
+
+Another source of ideas is the models of similar systems that already exist. They cannot be copied as
+they are, because if they worked as they are no new system would be needed, but they give a good
+starting point.
+
+</Explica>
+
+<Explica concepto="regla-del-cartografo">
+
+To decide what goes in and what it is called, the **cartographer's rule** is used. A good map:
+
+- uses **local names**: if at the sports centres they say "voucher", the class is Voucher, not
+  PrepaidCard, even if it sounds better to the programmer;
+- leaves **out what does not matter** for its purpose: if the system does not handle payroll, the
+  instructors' salary does not appear, even though it exists;
+- **invents** nothing that is not on the ground.
+
+</Explica>
+
+## Attributes
+
+<Explica concepto="atributo-de-una-clase">
+
+An **attribute** is a piece of data about each instance of the class. It is written with its name, a
+colon and its type: `name: String`. If it is not exactly one value, its **multiplicity** is added in
+square brackets:
+
+| Multiplicity | Meaning | Example |
+|---|---|---|
+| (none) | Exactly one: mandatory | `name: String` |
+| `[0..1]` | One or none: optional | `email: Email [0..1]` |
+| `[1..*]` | One or more | `phone: Phone [1..*]` |
+| `[*]` | Any number, including none | `nickname: String [*]` |
+
+For each attribute you have to ask whether **all** instances **always** have it. If some member may
+not give an email, the email is optional. Getting this wrong is costly: if the model says it is
+mandatory, the program will not let anyone without one sign up.
+
+</Explica>
+
+<Explica concepto="tipos-de-los-atributos">
+
+The **type** says what values the attribute can take. UML comes with a few (Integer, String,
+Boolean…), but in analysis any type whose name makes clear what it is can be used. The most frequent
+are:
+
+- **Numbers:** Nat (natural numbers: 0, 1, 2…), Int (integers) and Real.
+- **Text:** String.
+- **Yes or no:** Boolean.
+- **Time:** Date (14/6/2025), Time (18:00), DateTime (14/6/2025 at 18:00), Duration (90 min).
+- **Quantities with a unit:** Amount (15 €), Length (20 m), Temperature.
+- **Other values:** Address, Phone, IdCard, Colour.
+
+It is best to choose the most precise type. `amount: Real` does not say whether 15 is euros or cents;
+`amount: Amount` does. And `number: Nat` says a court cannot have the number −2.
+
+</Explica>
+
+<Explica concepto="clase-o-atributo">
+
+Sometimes it is not clear whether something is a class or an attribute. A court's sport, for example:
+
+- If only its name ("padel") matters, it is an **attribute** of Court.
+- If for each sport data of its own matters (the slot length, the equipment lent) or it relates to
+  other classes (prices, courses), it is a **class**.
+
+The key question is whether it has **identity** and **a life of its own** in the domain. A phone number
+does not: it is just a value. A member does: two members with the same name are still two.
+
+</Explica>
+
+## Testing the model with objects
+
+<Explica concepto="diagrama-de-objetos">
+
+A domain model can be tested with a real case by drawing an **object diagram**: instead of classes,
+specific instances, with the name underlined (`carmen: Member`) and each attribute with its value.
+
+<Diagrama nombre="tema-14/objetos" />
+
+Carmen has two phones, which the model allows (`[1..*]`), and no email, which it also allows
+(`[0..1]`). If something does not fit when drawing a real case, the model is wrong: for example, if a
+member wanted to give two emails. It is a cheap way to find mistakes before programming.
+
+</Explica>
+
+## Practice
+
+1. What is wrong with this domain model? Classes: Member, BookingScreen, Court, BookingsDatabase.
+   Member has the operation `book()` and the private attribute `-idCard`.
+2. Fix the names: `Members`, `join date`, `CourtNUMBER`, `START_TIME`.
+3. Find the classes and attributes in this statement: "The sports centres run courses (swimming,
+   yoga…). Each course has a name, a start date, a maximum number of places and a price, and is taught
+   by an instructor, whose name and phone are stored".
+4. Write with their type and multiplicity: an instructor's nickname (they may not have one), the
+   languages they speak (at least one) and their date of birth.
+5. Class or attribute? a) The colour of a team's shirts. b) The time slot of a price, if only its
+   start and end time matter. c) A course's instructor.

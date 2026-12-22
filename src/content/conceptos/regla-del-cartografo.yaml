@@ -1,0 +1,10 @@
+nombre: { es: "Regla del cartógrafo", en: "Cartographer's rule" }
+tipo: regla
+definicion:
+  es: "Hacer el modelo del dominio como un cartógrafo hace un mapa: usar los nombres que usa la gente del lugar, dejar fuera lo que no interesa para el propósito del mapa y no añadir nada que no esté en el terreno."
+  en: "Making the domain model as a cartographer makes a map: using the names the local people use, leaving out what does not matter for the map's purpose and not adding anything that is not on the ground."
+ejemplo:
+  es: "Si en los polideportivos dicen \"bono\", la clase se llama Bono, no TarjetaPrepago; y si el sistema no gestiona nóminas, el sueldo de los monitores no aparece."
+  en: "If at the sports centres they say \"voucher\", the class is called Voucher, not PrepaidCard; and if the system does not handle payroll, the instructors' salary does not appear."
+alias: { es: ["cartógrafo", "vocabulario del dominio"], en: ["cartographer", "domain vocabulary"] }
+relacionados: [nombres-en-el-modelo, modelo, cualidades-de-una-especificacion]

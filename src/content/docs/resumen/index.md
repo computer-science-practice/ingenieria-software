@@ -32,7 +32,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Modelo del dominio
 
-14. Del enunciado a las clases
+14. [Del enunciado a las clases](tema-14/)
 15. Asociaciones
 16. Herencia en el dominio
 17. Restricciones e información derivada

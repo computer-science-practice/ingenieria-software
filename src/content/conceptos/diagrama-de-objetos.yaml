@@ -1,0 +1,10 @@
+nombre: { es: "Diagrama de objetos", en: "Object diagram" }
+tipo: definicion
+definicion:
+  es: "Un diagrama de UML con ejemplares concretos en lugar de clases: cada caja lleva subrayado nombre: Clase y los atributos con su valor. En el análisis sirve para probar un modelo del dominio con un caso real y ver si recoge lo que hace falta."
+  en: "A UML diagram with specific instances instead of classes: each box has name: Class underlined and the attributes with their value. In analysis it is used to test a domain model with a real case and see whether it captures what is needed."
+ejemplo:
+  es: "carmen: Socio con dni = 12345678Z y dos teléfonos; sin correo, porque es opcional."
+  en: "carmen: Member with idCard = 12345678Z and two phones; no email, because it is optional."
+alias: { es: ["diagramas de objetos", "instancia", "ejemplar"], en: ["object diagrams", "instance diagram"] }
+relacionados: [clase-del-dominio, tipos-de-diagramas-uml, { id: programacion-orientada-objetos/objeto, nombre: { es: "Objeto", en: "Object" } }, { id: diseno-bases-datos/probar-un-diagrama, nombre: { es: "Probar un diagrama", en: "Testing a diagram" } }]

@@ -1,0 +1,10 @@
+nombre: { es: "¿Clase o atributo?", en: "Class or attribute?" }
+tipo: definicion
+definicion:
+  es: "Algo es una clase si sus ejemplares tienen identidad propia (dos iguales siguen siendo dos), datos propios que interesan o relaciones con otras clases. Si es solo un valor que describe a otra cosa, es un atributo."
+  en: "Something is a class if its instances have their own identity (two identical ones are still two), data of their own that matters or relationships with other classes. If it is only a value describing something else, it is an attribute."
+ejemplo:
+  es: "El deporte de una pista es un atributo si basta con su nombre; pasa a ser una clase si de cada deporte interesa la duración de la franja y el material que se presta."
+  en: "A court's sport is an attribute if its name is enough; it becomes a class if for each sport the slot length and the equipment lent matter."
+alias: { es: ["clase o atributo", "atributo o clase"], en: ["attribute or class"] }
+relacionados: [clase-del-dominio, atributo-de-una-clase, { id: diseno-bases-datos/entidad-o-atributo, nombre: { es: "¿Entidad o atributo?", en: "Entity or attribute?" } }]

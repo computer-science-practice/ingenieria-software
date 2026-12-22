@@ -1,0 +1,10 @@
+nombre: { es: "Clase del dominio", en: "Domain class" }
+tipo: definicion
+definicion:
+  es: "Un concepto del problema del que el sistema necesita recordar ejemplares, cada uno con su identidad. Se dibuja como una caja con el nombre arriba y los atributos debajo; en el modelo del dominio no se usa la tercera parte, la de las operaciones."
+  en: "A concept of the problem of which the system needs to remember instances, each with its own identity. It is drawn as a box with the name at the top and the attributes below; in the domain model the third part, for operations, is not used."
+ejemplo:
+  es: "Pista: cada pista concreta (la 3 del Polideportivo Norte) es un ejemplar de la clase."
+  en: "Court: each specific court (number 3 at the North Sports Centre) is an instance of the class."
+alias: { es: ["clase conceptual", "concepto del dominio", "instancia", "ejemplar"], en: ["conceptual class", "domain concept", "instance"] }
+relacionados: [modelo-del-dominio, atributo-de-una-clase, categorias-de-clases, { id: programacion-orientada-objetos/clase, nombre: { es: "Clase", en: "Class" } }, { id: diseno-bases-datos/entidad, nombre: { es: "Entidad", en: "Entity" } }]
