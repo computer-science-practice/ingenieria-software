@@ -1,0 +1,183 @@
+---
+title: 'Tema 13. Modelar la interfaz'
+description: 'Del caso de uso esencial al concreto: bocetos de pantallas, diagramas de estados, mapa navegacional y contratos de las operaciones del sistema.'
+sidebar:
+  label: '13. Modelar la interfaz: pantallas, navegación y contratos'
+  order: 13
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Hasta ahora los casos de uso han evitado a propósito hablar de la interfaz: "el socio elige una
+franja", sin decir si pulsa, escribe o habla. Así no distrae de lo importante, los objetivos de los
+actores. Pero hay requisitos que dependen de la interfaz, como la usabilidad o la forma de organizar la
+información, y antes de diseñarla conviene modelarla. Este tema ve cómo: con bocetos de pantallas, un
+mapa de cómo se pasa de una a otra y, si hace falta precisión, contratos para cada operación.
+
+## De lo esencial a lo concreto
+
+<Explica concepto="caso-de-uso-esencial-y-concreto">
+
+Un caso de uso que no dice nada de la tecnología ni de la interfaz es un **caso de uso esencial**:
+todos los del tema 10 lo son. Cuando se decide la interfaz, se puede escribir su versión **concreta**,
+que sí la tiene en cuenta. El mismo paso esencial queda así en dos interfaces distintas:
+
+| Esencial | Concreto, en la aplicación | Concreto, por teléfono |
+|---|---|---|
+| El socio elige una franja | El socio pulsa una franja en la lista de franjas libres | El socio dice la hora después de que el sistema lea las libres |
+| El sistema muestra el precio | El sistema muestra el resumen de la reserva con el precio | El sistema dice el precio y pide confirmación |
+
+De un mismo caso esencial salen tantos concretos como interfaces haya. Por eso conviene empezar por el
+esencial: si mañana se añade un asistente de voz, el esencial no cambia. En lo que sigue se supone una
+interfaz gráfica con pantallas.
+
+</Explica>
+
+<Explica concepto="especialistas-de-la-interfaz">
+
+Decidir las pantallas no es solo cosa de programadores. Suelen intervenir tres especialistas:
+
+- El de **interacción** estudia qué tareas hace cada usuario para conseguir su objetivo y cómo las
+  hace: qué necesita la coordinadora para preparar la temporada, en qué orden y con qué información.
+- El de **usabilidad** observa con método, como en un experimento, cómo usa la gente el sistema, para
+  que resulte cómodo y fácil. Por ejemplo, ve a Carmen, de 71 años, intentar reservar, y anota dónde se
+  atasca.
+- El **arquitecto de la información** organiza los contenidos para que se encuentren enseguida: que
+  "Mis reservas" esté a un toque desde la pantalla de inicio, porque es lo que más se consulta.
+
+</Explica>
+
+## Bocetos de pantallas
+
+<Explica concepto="boceto-de-pantalla">
+
+Un **boceto de pantalla** es un dibujo sencillo, a menudo a mano, de una pantalla. No le importan los
+colores, los tipos de letra ni qué control exacto se usará, sino cuatro cosas:
+
+- qué **información** se muestra;
+- cómo se **distribuye**;
+- qué **acciones** puede hacer el usuario desde ella;
+- qué **pasos** sigue para completar el caso de uso.
+
+Este es un boceto de la pantalla "Franjas libres":
+
+```text
++----------------------------------------------+
+| Polideportivo Norte · Pádel · Sáb 14 jun     |
+|                         [Cambiar búsqueda]   |
+|----------------------------------------------|
+|  10:00  Pista 2   12 €                    >  |
+|  11:30  Pista 1   12 €                    >  |
+|  18:00  Pista 3   15 €                    >  |
+|----------------------------------------------|
+|  ¿La hora que querías está llena?            |
+|  [Apuntarme a la lista de espera]            |
++----------------------------------------------+
+```
+
+Al dibujarlo salen requisitos que nadie había mencionado: ¿por qué la franja de las 18:00 cuesta más?
+Si hay tarifas por horario, el sistema tiene que guardarlas. Los bocetos son una forma de los
+[[prototipo|prototipos]] del tema 7: baratos, rápidos y fáciles de tirar.
+
+</Explica>
+
+## Diagramas de estados
+
+<Explica concepto="diagrama-de-estados">
+
+Para mostrar cómo se pasa de una pantalla a otra se usa un diagrama de estados, que tiene más usos y
+conviene ver primero en general. Un **diagrama de estados** muestra los **estados** por los que pasa
+algo y las **transiciones** entre ellos. Cada transición es una flecha con el **evento** que la
+provoca y, si hace falta, una **guarda** entre corchetes, como en las decisiones del tema 12.
+
+Por ejemplo, los estados de una reserva:
+
+<Diagrama nombre="tema-13/reserva" />
+
+Una reserva empieza confirmada al reservar. Si el socio la anula, pasa a anulada. Cuando termina la
+franja, pasa a jugada o a no presentada, según la guarda. De los tres se pasa a un estado final.
+
+Se parece al diagrama de actividades, pero es distinto. En el de actividades, cada caja es algo que se
+**hace**, y se pasa a la siguiente al terminar. En el de estados, cada caja es una situación en la que
+algo **está**, y se sale de ella solo cuando ocurre un evento: una reserva puede estar confirmada
+durante una semana.
+
+</Explica>
+
+<Explica concepto="mapa-navegacional">
+
+Un **mapa navegacional** es un diagrama de estados simplificado en el que cada estado es una
+**pantalla** y cada transición, un **evento del usuario** que lleva de una pantalla a otra, con los
+datos que aporta. Este es el de "Reservar una pista":
+
+<Diagrama nombre="tema-13/mapa-reservar" />
+
+De un vistazo se ve qué se puede hacer en cada pantalla, adónde lleva y qué datos da el usuario en cada
+paso: el centro, el deporte y el día al buscar; la franja al elegir; los datos de pago al pagar. Es un
+resumen muy compacto de la interacción, y el arquitecto de la información lo usa para comprobar que
+nada importante queda a demasiados pasos.
+
+</Explica>
+
+## Contratos
+
+<Explica concepto="operacion-del-sistema">
+
+Los bocetos y el mapa dicen qué se ve y cómo se navega, pero no qué hace exactamente el sistema en cada
+paso. Para eso, cada evento se convierte en una **operación del sistema**: una petición que el actor
+hace al sistema, visto como una caja negra, con los datos que aporta. Del mapa anterior salen
+buscarFranjas(centro, deporte, día), elegirFranja(franja), confirmarFranja() y pagar(datosDePago).
+
+También se pueden sacar directamente de los pasos de los casos de uso: cada paso en que el actor da
+algo al sistema o le pide algo es una candidata.
+
+</Explica>
+
+<Explica concepto="contrato-de-una-operacion">
+
+Cuando hace falta una especificación precisa, cada operación se describe con un **contrato**, igual
+que los [[fundamentos-programacion-2/contrato|contratos]] de una función, con tres partes:
+
+- La **firma**: el nombre de la operación, los datos que recibe y lo que devuelve.
+- Las **precondiciones**: lo que debe cumplir quien la pide. Si no se cumplen, el sistema la rechaza
+  y no cambia nada.
+- Las **postcondiciones**: lo que el sistema se compromete a que sea cierto después.
+
+```text
+anularReserva(reserva)
+Pre:  la reserva existe, es del socio que la pide y está confirmada.
+Post: la reserva está anulada.
+      Si faltaban más de dos horas para la franja, se ha devuelto el importe al socio.
+      Si la franja tenía lista de espera y aún no había empezado, se ha avisado
+      al primero de la lista.
+```
+
+Y una que devuelve un resultado:
+
+```text
+contarReservasDelDia(polideportivo, día): número
+Pre:  el polideportivo existe.
+Post: el resultado es el número de reservas confirmadas de ese polideportivo para ese día.
+```
+
+La postcondición dice **cómo queda todo** al final, no los pasos para conseguirlo: "la reserva está
+anulada", no "el sistema busca la reserva y cambia su estado". Así deja libertad al diseño.
+
+Escritos en español, como aquí, los contratos pueden quedar algo ambiguos. Si se necesita aún más
+precisión, se escriben en un lenguaje formal, como OCL, que se ve en el tema 17.
+
+</Explica>
+
+## Para practicar
+
+1. Escribe la versión concreta, para la aplicación, de estos pasos esenciales de "Anular una reserva":
+   "El socio indica qué reserva quiere anular. El sistema pide confirmación. El socio confirma."
+2. Dibuja (en papel) el boceto de la pantalla "Mis reservas": qué información muestra y qué acciones
+   permite.
+3. Dibuja el diagrama de estados de una pista: puede estar disponible, cerrada por mantenimiento o
+   cerrada por lluvia (si es descubierta), y vuelve a disponible cuando termina el motivo.
+4. ¿Qué operaciones del sistema salen de este mapa? De "Mis reservas", el socio elige una reserva y va a
+   "Detalle de la reserva"; desde ahí, puede anularla, y vuelve a "Mis reservas".
+5. Escribe el contrato de apuntarseAListaDeEspera(franja). Piensa qué tiene que ser cierto antes (¿y si
+   la franja no está llena?, ¿y si ya está apuntado?) y qué después.

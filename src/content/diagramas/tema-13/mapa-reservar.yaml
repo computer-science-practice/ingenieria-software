@@ -1,0 +1,15 @@
+tipo: estados
+nodos:
+  inicio: { tipo: inicio, en: [0, 0] }
+  buscador: { texto: Buscador de franjas|Slot search, en: [0, 1] }
+  lista: { texto: Franjas libres|Free slots, en: [0, 2] }
+  resumen: { texto: Resumen de la reserva|Booking summary, en: [0, 3] }
+  pago: { texto: Pago|Payment, en: [0, 4] }
+  confirmacion: { texto: Reserva confirmada|Booking confirmed, en: [0, 5] }
+flujos:
+  - [inicio, buscador]
+  - { de: buscador, a: lista, evento: "buscarFranjas(centro, deporte, día)|searchSlots(centre, sport, day)" }
+  - { de: lista, a: resumen, evento: elegirFranja(franja)|chooseSlot(slot) }
+  - { de: resumen, a: lista, evento: volver()|goBack(), por: izquierda }
+  - { de: resumen, a: pago, evento: confirmarFranja()|confirmSlot() }
+  - { de: pago, a: confirmacion, evento: pagar(datosDePago)|pay(paymentDetails) }

@@ -1,0 +1,13 @@
+nombre: { es: "Boceto de pantalla", en: "Screen mock-up" }
+tipo: definicion
+definicion:
+  es: "Un dibujo sencillo de una pantalla que muestra qué información aparece, cómo se distribuye y qué puede hacer el usuario desde ella, sin colores, tipos de letra ni detalles de diseño gráfico. Ayuda a explorar formas de interacción y a descubrir qué datos hacen falta."
+  en: "A simple drawing of a screen that shows what information appears, how it is laid out and what the user can do from it, without colours, fonts or graphic design details. It helps to explore ways of interacting and to discover what data is needed."
+ejemplo:
+  es: "El boceto de \"Franjas libres\": arriba, el polideportivo, el deporte y el día; debajo, una línea por franja con la hora, la pista y el precio; un botón para cambiar la búsqueda."
+  en: "The mock-up of \"Free slots\": at the top, the sports centre, the sport and the day; below, one line per slot with the time, the court and the price; a button to change the search."
+alias: { es: ["bocetos de pantallas", "maqueta", "wireframe", "modelo de pantalla", "prototipo en papel"], en: ["mock-up", "mockup", "wireframe", "screen model", "paper prototype"] }
+relacionados: [prototipo, mapa-navegacional, caso-de-uso-esencial-y-concreto]
+errores:
+  - es: "Gastar tiempo en colores y tipos de letra en el boceto: su valor está en decidir qué se muestra y qué se puede hacer."
+    en: "Spending time on colours and fonts in the mock-up: its value lies in deciding what is shown and what can be done."

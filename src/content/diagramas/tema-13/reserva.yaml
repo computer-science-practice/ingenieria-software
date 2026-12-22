@@ -1,0 +1,18 @@
+tipo: estados
+nodos:
+  inicio: { tipo: inicio, en: [1, 0] }
+  confirmada: { texto: Confirmada|Confirmed, en: [1, 1] }
+  anulada: { texto: Anulada|Cancelled, en: [0, 1] }
+  jugada: { texto: Jugada|Played, en: [1, 2] }
+  ausente: { texto: No presentada|No-show, en: [2, 1] }
+  fin1: { tipo: fin, en: [0, 2] }
+  fin2: { tipo: fin, en: [1, 3] }
+  fin3: { tipo: fin, en: [2, 2] }
+flujos:
+  - { de: inicio, a: confirmada, evento: reservar|book }
+  - { de: confirmada, a: anulada, evento: anular|cancel }
+  - { de: confirmada, a: jugada, evento: "termina la franja [vino]|slot ends [came]" }
+  - { de: confirmada, a: ausente, evento: "termina la franja [no vino]|slot ends [did not come]" }
+  - [anulada, fin1]
+  - [jugada, fin2]
+  - [ausente, fin3]

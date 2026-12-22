@@ -1,0 +1,10 @@
+nombre: { es: "Operación del sistema", en: "System operation" }
+tipo: definicion
+definicion:
+  es: "Cada una de las peticiones que un actor hace al sistema visto como una caja negra, con los datos que aporta. Se sacan de los eventos del mapa navegacional o de los pasos de los casos de uso, y son las que se especifican con contratos."
+  en: "Each of the requests an actor makes to the system seen as a black box, with the data it provides. They are taken from the events of the navigation map or the steps of the use cases, and they are the ones specified with contracts."
+ejemplo:
+  es: "buscarFranjas(centro, deporte, día), elegirFranja(franja) y pagar(datosDePago) son operaciones del sistema de la reserva."
+  en: "searchSlots(centre, sport, day), chooseSlot(slot) and pay(paymentDetails) are system operations of booking."
+alias: { es: ["operaciones del sistema", "evento del sistema", "acontecimiento del sistema"], en: ["system operations", "system event"] }
+relacionados: [contrato-de-una-operacion, mapa-navegacional, caso-de-uso]

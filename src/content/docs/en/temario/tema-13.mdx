@@ -1,0 +1,185 @@
+---
+title: 'Topic 13. Modelling the interface'
+description: 'From the essential use case to the concrete one: screen mock-ups, state diagrams, navigation map and system operation contracts.'
+sidebar:
+  label: '13. Modelling the interface: screens, navigation and contracts'
+  order: 13
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+So far the use cases have deliberately avoided talking about the interface: "the member chooses a
+slot", without saying whether they tap, type or speak. That way it does not distract from what matters,
+the actors' goals. But some requirements depend on the interface, such as usability or the way
+information is organised, and before designing it, it is worth modelling it. This topic shows how: with
+screen mock-ups, a map of how you get from one to another and, if precision is needed, contracts for
+each operation.
+
+## From essential to concrete
+
+<Explica concepto="caso-de-uso-esencial-y-concreto">
+
+A use case that says nothing about technology or the interface is an **essential use case**: all those
+in topic 10 are. When the interface is decided, its **concrete** version, which does take it into
+account, can be written. The same essential step looks like this in two different interfaces:
+
+| Essential | Concrete, in the app | Concrete, by phone |
+|---|---|---|
+| The member chooses a slot | The member taps a slot in the free slots list | The member says the time after the system reads out the free ones |
+| The system shows the price | The system shows the booking summary with the price | The system says the price and asks for confirmation |
+
+As many concrete cases come from one essential case as there are interfaces. That is why it is best to
+start with the essential one: if a voice assistant is added tomorrow, the essential case does not
+change. What follows assumes a graphical interface with screens.
+
+</Explica>
+
+<Explica concepto="especialistas-de-la-interfaz">
+
+Deciding the screens is not just a job for programmers. Three specialists usually take part:
+
+- The **interaction** specialist studies what tasks each user does to achieve their goal and how they
+  do them: what the coordinator needs to prepare the season, in what order and with what information.
+- The **usability** specialist observes methodically, as in an experiment, how people use the system,
+  so that it is comfortable and easy. For example, they watch Carmen, aged 71, try to book, and note
+  where she gets stuck.
+- The **information architect** organises the content so that it is found at once: "My bookings"
+  should be one tap from the home screen, because it is what is checked most.
+
+</Explica>
+
+## Screen mock-ups
+
+<Explica concepto="boceto-de-pantalla">
+
+A **screen mock-up** is a simple drawing, often by hand, of a screen. It does not care about colours,
+fonts or which exact control will be used, but about four things:
+
+- what **information** is shown;
+- how it is **laid out**;
+- what **actions** the user can take from it;
+- what **steps** they follow to complete the use case.
+
+This is a mock-up of the "Free slots" screen:
+
+```text
++----------------------------------------------+
+| North Sports Centre · Padel · Sat 14 Jun     |
+|                              [Change search] |
+|----------------------------------------------|
+|  10:00  Court 2   12 €                    >  |
+|  11:30  Court 1   12 €                    >  |
+|  18:00  Court 3   15 €                    >  |
+|----------------------------------------------|
+|  Is the time you wanted full?                |
+|  [Join the waiting list]                     |
++----------------------------------------------+
+```
+
+Drawing it brings out requirements nobody had mentioned: why does the 18:00 slot cost more? If there
+are prices by time of day, the system has to store them. Mock-ups are a form of the
+[[prototipo|prototypes]] in topic 7: cheap, quick and easy to throw away.
+
+</Explica>
+
+## State diagrams
+
+<Explica concepto="diagrama-de-estados">
+
+To show how you get from one screen to another a state diagram is used, which has more uses and is
+worth seeing first in general. A **state diagram** shows the **states** something goes through and the
+**transitions** between them. Each transition is an arrow with the **event** that triggers it and, if
+needed, a **guard** in square brackets, as in topic 12's decisions.
+
+For example, the states of a booking:
+
+<Diagrama nombre="tema-13/reserva" />
+
+A booking starts confirmed when it is made. If the member cancels it, it becomes cancelled. When the
+slot ends, it becomes played or no-show, depending on the guard. From all three it moves to a final state.
+
+It looks like the activity diagram, but it is different. In an activity diagram, each box is something
+that is **done**, and you move to the next when it finishes. In a state diagram, each box is a
+situation something **is** in, and it is only left when an event occurs: a booking can be confirmed for
+a week.
+
+</Explica>
+
+<Explica concepto="mapa-navegacional">
+
+A **navigation map** is a simplified state diagram in which each state is a **screen** and each
+transition a **user event** that leads from one screen to another, with the data it provides. This is
+the one for "Book a court":
+
+<Diagrama nombre="tema-13/mapa-reservar" />
+
+At a glance you can see what can be done on each screen, where it leads and what data the user gives at
+each step: the centre, the sport and the day when searching; the slot when choosing; the payment
+details when paying. It is a very compact summary of the interaction, and the information architect
+uses it to check that nothing important is too many steps away.
+
+</Explica>
+
+## Contracts
+
+<Explica concepto="operacion-del-sistema">
+
+The mock-ups and the map say what is seen and how you navigate, but not what exactly the system does at
+each step. For that, each event becomes a **system operation**: a request the actor makes to the
+system, seen as a black box, with the data it provides. From the map above come searchSlots(centre,
+sport, day), chooseSlot(slot), confirmSlot() and pay(paymentDetails).
+
+They can also be taken straight from the steps of the use cases: each step in which the actor gives the
+system something or asks it for something is a candidate.
+
+</Explica>
+
+<Explica concepto="contrato-de-una-operacion">
+
+When a precise specification is needed, each operation is described with a **contract**, just like a
+function's [[fundamentos-programacion-2/contrato|contracts]], in three parts:
+
+- The **signature**: the operation's name, the data it receives and what it returns.
+- The **preconditions**: what whoever requests it must meet. If they are not met, the system rejects
+  it and changes nothing.
+- The **postconditions**: what the system commits to being true afterwards.
+
+```text
+cancelBooking(booking)
+Pre:  the booking exists, belongs to the member requesting it and is confirmed.
+Post: the booking is cancelled.
+      If there were more than two hours to go before the slot, the amount has been refunded.
+      If the slot had a waiting list and had not yet started, the first person on the list
+      has been notified.
+```
+
+And one that returns a result:
+
+```text
+countBookingsOfDay(sportsCentre, day): number
+Pre:  the sports centre exists.
+Post: the result is the number of confirmed bookings at that sports centre for that day.
+```
+
+The postcondition says **how everything ends up**, not the steps to get there: "the booking is
+cancelled", not "the system finds the booking and changes its state". That way it leaves the design
+free.
+
+Written in plain language, as here, contracts can be somewhat ambiguous. If even more precision is
+needed, they are written in a formal language, such as OCL, which is covered in topic 17.
+
+</Explica>
+
+## Practice
+
+1. Write the concrete version, for the app, of these essential steps of "Cancel a booking": "The member
+   indicates which booking they want to cancel. The system asks for confirmation. The member confirms."
+2. Draw (on paper) the mock-up of the "My bookings" screen: what information it shows and what actions
+   it allows.
+3. Draw the state diagram of a court: it can be available, closed for maintenance or closed because of
+   rain (if it is outdoors), and it goes back to available when the reason ends.
+4. What system operations come out of this map? From "My bookings", the member chooses a booking and
+   goes to "Booking details"; from there, they can cancel it, and go back to "My bookings".
+5. Write the contract for joinWaitingList(slot). Think about what must be true before (what if the slot
+   is not full? what if they are already on the list?) and what after.

@@ -1,0 +1,13 @@
+nombre: { es: "Contrato de una operación", en: "Operation contract" }
+tipo: definicion
+definicion:
+  es: "La especificación precisa de una operación del sistema en tres partes: la firma (nombre, datos de entrada y resultado), las precondiciones (lo que debe cumplir quien la pide; si no se cumplen, el sistema la rechaza sin cambiar nada) y las postcondiciones (lo que el sistema garantiza que será cierto después)."
+  en: "The precise specification of a system operation in three parts: the signature (name, input data and result), the preconditions (what whoever requests it must meet; if they are not met, the system rejects it without changing anything) and the postconditions (what the system guarantees will be true afterwards)."
+ejemplo:
+  es: "anularReserva(reserva). Pre: la reserva existe, es del socio y está confirmada. Post: la reserva está anulada; si faltaban más de dos horas, se ha devuelto el importe; si había lista de espera y la franja no había empezado, se ha avisado al primero."
+  en: "cancelBooking(booking). Pre: the booking exists, belongs to the member and is confirmed. Post: the booking is cancelled; if there were more than two hours to go, the amount has been refunded; if there was a waiting list and the slot had not started, the first person has been notified."
+alias: { es: ["contrato", "contratos de las operaciones", "firma", "precondición", "postcondición", "poscondición"], en: ["contract", "operation contracts", "signature", "precondition", "postcondition"] }
+relacionados: [operacion-del-sistema, precondiciones-y-garantias, { id: fundamentos-programacion-2/contrato, nombre: { es: "Contrato", en: "Contract" } }]
+errores:
+  - es: "Escribir en la postcondición los pasos que da el sistema (\"busca la reserva, cambia el estado…\"): dice cómo queda todo al final, no cómo se llega."
+    en: "Writing in the postcondition the steps the system takes (\"finds the booking, changes the state…\"): it says how everything ends up, not how it gets there."

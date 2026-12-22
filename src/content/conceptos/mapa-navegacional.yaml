@@ -1,0 +1,10 @@
+nombre: { es: "Mapa navegacional", en: "Navigation map" }
+tipo: definicion
+definicion:
+  es: "Un diagrama de estados simplificado en el que cada estado es una pantalla y cada transición, un evento del usuario que lleva de una pantalla a otra, con los datos que aporta. Da una visión de conjunto de cómo se navega por la interfaz."
+  en: "A simplified state diagram in which each state is a screen and each transition a user event that leads from one screen to another, with the data it provides. It gives an overview of how the interface is navigated."
+ejemplo:
+  es: "De \"Buscador de franjas\" se pasa a \"Franjas libres\" con buscarFranjas(centro, deporte, día); de ahí, con elegirFranja(franja), a \"Resumen de la reserva\"."
+  en: "From \"Slot search\" you go to \"Free slots\" with searchSlots(centre, sport, day); from there, with chooseSlot(slot), to \"Booking summary\"."
+alias: { es: ["mapa de navegación", "diagrama de navegación", "diagrama de estados de las pantallas"], en: ["navigation diagram", "screen flow", "screen state diagram"] }
+relacionados: [diagrama-de-estados, boceto-de-pantalla, operacion-del-sistema]

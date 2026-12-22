@@ -1,0 +1,13 @@
+nombre: { es: "Diagrama de estados", en: "State diagram" }
+tipo: definicion
+definicion:
+  es: "El diagrama de UML que muestra los estados por los que pasa algo (un objeto, una pantalla, un sistema) y las transiciones entre ellos. Cada transición es una flecha con el evento que la provoca y, si hace falta, una guarda entre corchetes. Tiene un estado inicial y puede tener estados finales."
+  en: "The UML diagram that shows the states something goes through (an object, a screen, a system) and the transitions between them. Each transition is an arrow with the event that triggers it and, if needed, a guard in square brackets. It has an initial state and can have final states."
+ejemplo:
+  es: "Una reserva está confirmada; si se anula, pasa a anulada; cuando termina la franja, a jugada [si el socio vino] o a no presentada [si no]."
+  en: "A booking is confirmed; if it is cancelled, it becomes cancelled; when the slot ends, it becomes played [if the member came] or no-show [if not]."
+alias: { es: ["diagramas de estados", "máquina de estados", "estado", "transición", "evento"], en: ["state diagrams", "state machine", "state machine diagram", "state", "transition", "event"] }
+relacionados: [mapa-navegacional, diagrama-de-actividades, tipos-de-diagramas-uml]
+errores:
+  - es: "Confundirlo con un diagrama de actividades: en el de actividades las cajas son cosas que se hacen; en el de estados, situaciones en las que algo está, y se sale de ellas por un evento."
+    en: "Confusing it with an activity diagram: in an activity diagram the boxes are things that are done; in a state diagram, situations something is in, which are left because of an event."

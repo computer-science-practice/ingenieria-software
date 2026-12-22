@@ -1,0 +1,10 @@
+nombre: { es: "Especialistas de la interfaz", en: "Interface specialists" }
+tipo: definicion
+definicion:
+  es: "Quienes ayudan a decidir cómo será la interfaz. El especialista en interacción estudia las tareas que hace cada usuario para lograr sus objetivos; el de usabilidad observa con método cómo se usa el sistema para que resulte cómodo y fácil; el arquitecto de la información organiza los contenidos para que se encuentren enseguida."
+  en: "Those who help decide what the interface will be like. The interaction specialist studies the tasks each user does to reach their goals; the usability specialist methodically observes how the system is used so that it is comfortable and easy; the information architect organises the content so that it is found at once."
+ejemplo:
+  es: "El arquitecto de la información decide que \"Mis reservas\" esté a un toque desde la pantalla de inicio, porque es lo que más consultan los socios."
+  en: "The information architect decides that \"My bookings\" should be one tap from the home screen, because it is what members check most."
+alias: { es: ["diseño de interacción", "usabilidad", "arquitectura de la información", "experiencia de usuario", "UX"], en: ["interaction design", "usability", "information architecture", "user experience", "UX"] }
+relacionados: [boceto-de-pantalla, categorias-de-requisitos-no-funcionales, rol]

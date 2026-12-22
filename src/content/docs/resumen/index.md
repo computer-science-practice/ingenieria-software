@@ -28,7 +28,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 11. [Diagramas de casos de uso](tema-11/)
 12. [Diagramas de actividades](tema-12/)
-13. Modelar la interfaz: pantallas, navegación y contratos
+13. [Modelar la interfaz: pantallas, navegación y contratos](tema-13/)
 
 ## Modelo del dominio
 

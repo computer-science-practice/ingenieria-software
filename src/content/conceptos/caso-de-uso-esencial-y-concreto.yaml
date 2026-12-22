@@ -1,0 +1,10 @@
+nombre: { es: "Caso de uso esencial y caso de uso concreto", en: "Essential and concrete use case" }
+tipo: definicion
+definicion:
+  es: "Un caso de uso esencial describe la interacción sin tener en cuenta la tecnología ni la interfaz: es el del tema de casos de uso. Uno concreto la describe con una interfaz determinada (pantallas, voz…). De un mismo caso esencial pueden salir varios concretos, uno por cada interfaz."
+  en: "An essential use case describes the interaction without taking technology or the interface into account: it is the kind from the use cases topic. A concrete one describes it with a particular interface (screens, voice…). Several concrete cases can come from the same essential one, one for each interface."
+ejemplo:
+  es: "Esencial: \"el socio elige una franja\". Concreto, con pantallas: \"el socio pulsa una franja en la lista de franjas libres y el sistema muestra el resumen de la reserva\"."
+  en: "Essential: \"the member chooses a slot\". Concrete, with screens: \"the member taps a slot in the free slots list and the system shows the booking summary\"."
+alias: { es: ["caso de uso esencial", "caso de uso concreto", "caso de uso real"], en: ["essential use case", "concrete use case", "real use case"] }
+relacionados: [caso-de-uso, boceto-de-pantalla, buenas-practicas-al-escribir-requisitos]
