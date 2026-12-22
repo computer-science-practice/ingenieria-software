@@ -1,0 +1,15 @@
+tipo: casos-de-uso
+sistema: Reservas de los polideportivos|Sports centre bookings
+actores:
+  socio: { nombre: Socio|Member }
+  pasarela: { nombre: Pasarela de pago|Payment gateway, lado: derecha }
+casos:
+  reservar: { nombre: Reservar una pista|Book a court, en: [0, 0] }
+  curso: { nombre: Inscribirse en un curso|Enrol in a course, en: [0, 2] }
+  pagar: { nombre: Pagar con tarjeta|Pay by card, en: [1, 1] }
+relaciones:
+  - { actor: socio, caso: reservar }
+  - { actor: socio, caso: curso }
+  - { actor: pasarela, caso: pagar }
+  - { de: reservar, a: pagar, tipo: include }
+  - { de: curso, a: pagar, tipo: include }

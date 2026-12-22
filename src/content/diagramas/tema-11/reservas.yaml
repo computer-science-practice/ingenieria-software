@@ -1,0 +1,26 @@
+tipo: casos-de-uso
+sistema: Reservas de los polideportivos|Sports centre bookings
+actores:
+  vecino: { nombre: Vecino|Resident }
+  socio: { nombre: Socio|Member }
+  recepcion: { nombre: Recepción|Reception, lado: derecha }
+  coordinadora: { nombre: Coordinadora|Coordinator, lado: derecha }
+  pasarela: { nombre: Pasarela de pago|Payment gateway, lado: derecha }
+casos:
+  horarios: { nombre: Consultar las franjas libres|View free slots, en: [0, 0] }
+  reservar: { nombre: Reservar una pista|Book a court, en: [0, 1] }
+  anular: { nombre: Anular una reserva|Cancel a booking, en: [0, 3] }
+  espera: { nombre: Apuntarse a la lista de espera|Join the waiting list, en: [0, 2] }
+  dia: { nombre: Ver las reservas del día|View the day's bookings, en: [1, 2] }
+  pistas: { nombre: Gestionar las pistas|Manage courts, en: [1, 3] }
+relaciones:
+  - { actor: vecino, caso: horarios }
+  - { actor: socio, caso: reservar }
+  - { actor: socio, caso: anular }
+  - { actor: socio, caso: espera }
+  - { actor: pasarela, caso: reservar }
+  - { actor: recepcion, caso: dia }
+  - { actor: coordinadora, caso: pistas }
+  - { de: espera, a: reservar, tipo: extend, condicion: no hay franjas libres|no free slots }
+jerarquias:
+  - { general: vecino, especificas: [socio] }

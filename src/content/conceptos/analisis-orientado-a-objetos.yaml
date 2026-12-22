@@ -1,0 +1,10 @@
+nombre: { es: "Análisis orientado a objetos", en: "Object-oriented analysis" }
+tipo: definicion
+definicion:
+  es: "Hacer el análisis con las ideas de la orientación a objetos: describir el problema con los conceptos del mundo real que importan, sus datos y sus relaciones. Como el programa también se escribirá con objetos, el paso del análisis al diseño y al código es más directo."
+  en: "Doing the analysis with the ideas of object orientation: describing the problem with the real-world concepts that matter, their data and their relationships. Since the program will also be written with objects, moving from analysis to design and code is more direct."
+ejemplo:
+  es: "En el análisis aparecen pista, socio y reserva; en el programa habrá clases con esos mismos nombres."
+  en: "In the analysis, court, member and booking appear; in the program there will be classes with those same names."
+alias: { es: ["análisis OO", "análisis con UML"], en: ["OO analysis", "OOA", "analysis with UML"] }
+relacionados: [analisis-y-diseno, usos-de-uml, { id: programacion-orientada-objetos/programacion-orientada-a-objetos, nombre: { es: "Programación orientada a objetos", en: "Object-oriented programming" } }]

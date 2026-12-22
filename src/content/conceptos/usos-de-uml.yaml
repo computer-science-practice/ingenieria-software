@@ -1,0 +1,13 @@
+nombre: { es: "Usos de UML", en: "Ways of using UML" }
+tipo: definicion
+definicion:
+  es: "UML se usa como boceto (diagramas rápidos e incompletos para pensar o explicar algo), como plano (diagramas detallados de los que se programa sin tener que decidir) o como lenguaje de programación (modelos tan completos que el código se genera solo). Además, un modelo puede tener perspectiva conceptual (los conceptos del problema) o de software (las piezas del programa)."
+  en: "UML is used as a sketch (quick, incomplete diagrams for thinking or explaining something), as a blueprint (detailed diagrams that are programmed from without having to decide) or as a programming language (models so complete that the code is generated). Besides, a model can have a conceptual perspective (the concepts of the problem) or a software perspective (the parts of the program)."
+ejemplo:
+  es: "El diagrama dibujado en la pizarra para discutir con la coordinadora qué pasa con la lista de espera es un boceto con perspectiva conceptual."
+  en: "The diagram drawn on the whiteboard to discuss with the coordinator what happens with the waiting list is a sketch with a conceptual perspective."
+alias: { es: ["UML como boceto", "UML como plano", "UML como lenguaje de programación", "perspectiva conceptual", "perspectiva de software", "croquis"], en: ["UML as sketch", "UML as blueprint", "UML as programming language", "conceptual perspective", "software perspective"] }
+relacionados: [uml, mda, tipos-de-diagramas-uml]
+errores:
+  - es: "Pensar que un diagrama de análisis describe el programa: en el análisis se usa la perspectiva conceptual, que habla del problema, no de la solución."
+    en: "Thinking an analysis diagram describes the program: analysis uses the conceptual perspective, which talks about the problem, not the solution."

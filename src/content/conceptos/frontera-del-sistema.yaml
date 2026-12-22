@@ -1,0 +1,10 @@
+nombre: { es: "Frontera del sistema", en: "System boundary" }
+tipo: definicion
+definicion:
+  es: "El rectángulo, con el nombre del sistema, que encierra los casos de uso de un diagrama: lo de dentro es parte del sistema y lo de fuera, como los actores, no. Hace visible el ámbito."
+  en: "The rectangle, with the system's name, that encloses the use cases of a diagram: what is inside is part of the system and what is outside, such as the actors, is not. It makes the scope visible."
+ejemplo:
+  es: "\"Reservas de los polideportivos\": dentro, los casos de uso; fuera, el socio, la recepción y la pasarela de pago."
+  en: "\"Sports centre bookings\": inside, the use cases; outside, the member, reception and the payment gateway."
+alias: { es: ["límite del sistema", "rectángulo del sistema", "sujeto"], en: ["system boundary box", "subject"] }
+relacionados: [diagrama-de-casos-de-uso, ambito-de-un-caso-de-uso]

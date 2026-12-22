@@ -1,0 +1,10 @@
+nombre: { es: "Modelo de casos de uso", en: "Use case model" }
+tipo: definicion
+definicion:
+  es: "El conjunto de los actores, las descripciones escritas de los casos de uso y los diagramas que los muestran. Puede haber varios diagramas, cada uno con un criterio (por actor, por nivel, por parte del sistema), y un caso de uso puede aparecer en varios sin duplicar nada, porque su descripción está en un solo sitio."
+  en: "The set of the actors, the written descriptions of the use cases and the diagrams that show them. There can be several diagrams, each with a criterion (by actor, by level, by part of the system), and a use case can appear in several without duplicating anything, because its description is in one place."
+ejemplo:
+  es: "Un diagrama con todos los casos de nivel de usuario y otro con \"Organizar la liga de pádel\" y los casos de usuario que incluye; \"Reservar una pista\" sale en los dos."
+  en: "One diagram with all the user-level cases and another with \"Run the padel league\" and the user cases it includes; \"Book a court\" appears in both."
+alias: { es: ["modelo de requisitos", "varios diagramas"], en: ["requirements model", "several diagrams"] }
+relacionados: [diagrama-de-casos-de-uso, caso-de-uso, modelo]

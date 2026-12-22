@@ -1,0 +1,13 @@
+nombre: { es: "Generalización de actores", en: "Actor generalisation" }
+tipo: definicion
+definicion:
+  es: "Una flecha con punta triangular hueca del actor específico al general: el específico participa en todos los casos de uso del general, además de en los suyos. Evita repetir líneas."
+  en: "An arrow with a hollow triangular head from the specific actor to the general one: the specific one takes part in all the general one's use cases, as well as its own. It avoids repeating lines."
+ejemplo:
+  es: "Socio es un tipo de Vecino: cualquier vecino consulta las franjas libres, y el socio, además, reserva y anula."
+  en: "Member is a kind of Resident: any resident views free slots, and the member also books and cancels."
+alias: { es: ["herencia entre actores", "especialización de actores", "actor abstracto"], en: ["actor inheritance", "actor specialisation", "abstract actor"] }
+relacionados: [actor, diagrama-de-casos-de-uso, { id: programacion-orientada-objetos/herencia, nombre: { es: "Herencia", en: "Inheritance" } }]
+errores:
+  - es: "Poner la flecha al revés: va del específico (Socio) al general (Vecino)."
+    en: "Drawing the arrow the wrong way round: it goes from the specific (Member) to the general (Resident)."

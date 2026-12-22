@@ -1,0 +1,13 @@
+nombre: { es: "Descomposición funcional en casos de uso", en: "Functional decomposition in use cases" }
+tipo: definicion
+definicion:
+  es: "El error de usar inclusiones para partir un caso de uso en sus pasos y dibujarlos como casos de uso de nivel de tarea. El diagrama no puede mostrar el orden ni las extensiones, así que se lee peor que el texto y dice menos."
+  en: "The mistake of using includes to split a use case into its steps and drawing them as subfunction-level use cases. The diagram cannot show the order or the extensions, so it reads worse than the text and says less."
+ejemplo:
+  es: "\"Reservar una pista\" con inclusiones hacia \"Elegir el polideportivo\", \"Elegir la franja\" y \"Dar los datos de pago\": ¿en qué orden?, ¿qué pasa si no hay franjas?"
+  en: "\"Book a court\" with includes to \"Choose the sports centre\", \"Choose the slot\" and \"Give the payment details\": in what order? what happens if there are no slots?"
+alias: { es: ["descomposición funcional", "casos de uso troceados"], en: ["functional decomposition"] }
+relacionados: [inclusion-de-casos-de-uso, nivel-de-objetivo, diagrama-de-casos-de-uso]
+errores:
+  - es: "Pensar que un caso de uso general que incluye casos de nivel de usuario es el mismo error: bajar un nivel para dar contexto sí es útil, en un diagrama aparte."
+    en: "Thinking that a summary use case including user-level cases is the same mistake: going down one level to give context is useful, in a separate diagram."

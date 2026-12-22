@@ -1,0 +1,14 @@
+tipo: casos-de-uso
+sistema: Reservas de los polideportivos|Sports centre bookings
+actores:
+  socio: { nombre: Socio|Member }
+casos:
+  reservar: { nombre: Reservar una pista|Book a court, en: [0, 1] }
+  centro: { nombre: Elegir el polideportivo|Choose the sports centre, en: [1, 0] }
+  franja: { nombre: Elegir la franja|Choose the slot, en: [1, 1] }
+  datos: { nombre: Dar los datos de pago|Give the payment details, en: [1, 2] }
+relaciones:
+  - { actor: socio, caso: reservar }
+  - { de: reservar, a: centro, tipo: include }
+  - { de: reservar, a: franja, tipo: include }
+  - { de: reservar, a: datos, tipo: include }

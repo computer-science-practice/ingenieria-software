@@ -1,0 +1,10 @@
+nombre: { es: "Tipos de diagramas de UML", en: "Kinds of UML diagram" }
+tipo: definicion
+definicion:
+  es: "UML 2.5 define catorce tipos de diagrama en dos grupos. Los de estructura muestran qué hay: clases, objetos, paquetes, componentes, estructura compuesta, despliegue y perfiles. Los de comportamiento muestran qué pasa: casos de uso, actividades, estados y los de interacción (secuencia, comunicación, visión general de la interacción y tiempos)."
+  en: "UML 2.5 defines fourteen kinds of diagram in two groups. Structure diagrams show what there is: class, object, package, component, composite structure, deployment and profile. Behaviour diagrams show what happens: use case, activity, state machine and the interaction ones (sequence, communication, interaction overview and timing)."
+ejemplo:
+  es: "Un diagrama de clases con pista, socio y reserva es de estructura; uno de actividades con los pasos para reservar es de comportamiento."
+  en: "A class diagram with court, member and booking is a structure diagram; an activity diagram with the steps to book is a behaviour diagram."
+alias: { es: ["diagramas de estructura", "diagramas de comportamiento", "diagramas de interacción", "diagrama de secuencia", "diagrama de despliegue", "diagrama de componentes"], en: ["structure diagrams", "behaviour diagrams", "behavior diagrams", "interaction diagrams", "sequence diagram", "deployment diagram", "component diagram"] }
+relacionados: [uml, usos-de-uml, diagrama-de-casos-de-uso]

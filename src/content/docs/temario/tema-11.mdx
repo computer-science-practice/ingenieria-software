@@ -1,0 +1,194 @@
+---
+title: 'Tema 11. Diagramas de casos de uso'
+description: 'El análisis orientado a objetos con UML, sus usos y sus tipos de diagramas, y cómo se dibujan los casos de uso: actores, frontera del sistema, generalización, inclusión y extensión.'
+sidebar:
+  label: '11. Diagramas de casos de uso'
+  order: 11
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Los temas 6 a 10 trataban de encontrar y escribir los requisitos. Desde aquí, la asignatura pasa a
+**modelarlos** con UML: primero los casos de uso, después los procesos (tema 12), la interfaz
+(tema 13) y los conceptos del dominio (temas 14 a 17). Antes de dibujar, conviene saber qué se está
+haciendo cuando se usa UML en el análisis.
+
+## Analizar con objetos y UML
+
+<Explica concepto="analisis-orientado-a-objetos">
+
+La orientación a objetos nació para programar: en lugar de pensar en lo que hace el ordenador, el
+programador describe los conceptos del problema como clases, con sus datos y su comportamiento. Pronto
+se vio que la misma idea servía para **analizar**: describir el problema con los conceptos del mundo
+real que importan (pista, socio, reserva), sus datos y cómo se relacionan.
+
+La ventaja es la continuidad. Si el análisis habla de pistas, socios y reservas, y el programa tendrá
+clases con esos mismos nombres, pasar de uno a otro es más directo, y también lo es, después, cambiar o
+ampliar el programa. Es lo que se hace en esta asignatura: un análisis orientado a objetos, dibujado
+con [[uml|UML]].
+
+</Explica>
+
+UML nació de juntar varias notaciones. A comienzos de los años noventa cada método usaba la suya,
+parecidas pero distintas en mil detalles, y entenderse era difícil. Grady Booch y James Rumbaugh, que
+tenían dos de las notaciones más usadas, las unieron en la empresa Rational, y poco después se les
+sumó Ivar Jacobson, el creador de los casos de uso. En 1997 el OMG adoptó UML como estándar abierto,
+que cualquier empresa podía usar. Esa mezcla de orígenes explica que a veces parezca poco coherente.
+
+<Explica concepto="usos-de-uml">
+
+UML se puede usar de tres formas, según el detalle:
+
+- **Como boceto:** diagramas rápidos, a menudo a mano, que muestran solo lo que importa para una
+  conversación. Se gasta poco y se saca mucho.
+- **Como plano:** diagramas detallados, de los que el programador puede escribir el código sin tener
+  que decidir nada, o que documentan un sistema que ya existe.
+- **Como lenguaje de programación:** modelos tan completos que el código se genera solo, como
+  pretende la [[mda|MDA]] del tema 5.
+
+Y desde dos **perspectivas**, según de qué hable el modelo:
+
+- **Conceptual:** describe los conceptos del problema (el espacio del problema).
+- **De software:** describe las piezas del programa (el espacio de la solución).
+
+En el análisis se usa la perspectiva conceptual: el diagrama con pistas, socios y reservas habla del
+polideportivo, no del programa. En esta asignatura, además, los diagramas serán bocetos: lo justo para
+entender cada idea, sin depender de ninguna herramienta.
+
+</Explica>
+
+<Explica concepto="tipos-de-diagramas-uml">
+
+La versión actual, UML 2.5, define **catorce** tipos de diagrama, en dos grupos:
+
+| Estructura: qué hay | Comportamiento: qué pasa |
+|---|---|
+| Clases | Casos de uso |
+| Objetos | Actividades |
+| Paquetes | Estados |
+| Componentes | Secuencia |
+| Estructura compuesta | Comunicación |
+| Despliegue | Visión general de la interacción |
+| Perfiles | Tiempos |
+
+Los cuatro últimos de comportamiento se llaman **diagramas de interacción**, porque muestran cómo se
+pasan mensajes unos objetos a otros. Nadie usa los catorce: esta asignatura se centra en los de casos
+de uso, actividades, estados y clases, que son los que más se usan en el análisis.
+
+</Explica>
+
+## El diagrama de casos de uso
+
+<Explica concepto="diagrama-de-casos-de-uso">
+
+El **diagrama de casos de uso** es el más sencillo de UML. Este es el de la aplicación de reservas:
+
+<Diagrama nombre="tema-11/reservas" />
+
+Tiene muy pocos elementos:
+
+- Los **actores**, como monigotes, aunque sean otro sistema, como la pasarela de pago. Pueden ir a
+  cualquier lado del rectángulo; se colocan donde sus líneas se crucen menos.
+- Los **casos de uso**, como elipses con su nombre, el mismo que en la descripción escrita.
+- Una **línea** entre un actor y un caso de uso si el actor participa en él, como principal o de
+  apoyo.
+
+Su utilidad es dar, de un vistazo, el mapa de lo que el sistema ofrece a cada actor. Su límite es igual
+de importante: **no dice nada del comportamiento.** No cuenta qué pasa si no hay franjas libres ni en
+qué orden se hace nada. Tampoco la posición de las elipses significa algo: que "Consultar las franjas
+libres" esté arriba no quiere decir que vaya antes. El diagrama complementa la descripción escrita del
+tema 10, pero nunca la sustituye.
+
+Para que se entienda bien, en un mismo diagrama conviene que todos los casos de uso sean del mismo
+[[nivel-de-objetivo|nivel]], normalmente el de usuario, como en el de arriba.
+
+</Explica>
+
+<Explica concepto="frontera-del-sistema">
+
+El rectángulo que encierra los casos de uso es la **frontera del sistema**. Su nombre dice qué sistema
+se describe: lo de dentro es parte de él y lo de fuera, no. Así hace visible el
+[[ambito-de-un-caso-de-uso|ámbito]]: en un diagrama con ámbito de organización, el rectángulo se
+llamaría "Ayuntamiento" y la recepción no aparecería como actor, porque estaría dentro.
+
+</Explica>
+
+<Explica concepto="generalizacion-de-actores">
+
+En el diagrama, la flecha con punta triangular hueca que va de Socio a Vecino es una
+**generalización**: un socio es un tipo de vecino. Todo lo que puede hacer un vecino lo puede hacer un
+socio, y además lo suyo. Cualquier vecino consulta las franjas libres; el socio, además, reserva,
+anula y se apunta a la lista de espera.
+
+Sin la generalización, habría que unir también Socio con "Consultar las franjas libres". Con dos
+actores no importa mucho, pero cuando varios actores comparten muchos casos de uso, ahorra muchas
+líneas. La flecha siempre va del actor específico al general, como la [[programacion-orientada-objetos/herencia|herencia]]
+entre clases.
+
+</Explica>
+
+## Inclusión y extensión en el diagrama
+
+Las relaciones entre casos de uso del tema 10 se dibujan como flechas discontinuas con un estereotipo,
+una palabra entre `<<` y `>>`:
+
+- **Inclusión:** `<<include>>`, del caso que incluye al incluido.
+- **Extensión:** `<<extend>>`, del caso que extiende al original, con la condición entre corchetes si
+  se quiere. En el diagrama de arriba, "Apuntarse a la lista de espera" extiende "Reservar una pista"
+  cuando no hay franjas libres.
+
+En los dos casos, la flecha va del que depende al que no: el que incluye depende del incluido, y el que
+extiende, del original. Este es el pago compartido del tema 10:
+
+<Diagrama nombre="tema-11/pago" />
+
+"Pagar con tarjeta" es de un nivel más bajo que los otros dos, lo que va contra la idea de no mezclar
+niveles. Se acepta cuando aporta algo (aquí, que la pasarela solo participa en el pago), pero si no,
+es mejor dejar el caso incluido fuera del diagrama principal. También se puede marcar un **punto de
+extensión** dentro de la elipse del caso original, con un nombre para el sitio donde se engancha la
+extensión, pero obliga a prever todos esos puntos de antemano y hoy apenas se usa.
+
+<Explica concepto="descomposicion-funcional-en-casos-de-uso">
+
+El error más habitual con estos diagramas es usar la inclusión para **descomponer** un caso de uso en
+sus pasos:
+
+<Diagrama nombre="tema-11/descomposicion" />
+
+Parece más completo, pero dice menos que el texto. ¿Se elige antes el polideportivo o la franja? ¿Qué
+pasa si no hay franjas libres? El diagrama no puede decirlo, porque no tiene orden ni extensiones. Y
+mezcla un caso de nivel de usuario con tres de nivel de tarea. Esos pasos van en el escenario escrito.
+
+Bajar **un** nivel sí tiene sentido para dar contexto, y mejor en un diagrama aparte. Este muestra un
+caso de uso general y los casos de usuario que incluye:
+
+<Diagrama nombre="tema-11/liga" />
+
+</Explica>
+
+<Explica concepto="modelo-de-casos-de-uso">
+
+El **modelo de casos de uso** es todo junto: la lista de actores, las descripciones escritas y los
+diagramas. No hace falta un único diagrama enorme; es mejor varios, cada uno con un criterio: uno con
+todos los casos de nivel de usuario, uno por cada caso general con lo que incluye, uno por actor si son
+muchos…
+
+Un caso de uso puede salir en varios diagramas sin que eso duplique nada: "Reservar una pista" aparece
+en los cuatro diagramas de este tema, pero su descripción está en un solo sitio, la del tema 10.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Estructura o comportamiento? Diagrama de clases, de secuencia, de despliegue, de estados y de casos
+   de uso.
+2. Dibuja (en papel) el diagrama de casos de uso de la escuela de verano: los vecinos consultan los
+   cursos; los socios, además, se inscriben y se dan de baja; los monitores pasan lista; la
+   coordinadora gestiona los cursos; el pago de la inscripción pasa por la pasarela de pago.
+3. ¿Qué tiene de malo este diagrama? "Anular una reserva" incluye "Buscar la reserva", "Pulsar Anular"
+   y "Devolver el dinero".
+4. En un diagrama, "Compartir una reserva" extiende "Consultar mis reservas". ¿En qué sentido va la
+   flecha? ¿Cuál de los dos casos de uso menciona al otro en su descripción escrita?
+5. Un compañero dice que, como el diagrama de casos de uso ya muestra todos los casos, no hace falta
+   escribirlos. ¿Qué le contestas?

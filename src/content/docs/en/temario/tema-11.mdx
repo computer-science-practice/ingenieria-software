@@ -1,0 +1,193 @@
+---
+title: 'Topic 11. Use case diagrams'
+description: 'Object-oriented analysis with UML, its uses and its kinds of diagram, and how use cases are drawn: actors, system boundary, generalisation, include and extend.'
+sidebar:
+  label: '11. Use case diagrams'
+  order: 11
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topics 6 to 10 were about finding and writing requirements. From here on, the subject moves on to
+**modelling** them with UML: first use cases, then processes (topic 12), the interface (topic 13) and
+the domain concepts (topics 14 to 17). Before drawing, it is worth knowing what you are doing when you
+use UML in analysis.
+
+## Analysing with objects and UML
+
+<Explica concepto="analisis-orientado-a-objetos">
+
+Object orientation was born for programming: instead of thinking about what the computer does, the
+programmer describes the concepts of the problem as classes, with their data and behaviour. It was soon
+seen that the same idea worked for **analysing**: describing the problem with the real-world concepts
+that matter (court, member, booking), their data and how they relate.
+
+The advantage is continuity. If the analysis talks about courts, members and bookings, and the program
+will have classes with those same names, moving from one to the other is more direct, and so, later, is
+changing or extending the program. That is what this subject does: an object-oriented analysis, drawn
+with [[uml|UML]].
+
+</Explica>
+
+UML was born from joining several notations. In the early nineties each method used its own, similar
+but different in a thousand details, and understanding each other was hard. Grady Booch and James
+Rumbaugh, who had two of the most used notations, joined them at the company Rational, and shortly
+after Ivar Jacobson, the creator of use cases, joined them. In 1997 the OMG adopted UML as an open
+standard that any company could use. That mix of origins explains why it sometimes seems inconsistent.
+
+<Explica concepto="usos-de-uml">
+
+UML can be used in three ways, depending on the detail:
+
+- **As a sketch:** quick diagrams, often by hand, that show only what matters for a conversation.
+  Little is spent and much is gained.
+- **As a blueprint:** detailed diagrams, from which the programmer can write the code without having
+  to decide anything, or that document a system that already exists.
+- **As a programming language:** models so complete that the code is generated, as topic 5's
+  [[mda|MDA]] aims for.
+
+And from two **perspectives**, depending on what the model talks about:
+
+- **Conceptual:** it describes the concepts of the problem (the problem space).
+- **Software:** it describes the parts of the program (the solution space).
+
+Analysis uses the conceptual perspective: the diagram with courts, members and bookings talks about the
+sports centre, not the program. In this subject, moreover, the diagrams will be sketches: just enough
+to understand each idea, without depending on any tool.
+
+</Explica>
+
+<Explica concepto="tipos-de-diagramas-uml">
+
+The current version, UML 2.5, defines **fourteen** kinds of diagram, in two groups:
+
+| Structure: what there is | Behaviour: what happens |
+|---|---|
+| Class | Use case |
+| Object | Activity |
+| Package | State machine |
+| Component | Sequence |
+| Composite structure | Communication |
+| Deployment | Interaction overview |
+| Profile | Timing |
+
+The last four behaviour diagrams are called **interaction diagrams**, because they show how objects
+pass messages to each other. Nobody uses all fourteen: this subject focuses on use case, activity,
+state and class diagrams, which are the most used in analysis.
+
+</Explica>
+
+## The use case diagram
+
+<Explica concepto="diagrama-de-casos-de-uso">
+
+The **use case diagram** is the simplest in UML. This is the booking app's:
+
+<Diagrama nombre="tema-11/reservas" />
+
+It has very few elements:
+
+- The **actors**, as stick figures, even if they are another system, such as the payment gateway.
+  They can go on either side of the rectangle; they are placed where their lines cross least.
+- The **use cases**, as ellipses with their name, the same as in the written description.
+- A **line** between an actor and a use case if the actor takes part in it, as primary or supporting.
+
+Its usefulness is giving, at a glance, the map of what the system offers each actor. Its limit is just
+as important: **it says nothing about behaviour.** It does not tell what happens if there are no free
+slots or in what order anything is done. Nor does the position of the ellipses mean anything: "View
+free slots" being at the top does not mean it comes first. The diagram complements topic 10's written
+description, but never replaces it.
+
+For it to be well understood, all the use cases in one diagram should be of the same
+[[nivel-de-objetivo|level]], usually the user level, as in the one above.
+
+</Explica>
+
+<Explica concepto="frontera-del-sistema">
+
+The rectangle that encloses the use cases is the **system boundary**. Its name says which system is
+described: what is inside is part of it and what is outside is not. That way it makes the
+[[ambito-de-un-caso-de-uso|scope]] visible: in a diagram with organisation scope, the rectangle would
+be called "Council" and reception would not appear as an actor, because it would be inside.
+
+</Explica>
+
+<Explica concepto="generalizacion-de-actores">
+
+In the diagram, the arrow with a hollow triangular head going from Member to Resident is a
+**generalisation**: a member is a kind of resident. Everything a resident can do a member can do, plus
+their own things. Any resident views free slots; the member also books, cancels and joins the waiting
+list.
+
+Without the generalisation, Member would also have to be joined to "View free slots". With two actors
+it does not matter much, but when several actors share many use cases, it saves many lines. The arrow
+always goes from the specific actor to the general one, like
+[[programacion-orientada-objetos/herencia|inheritance]] between classes.
+
+</Explica>
+
+## Include and extend in the diagram
+
+Topic 10's relationships between use cases are drawn as dashed arrows with a stereotype, a word between
+`<<` and `>>`:
+
+- **Include:** `<<include>>`, from the including case to the included one.
+- **Extend:** `<<extend>>`, from the extending case to the original, with the condition in square
+  brackets if wanted. In the diagram above, "Join the waiting list" extends "Book a court" when there
+  are no free slots.
+
+In both cases, the arrow goes from the one that depends to the one that does not: the including one
+depends on the included one, and the extending one, on the original. This is topic 10's shared payment:
+
+<Diagrama nombre="tema-11/pago" />
+
+"Pay by card" is at a lower level than the other two, which goes against the idea of not mixing
+levels. It is accepted when it adds something (here, that the gateway only takes part in the payment),
+but if not, it is better to leave the included case out of the main diagram. An **extension point**
+can also be marked inside the original case's ellipse, with a name for the place where the extension
+hooks in, but it forces you to foresee all those points in advance and is hardly used today.
+
+<Explica concepto="descomposicion-funcional-en-casos-de-uso">
+
+The most common mistake with these diagrams is using include to **decompose** a use case into its
+steps:
+
+<Diagrama nombre="tema-11/descomposicion" />
+
+It looks more complete, but it says less than the text. Is the sports centre chosen before the slot?
+What happens if there are no free slots? The diagram cannot say, because it has no order or
+extensions. And it mixes a user-level case with three subfunction-level ones. Those steps belong in
+the written scenario.
+
+Going down **one** level does make sense to give context, preferably in a separate diagram. This one
+shows a summary use case and the user cases it includes:
+
+<Diagrama nombre="tema-11/liga" />
+
+</Explica>
+
+<Explica concepto="modelo-de-casos-de-uso">
+
+The **use case model** is everything together: the list of actors, the written descriptions and the
+diagrams. There is no need for a single huge diagram; several are better, each with a criterion: one
+with all the user-level cases, one for each summary case with what it includes, one per actor if there
+are many…
+
+A use case can appear in several diagrams without duplicating anything: "Book a court" appears in all
+four of this topic's diagrams, but its description is in one place, topic 10's.
+
+</Explica>
+
+## Practice
+
+1. Structure or behaviour? Class, sequence, deployment, state machine and use case diagrams.
+2. Draw (on paper) the use case diagram for the summer school: residents view the courses; members
+   also enrol and drop out; instructors take the register; the coordinator manages the courses; the
+   enrolment payment goes through the payment gateway.
+3. What is wrong with this diagram? "Cancel a booking" includes "Find the booking", "Press Cancel" and
+   "Refund the money".
+4. In a diagram, "Share a booking" extends "View my bookings". Which way does the arrow go? Which of the
+   two use cases mentions the other in its written description?
+5. A classmate says that, since the use case diagram already shows all the cases, there is no need to
+   write them. What do you answer?

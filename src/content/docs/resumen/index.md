@@ -26,7 +26,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Modelar el comportamiento
 
-11. Diagramas de casos de uso
+11. [Diagramas de casos de uso](tema-11/)
 12. Diagramas de actividades
 13. Modelar la interfaz: pantallas, navegación y contratos
 

@@ -1,0 +1,15 @@
+nombre: { es: "Diagrama de casos de uso", en: "Use case diagram" }
+tipo: definicion
+definicion:
+  es: "El diagrama de UML que muestra los actores, los casos de uso de un sistema y quién participa en cuál. Da una visión rápida de lo que el sistema ofrece a cada actor, pero no cuenta cómo se desarrolla cada caso: complementa la descripción escrita, no la sustituye."
+  en: "The UML diagram that shows the actors, a system's use cases and who takes part in which. It gives a quick view of what the system offers each actor, but does not tell how each case unfolds: it complements the written description, it does not replace it."
+ejemplo:
+  es: "Un monigote \"Socio\" unido con líneas a las elipses \"Reservar una pista\" y \"Anular una reserva\", dentro del rectángulo del sistema."
+  en: "A stick figure \"Member\" joined by lines to the ellipses \"Book a court\" and \"Cancel a booking\", inside the system rectangle."
+alias: { es: ["diagramas de casos de uso", "monigote", "elipse"], en: ["use case diagrams", "stick figure", "ellipse"] }
+relacionados: [caso-de-uso, actor, frontera-del-sistema, modelo-de-casos-de-uso]
+errores:
+  - es: "Leer el orden de las elipses como el orden de los pasos: en el diagrama la posición no significa nada."
+    en: "Reading the order of the ellipses as the order of the steps: in the diagram position means nothing."
+  - es: "Creer que el diagrama basta: no dice qué pasa si el pago falla ni ninguna otra cosa del comportamiento."
+    en: "Believing the diagram is enough: it does not say what happens if the payment fails or anything else about behaviour."

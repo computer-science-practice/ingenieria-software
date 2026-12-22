@@ -1,0 +1,14 @@
+tipo: casos-de-uso
+sistema: Reservas de los polideportivos|Sports centre bookings
+actores:
+  coordinadora: { nombre: Coordinadora|Coordinator }
+casos:
+  liga: { nombre: Organizar la liga de pádel|Run the padel league, en: [0, 1] }
+  parejas: { nombre: Inscribir a las parejas|Register the pairs, en: [1, 0] }
+  reservar: { nombre: Reservar una pista|Book a court, en: [1, 1] }
+  resultado: { nombre: Anotar un resultado|Record a result, en: [1, 2] }
+relaciones:
+  - { actor: coordinadora, caso: liga }
+  - { de: liga, a: parejas, tipo: include }
+  - { de: liga, a: reservar, tipo: include }
+  - { de: liga, a: resultado, tipo: include }
