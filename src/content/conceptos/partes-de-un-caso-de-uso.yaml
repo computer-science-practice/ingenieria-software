@@ -1,0 +1,10 @@
+nombre: { es: "Partes de un caso de uso", en: "Parts of a use case" }
+tipo: definicion
+definicion:
+  es: "El formato completo recoge: el nombre (el objetivo, con un verbo en activa), el actor principal y los de apoyo, las partes interesadas y sus intereses, el ámbito y el nivel, las precondiciones, las garantías mínimas y las de éxito, el escenario principal y las extensiones."
+  en: "The fully dressed format records: the name (the goal, with an active verb), the primary and supporting actors, the stakeholders and their interests, the scope and the level, the preconditions, the minimal and success guarantees, the main scenario and the extensions."
+ejemplo:
+  es: "\"Reservar una pista\" es un buen nombre: dice qué consigue el socio. \"Reserva\" o \"Gestión de pistas\" no lo dicen."
+  en: "\"Book a court\" is a good name: it says what the member achieves. \"Booking\" or \"Court management\" do not."
+alias: { es: ["nombre del caso de uso", "intereses de las partes interesadas"], en: ["use case name", "stakeholders and interests"] }
+relacionados: [formatos-de-caso-de-uso, precondiciones-y-garantias, escenario, nivel-de-objetivo, ambito-de-un-caso-de-uso]

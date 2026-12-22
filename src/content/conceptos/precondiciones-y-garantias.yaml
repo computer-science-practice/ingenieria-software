@@ -1,0 +1,13 @@
+nombre: { es: "Precondiciones y garantías", en: "Preconditions and guarantees" }
+tipo: definicion
+definicion:
+  es: "Las precondiciones son lo que tiene que cumplirse para que el caso de uso pueda empezar; si no se cumplen, el caso de uso no lo trata. Las garantías mínimas son lo que el sistema asegura acabe como acabe; las garantías de éxito, lo que asegura cuando el actor principal consigue su objetivo."
+  en: "Preconditions are what must hold for the use case to be able to start; if they do not, the use case does not deal with it. Minimal guarantees are what the system ensures however it ends; success guarantees, what it ensures when the primary actor achieves their goal."
+ejemplo:
+  es: "En \"Reservar una pista\": precondición, el socio se ha identificado; garantía mínima, nunca queda un cobro sin reserva ni una reserva sin cobrar; garantía de éxito, la pista queda a nombre del socio y él recibe la confirmación."
+  en: "In \"Book a court\": precondition, the member has identified themselves; minimal guarantee, there is never a charge without a booking or an unpaid booking; success guarantee, the court is in the member's name and they get the confirmation."
+alias: { es: ["precondición", "garantía mínima", "garantías mínimas", "garantía de éxito", "postcondición"], en: ["precondition", "minimal guarantee", "minimal guarantees", "success guarantee", "postcondition"] }
+relacionados: [partes-de-un-caso-de-uso, escenario, { id: fundamentos-programacion-2/precondicion, nombre: { es: "Precondición", en: "Precondition" } }]
+errores:
+  - es: "Tratar como extensión lo que es una precondición, o al revés: un error que puede pasar durante el caso de uso (un pago rechazado) es una extensión; una precondición se comprueba antes y el caso de uso no la trata."
+    en: "Treating as an extension what is a precondition, or the other way round: an error that can happen during the use case (a rejected payment) is an extension; a precondition is checked beforehand and the use case does not deal with it."

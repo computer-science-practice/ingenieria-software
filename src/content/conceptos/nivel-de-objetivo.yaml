@@ -1,0 +1,13 @@
+nombre: { es: "Nivel del objetivo", en: "Goal level" }
+tipo: definicion
+definicion:
+  es: "Lo general o concreto que es el objetivo de un caso de uso. Nivel general: agrupa y da contexto a otros objetivos. Nivel de usuario: lo que el actor quiere conseguir en una sesión con el sistema, y el más importante. Nivel de tarea: un trozo de un objetivo de usuario, que no aporta valor por sí solo. Subir de nivel responde a \"¿para qué?\"; bajar, a \"¿cómo?\"."
+  en: "How general or specific a use case's goal is. Summary level: it groups and gives context to other goals. User level: what the actor wants to achieve in one session with the system, and the most important one. Subfunction level: a piece of a user goal, which gives no value on its own. Going up a level answers \"what for?\"; going down, \"how?\"."
+ejemplo:
+  es: "General: \"Organizar la liga de pádel del barrio\". Usuario: \"Reservar una pista\". Tarea: \"Elegir el polideportivo en el mapa\"."
+  en: "Summary: \"Run the neighbourhood padel league\". User: \"Book a court\". Subfunction: \"Choose the sports centre on the map\"."
+alias: { es: ["nivel general", "nivel de usuario", "nivel de tarea", "objetivo de usuario", "subfunción", "nivel del mar"], en: ["summary level", "user goal", "user level", "subfunction", "subfunction level", "sea level"] }
+relacionados: [caso-de-uso, ambito-de-un-caso-de-uso, inclusion-de-casos-de-uso]
+errores:
+  - es: "Mezclar niveles en una misma lista de casos de uso, como \"Gestionar el polideportivo\" junto a \"Pulsar el botón de pagar\": no se pueden comparar ni estimar igual."
+    en: "Mixing levels in the same list of use cases, such as \"Manage the sports centre\" next to \"Press the pay button\": they cannot be compared or estimated alike."

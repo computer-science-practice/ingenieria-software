@@ -1,0 +1,10 @@
+nombre: { es: "Inclusión entre casos de uso", en: "Include relationship" }
+tipo: definicion
+definicion:
+  es: "Un caso de uso incluye a otro cuando uno de sus pasos remite a él: para entender el primero hay que leer también el segundo. Se usa para no repetir pasos comunes a varios casos de uso, para detallar un caso de uso general en casos de nivel más bajo y para sacar aparte una extensión demasiado larga."
+  en: "A use case includes another when one of its steps refers to it: to understand the first you also have to read the second. It is used to avoid repeating steps common to several use cases, to detail a general use case in lower-level ones and to move out an extension that is too long."
+ejemplo:
+  es: "\"Reservar una pista\" e \"Inscribirse en un curso\" incluyen \"Pagar con tarjeta\". El paso se escribe subrayado o con el nombre del caso incluido: \"El socio paga con tarjeta\"."
+  en: "\"Book a court\" and \"Enrol in a course\" include \"Pay by card\". The step is written underlined or with the included case's name: \"The member pays by card\"."
+alias: { es: ["inclusión", "include", "<<include>>", "incluye"], en: ["include", "<<include>>", "inclusion", "includes"] }
+relacionados: [extension-de-casos-de-uso, nivel-de-objetivo, caso-de-uso]

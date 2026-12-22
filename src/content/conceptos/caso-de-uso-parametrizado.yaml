@@ -1,0 +1,10 @@
+nombre: { es: "Caso de uso parametrizado", en: "Parameterised use case" }
+tipo: definicion
+definicion:
+  es: "Una plantilla de caso de uso con parámetros para lo que cambia entre casos muy parecidos. Cada caso concreto dice qué plantilla usa y qué valor toma cada parámetro. Evita repetir y asegura que todos se comporten igual."
+  en: "A use case template with parameters for what changes between very similar cases. Each specific case says which template it uses and what value each parameter takes. It avoids repetition and makes sure they all behave alike."
+ejemplo:
+  es: "\"Gestionar [elemento]\", con parámetros como los datos al crear, los que se pueden modificar, los filtros de la lista y la comprobación al borrar. \"Gestionar las tarifas\" la usa con elemento = tarifa."
+  en: "\"Manage [item]\", with parameters such as the data on creation, the data that can be changed, the list filters and the check on deletion. \"Manage prices\" uses it with item = price."
+alias: { es: ["plantilla de caso de uso", "casos de uso parametrizados"], en: ["use case template", "parameterised use cases", "parametrized use case"] }
+relacionados: [mantenimiento-crud, inclusion-de-casos-de-uso]

@@ -46,7 +46,7 @@ orden.
 7. [Cómo se obtienen los requisitos](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. [Valorar, priorizar y elegir](temario/tema-8/) · [resumen](resumen/tema-8/)
 9. [Escribir requisitos e historias de usuario](temario/tema-9/) · [resumen](resumen/tema-9/)
-10. Casos de uso escritos
+10. [Casos de uso escritos](temario/tema-10/) · [resumen](resumen/tema-10/)
 
 ### Modelar el comportamiento
 

@@ -1,0 +1,15 @@
+nombre: { es: "Escenario", en: "Scenario" }
+tipo: definicion
+definicion:
+  es: "Cada una de las formas en que puede desarrollarse un caso de uso, como una secuencia de pasos. El escenario principal es el que espera el actor principal y acaba con éxito. Las extensiones (o escenarios alternativos) parten de un paso del principal cuando se da una condición, y pueden acabar bien o mal."
+  en: "Each of the ways a use case can unfold, as a sequence of steps. The main scenario is the one the primary actor expects, and it ends in success. Extensions (or alternative scenarios) branch off a step of the main one when a condition arises, and can end well or badly."
+ejemplo:
+  es: "\"9a. La pasarela rechaza el cobro: el sistema avisa al socio, que puede dar otros datos (vuelve al paso 7) o abandonar.\""
+  en: "\"9a. The gateway rejects the charge: the system tells the member, who can give other details (back to step 7) or give up.\""
+alias: { es: ["escenario principal", "escenario alternativo", "extensiones", "flujo principal", "flujo alternativo", "camino feliz"], en: ["main scenario", "main success scenario", "alternative scenario", "extensions", "main flow", "alternative flow", "happy path"] }
+relacionados: [caso-de-uso, partes-de-un-caso-de-uso, extension-de-casos-de-uso]
+errores:
+  - es: "Escribir pasos de \"movimientos\" de interfaz (\"pulsa Aceptar\", \"escribe el nombre, luego el apellido\") en vez de intenciones (\"el socio da su nombre y apellidos\")."
+    en: "Writing steps as interface \"moves\" (\"clicks OK\", \"types the first name, then the surname\") instead of intentions (\"the member gives their full name\")."
+  - es: "Mezclar las extensiones con el escenario principal: el principal es una sola secuencia sin \"si…\", y cada variante va aparte, numerada con el paso del que sale."
+    en: "Mixing the extensions into the main scenario: the main one is a single sequence without \"if…\", and each variant goes separately, numbered after the step it comes from."

@@ -1,0 +1,13 @@
+nombre: { es: "Actor", en: "Actor" }
+tipo: definicion
+definicion:
+  es: "Quien interactúa con el sistema desde fuera y tiene un comportamiento propio: una persona, una organización u otro sistema informático. Un actor no es alguien concreto sino un papel: la misma persona puede ser actores distintos según cómo use el sistema."
+  en: "Whoever interacts with the system from outside and has behaviour of their own: a person, an organisation or another computer system. An actor is not someone specific but a role: the same person can be different actors depending on how they use the system."
+ejemplo:
+  es: "Una recepcionista que reserva una pista para sí misma desde casa actúa como socio, no como recepción."
+  en: "A receptionist who books a court for herself from home acts as a member, not as reception."
+alias: { es: ["actores"], en: ["actors"] }
+relacionados: [actor-principal-y-de-apoyo, parte-interesada, rol-de-usuario, caso-de-uso]
+errores:
+  - es: "Confundir actor con parte interesada: todo actor es parte interesada, pero hay partes interesadas que nunca tocan el sistema y cuyos intereses el caso de uso también debe proteger."
+    en: "Confusing actor with stakeholder: every actor is a stakeholder, but some stakeholders never touch the system and the use case must protect their interests too."

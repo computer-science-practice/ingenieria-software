@@ -1,0 +1,10 @@
+nombre: { es: "Mantenimiento (CRUD)", en: "Maintenance use case (CRUD)" }
+tipo: definicion
+definicion:
+  es: "Los casos de uso de crear, consultar, modificar y borrar un tipo de dato (en inglés, create, read, update, delete). Cada uno es un objetivo de usuario, pero escribirlos todos por separado es repetitivo; se suelen agrupar en un caso de uso general, del que se separan solo las operaciones que necesitan más detalle."
+  en: "The use cases for creating, reading, updating and deleting a kind of data. Each one is a user goal, but writing them all separately is repetitive; they are usually grouped into one summary use case, from which only the operations that need more detail are split off."
+ejemplo:
+  es: "\"Gestionar las pistas\": la coordinadora da de alta, consulta, modifica y da de baja pistas. Si borrar tiene reglas especiales (no hay reservas futuras), se puede separar en su propio caso de uso."
+  en: "\"Manage courts\": the coordinator adds, views, changes and removes courts. If deleting has special rules (no future bookings), it can be split into its own use case."
+alias: { es: ["CRUD", "mantenimientos", "altas, bajas y modificaciones", "ABM"], en: ["CRUD", "maintenance", "create, read, update, delete"] }
+relacionados: [caso-de-uso-parametrizado, nivel-de-objetivo]

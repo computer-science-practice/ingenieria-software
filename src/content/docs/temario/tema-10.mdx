@@ -1,0 +1,344 @@
+---
+title: 'Tema 10. Casos de uso'
+description: Qué es un caso de uso, sus actores, sus partes y sus escenarios, cómo se clasifican por nivel y ámbito, cómo se relacionan por inclusión y extensión, y los casos especiales más habituales.
+sidebar:
+  label: '10. Casos de uso'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Una historia de usuario cabe en una frase y deja los detalles para la conversación. A veces hace
+falta lo contrario: dejar escrito, paso a paso, qué pasa cuando alguien usa el sistema, incluidas
+todas las cosas que pueden salir mal. Para eso están los casos de uso, una forma muy extendida de
+documentar requisitos funcionales, en parte porque UML los incluye. Este tema trata de cómo se
+escriben; el tema 11, de cómo se dibujan.
+
+## Qué es un caso de uso
+
+<Explica concepto="caso-de-uso">
+
+Un **caso de uso** describe cómo alguien usa el sistema para conseguir un objetivo concreto: la
+secuencia de interacciones, con sus variantes, que acaba en un resultado que le sirve. "Reservar una
+pista", "Anular una reserva" o "Apuntarse a la lista de espera" son casos de uso.
+
+Dos ideas lo definen:
+
+- **Solo cuenta lo que se ve desde fuera.** El caso de uso dice qué hace el sistema, no cómo lo hace
+  por dentro: nada de tablas, clases ni consultas. El sistema es una caja negra.
+- **Es un acuerdo.** El sistema no solo atiende a quien lo usa: también protege los intereses de las
+  demás partes interesadas. Al reservar, el socio quiere ir rápido, pero la coordinadora quiere que
+  nunca haya dos reservas para la misma pista y la misma hora, y el caso de uso tiene que respetar a
+  los dos.
+
+</Explica>
+
+<Explica concepto="formatos-de-caso-de-uso">
+
+Un caso de uso se puede escribir con más o menos detalle:
+
+- **Breve:** un párrafo con lo esencial. "El socio busca una franja libre, la elige y la paga; el
+  sistema guarda la reserva y le envía la confirmación."
+- **Informal:** varios párrafos, que cuentan también las variantes. "…Si no hay franjas libres, el
+  sistema le ofrece la lista de espera. Si el pago se rechaza, puede intentarlo con otra tarjeta."
+- **Completo:** todos los apartados que se ven más abajo, con los pasos numerados.
+
+Lo normal es combinarlos: el formato completo cuesta tiempo, así que se reserva para los casos de uso
+complicados o arriesgados, y el resto se queda en breve o informal. Es la misma idea del tema 9: el
+detalle justo.
+
+</Explica>
+
+## Actores
+
+<Explica concepto="actor">
+
+Un **actor** es quien interactúa con el sistema desde fuera y tiene un comportamiento propio: una
+persona, una organización u otro sistema informático. En la aplicación de reservas, son actores los
+socios, la recepción, la coordinadora y la pasarela de pago del banco.
+
+Un actor no es una persona concreta, sino un **papel**, como los [[rol-de-usuario|roles de usuario]]
+del tema 7. La misma persona puede ser actores distintos: una recepcionista que, desde casa, reserva
+una pista para jugar ella actúa como socio, no como recepción.
+
+Actor y [[parte-interesada|parte interesada]] no son lo mismo. Todo actor es parte interesada, pero
+no al revés: el departamento de deportes del ayuntamiento nunca toca la aplicación y, aun así, el
+caso de uso debe tener en cuenta su interés en que las tarifas se cobren bien.
+
+</Explica>
+
+<Explica concepto="actor-principal-y-de-apoyo">
+
+En cada caso de uso, los actores tienen papeles distintos:
+
+- El **actor principal** es el que quiere conseguir el objetivo. En "Reservar una pista", el socio.
+- Los **actores de apoyo** (o secundarios) están fuera del sistema y le prestan un servicio durante
+  el caso de uso. En "Reservar una pista", la pasarela de pago, que autoriza el cobro.
+- El **actor iniciador** es el que pone en marcha el caso de uso. Casi siempre coincide con el
+  principal, pero no siempre.
+
+Un caso típico en que no coinciden: los casos de uso que se lanzan solos a una hora. "Enviar
+recordatorios" se ejecuta cada mañana a las 8:00 y avisa a los socios con reserva ese día. Lo inicia
+un actor ficticio, el **reloj**, pero el reloj no quiere nada: el actor principal es la coordinadora,
+que quiere que la gente no se olvide y no queden pistas vacías. Para encontrar al actor principal hay
+que preguntarse a quién le interesa que el caso de uso ocurra.
+
+</Explica>
+
+## Las partes de un caso de uso
+
+<Explica concepto="partes-de-un-caso-de-uso">
+
+El formato completo tiene estos apartados. Así quedaría "Reservar una pista":
+
+| Apartado | Reservar una pista |
+|---|---|
+| Actor principal | Socio |
+| Actores de apoyo | Pasarela de pago |
+| Partes interesadas e intereses | Socio: reservar rápido y pagar con seguridad. Coordinadora: que no haya dos reservas de la misma pista a la misma hora y que todo se cobre. Recepción: saber quién va a llegar. |
+| Ámbito | La aplicación de reservas (sistema) |
+| Nivel | Usuario |
+| Precondición | El socio se ha identificado |
+| Garantía mínima | Nunca queda un cobro sin reserva ni una reserva sin cobrar |
+| Garantía de éxito | La pista queda reservada a nombre del socio para esa franja, el pago queda registrado y el socio recibe la confirmación |
+
+Escenario principal:
+
+1. El socio indica el polideportivo, el deporte y el día.
+2. El sistema muestra las franjas libres.
+3. El socio elige una franja.
+4. El sistema muestra el precio.
+5. El socio confirma la franja.
+6. El sistema comprueba que la franja sigue libre.
+7. El socio da los datos de pago.
+8. El sistema pide el cobro a la pasarela de pago.
+9. La pasarela autoriza el cobro.
+10. El sistema guarda la reserva y envía la confirmación al socio.
+
+Extensiones:
+
+- **\*a.** En cualquier momento antes del paso 7, el socio abandona: no se guarda nada.
+- **2a.** No hay franjas libres ese día: el sistema lo indica y ofrece al socio apuntarse a la lista
+  de espera (_Apuntarse a la lista de espera_) o volver al paso 1.
+- **6a.** Otro socio ha reservado la franja mientras tanto: el sistema avisa y vuelve al paso 2.
+- **7a.** El socio elige pagar con su bono: _Pagar con el bono_; sigue en el paso 10.
+- **9a.** La pasarela rechaza el cobro: el sistema avisa al socio, que puede dar otros datos (vuelve
+  al paso 7) o abandonar sin que se guarde nada.
+
+El **nombre** merece cuidado, porque es lo que se usará para referirse al caso de uso durante todo el
+proyecto. Debe decir qué consigue el actor principal, con un verbo en activa: "Reservar una pista",
+mejor que "Reserva" o "Gestión de pistas". Lo importante es seguir el mismo criterio en todos.
+
+</Explica>
+
+<Explica concepto="precondiciones-y-garantias">
+
+Las **precondiciones** son lo que tiene que cumplirse para que el caso de uso pueda empezar. Si no se
+cumplen, el caso de uso no lo trata: no hace falta una extensión para el socio que no se ha
+identificado, porque ese caso, sencillamente, no empieza. Es la misma idea que la
+[[fundamentos-programacion-2/precondicion|precondición]] de una función.
+
+Las **garantías** dicen qué asegura el sistema al terminar:
+
+- Las **garantías mínimas** se cumplen acabe como acabe, incluso si el socio abandona o el pago
+  falla. Suelen proteger a las partes interesadas que no están presentes, como la coordinadora.
+- Las **garantías de éxito** se cumplen cuando el actor principal consigue su objetivo.
+
+Hay que distinguir bien precondición y extensión: que el pago se rechace puede pasar *durante* el
+caso de uso, así que es una extensión (9a); que el socio esté identificado se comprueba *antes*.
+
+</Explica>
+
+<Explica concepto="escenario">
+
+Un caso de uso puede desarrollarse de varias formas, y cada una es un **escenario**:
+
+- El **escenario principal** es el que espera el actor principal: una sola secuencia, sin "si…", que
+  acaba con éxito.
+- Las **extensiones** (o escenarios alternativos) parten de un paso del principal cuando se da una
+  condición. Se numeran con ese paso y una letra: 9a es la primera variante del paso 9. "\*a" vale
+  para cualquier paso. Pueden acabar bien (7a: paga con el bono) o mal (9a, si el socio abandona).
+
+Cada paso es una de estas tres cosas: una **interacción** entre un actor y el sistema ("el socio
+elige una franja"), una **comprobación** del sistema ("comprueba que la franja sigue libre") o un
+**cambio** en lo que el sistema guarda ("guarda la reserva"). Al escribirlos:
+
+- Debe quedar claro **quién** hace cada paso: el actor o el sistema.
+- Se escriben **intenciones**, no movimientos: "el socio da su nombre y apellidos" en un paso, no
+  cuatro pasos de "el sistema pide el nombre, el socio escribe el nombre…".
+- Se evita la **tecnología**: "da los datos de pago", no "escribe el número de tarjeta en el campo de
+  texto".
+
+Pensar las extensiones parece trabajo secundario, pero es donde más requisitos nuevos se descubren.
+Al preguntarse "¿y si otro socio reserva la misma franja a la vez?" apareció la comprobación del
+paso 6, que nadie había pedido.
+
+</Explica>
+
+## Nivel y ámbito
+
+<Explica concepto="nivel-de-objetivo">
+
+No todos los objetivos tienen el mismo tamaño. "Organizar la liga de pádel del barrio" y "Reservar
+una pista" no se pueden comparar: el primero contiene muchos como el segundo. Por eso se clasifican
+en tres **niveles**:
+
+- **General:** objetivos amplios que agrupan y dan contexto a otros. "Organizar la liga de pádel del
+  barrio".
+- **Usuario:** lo que el actor quiere conseguir en una sesión con el sistema, y luego se va
+  satisfecho. "Reservar una pista". Es el nivel más importante, y el que debe dominar en la lista de
+  casos de uso. A veces se le llama "nivel del mar", con los generales por encima y las tareas por
+  debajo.
+- **Tarea:** un trozo de un objetivo de usuario, que por sí solo no aporta nada. "Elegir el
+  polideportivo en el mapa". Casi nunca se documentan aparte.
+
+Para moverse entre niveles hay dos preguntas: subir responde a "¿para qué?" (¿para qué reserva una
+pista? Para jugar un partido de la liga) y bajar responde a "¿cómo?" (¿cómo reserva? Eligiendo
+polideportivo, franja…). Cada caso de uso debe indicar su nivel, y conviene no mezclar niveles en la
+misma lista.
+
+</Explica>
+
+<Explica concepto="ambito-de-un-caso-de-uso">
+
+El **ámbito** dice qué se considera dentro del sistema descrito y qué fuera. Hay tres:
+
+- **Organización:** el sistema es toda la organización, con sus personas, sus programas y sus
+  procedimientos. Solo es actor quien está fuera. Así se describen los **procesos de negocio**: con ámbito
+  de organización, "Inscribirse en la escuela de verano" es algo que el vecino hace con el
+  ayuntamiento, y la recepción y la aplicación quedan dentro, sin distinguirse.
+- **Sistema:** el programa que se va a desarrollar. Todo lo que forma parte de él queda dentro; las
+  personas y los otros sistemas que lo usan son actores. Con este ámbito, la recepción es un actor.
+- **Subsistema:** solo una parte del programa, cuando se quiere dejar el resto fuera del estudio. El
+  resto del programa pasa a ser un actor.
+
+Ámbito y nivel suelen ir de la mano: con ámbito de organización se trabaja con objetivos más
+generales, y con ámbito de sistema, sobre todo con objetivos de usuario. De los casos de uso de la
+organización se pueden sacar ideas para los del sistema, pero la correspondencia nunca es exacta.
+
+</Explica>
+
+## Relaciones entre casos de uso
+
+<Explica concepto="inclusion-de-casos-de-uso">
+
+Un caso de uso **incluye** a otro cuando uno de sus pasos remite a él. En "Reservar una pista", la
+extensión 7a remite a "Pagar con el bono": para entender del todo la reserva, hay que leer también
+ese otro caso de uso. Los pasos que remiten a otro caso de uso se suelen marcar subrayando o
+destacando su nombre.
+
+La inclusión se usa en tres situaciones:
+
+1. **Para no repetir.** "Reservar una pista" e "Inscribirse en un curso" terminan con el mismo pago
+   con tarjeta. Esos pasos se escriben una vez, en "Pagar con tarjeta", y los dos lo incluyen; en el
+   ejemplo de arriba, los pasos 7 a 9 se sustituirían por _Pagar con tarjeta_. Un
+   caso de uso que se crea por esta razón lo incluyen al menos dos.
+2. **Para detallar.** Un caso de uso general, como "Organizar la liga de pádel del barrio", se
+   escribe con pasos que son casos de uso de usuario: "Inscribir a las parejas", "Reservar una
+   pista", "Anotar un resultado".
+3. **Para aligerar.** Si una extensión es tan larga como el escenario principal, o tiene sus propias
+   extensiones, se saca a un caso de uso aparte y se incluye.
+
+</Explica>
+
+<Explica concepto="extension-de-casos-de-uso">
+
+La **extensión** es otra relación, que nació en una época en que los documentos de análisis no se
+tocaban una vez cerrados. En lugar de modificar el caso de uso original, se escribe uno nuevo que dice
+dónde y cuándo se engancha a él.
+
+Por ejemplo, "Consultar mis reservas" ya está cerrado y ahora se quiere poder compartir una reserva
+con los compañeros de partido. Se escribe "Compartir una reserva", que **extiende** "Consultar mis
+reservas" en el paso 3 (el punto de extensión), si el socio quiere avisar a sus compañeros. El caso de
+uso original no se modifica ni menciona la extensión.
+
+La diferencia está en el sentido de la dependencia:
+
+| | Quién depende de quién | Quién nombra a quién |
+|---|---|---|
+| Inclusión | El caso base depende del incluido | El base nombra al incluido |
+| Extensión | El que extiende depende del original | El que extiende nombra al original |
+
+Por eso es raro que un caso de uso extienda a dos distintos: tendrían que tener exactamente la misma
+variación. ¿Cuál usar? La regla práctica es: si un caso de uso A nombra a otro B, A incluye a B. La
+inclusión es casi siempre más fácil de leer, y la extensión se deja para cuando el original no se
+puede o no se quiere tocar.
+
+</Explica>
+
+## Casos especiales
+
+<Explica concepto="autenticacion-en-casos-de-uso">
+
+**Identificarse** es casi obligatorio en cualquier sistema, pero no es un objetivo de usuario: nadie
+entra en la aplicación solo para identificarse, sino para reservar, anular o consultar. Si se escribe
+como caso de uso, es de nivel de tarea. Hay dos formas de reflejarlo:
+
+- Como **precondición**, si el caso de uso no tiene sentido sin identificarse: "Anular una reserva"
+  exige saber de quién es la reserva.
+- Como **paso** del escenario, si solo una parte lo exige: en "Reservar una pista" se pueden mirar
+  las franjas libres sin identificarse, y la identificación puede pedirse justo antes de pagar.
+
+Algunos consideran la identificación un requisito no funcional de seguridad, y no la tratan como caso
+de uso.
+
+**Darse de alta** es distinto: sí puede ser un objetivo por sí mismo (alguien entra solo a hacerse
+socio y se va). Se puede escribir como caso de uso de usuario independiente o, por comodidad, como
+extensión de "Identificarse" ("si aún no es socio…"). Queda a medio camino entre los niveles de
+usuario y de tarea, y hay que convivir con ello.
+
+</Explica>
+
+<Explica concepto="mantenimiento-crud">
+
+Al hacer la lista de casos de uso aparecen muchos del tipo "Crear una pista", "Consultar una pista",
+"Modificar una pista", "Borrar una pista", y lo mismo para tarifas, cursos o monitores. Se llaman
+**mantenimientos**, o **CRUD**, por las iniciales en inglés de crear, leer, actualizar y borrar.
+
+Cada uno es un objetivo de usuario, pero escribir cuatro o cinco casos de uso casi iguales para cada
+tipo de dato es tedioso y propicia errores. Lo habitual es agruparlos en un caso de uso **general**,
+"Gestionar las pistas", con un paso para cada operación. Si después alguna necesita más detalle (por
+ejemplo, no se puede borrar una pista con reservas futuras, y hay que decir qué pasa con las
+pasadas), se saca a su propio caso de uso y el general lo incluye.
+
+El inconveniente es que el caso de uso agrupado no puede decir, por ejemplo, qué actor puede hacer
+qué operación; si hace falta, se documenta aparte.
+
+</Explica>
+
+<Explica concepto="caso-de-uso-parametrizado">
+
+Muchos mantenimientos tienen la misma estructura y solo cambian algunos detalles. En lugar de
+repetirlos, se escribe una plantilla, un **caso de uso parametrizado**, con un parámetro para cada
+cosa que cambia. "Gestionar [elemento]" podría tener como parámetros:
+
+- los datos que se piden al crear uno nuevo;
+- los datos que se pueden modificar;
+- los que aparecen en la lista y los que sirven para filtrarla u ordenarla;
+- la comprobación que se hace antes de borrar.
+
+Cada caso concreto dice qué plantilla usa y qué vale cada parámetro. "Gestionar las tarifas":
+elemento = tarifa; al crear, deporte, franja horaria y precio; se puede modificar el precio; la lista
+se filtra por deporte; no se borra una tarifa que use alguna reserva futura.
+
+Además de ahorrar trabajo, asegura que todos los mantenimientos se comporten igual, y si cambia la
+forma de gestionar, se cambia en un solo sitio.
+
+</Explica>
+
+## Para practicar
+
+1. Clasifica por nivel (general, usuario o tarea): "Anular una reserva", "Pasar un buen verano en el
+   polideportivo", "Elegir la franja en el calendario", "Apuntarse a la lista de espera",
+   "Identificarse".
+2. Cada noche, la aplicación envía los cobros del día al sistema de contabilidad del ayuntamiento,
+   porque el departamento económico quiere tener las cuentas al día. ¿Quién es el actor iniciador,
+   quién el principal y quién de apoyo?
+3. Escribe el escenario principal y dos extensiones de "Anular una reserva", sabiendo que, si faltan
+   menos de dos horas, no se devuelve el dinero.
+4. Reescribe estos pasos como en un buen escenario: "1. El sistema pide el nombre. 2. El socio escribe
+   el nombre. 3. El sistema pide el correo. 4. El socio escribe el correo. 5. El socio pulsa el botón
+   Aceptar. 6. El sistema hace un INSERT en la tabla SOCIOS."
+5. ¿Inclusión o extensión? a) "Reservar una pista" e "Inscribirse en un curso" comprueban de la misma
+   forma que el socio no tiene sanciones pendientes. b) Con el sistema ya terminado, se quiere añadir la opción de valorar una
+   pista al consultar una reserva pasada, sin tocar los casos de uso existentes.

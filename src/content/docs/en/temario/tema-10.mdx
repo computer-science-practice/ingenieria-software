@@ -1,0 +1,340 @@
+---
+title: 'Topic 10. Use cases'
+description: What a use case is, its actors, its parts and its scenarios, how they are classified by level and scope, how they relate by include and extend, and the most common special cases.
+sidebar:
+  label: '10. Use cases'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A user story fits in one sentence and leaves the details for the conversation. Sometimes the opposite
+is needed: writing down, step by step, what happens when someone uses the system, including all the
+things that can go wrong. That is what use cases are for, a very widespread way of documenting
+functional requirements, partly because UML includes them. This topic is about how they are written;
+topic 11, about how they are drawn.
+
+## What a use case is
+
+<Explica concepto="caso-de-uso">
+
+A **use case** describes how someone uses the system to achieve a specific goal: the sequence of
+interactions, with its variants, that ends in a result that is useful to them. "Book a court", "Cancel
+a booking" or "Join the waiting list" are use cases.
+
+Two ideas define it:
+
+- **Only what is seen from outside counts.** The use case says what the system does, not how it does it
+  inside: no tables, classes or queries. The system is a black box.
+- **It is an agreement.** The system does not only serve whoever uses it: it also protects the
+  interests of the other stakeholders. When booking, the member wants to be quick, but the coordinator
+  wants there never to be two bookings for the same court at the same time, and the use case has to
+  respect both.
+
+</Explica>
+
+<Explica concepto="formatos-de-caso-de-uso">
+
+A use case can be written in more or less detail:
+
+- **Brief:** one paragraph with the essentials. "The member looks for a free slot, chooses it and pays;
+  the system stores the booking and sends them the confirmation."
+- **Casual:** several paragraphs, which also tell the variants. "…If there are no free slots, the
+  system offers them the waiting list. If the payment is rejected, they can try another card."
+- **Fully dressed:** all the sections shown below, with numbered steps.
+
+The usual thing is to combine them: the fully dressed format takes time, so it is kept for complicated
+or risky use cases, and the rest stay brief or casual. It is the same idea as in topic 9: the right
+level of detail.
+
+</Explica>
+
+## Actors
+
+<Explica concepto="actor">
+
+An **actor** is whoever interacts with the system from outside and has behaviour of their own: a
+person, an organisation or another computer system. In the booking app, the actors are the members,
+reception, the coordinator and the bank's payment gateway.
+
+An actor is not a specific person, but a **role**, like the [[rol-de-usuario|user roles]] in topic 7.
+The same person can be different actors: a receptionist who, from home, books a court to play herself
+acts as a member, not as reception.
+
+Actor and [[parte-interesada|stakeholder]] are not the same. Every actor is a stakeholder, but not the
+other way round: the council's sports department never touches the app and, even so, the use case
+must take into account its interest in prices being charged correctly.
+
+</Explica>
+
+<Explica concepto="actor-principal-y-de-apoyo">
+
+In each use case, the actors play different parts:
+
+- The **primary actor** is the one who wants to achieve the goal. In "Book a court", the member.
+- **Supporting actors** (or secondary actors) are outside the system and provide it with a service
+  during the use case. In "Book a court", the payment gateway, which authorises the charge.
+- The **initiating actor** is the one who starts the use case. It almost always coincides with the
+  primary one, but not always.
+
+A typical case where they do not coincide: use cases launched on their own at a set time. "Send
+reminders" runs every morning at 8:00 and notifies the members with a booking that day. It is started
+by a fictitious actor, the **clock**, but the clock wants nothing: the primary actor is the
+coordinator, who wants people not to forget and courts not to be left empty. To find the primary
+actor, ask who is interested in the use case happening.
+
+</Explica>
+
+## The parts of a use case
+
+<Explica concepto="partes-de-un-caso-de-uso">
+
+The fully dressed format has these sections. This is how "Book a court" would look:
+
+| Section | Book a court |
+|---|---|
+| Primary actor | Member |
+| Supporting actors | Payment gateway |
+| Stakeholders and interests | Member: book quickly and pay safely. Coordinator: no two bookings for the same court at the same time, and everything charged. Reception: know who is going to arrive. |
+| Scope | The booking app (system) |
+| Level | User |
+| Precondition | The member has identified themselves |
+| Minimal guarantee | There is never a charge without a booking or an unpaid booking |
+| Success guarantee | The court is booked in the member's name for that slot, the payment is recorded and the member gets the confirmation |
+
+Main scenario:
+
+1. The member gives the sports centre, the sport and the day.
+2. The system shows the free slots.
+3. The member chooses a slot.
+4. The system shows the price.
+5. The member confirms the slot.
+6. The system checks that the slot is still free.
+7. The member gives the payment details.
+8. The system asks the payment gateway for the charge.
+9. The gateway authorises the charge.
+10. The system stores the booking and sends the confirmation to the member.
+
+Extensions:
+
+- **\*a.** At any time before step 7, the member gives up: nothing is stored.
+- **2a.** There are no free slots that day: the system says so and offers the member to join the
+  waiting list (_Join the waiting list_) or go back to step 1.
+- **6a.** Another member has booked the slot in the meantime: the system warns and goes back to
+  step 2.
+- **7a.** The member chooses to pay with their voucher: _Pay with the voucher_; continue at step 10.
+- **9a.** The gateway rejects the charge: the system tells the member, who can give other details
+  (back to step 7) or give up without anything being stored.
+
+The **name** deserves care, because it is what will be used to refer to the use case throughout the
+project. It should say what the primary actor achieves, with an active verb: "Book a court", rather
+than "Booking" or "Court management". What matters is following the same convention for all of them.
+
+</Explica>
+
+<Explica concepto="precondiciones-y-garantias">
+
+**Preconditions** are what must hold for the use case to be able to start. If they do not, the use
+case does not deal with it: no extension is needed for the member who has not identified themselves,
+because that case simply does not start. It is the same idea as a function's
+[[fundamentos-programacion-2/precondicion|precondition]].
+
+**Guarantees** say what the system ensures at the end:
+
+- **Minimal guarantees** hold however it ends, even if the member gives up or the payment fails. They
+  usually protect stakeholders who are not present, such as the coordinator.
+- **Success guarantees** hold when the primary actor achieves their goal.
+
+Precondition and extension must be told apart: the payment being rejected can happen *during* the use
+case, so it is an extension (9a); the member being identified is checked *beforehand*.
+
+</Explica>
+
+<Explica concepto="escenario">
+
+A use case can unfold in several ways, and each one is a **scenario**:
+
+- The **main scenario** is the one the primary actor expects: a single sequence, with no "if…", that
+  ends in success.
+- **Extensions** (or alternative scenarios) branch off a step of the main one when a condition arises.
+  They are numbered with that step and a letter: 9a is the first variant of step 9. "\*a" applies to
+  any step. They can end well (7a: pays with the voucher) or badly (9a, if the member gives up).
+
+Each step is one of three things: an **interaction** between an actor and the system ("the member
+chooses a slot"), a **check** by the system ("checks that the slot is still free") or a **change** in
+what the system stores ("stores the booking"). When writing them:
+
+- It must be clear **who** does each step: the actor or the system.
+- Write **intentions**, not moves: "the member gives their full name" in one step, not four steps of
+  "the system asks for the first name, the member types the first name…".
+- Avoid **technology**: "gives the payment details", not "types the card number in the text field".
+
+Thinking up extensions seems like secondary work, but it is where most new requirements are found. By
+asking "what if another member books the same slot at the same time?", the check in step 6 appeared,
+which nobody had asked for.
+
+</Explica>
+
+## Level and scope
+
+<Explica concepto="nivel-de-objetivo">
+
+Not all goals are the same size. "Run the neighbourhood padel league" and "Book a court" cannot be
+compared: the first contains many like the second. That is why they are classified into three
+**levels**:
+
+- **Summary:** broad goals that group and give context to others. "Run the neighbourhood padel
+  league".
+- **User:** what the actor wants to achieve in one session with the system, after which they leave
+  satisfied. "Book a court". It is the most important level, and the one that should dominate the list
+  of use cases. It is sometimes called "sea level", with summary goals above and subfunctions below.
+- **Subfunction:** a piece of a user goal, which on its own gives nothing. "Choose the sports centre on
+  the map". They are hardly ever documented separately.
+
+There are two questions for moving between levels: going up answers "what for?" (what do they book a
+court for? To play a league match) and going down answers "how?" (how do they book? By choosing a
+sports centre, a slot…). Each use case should state its level, and it is best not to mix levels in the
+same list.
+
+</Explica>
+
+<Explica concepto="ambito-de-un-caso-de-uso">
+
+The **scope** says what is considered inside the system described and what outside. There are three:
+
+- **Organisation:** the system is the whole organisation, with its people, programs and procedures.
+  Only those outside it are actors. This is how **business processes** are described: with
+  organisation scope, "Enrol in the summer school" is something the resident does with the council,
+  and reception and the app are inside, without being distinguished.
+- **System:** the program to be developed. Everything that is part of it is inside; the people and
+  other systems that use it are actors. With this scope, reception is an actor.
+- **Subsystem:** only a part of the program, when the rest is to be left out of the study. The rest of
+  the program becomes an actor.
+
+Scope and level usually go together: with organisation scope you work with more general goals, and
+with system scope, mostly with user goals. Ideas for the system's use cases can come from the
+organisation's, but the correspondence is never exact.
+
+</Explica>
+
+## Relationships between use cases
+
+<Explica concepto="inclusion-de-casos-de-uso">
+
+A use case **includes** another when one of its steps refers to it. In "Book a court", extension 7a
+refers to "Pay with the voucher": to understand the booking fully, you also have to read that other
+use case. Steps that refer to another use case are usually marked by underlining or highlighting its
+name.
+
+Inclusion is used in three situations:
+
+1. **To avoid repetition.** "Book a court" and "Enrol in a course" end with the same card payment.
+   Those steps are written once, in "Pay by card", and both include it; in the example above, steps 7
+   to 9 would be replaced by _Pay by card_. A use case created for this reason is included by at least
+   two.
+2. **To add detail.** A summary use case, such as "Run the neighbourhood padel league", is written with
+   steps that are user-level use cases: "Register the pairs", "Book a court", "Record a result".
+3. **To lighten.** If an extension is as long as the main scenario, or has extensions of its own, it is
+   moved to a separate use case and included.
+
+</Explica>
+
+<Explica concepto="extension-de-casos-de-uso">
+
+**Extend** is another relationship, which arose at a time when analysis documents were not touched
+once closed. Instead of changing the original use case, a new one is written that says where and when
+it hooks into it.
+
+For example, "View my bookings" is already closed and now members should be able to share a booking
+with their playing partners. "Share a booking" is written, which **extends** "View my bookings" at
+step 3 (the extension point), if the member wants to tell their partners. The original use case is not
+changed and does not mention the extension.
+
+The difference is in the direction of the dependency:
+
+| | Who depends on whom | Who names whom |
+|---|---|---|
+| Include | The base case depends on the included one | The base names the included one |
+| Extend | The extending one depends on the original | The extending one names the original |
+
+That is why it is rare for a use case to extend two different ones: they would need to have exactly the
+same variation. Which to use? The practical rule is: if a use case A names another B, A includes B.
+Include is almost always easier to read, and extend is kept for when the original cannot or should not
+be touched.
+
+</Explica>
+
+## Special cases
+
+<Explica concepto="autenticacion-en-casos-de-uso">
+
+**Logging in** is almost mandatory in any system, but it is not a user goal: nobody opens the app just
+to log in, but to book, cancel or check something. If it is written as a use case, it is subfunction
+level. There are two ways to reflect it:
+
+- As a **precondition**, if the use case makes no sense without logging in: "Cancel a booking" needs
+  to know whose booking it is.
+- As a **step** in the scenario, if only part of it requires it: in "Book a court" the free slots can
+  be browsed without logging in, and logging in can be asked for just before paying.
+
+Some consider logging in a non-functional security requirement, and do not treat it as a use case.
+
+**Signing up** is different: it can be a goal in itself (someone comes in just to become a member and
+leaves). It can be written as an independent user-level use case or, for convenience, as an extension
+of "Log in" ("if not yet a member…"). It sits halfway between the user and subfunction levels, and you
+have to live with that.
+
+</Explica>
+
+<Explica concepto="mantenimiento-crud">
+
+When making the list of use cases, many appear of the kind "Create a court", "View a court", "Change a
+court", "Delete a court", and the same for prices, courses or instructors. They are called
+**maintenance** use cases, or **CRUD**, from the initials of create, read, update and delete.
+
+Each one is a user goal, but writing four or five almost identical use cases for each kind of data is
+tedious and invites mistakes. The usual thing is to group them into one **summary** use case, "Manage
+courts", with a step for each operation. If later one of them needs more detail (for example, a court
+with future bookings cannot be deleted, and you have to say what happens to past ones), it is moved to
+its own use case and the summary one includes it.
+
+The drawback is that the grouped use case cannot say, for example, which actor can do which
+operation; if that is needed, it is documented separately.
+
+</Explica>
+
+<Explica concepto="caso-de-uso-parametrizado">
+
+Many maintenance use cases have the same structure and only some details change. Instead of repeating
+them, a template is written, a **parameterised use case**, with a parameter for each thing that
+changes. "Manage [item]" could have as parameters:
+
+- the data asked for when creating a new one;
+- the data that can be changed;
+- the data shown in the list and the data used to filter or sort it;
+- the check made before deleting.
+
+Each specific case says which template it uses and what each parameter is. "Manage prices": item =
+price; on creation, sport, time slot and price; the price can be changed; the list is filtered by
+sport; a price used by any future booking is not deleted.
+
+Besides saving work, it makes sure all maintenance use cases behave alike, and if the way of managing
+changes, it is changed in one place.
+
+</Explica>
+
+## Practice
+
+1. Classify by level (summary, user or subfunction): "Cancel a booking", "Have a good summer at the
+   sports centre", "Choose the slot on the calendar", "Join the waiting list", "Log in".
+2. Every night, the app sends the day's payments to the council's accounting system, because the
+   finance department wants to keep its accounts up to date. Who is the initiating actor, who the
+   primary actor and who a supporting actor?
+3. Write the main scenario and two extensions of "Cancel a booking", given that, if there are less than
+   two hours to go, the money is not refunded.
+4. Rewrite these steps as in a good scenario: "1. The system asks for the first name. 2. The member
+   types the first name. 3. The system asks for the email. 4. The member types the email. 5. The member
+   clicks the OK button. 6. The system runs an INSERT on the MEMBERS table."
+5. Include or extend? a) "Book a court" and "Enrol in a course" check in the same way that the member
+   has no outstanding penalties. b) With the system already finished, the option to rate a court when
+   viewing a past booking is to be added, without touching the existing use cases.

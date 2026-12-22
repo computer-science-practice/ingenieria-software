@@ -22,7 +22,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 7. [Cómo se obtienen los requisitos](tema-7/)
 8. [Valorar, priorizar y elegir](tema-8/)
 9. [Escribir requisitos e historias de usuario](tema-9/)
-10. Casos de uso escritos
+10. [Casos de uso escritos](tema-10/)
 
 ## Modelar el comportamiento
 

@@ -1,0 +1,13 @@
+nombre: { es: "Extensión entre casos de uso", en: "Extend relationship" }
+tipo: definicion
+definicion:
+  es: "Un caso de uso extiende a otro cuando le añade comportamiento sin que el original lo mencione: el caso que extiende dice en qué punto del original se engancha y en qué condición. Nació para añadir cambios sin tocar documentos ya cerrados. Como regla general, si A nombra a B, A incluye a B: la inclusión casi siempre es más clara."
+  en: "A use case extends another when it adds behaviour to it without the original mentioning it: the extending case says at which point of the original it hooks in and under what condition. It arose to add changes without touching documents already closed. As a rule of thumb, if A names B, A includes B: inclusion is almost always clearer."
+ejemplo:
+  es: "Con \"Consultar mis reservas\" ya cerrado, se añade \"Compartir una reserva\": \"extiende Consultar mis reservas en el paso 3, si el socio quiere avisar a sus compañeros de partido\"."
+  en: "With \"View my bookings\" already closed, \"Share a booking\" is added: \"extends View my bookings at step 3, if the member wants to tell their playing partners\"."
+alias: { es: ["extensión", "extend", "<<extend>>", "extiende", "punto de extensión"], en: ["extension", "extend", "<<extend>>", "extends", "extension point"] }
+relacionados: [inclusion-de-casos-de-uso, escenario]
+errores:
+  - es: "Confundir el sentido de la dependencia: con la inclusión, el caso base depende del incluido; con la extensión, es el que extiende el que depende del original, que no sabe nada de él."
+    en: "Confusing the direction of the dependency: with include, the base case depends on the included one; with extend, the extending one depends on the original, which knows nothing about it."

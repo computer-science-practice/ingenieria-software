@@ -1,0 +1,10 @@
+nombre: { es: "Identificarse y darse de alta en los casos de uso", en: "Logging in and signing up in use cases" }
+tipo: definicion
+definicion:
+  es: "Identificarse no es un objetivo de usuario (nadie entra solo para identificarse): es de nivel de tarea, y se escribe como precondición si el caso de uso no puede empezar sin ella, o como un paso si solo una parte la exige. Darse de alta sí puede ser un objetivo por sí mismo, y se escribe como caso de uso de usuario o como extensión del de identificarse."
+  en: "Logging in is not a user goal (nobody comes in just to log in): it is subfunction level, and it is written as a precondition if the use case cannot start without it, or as a step if only part of it requires it. Signing up can be a goal in itself, and it is written as a user-level use case or as an extension of logging in."
+ejemplo:
+  es: "Ver los horarios libres no exige identificarse; reservar, sí. En \"Reservar una pista\" la identificación puede ser un paso justo antes de pagar."
+  en: "Seeing free times does not require logging in; booking does. In \"Book a court\" logging in can be a step just before paying."
+alias: { es: ["autenticación", "identificación", "iniciar sesión", "alta de usuario", "registro"], en: ["authentication", "log in", "sign in", "sign up", "registration"] }
+relacionados: [nivel-de-objetivo, precondiciones-y-garantias]

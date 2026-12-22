@@ -1,0 +1,10 @@
+nombre: { es: "Actor principal y actor de apoyo", en: "Primary and supporting actor" }
+tipo: definicion
+definicion:
+  es: "El actor principal es el que quiere conseguir el objetivo del caso de uso. Los actores de apoyo (o secundarios) son externos al sistema y le prestan un servicio durante el caso de uso. El actor iniciador es el que lo pone en marcha; suele ser el principal, pero no siempre."
+  en: "The primary actor is the one who wants to achieve the use case's goal. Supporting (or secondary) actors are outside the system and provide it with a service during the use case. The initiating actor is the one who starts it; it is usually the primary one, but not always."
+ejemplo:
+  es: "En \"Reservar una pista\", el socio es el actor principal y la pasarela de pago, un actor de apoyo. En \"Enviar recordatorios\", que se lanza cada mañana, el iniciador es el reloj, pero el actor principal es la coordinadora, que quiere que no se pierdan pistas."
+  en: "In \"Book a court\", the member is the primary actor and the payment gateway a supporting actor. In \"Send reminders\", launched every morning, the initiator is the clock, but the primary actor is the coordinator, who wants no courts to go unused."
+alias: { es: ["actor principal", "actor de apoyo", "actor secundario", "actor iniciador", "reloj"], en: ["primary actor", "supporting actor", "secondary actor", "initiating actor", "clock"] }
+relacionados: [actor, caso-de-uso]

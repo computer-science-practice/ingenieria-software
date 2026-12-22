@@ -1,0 +1,13 @@
+nombre: { es: "Caso de uso", en: "Use case" }
+tipo: definicion
+definicion:
+  es: "La descripción de cómo un actor usa el sistema para conseguir un objetivo concreto: la secuencia de interacciones, con sus variantes, que acaba en un resultado de valor para él. Describe el comportamiento que se ve desde fuera, no cómo se programa, y recoge el acuerdo entre el sistema y todas las partes interesadas."
+  en: "The description of how an actor uses the system to achieve a specific goal: the sequence of interactions, with its variants, that ends in a result of value to them. It describes the behaviour seen from outside, not how it is programmed, and records the agreement between the system and all the stakeholders."
+ejemplo:
+  es: "\"Reservar una pista\": el socio elige polideportivo, deporte y día, escoge una franja libre, paga y recibe la confirmación. Si no hay franjas o el pago falla, el caso de uso dice qué pasa."
+  en: "\"Book a court\": the member chooses sports centre, sport and day, picks a free slot, pays and gets the confirmation. If there are no slots or the payment fails, the use case says what happens."
+alias: { es: ["casos de uso", "CU", "modelo de casos de uso"], en: ["use cases", "UC", "use case model"] }
+relacionados: [actor, escenario, partes-de-un-caso-de-uso, historia-de-usuario, requisito-funcional]
+errores:
+  - es: "Describir en el caso de uso cómo funciona el sistema por dentro (tablas, clases, consultas): solo cuenta lo que se ve desde fuera."
+    en: "Describing in the use case how the system works inside (tables, classes, queries): only what is seen from outside counts."

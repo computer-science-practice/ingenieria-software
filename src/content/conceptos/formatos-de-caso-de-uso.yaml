@@ -1,0 +1,10 @@
+nombre: { es: "Formatos de un caso de uso", en: "Use case formats" }
+tipo: definicion
+definicion:
+  es: "Un caso de uso se puede escribir con más o menos detalle: un breve resumen de un párrafo; un formato informal, de varios párrafos que cubren también las variantes; o un formato completo, con todos los apartados y los pasos numerados. En un mismo proyecto se combinan, y el completo se reserva a los casos más complicados o arriesgados."
+  en: "A use case can be written in more or less detail: a brief one-paragraph summary; a casual format, of several paragraphs that also cover the variants; or a fully dressed format, with every section and numbered steps. Within one project they are combined, and the fully dressed one is kept for the most complicated or risky cases."
+ejemplo:
+  es: "Breve: \"El socio busca una franja libre, la elige y la paga; el sistema guarda la reserva y le envía la confirmación.\""
+  en: "Brief: \"The member looks for a free slot, chooses it and pays; the system stores the booking and sends them the confirmation.\""
+alias: { es: ["caso de uso breve", "caso de uso informal", "caso de uso completo"], en: ["brief use case", "casual use case", "fully dressed use case"] }
+relacionados: [caso-de-uso, partes-de-un-caso-de-uso, especificacion-de-requisitos]

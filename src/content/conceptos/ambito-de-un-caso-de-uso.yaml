@@ -1,0 +1,10 @@
+nombre: { es: "Ámbito de un caso de uso", en: "Scope of a use case" }
+tipo: definicion
+definicion:
+  es: "Qué se considera dentro del sistema descrito y qué fuera. Ámbito de organización: el sistema es toda una organización, con sus personas y sus programas, y solo es actor quien está fuera de ella. Ámbito de sistema: el programa que se va a desarrollar. Ámbito de subsistema: solo una parte de ese programa."
+  en: "What is considered inside the system described and what outside. Organisation scope: the system is a whole organisation, with its people and programs, and only those outside it are actors. System scope: the program to be developed. Subsystem scope: only a part of that program."
+ejemplo:
+  es: "Con ámbito de organización, \"Inscribirse en la escuela de verano\" lo hace el vecino con el ayuntamiento, y la recepción está dentro. Con ámbito de sistema, la recepción es un actor que usa la aplicación."
+  en: "With organisation scope, \"Enrol in the summer school\" is done by the resident with the council, and reception is inside. With system scope, reception is an actor that uses the app."
+alias: { es: ["ámbito de organización", "ámbito de sistema", "ámbito de subsistema", "procesos de negocio", "caja negra"], en: ["organisation scope", "system scope", "subsystem scope", "business processes", "black box"] }
+relacionados: [nivel-de-objetivo, caso-de-uso, actor]

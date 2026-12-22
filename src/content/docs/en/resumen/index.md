@@ -22,7 +22,7 @@ A condensed version of each topic, for revision.
 7. [Eliciting requirements](tema-7/)
 8. [Estimating, prioritising and selecting](tema-8/)
 9. [Writing requirements and user stories](tema-9/)
-10. Written use cases
+10. [Written use cases](tema-10/)
 
 ## Modelling behaviour
 
