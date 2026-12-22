@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclo-de-vida
+enunciado:
+  es: ¿Qué es el ciclo de vida de un proyecto de software?
+  en: What is the life cycle of a software project?
+opciones:
+- texto:
+    es: Las etapas por las que pasa y el orden en que las recorre
+    en: The stages it goes through and the order in which it goes through them
+  correcta: true
+  porque:
+    es: Es lo que cambia de un método a otro.
+    en: That is what changes from one method to another.
+- texto:
+    es: La lista de actividades que tiene cualquier proyecto
+    en: The list of activities every project has
+  porque:
+    es: Las actividades son las mismas; el ciclo dice cuándo se hace cada una.
+    en: The activities are the same; the cycle says when each is done.
+- texto:
+    es: El tiempo que el programa se usa antes de sustituirlo
+    en: The time the program is used before being replaced
+  porque:
+    es: No habla de su uso, sino de cómo se hace.
+    en: It is not about its use, but how it is made.
+- texto:
+    es: Los roles que intervienen en cada etapa del proyecto
+    en: The roles involved in each stage of the project
+  porque:
+    es: Los roles no son el ciclo de vida.
+    en: Roles are not the life cycle.
+pistas:
+- es: Todos los proyectos analizan y programan. ¿Qué cambia?
+  en: Every project analyses and programs. What changes?
+explicacion:
+  es: 'El [[ciclo-de-vida|ciclo de vida]] son las etapas y su orden: es lo primero que distingue un método
+    de otro.'
+  en: 'The [[ciclo-de-vida|life cycle]] is the stages and their order: it is the first thing that tells
+    one method from another.'

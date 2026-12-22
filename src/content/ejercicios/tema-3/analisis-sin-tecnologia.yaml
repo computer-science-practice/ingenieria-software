@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-y-diseno
+enunciado:
+  es: ¿Por qué el mismo análisis podría servir para una aplicación web y para una de escritorio?
+  en: Why could the same analysis serve for both a web app and a desktop app?
+opciones:
+- texto:
+    es: Porque el análisis ya incluye el diseño de las dos
+    en: Because analysis already includes the design of both
+  porque:
+    es: El diseño es aparte.
+    en: Design is separate.
+- texto:
+    es: Porque lo exige el ciclo en cascada
+    en: Because the waterfall cycle requires it
+  porque:
+    es: No depende del ciclo de vida.
+    en: It does not depend on the life cycle.
+- texto:
+    es: Porque el análisis no habla de tecnología
+    en: Because analysis does not mention technology
+  correcta: true
+  porque:
+    es: Dice qué hace el sistema, no cómo.
+    en: It says what the system does, not how.
+- texto:
+    es: Porque las dos aplicaciones usan el mismo código
+    en: Because both apps use the same code
+  porque:
+    es: El análisis no habla de código.
+    en: Analysis does not deal with code.
+pistas:
+- es: Qué frente a cómo.
+  en: What versus how.
+explicacion:
+  es: El [[analisis-y-diseno|análisis]] describe qué hace el sistema visto desde fuera, sin tecnología;
+    por eso los modelos de análisis valen para cualquier diseño.
+  en: '[[analisis-y-diseno|Analysis]] describes what the system does seen from outside, without technology;
+    that is why analysis models suit any design.'

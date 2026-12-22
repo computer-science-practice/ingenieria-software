@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desarrollo-lean
+enunciado:
+  es: Un jefe fija él solo los plazos y las decisiones técnicas, sin preguntar al equipo. ¿Qué principio
+    lean se incumple?
+  en: A manager alone sets deadlines and technical decisions, without asking the team. Which lean principle
+    is broken?
+opciones:
+- texto:
+    es: Eliminar lo que no aporta
+    en: Eliminate waste
+  porque:
+    es: No se produce nada que sobre.
+    en: Nothing superfluous is produced.
+- texto:
+    es: Dar poder al equipo
+    en: Empower the team
+  correcta: true
+  porque:
+    es: El equipo asume las decisiones técnicas y los plazos.
+    en: The team takes on technical decisions and deadlines.
+- texto:
+    es: Ver el conjunto
+    en: See the whole
+  porque:
+    es: No se mejora una etapa a costa de otra.
+    en: No stage is improved at the expense of another.
+- texto:
+    es: Construir con integridad
+    en: Build integrity in
+  porque:
+    es: No habla de que el software se pueda cambiar.
+    en: It is not about software being changeable.
+pistas:
+- es: ¿Quién debería asumir los plazos?
+  en: Who should take on the deadlines?
+explicacion:
+  es: El [[desarrollo-lean|desarrollo lean]] pide dar poder al equipo, en vez de un jefe que lo decide
+    todo.
+  en: '[[desarrollo-lean|Lean development]] asks to empower the team, instead of a manager who decides
+    everything.'

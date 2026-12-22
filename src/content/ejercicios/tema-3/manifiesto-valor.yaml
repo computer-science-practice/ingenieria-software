@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- manifiesto-agil
+enunciado:
+  es: Según el Manifiesto ágil, se valora más el software que funciona que…
+  en: According to the Agile Manifesto, working software is valued more than…
+opciones:
+- texto:
+    es: seguir un plan
+    en: following a plan
+  porque:
+    es: A seguir un plan se opone responder al cambio.
+    en: Following a plan is opposed to responding to change.
+- texto:
+    es: negociar el contrato
+    en: contract negotiation
+  porque:
+    es: A negociar el contrato se opone colaborar con el cliente.
+    en: Contract negotiation is opposed to customer collaboration.
+- texto:
+    es: los procesos y las herramientas
+    en: processes and tools
+  porque:
+    es: A ellos se oponen las personas.
+    en: They are opposed to individuals.
+- texto:
+    es: la documentación exhaustiva
+    en: comprehensive documentation
+  correcta: true
+  porque:
+    es: Es uno de sus cuatro valores.
+    en: It is one of its four values.
+pistas:
+- es: Cada valor tiene su pareja.
+  en: Each value has its pair.
+explicacion:
+  es: El [[manifiesto-agil|Manifiesto ágil]] valora más a las personas, el software que funciona, colaborar
+    con el cliente y responder al cambio.
+  en: The [[manifiesto-agil|Agile Manifesto]] values individuals, working software, customer collaboration
+    and responding to change more.

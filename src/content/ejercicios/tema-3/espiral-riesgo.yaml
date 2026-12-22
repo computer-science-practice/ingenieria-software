@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-en-espiral
+enunciado:
+  es: ¿Con qué pregunta empieza cada vuelta del modelo en espiral?
+  en: What question does each turn of the spiral model start with?
+opciones:
+- texto:
+    es: ¿Qué etapa de la cascada toca ahora?
+    en: Which waterfall stage comes now?
+  porque:
+    es: No recorre las etapas de la cascada.
+    en: It does not go through the waterfall stages.
+- texto:
+    es: ¿Cuál es el mayor riesgo del proyecto?
+    en: What is the project's biggest risk?
+  correcta: true
+  porque:
+    es: La vuelta se dedica a reducirlo.
+    en: The turn is devoted to reducing it.
+- texto:
+    es: ¿Qué función da más valor al cliente?
+    en: Which feature gives most value to the client?
+  porque:
+    es: El espiral se guía por el riesgo.
+    en: The spiral is driven by risk.
+- texto:
+    es: ¿Cuántas funciones caben en esta vuelta?
+    en: How many features fit in this turn?
+  porque:
+    es: No se guía por la capacidad.
+    en: It is not driven by capacity.
+pistas:
+- es: Boehm pensaba en lo que puede salir mal.
+  en: Boehm was thinking about what could go wrong.
+explicacion:
+  es: Cada vuelta del [[modelo-en-espiral|modelo en espiral]] busca el mayor riesgo y se dedica a reducirlo.
+  en: Each turn of the [[modelo-en-espiral|spiral model]] looks for the biggest risk and is devoted to
+    reducing it.

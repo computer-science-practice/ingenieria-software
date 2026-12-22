@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desarrollo-lean
+enunciado:
+  es: ¿De dónde vienen las ideas del desarrollo lean?
+  en: Where do the ideas of lean development come from?
+opciones:
+- texto:
+    es: De la conferencia de la OTAN de 1968
+    en: From the 1968 NATO conference
+  porque:
+    es: Allí nació el nombre de ingeniería del software.
+    en: That is where the name software engineering was born.
+- texto:
+    es: Del modelo en espiral de Boehm
+    en: From Boehm's spiral model
+  porque:
+    es: El espiral se guía por el riesgo.
+    en: The spiral is driven by risk.
+- texto:
+    es: De cómo organizó Toyota sus fábricas
+    en: From how Toyota organised its factories
+  correcta: true
+  porque:
+    es: Parar la línea ante un defecto y producir justo a tiempo.
+    en: Stopping the line at a defect and producing just in time.
+- texto:
+    es: Del artículo de Royce de 1970
+    en: From Royce's 1970 paper
+  porque:
+    es: Ese artículo describía la cascada.
+    en: That paper described the waterfall.
+pistas:
+- es: Piensa en una fábrica de coches.
+  en: Think of a car factory.
+explicacion:
+  es: El [[desarrollo-lean|desarrollo lean]] adapta al software las ideas de las fábricas de Toyota, en
+    siete principios.
+  en: '[[desarrollo-lean|Lean development]] adapts the ideas of Toyota''s factories to software, in seven
+    principles.'

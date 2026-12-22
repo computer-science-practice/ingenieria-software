@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-y-diseno
+enunciado:
+  es: ¿Cuáles de estas frases son de análisis?
+  en: Which of these sentences are analysis?
+opciones:
+- texto:
+    es: Las tarifas se leen de un archivo en el servidor al arrancar
+    en: Prices are read from a file on the server at start-up
+  porque:
+    es: 'Es diseño: cómo funciona por dentro.'
+    en: 'It is design: how it works inside.'
+- texto:
+    es: Un socio no puede tener más de dos reservas a la vez
+    en: A member cannot have more than two bookings at once
+  correcta: true
+  porque:
+    es: Es una regla vista desde fuera.
+    en: It is a rule seen from outside.
+- texto:
+    es: El sistema guarda las reservas de los últimos tres años
+    en: The system keeps bookings from the last three years
+  correcta: true
+  porque:
+    es: Dice qué hace, sin tecnología.
+    en: It says what it does, without technology.
+- texto:
+    es: La anulación la hace el servidor, que avisa a la aplicación móvil
+    en: The cancellation is done by the server, which notifies the mobile app
+  porque:
+    es: 'Dice cómo se hace por dentro: diseño.'
+    en: 'It says how it is done inside: design.'
+pistas:
+- es: ¿Cuáles hablan de servidores o archivos?
+  en: Which mention servers or files?
+explicacion:
+  es: El [[analisis-y-diseno|análisis]] dice qué hace el sistema; el diseño, cómo lo hace por dentro.
+  en: '[[analisis-y-diseno|Analysis]] says what the system does; design, how it does it inside.'

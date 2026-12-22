@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- iteracion-de-duracion-fija
+enunciado:
+  es: Un equipo con iteraciones de dos semanas termina 8, 10 y 12 funciones en las tres primeras. Para
+    no retrasarse, la cuarta la alarga a tres semanas y hace 15. ¿Qué problema tiene?
+  en: A team with two-week iterations finishes 8, 10 and 12 features in the first three. To avoid falling
+    behind, it stretches the fourth to three weeks and does 15. What is the problem?
+opciones:
+- texto:
+    es: Que tendría que haber añadido personas en vez de alargarla
+    en: That it should have added people instead of stretching it
+  porque:
+    es: La ley de Brooks lo desaconseja, y la duración tampoco se toca.
+    en: Brooks's law advises against it, and the length is not touched either.
+- texto:
+    es: Que 15 funciones son demasiadas para una iteración
+    en: That 15 features are too many for one iteration
+  porque:
+    es: El número no es el problema.
+    en: The number is not the problem.
+- texto:
+    es: Al alargarla, las iteraciones ya no se pueden comparar para medir y prever
+    en: By stretching it, iterations can no longer be compared to measure and predict
+  correcta: true
+  porque:
+    es: La duración fija es lo que permite medir.
+    en: The fixed length is what makes measuring possible.
+- texto:
+    es: 'Ninguno: ha hecho más funciones que nunca'
+    en: 'None: it did more features than ever'
+  porque:
+    es: Las ha hecho en más tiempo.
+    en: It did them in more time.
+pistas:
+- es: ¿Qué se gana con que todas las iteraciones duren lo mismo?
+  en: What is gained by all iterations having the same length?
+explicacion:
+  es: En la [[iteracion-de-duracion-fija|iteración de duración fija]], si no da tiempo se deja trabajo
+    fuera; alargarla rompe la medida.
+  en: In a [[iteracion-de-duracion-fija|fixed-length iteration]], if time runs out work is left out; stretching
+    it breaks the measurement.

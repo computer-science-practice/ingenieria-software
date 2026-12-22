@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- iteracion-de-duracion-fija
+enunciado:
+  es: Un equipo ha terminado 12, 14 y 13 funciones en sus tres primeras iteraciones, de tres semanas cada
+    una. Le quedan 52. ¿Cuántas semanas más necesitará, aproximadamente?
+  en: A team finished 12, 14 and 13 features in its first three iterations, three weeks each. It has 52
+    left. About how many more weeks will it need?
+respuestas:
+  es:
+  - '12'
+  - 12 semanas
+  en:
+  - '12'
+  - 12 weeks
+pistas:
+- es: Primero la media por iteración; luego, cuántas iteraciones; al final, semanas.
+  en: First the average per iteration; then, how many iterations; finally, weeks.
+explicacion:
+  es: 'Media: (12 + 14 + 13) / 3 = 13 por iteración. Quedan 52 / 13 = 4 iteraciones, y con tres semanas
+    cada una, 4 · 3 = 12 semanas. Ver [[iteracion-de-duracion-fija|iteración de duración fija]].'
+  en: 'Average: (12 + 14 + 13) / 3 = 13 per iteration. 52 / 13 = 4 iterations remain, and at three weeks
+    each, 4 · 3 = 12 weeks. See [[iteracion-de-duracion-fija|fixed-length iteration]].'

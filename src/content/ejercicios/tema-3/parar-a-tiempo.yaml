@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- iterativo-e-incremental
+enunciado:
+  es: Tras cuatro iteraciones, el ayuntamiento ve que la aplicación ya hace lo que necesita y decide no
+    pagar las dos que faltaban. ¿Qué lo permite?
+  en: After four iterations, the council sees the app already does what it needs and decides not to pay
+    for the two remaining ones. What makes this possible?
+opciones:
+- texto:
+    es: Que el análisis no habla de tecnología
+    en: That analysis does not mention technology
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: Que las iteraciones son de duración fija
+    en: That iterations are fixed-length
+  porque:
+    es: Eso permite medir, no parar.
+    en: That makes measuring possible, not stopping.
+- texto:
+    es: Que el proyecto sigue un modelo en espiral
+    en: That the project follows a spiral model
+  porque:
+    es: No hace falta el espiral para esto.
+    en: The spiral is not needed for this.
+- texto:
+    es: Que cada iteración deja un producto que funciona
+    en: That each iteration leaves a working product
+  correcta: true
+  porque:
+    es: Se puede parar cuando el producto es suficiente.
+    en: You can stop when the product is good enough.
+pistas:
+- es: ¿Qué tenía el ayuntamiento al acabar la cuarta?
+  en: What did the council have after the fourth?
+explicacion:
+  es: En el ciclo [[iterativo-e-incremental|iterativo e incremental]] siempre hay un producto que se puede
+    usar, e incluso se puede decidir parar.
+  en: In the [[iterativo-e-incremental|iterative and incremental]] cycle there is always a usable product,
+    and you can even decide to stop.

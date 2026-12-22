@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivo-y-solucion
+enunciado:
+  es: Un ayuntamiento quiere que los vecinos reserven pistas desde el móvil, pero aún no sabe cómo deben
+    funcionar las anulaciones, las listas de espera ni los pagos. ¿En qué grupo de Wysocki está y qué
+    ciclo conviene?
+  en: A council wants residents to book courts from their phones, but does not yet know how cancellations,
+    waiting lists or payments should work. Which Wysocki group is it in and which cycle suits it?
+opciones:
+- texto:
+    es: 'Grupo 3: cascada'
+    en: 'Group 3: waterfall'
+  porque:
+    es: En el 3 el objetivo no está claro.
+    en: In group 3 the goal is not clear.
+- texto:
+    es: 'Grupo 2: iterativo e incremental o ágil'
+    en: 'Group 2: iterative and incremental or agile'
+  correcta: true
+  porque:
+    es: Objetivo claro, solución por descubrir.
+    en: Clear goal, solution to be found.
+- texto:
+    es: 'Grupo 1: cascada'
+    en: 'Group 1: waterfall'
+  porque:
+    es: La solución no se conoce todavía.
+    en: The solution is not known yet.
+- texto:
+    es: 'Grupo 4: iterativo e incremental'
+    en: 'Group 4: iterative and incremental'
+  porque:
+    es: El objetivo sí está claro.
+    en: The goal is clear.
+pistas:
+- es: ¿Está claro qué se quiere conseguir?
+  en: Is it clear what is to be achieved?
+explicacion:
+  es: 'En el grupo 2 de [[objetivo-y-solucion|Wysocki]] el objetivo está claro y la solución se irá descubriendo:
+    hace falta un ciclo que admita cambios.'
+  en: 'In [[objetivo-y-solucion|Wysocki''s]] group 2 the goal is clear and the solution will be discovered:
+    it needs a cycle that allows change.'

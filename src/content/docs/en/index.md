@@ -38,7 +38,7 @@ order.
 
 1. [What software engineering is](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
 2. [Activities and roles in a project](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
-3. [Life cycles: waterfall, iterative and incremental, agile](temario/tema-3/) · [summary](resumen/tema-3/)
+3. [Life cycles: waterfall, iterative and incremental, agile](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
 4. [Development methods: the Unified Process, Scrum and Métrica 3](temario/tema-4/) · [summary](resumen/tema-4/)
 5. [Reuse and abstraction: patterns, components, services, models, tools and standards](temario/tema-5/) · [summary](resumen/tema-5/)
 

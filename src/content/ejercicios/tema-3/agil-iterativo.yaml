@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- manifiesto-agil
+- iterativo-e-incremental
+enunciado:
+  es: ¿Por qué casi todos los métodos ágiles son iterativos e incrementales, si el manifiesto no habla
+    de ciclos de vida?
+  en: Why are nearly all agile methods iterative and incremental, if the manifesto does not mention life
+    cycles?
+opciones:
+- texto:
+    es: Porque sus valores encajan con lo que deja cada iteración
+    en: Because their values fit what each iteration delivers
+  correcta: true
+  porque:
+    es: Es lo que pide el manifiesto.
+    en: That is what the manifesto asks.
+- texto:
+    es: Porque los firmantes inventaron el ciclo iterativo en 2001
+    en: Because the signatories invented the iterative cycle in 2001
+  porque:
+    es: No lo inventaron ellos.
+    en: They did not invent it.
+- texto:
+    es: Porque las iteraciones permiten no escribir requisitos
+    en: Because iterations make it possible not to write requirements
+  porque:
+    es: Cada iteración tiene sus requisitos.
+    en: Each iteration has its requirements.
+- texto:
+    es: Porque el manifiesto prohíbe expresamente el ciclo en cascada
+    en: Because the manifesto expressly forbids the waterfall cycle
+  porque:
+    es: No prohíbe ningún ciclo.
+    en: It forbids no cycle.
+pistas:
+- es: Compara los cuatro valores con lo que deja cada iteración.
+  en: Compare the four values with what each iteration leaves.
+explicacion:
+  es: 'Los valores del [[manifiesto-agil|Manifiesto ágil]] encajan con el ciclo [[iterativo-e-incremental|iterativo
+    e incremental]]: software que funciona, cliente cerca y cambios baratos.'
+  en: 'The [[manifiesto-agil|Agile Manifesto]] values fit the [[iterativo-e-incremental|iterative and
+    incremental]] cycle: working software, client close by and cheap changes.'

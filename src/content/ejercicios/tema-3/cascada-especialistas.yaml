@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ciclo-en-cascada
+enunciado:
+  es: ¿Cómo se organiza el trabajo en la cascada?
+  en: How is work organised in the waterfall?
+opciones:
+- texto:
+    es: Cada vuelta se dedica a reducir el mayor riesgo del proyecto
+    en: Each turn is devoted to reducing the biggest risk
+  porque:
+    es: Eso es el espiral.
+    en: That is the spiral.
+- texto:
+    es: El cliente elige qué entra en cada iteración, según el valor
+    en: The client chooses what goes into each iteration, by value
+  porque:
+    es: La cascada no tiene iteraciones.
+    en: The waterfall has no iterations.
+- texto:
+    es: Todo el equipo hace un poco de cada etapa a la vez, en ciclos cortos
+    en: The whole team does a bit of every stage at once, in short cycles
+  porque:
+    es: Eso se parece más al iterativo.
+    en: That looks more like the iterative cycle.
+- texto:
+    es: Como una cadena de montaje de especialistas, etapa tras etapa
+    en: Like an assembly line of specialists, stage after stage
+  correcta: true
+  porque:
+    es: El funcional produce requisitos, el orgánico diseños, el programador código.
+    en: The functional analyst produces requirements, the technical analyst designs, the programmer code.
+pistas:
+- es: ¿Cuándo empieza cada etapa?
+  en: When does each stage start?
+explicacion:
+  es: En la [[ciclo-en-cascada|cascada]] cada etapa empieza cuando acaba la anterior y la hacen especialistas,
+    que pueden ser equipos distintos.
+  en: In the [[ciclo-en-cascada|waterfall]] each stage starts when the previous one ends and is done by
+    specialists, possibly different teams.

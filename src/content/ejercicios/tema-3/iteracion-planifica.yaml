@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- iterativo-e-incremental
+enunciado:
+  es: En un ciclo iterativo e incremental, ¿qué suele ir en las primeras iteraciones?
+  en: In an iterative and incremental cycle, what usually goes in the first iterations?
+opciones:
+- texto:
+    es: Lo más arriesgado y lo que más valor da al cliente
+    en: The riskiest parts and what gives the client most value
+  correcta: true
+  porque:
+    es: Así se aprende pronto y el cliente usa algo útil.
+    en: That way you learn early and the client uses something useful.
+- texto:
+    es: Lo más fácil, para coger confianza
+    en: The easiest parts, to build confidence
+  porque:
+    es: Dejaría los riesgos para el final.
+    en: It would leave the risks for the end.
+- texto:
+    es: Las pruebas de todo lo que se hará después
+    en: The tests of everything that will be done later
+  porque:
+    es: Cada iteración prueba lo suyo.
+    en: Each iteration tests its own part.
+- texto:
+    es: Todos los requisitos del sistema, sin programar nada
+    en: All system requirements, without programming anything
+  porque:
+    es: Eso es una cascada disfrazada.
+    en: That is a disguised waterfall.
+pistas:
+- es: ¿Qué conviene saber cuanto antes?
+  en: What is best known as soon as possible?
+explicacion:
+  es: En el ciclo [[iterativo-e-incremental|iterativo e incremental]] cada iteración se planifica con
+    lo aprendido; suelen ir primero lo más arriesgado y lo más valioso.
+  en: In the [[iterativo-e-incremental|iterative and incremental]] cycle each iteration is planned with
+    what was learned; the riskiest and most valuable things usually go first.

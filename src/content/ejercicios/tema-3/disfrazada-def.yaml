@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cascada-disfrazada
+enunciado:
+  es: 'Un equipo dice que trabaja de forma iterativa: la primera iteración recoge los requisitos; la segunda
+    dibuja los diagramas; la tercera programa. ¿Qué está mal?'
+  en: 'A team says it works iteratively: the first iteration gathers requirements; the second draws diagrams;
+    the third programs. What is wrong?'
+opciones:
+- texto:
+    es: Falta una iteración de pruebas al final
+    en: A testing iteration is missing at the end
+  porque:
+    es: Eso la haría aún más cascada.
+    en: That would make it even more of a waterfall.
+- texto:
+    es: Las iteraciones deberían durar algo más de un mes
+    en: The iterations should last a bit more than a month
+  porque:
+    es: El problema no es la duración.
+    en: The problem is not the length.
+- texto:
+    es: 'Nada: es un ciclo iterativo correcto'
+    en: 'Nothing: it is a correct iterative cycle'
+  porque:
+    es: No hay incremento ni información real.
+    en: There is no increment or real information.
+- texto:
+    es: Ninguna acaba con un producto que funcione
+    en: None of them ends with a working product
+  correcta: true
+  porque:
+    es: En una iteración de verdad hay un poco de todo.
+    en: A real iteration has a bit of everything.
+pistas:
+- es: ¿Qué pueden probar los usuarios al acabar la primera?
+  en: What can users try after the first one?
+explicacion:
+  es: 'Es una [[cascada-disfrazada|cascada disfrazada]]: llamar iteraciones a las etapas no da ni incremento
+    ni información real.'
+  en: 'It is a [[cascada-disfrazada|disguised waterfall]]: calling stages iterations gives neither increment
+    nor real information.'

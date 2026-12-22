@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-y-diseno
+enunciado:
+  es: '"Las reservas se guardan en una base de datos en un servidor del ayuntamiento." ¿Es análisis o
+    diseño?'
+  en: '"Bookings are stored in a database on a council server." Is it analysis or design?'
+opciones:
+- texto:
+    es: Diseño
+    en: Design
+  correcta: true
+  porque:
+    es: Dice cómo se hace por dentro, con qué tecnología.
+    en: It says how it is done inside, with what technology.
+- texto:
+    es: Análisis
+    en: Analysis
+  porque:
+    es: El análisis no habla de tecnología.
+    en: Analysis does not mention technology.
+pistas:
+- es: ¿Aparece alguna tecnología?
+  en: Does any technology appear?
+explicacion:
+  es: El [[analisis-y-diseno|diseño]] dice cómo funciona el sistema por dentro; el análisis no habla de
+    tecnología.
+  en: '[[analisis-y-diseno|Design]] says how the system works inside; analysis does not mention technology.'

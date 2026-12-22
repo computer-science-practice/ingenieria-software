@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-y-diseno
+enunciado:
+  es: '"Un socio puede anular una reserva hasta dos horas antes." ¿Es análisis o diseño?'
+  en: '"A member can cancel a booking up to two hours before." Is it analysis or design?'
+opciones:
+- texto:
+    es: Diseño
+    en: Design
+  porque:
+    es: No dice cómo se hace por dentro.
+    en: It does not say how it is done inside.
+- texto:
+    es: Análisis
+    en: Analysis
+  correcta: true
+  porque:
+    es: Dice qué hace el sistema, visto desde fuera.
+    en: It says what the system does, seen from outside.
+pistas:
+- es: ¿Habla de tecnología?
+  en: Does it mention technology?
+explicacion:
+  es: El [[analisis-y-diseno|análisis]] describe qué hace el sistema; el diseño, cómo lo hace por dentro.
+  en: '[[analisis-y-diseno|Analysis]] describes what the system does; design, how it does it inside.'

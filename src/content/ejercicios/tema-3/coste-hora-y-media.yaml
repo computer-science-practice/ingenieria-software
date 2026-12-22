@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- coste-de-corregir-tarde
+enunciado:
+  es: En una cascada, durante las pruebas se descubre que una reserva dura hora y media, no una hora.
+    ¿Qué hay que cambiar?
+  en: In a waterfall, during testing it is discovered that a booking lasts an hour and a half, not one
+    hour. What must be changed?
+opciones:
+- texto:
+    es: Solo la frase del documento de requisitos que lo decía
+    en: Just the sentence of the requirements document that said it
+  porque:
+    es: Eso habría bastado si se hubiera visto al escribirlos.
+    en: That would have been enough if seen while writing them.
+- texto:
+    es: Las pantallas, los huecos libres, los precios y las pruebas
+    en: The screens, the free slots, the prices and the tests
+  correcta: true
+  porque:
+    es: Hay mucho trabajo hecho sobre el error.
+    en: A lot of work was built on the error.
+- texto:
+    es: 'Nada: se deja para el mantenimiento'
+    en: 'Nothing: it is left for maintenance'
+  porque:
+    es: El producto no hace lo que se necesita.
+    en: The product does not do what is needed.
+- texto:
+    es: Solo el manual de usuario
+    en: Just the user manual
+  porque:
+    es: El error está en el programa.
+    en: The error is in the program.
+pistas:
+- es: ¿Qué se construyó sobre ese requisito?
+  en: What was built on that requirement?
+explicacion:
+  es: Por el [[coste-de-corregir-tarde|coste de corregir tarde]], un error de requisitos encontrado en
+    las pruebas obliga a cambiar diseño, código y pruebas.
+  en: Due to the [[coste-de-corregir-tarde|cost of fixing late]], a requirements error found in testing
+    forces changes to design, code and tests.

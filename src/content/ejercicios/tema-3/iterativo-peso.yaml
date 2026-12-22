@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- iterativo-e-incremental
+enunciado:
+  es: En un ciclo iterativo e incremental, ¿cómo cambia el peso de las actividades a lo largo del proyecto?
+  en: In an iterative and incremental cycle, how does the weight of activities change over the project?
+opciones:
+- texto:
+    es: Las primeras iteraciones dedican más a requisitos y análisis; las últimas, a pruebas
+    en: Early iterations spend more on requirements and analysis; later ones, on testing
+  correcta: true
+  porque:
+    es: Todas tienen de todo, pero en distinta proporción.
+    en: All have everything, but in different proportions.
+- texto:
+    es: Todas las iteraciones dedican exactamente lo mismo a cada actividad
+    en: Every iteration spends exactly the same on each activity
+  porque:
+    es: El peso cambia con el tiempo.
+    en: The weight changes over time.
+- texto:
+    es: Las pruebas solo se hacen en la última iteración
+    en: Testing is only done in the last iteration
+  porque:
+    es: Cada iteración prueba lo suyo.
+    en: Each iteration tests its own part.
+- texto:
+    es: Cada iteración hace una sola actividad
+    en: Each iteration does a single activity
+  porque:
+    es: Eso es una cascada disfrazada.
+    en: That is a disguised waterfall.
+pistas:
+- es: ¿Qué se sabe menos al principio?
+  en: What is known least at the start?
+explicacion:
+  es: En el ciclo [[iterativo-e-incremental|iterativo e incremental]] cada iteración tiene de todo, pero
+    el peso de cada actividad cambia con el tiempo.
+  en: In the [[iterativo-e-incremental|iterative and incremental]] cycle every iteration has everything,
+    but each activity's weight changes over time.

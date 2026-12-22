@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- iteracion-de-duracion-fija
+enunciado:
+  es: En una iteración de duración fija no da tiempo a todo lo previsto. ¿Qué se hace?
+  en: In a fixed-length iteration there is not time for everything planned. What is done?
+opciones:
+- texto:
+    es: Se repite la iteración entera
+    en: The whole iteration is repeated
+  porque:
+    es: 'No se repite: se sigue con la siguiente.'
+    en: 'It is not repeated: the next one goes ahead.'
+- texto:
+    es: Se deja trabajo fuera y la iteración acaba en su fecha
+    en: Work is left out and the iteration ends on its date
+  correcta: true
+  porque:
+    es: La iteración no se alarga.
+    en: The iteration is not extended.
+- texto:
+    es: Se añaden personas para acabar a tiempo
+    en: People are added to finish on time
+  porque:
+    es: Además, por la ley de Brooks, retrasaría más.
+    en: Also, by Brooks's law, it would delay more.
+- texto:
+    es: Se alarga la iteración hasta terminarlo todo
+    en: The iteration is extended until everything is finished
+  porque:
+    es: Eso rompe la duración fija.
+    en: That breaks the fixed length.
+pistas:
+- es: ¿Qué no puede cambiar en una iteración de duración fija?
+  en: What cannot change in a fixed-length iteration?
+explicacion:
+  es: En la [[iteracion-de-duracion-fija|iteración de duración fija]] (time-boxing), si no da tiempo,
+    se deja trabajo fuera; así se mide cuánto hace el equipo.
+  en: In a [[iteracion-de-duracion-fija|fixed-length iteration]] (time-boxing), if there is no time, work
+    is left out; this makes it possible to measure how much the team does.

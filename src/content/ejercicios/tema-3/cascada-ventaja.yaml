@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclo-en-cascada
+enunciado:
+  es: ¿Cuál es la ventaja principal del ciclo en cascada?
+  en: What is the main advantage of the waterfall life cycle?
+opciones:
+- texto:
+    es: Permite parar cuando el producto ya es suficiente
+    en: It allows stopping when the product is good enough
+  porque:
+    es: No hay producto hasta el final.
+    en: There is no product until the end.
+- texto:
+    es: Es sencillo de aplicar y de controlar
+    en: It is simple to apply and to control
+  correcta: true
+  porque:
+    es: Cada etapa empieza cuando acaba la anterior.
+    en: Each stage starts when the previous one ends.
+- texto:
+    es: Enseña un programa a los usuarios desde el primer mes
+    en: It shows users a program from the first month
+  porque:
+    es: No hay nada que probar hasta casi el final.
+    en: There is nothing to test until nearly the end.
+- texto:
+    es: Tolera muy bien los cambios
+    en: It handles change very well
+  porque:
+    es: Es justo su inconveniente.
+    en: That is exactly its drawback.
+pistas:
+- es: Piensa en una cadena de montaje.
+  en: Think of an assembly line.
+explicacion:
+  es: La [[ciclo-en-cascada|cascada]] es sencilla de aplicar y de controlar, pero tolera mal los cambios.
+  en: The [[ciclo-en-cascada|waterfall]] is simple to apply and to control, but handles change badly.

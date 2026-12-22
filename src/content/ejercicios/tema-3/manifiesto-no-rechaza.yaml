@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- manifiesto-agil
+enunciado:
+  es: 'Un equipo dice: "somos ágiles, así que no escribimos ninguna documentación ni hacemos planes".
+    ¿Qué es cierto?'
+  en: 'A team says: "we are agile, so we write no documentation and make no plans". What is true?'
+opciones:
+- texto:
+    es: Solo es correcto si las iteraciones son de duración fija
+    en: It is only right if iterations are fixed-length
+  porque:
+    es: La duración no tiene que ver.
+    en: The length has nothing to do with it.
+- texto:
+    es: 'Es lo que pide el manifiesto: rechaza la documentación y los planes'
+    en: 'That is what the manifesto asks: it rejects documentation and plans'
+  porque:
+    es: No los rechaza.
+    en: It does not reject them.
+- texto:
+    es: Malinterpreta el manifiesto, que no rechaza ninguna de las dos cosas
+    en: It misreads the manifesto, which rejects neither of the two
+  correcta: true
+  porque:
+    es: Es una cuestión de prioridad.
+    en: It is a matter of priority.
+- texto:
+    es: Es correcto, porque los métodos ágiles no tienen proceso
+    en: It is right, because agile methods have no process
+  porque:
+    es: Sí tienen un proceso definido.
+    en: They do have a defined process.
+pistas:
+- es: Lee bien cómo acaba el manifiesto.
+  en: Read carefully how the manifesto ends.
+explicacion:
+  es: 'El [[manifiesto-agil|Manifiesto ágil]] aclara que lo de la derecha también tiene valor: no rechaza
+    documentación ni planes, los pone por detrás.'
+  en: 'The [[manifiesto-agil|Agile Manifesto]] clarifies that the items on the right also have value:
+    it does not reject documentation or plans, it ranks them lower.'

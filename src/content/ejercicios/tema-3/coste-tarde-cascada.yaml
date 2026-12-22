@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-de-corregir-tarde
+- ciclo-en-cascada
+enunciado:
+  es: ¿Por qué en la cascada los errores de las primeras etapas son los más caros?
+  en: Why are errors from the early stages the most expensive in the waterfall?
+opciones:
+- texto:
+    es: Porque se descubren al final, en las pruebas, con todo construido encima
+    en: Because they are discovered at the end, in testing, with everything built on them
+  correcta: true
+  porque:
+    es: No hay nada que probar hasta casi el final.
+    en: There is nothing to test until nearly the end.
+- texto:
+    es: Porque en la cascada no se corrigen errores
+    en: Because errors are not fixed in the waterfall
+  porque:
+    es: Sí se corrigen, pero tarde y caro.
+    en: They are fixed, but late and expensively.
+- texto:
+    es: Porque los requisitos se escriben en UML
+    en: Because requirements are written in UML
+  porque:
+    es: La notación no es el problema.
+    en: The notation is not the problem.
+- texto:
+    es: Porque las primeras etapas las hacen personas con menos experiencia
+    en: Because the early stages are done by less experienced people
+  porque:
+    es: No tiene que ver con quién las hace.
+    en: It has nothing to do with who does them.
+pistas:
+- es: ¿Cuándo prueba un usuario el programa en la cascada?
+  en: When does a user try the program in the waterfall?
+explicacion:
+  es: En la [[ciclo-en-cascada|cascada]] los errores de requisitos se ven en las pruebas, y por el [[coste-de-corregir-tarde|coste
+    de corregir tarde]] son los más caros.
+  en: In the [[ciclo-en-cascada|waterfall]] requirements errors show up in testing, and due to the [[coste-de-corregir-tarde|cost
+    of fixing late]] they are the most expensive.

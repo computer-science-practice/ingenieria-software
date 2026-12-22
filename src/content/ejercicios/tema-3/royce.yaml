@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ciclo-en-cascada
+enunciado:
+  es: ¿Qué decía de la cascada el artículo de Winston Royce de 1970, que se suele citar como su origen?
+  en: What did Winston Royce's 1970 paper, often cited as its origin, say about the waterfall?
+opciones:
+- texto:
+    es: Que era el mejor ciclo para cualquier proyecto
+    en: That it was the best cycle for any project
+  porque:
+    es: Avisaba justo de lo contrario en proyectos grandes.
+    en: It warned of the opposite for large projects.
+- texto:
+    es: Que había que dividirla en iteraciones de dos semanas
+    en: That it should be split into two-week iterations
+  porque:
+    es: No proponía iteraciones de duración fija.
+    en: It did not propose fixed-length iterations.
+- texto:
+    es: Que cada etapa debía guiarse por el riesgo
+    en: That each stage should be driven by risk
+  porque:
+    es: Eso es el espiral de Boehm, de 1988.
+    en: That is Boehm's spiral, from 1988.
+- texto:
+    es: Que, aplicada tal cual a proyectos grandes, era arriesgada
+    en: That, applied as is to large projects, it was risky
+  correcta: true
+  porque:
+    es: La describía y avisaba del riesgo.
+    en: It described it and warned of the risk.
+pistas:
+- es: Es una paradoja muy citada.
+  en: It is a well-known paradox.
+explicacion:
+  es: Royce describía la [[ciclo-en-cascada|cascada]] y avisaba de su riesgo; para suavizarla, se puede
+    revisar la etapa anterior al acabar cada una.
+  en: Royce described the [[ciclo-en-cascada|waterfall]] and warned of its risk; to soften it, the previous
+    stage can be reviewed after each one.

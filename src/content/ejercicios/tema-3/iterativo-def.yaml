@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- iterativo-e-incremental
+enunciado:
+  es: ¿Con qué termina cada iteración en un ciclo iterativo e incremental?
+  en: What does each iteration end with in an iterative and incremental life cycle?
+opciones:
+- texto:
+    es: Con la lista de errores de la iteración anterior
+    en: With the error list from the previous iteration
+  porque:
+    es: 'No termina con una lista: termina con software.'
+    en: 'It does not end with a list: it ends with software.'
+- texto:
+    es: Con los documentos de una etapa, como los requisitos
+    en: With the documents of one stage, such as requirements
+  porque:
+    es: Eso sería una cascada disfrazada.
+    en: That would be a disguised waterfall.
+- texto:
+    es: Con un producto que funciona, con algo más que el anterior
+    en: With a working product, with something more than the previous one
+  correcta: true
+  porque:
+    es: Es el incremento.
+    en: That is the increment.
+- texto:
+    es: Con el diseño completo de todo el sistema
+    en: With the complete design of the whole system
+  porque:
+    es: El diseño crece poco a poco.
+    en: Design grows little by little.
+pistas:
+- es: 'Incremental: ¿qué crece en cada iteración?'
+  en: 'Incremental: what grows in each iteration?'
+explicacion:
+  es: En el ciclo [[iterativo-e-incremental|iterativo e incremental]], cada iteración es un pequeño proyecto
+    completo y deja un producto que funciona.
+  en: In the [[iterativo-e-incremental|iterative and incremental]] cycle, each iteration is a small complete
+    project and leaves a working product.

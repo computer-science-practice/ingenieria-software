@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- coste-de-corregir-tarde
+enunciado:
+  es: ¿Verdadero o falso? Un error cuesta más cuanto más tarde se descubre, porque hay más trabajo hecho
+    sobre él.
+  en: True or false? An error costs more the later it is discovered, because more work has been done on
+    top of it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Un error de requisitos encontrado en las pruebas, ¿qué obliga a cambiar?
+  en: 'A requirements error found in testing: what does it force you to change?'
+explicacion:
+  es: 'El [[coste-de-corregir-tarde|coste de corregir tarde]] crece con lo construido sobre el error:
+    diseño, código y pruebas.'
+  en: 'The [[coste-de-corregir-tarde|cost of fixing late]] grows with what was built on the error: design,
+    code and tests.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- coste-de-corregir-tarde
+enunciado:
+  es: Un ayuntamiento encarga una aplicación con un ciclo en cascada de un año. ¿Qué problema tiene además
+    del coste de los errores?
+  en: A council commissions an app with a one-year waterfall cycle. What problem does it have besides
+    the cost of errors?
+opciones:
+- texto:
+    es: No hay documentación hasta el final
+    en: There is no documentation until the end
+  porque:
+    es: 'Al revés: durante meses todo es documentación.'
+    en: 'The opposite: for months it is all documentation.'
+- texto:
+    es: Paga durante un año sin poder usar nada
+    en: It pays for a year without being able to use anything
+  correcta: true
+  porque:
+    es: No recupera nada de lo invertido hasta el final.
+    en: It recovers nothing invested until the end.
+- texto:
+    es: Tiene que decidir la tecnología cada mes
+    en: It has to decide the technology every month
+  porque:
+    es: No es un problema de la cascada.
+    en: It is not a waterfall problem.
+- texto:
+    es: No puede saber qué roles hay en el equipo
+    en: It cannot know what roles are on the team
+  porque:
+    es: Los roles están claros en la cascada.
+    en: Roles are clear in the waterfall.
+pistas:
+- es: ¿Cuándo tiene algo que usar?
+  en: When does it have something to use?
+explicacion:
+  es: Además del [[coste-de-corregir-tarde|coste de corregir tarde]], en la cascada el cliente no puede
+    usar nada hasta el final.
+  en: Besides the [[coste-de-corregir-tarde|cost of fixing late]], in the waterfall the client can use
+    nothing until the end.

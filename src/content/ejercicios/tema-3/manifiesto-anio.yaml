@@ -1,0 +1,18 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- manifiesto-agil
+enunciado:
+  es: ¿En qué año se firmó el Manifiesto ágil?
+  en: In what year was the Agile Manifesto signed?
+respuestas:
+  es:
+  - '2001'
+  en:
+  - '2001'
+pistas:
+- es: A principios de siglo.
+  en: At the start of the century.
+explicacion:
+  es: En 2001, diecisiete autores de métodos ligeros firmaron el [[manifiesto-agil|Manifiesto ágil]].
+  en: In 2001, seventeen authors of lightweight methods signed the [[manifiesto-agil|Agile Manifesto]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- objetivo-y-solucion
+enunciado:
+  es: Un banco tiene que cambiar el cálculo de un impuesto según una norma ya publicada, con todas sus
+    fórmulas. ¿Qué ciclo de vida conviene?
+  en: A bank must change a tax calculation according to an already published rule, with all its formulas.
+    Which life cycle suits it?
+opciones:
+- texto:
+    es: 'Ninguno: es un proyecto de investigación'
+    en: 'None: it is a research project'
+  porque:
+    es: El objetivo y la solución están claros.
+    en: Both goal and solution are clear.
+- texto:
+    es: 'Cascada: se sabe qué hacer y cómo'
+    en: 'Waterfall: it is known what to do and how'
+  correcta: true
+  porque:
+    es: 'Objetivo claro y solución conocida: grupo 1.'
+    en: 'Clear goal and known solution: group 1.'
+- texto:
+    es: 'Iterativo e incremental: la solución está por descubrir'
+    en: 'Iterative and incremental: the solution is still to be found'
+  porque:
+    es: La norma ya da las fórmulas.
+    en: The rule already gives the formulas.
+- texto:
+    es: 'Espiral: el mayor riesgo es el objetivo'
+    en: 'Spiral: the biggest risk is the goal'
+  porque:
+    es: El objetivo está claro.
+    en: The goal is clear.
+pistas:
+- es: ¿Está claro qué se quiere? ¿Se sabe cómo será la solución?
+  en: Is the goal clear? Is the solution known?
+explicacion:
+  es: Con objetivo claro y solución conocida (grupo 1 de [[objetivo-y-solucion|Wysocki]]) vale la cascada,
+    porque no habrá muchos cambios.
+  en: With a clear goal and known solution (group 1 in [[objetivo-y-solucion|Wysocki]]) the waterfall
+    is fine, because there will not be many changes.

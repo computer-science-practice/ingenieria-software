@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-en-espiral
+enunciado:
+  es: Lo más arriesgado de la aplicación de reservas es que el pago con tarjeta no funcione con el banco
+    del ayuntamiento. Según el modelo en espiral, ¿qué se hace en la primera vuelta?
+  en: The riskiest part of the booking app is that card payment may not work with the council's bank.
+    According to the spiral model, what is done in the first turn?
+opciones:
+- texto:
+    es: Reservar pistas de tenis, que es lo que más valor da
+    en: Booking tennis courts, which gives the most value
+  porque:
+    es: El espiral se guía por el riesgo, no por el valor.
+    en: The spiral is driven by risk, not value.
+- texto:
+    es: Escribir todos los requisitos del sistema
+    en: Writing all system requirements
+  porque:
+    es: Eso es la cascada.
+    en: That is the waterfall.
+- texto:
+    es: Probar solo el pago con el banco, con un prototipo o construyendo esa parte
+    en: Test only payment with the bank, with a prototype or by building that part
+  correcta: true
+  porque:
+    es: Cada vuelta reduce el mayor riesgo.
+    en: Each turn reduces the biggest risk.
+- texto:
+    es: Dejar el pago para la última vuelta, cuando haya más información
+    en: Leave payment for the last turn, when there is more information
+  porque:
+    es: Es justo lo que el espiral evita.
+    en: That is exactly what the spiral avoids.
+pistas:
+- es: ¿Qué pregunta se hace al empezar cada vuelta?
+  en: What question is asked at the start of each turn?
+explicacion:
+  es: Cada vuelta del [[modelo-en-espiral|modelo en espiral]] empieza por el mayor riesgo y se dedica
+    a reducirlo.
+  en: Each turn of the [[modelo-en-espiral|spiral model]] starts with the biggest risk and is devoted
+    to reducing it.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ciclo-de-vida
+enunciado:
+  es: Dos métodos analizan los requisitos y programan. Uno analiza todo antes de programar; el otro programa
+    en cuanto entiende una parte. ¿Qué los distingue?
+  en: Two methods analyse requirements and program. One analyses everything before programming; the other
+    programs as soon as it understands a part. What tells them apart?
+opciones:
+- texto:
+    es: 'El ciclo de vida: el orden en que recorren las etapas'
+    en: 'The life cycle: the order in which they go through the stages'
+  correcta: true
+  porque:
+    es: Las actividades son las mismas.
+    en: The activities are the same.
+- texto:
+    es: 'Los roles: uno tiene programadores y el otro no'
+    en: 'The roles: one has programmers and the other does not'
+  porque:
+    es: Los dos programan.
+    en: Both program.
+- texto:
+    es: 'Nada: son el mismo método'
+    en: 'Nothing: they are the same method'
+  porque:
+    es: El orden es muy distinto.
+    en: The order is very different.
+- texto:
+    es: 'Las actividades: uno tiene análisis y el otro no'
+    en: 'The activities: one has analysis and the other does not'
+  porque:
+    es: Los dos analizan.
+    en: Both analyse.
+pistas:
+- es: Los dos hacen lo mismo. ¿Qué cambia?
+  en: Both do the same things. What changes?
+explicacion:
+  es: 'El [[ciclo-de-vida|ciclo de vida]] dice cuándo se hace cada actividad: es lo primero que distingue
+    un método de otro.'
+  en: 'The [[ciclo-de-vida|life cycle]] says when each activity is done: it is the first thing that tells
+    one method from another.'

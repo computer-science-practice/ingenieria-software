@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desarrollo-lean
+enunciado:
+  es: El equipo escribe un manual de 80 páginas que nadie ha pedido ni nadie va a leer. ¿Qué principio
+    lean incumple?
+  en: The team writes an 80-page manual that nobody asked for or will read. Which lean principle does
+    it break?
+opciones:
+- texto:
+    es: Eliminar lo que no aporta
+    en: Eliminate waste
+  correcta: true
+  porque:
+    es: Si nadie lo espera, sobra.
+    en: If nobody expects it, it is waste.
+- texto:
+    es: Dar poder al equipo
+    en: Empower the team
+  porque:
+    es: El problema no es quién decide.
+    en: The problem is not who decides.
+- texto:
+    es: Ver el conjunto
+    en: See the whole
+  porque:
+    es: No mejora una etapa a costa de otra.
+    en: It does not improve one stage at the expense of another.
+- texto:
+    es: Decidir lo más tarde posible
+    en: Decide as late as possible
+  porque:
+    es: No es una decisión adelantada.
+    en: It is not a premature decision.
+pistas:
+- es: ¿Alguien se quejaría si no existiera?
+  en: Would anyone complain if it did not exist?
+explicacion:
+  es: El primer principio del [[desarrollo-lean|desarrollo lean]] es eliminar lo que no aporta.
+  en: The first principle of [[desarrollo-lean|lean development]] is to eliminate waste.

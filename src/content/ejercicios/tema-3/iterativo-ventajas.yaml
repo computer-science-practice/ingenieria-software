@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- iterativo-e-incremental
+enunciado:
+  es: ¿Qué problemas de la cascada resuelve el ciclo iterativo e incremental?
+  en: Which waterfall problems does the iterative and incremental cycle solve?
+opciones:
+- texto:
+    es: Hay información real desde el principio, porque los usuarios prueban un programa de verdad
+    en: There is real information from the start, because users try a real program
+  correcta: true
+  porque:
+    es: Los errores se descubren antes.
+    en: Errors are discovered sooner.
+- texto:
+    es: Se puede planificar todo el proyecto el primer día
+    en: The whole project can be planned on day one
+  porque:
+    es: Cada iteración se planifica con lo aprendido en la anterior.
+    en: Each iteration is planned with what was learned in the previous one.
+- texto:
+    es: Ya no hace falta probar el software
+    en: Software no longer needs testing
+  porque:
+    es: Cada iteración tiene sus pruebas.
+    en: Each iteration has its tests.
+- texto:
+    es: Siempre hay un producto que se puede usar
+    en: There is always a product that can be used
+  correcta: true
+  porque:
+    es: El cliente puede empezar a usarlo e incluso parar.
+    en: The client can start using it and even stop.
+pistas:
+- es: ¿Qué tiene el cliente al acabar la primera iteración?
+  en: What does the client have after the first iteration?
+explicacion:
+  es: El ciclo [[iterativo-e-incremental|iterativo e incremental]] da información real pronto y deja siempre
+    un producto que se puede usar.
+  en: The [[iterativo-e-incremental|iterative and incremental]] cycle gives real information early and
+    always leaves a usable product.

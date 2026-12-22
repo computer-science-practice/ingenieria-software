@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- desarrollo-lean
+enunciado:
+  es: Para entregar antes, los programadores dejan de escribir pruebas, y el equipo de soporte recibe
+    el triple de quejas. ¿Qué principio lean se incumple?
+  en: To deliver sooner, programmers stop writing tests, and the support team gets three times the complaints.
+    Which lean principle is broken?
+opciones:
+- texto:
+    es: Amplificar el aprendizaje
+    en: Amplify learning
+  porque:
+    es: No habla de iteraciones ni de opiniones de usuarios.
+    en: It is not about iterations or user feedback.
+- texto:
+    es: Ver el conjunto
+    en: See the whole
+  correcta: true
+  porque:
+    es: Se mejora una etapa a costa de empeorar otra.
+    en: One stage is improved at the expense of another.
+- texto:
+    es: Entregar lo antes posible
+    en: Deliver as fast as possible
+  porque:
+    es: Es justo lo que intentan, de mala manera.
+    en: It is exactly what they try, badly.
+- texto:
+    es: Decidir lo más tarde posible
+    en: Decide as late as possible
+  porque:
+    es: No es una decisión adelantada.
+    en: It is not a premature decision.
+pistas:
+- es: ¿Ha mejorado el conjunto o solo una parte?
+  en: Did the whole improve or only one part?
+explicacion:
+  es: 'El [[desarrollo-lean|desarrollo lean]] pide ver el conjunto: no mejorar una etapa empeorando otra.'
+  en: '[[desarrollo-lean|Lean development]] asks to see the whole: not improving one stage by worsening
+    another.'

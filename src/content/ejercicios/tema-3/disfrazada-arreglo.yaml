@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cascada-disfrazada
+- iterativo-e-incremental
+enunciado:
+  es: ¿Cuál de estos planes de iteraciones es iterativo e incremental de verdad?
+  en: Which of these iteration plans is truly iterative and incremental?
+opciones:
+- texto:
+    es: '1: reservar pistas de tenis; 2: añadir pádel y anular; 3: pagar con tarjeta'
+    en: '1: book tennis courts; 2: add padel and cancelling; 3: pay by card'
+  correcta: true
+  porque:
+    es: Cada una deja un producto que funciona.
+    en: Each one leaves a working product.
+- texto:
+    es: '1: requisitos de todo; 2: diseño de todo; 3: programar todo'
+    en: '1: all requirements; 2: all design; 3: program everything'
+  porque:
+    es: Es una cascada disfrazada.
+    en: It is a disguised waterfall.
+- texto:
+    es: '1: programar todo; 2: probar todo; 3: corregir errores'
+    en: '1: program everything; 2: test everything; 3: fix errors'
+  porque:
+    es: Son etapas, no incrementos.
+    en: They are stages, not increments.
+- texto:
+    es: '1: diseñar la base de datos; 2: diseñar las pantallas; 3: programarlas'
+    en: '1: design the database; 2: design the screens; 3: program them'
+  porque:
+    es: Las dos primeras no dejan nada que funcione.
+    en: The first two leave nothing working.
+pistas:
+- es: ¿Qué pueden probar los usuarios al acabar cada iteración?
+  en: What can users try after each iteration?
+explicacion:
+  es: En el ciclo [[iterativo-e-incremental|iterativo e incremental]] cada iteración añade algo que funciona;
+    repartir las etapas en iteraciones es una [[cascada-disfrazada|cascada disfrazada]].
+  en: In the [[iterativo-e-incremental|iterative and incremental]] cycle each iteration adds something
+    that works; spreading stages over iterations is a [[cascada-disfrazada|disguised waterfall]].

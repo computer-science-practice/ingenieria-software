@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- iteracion-de-duracion-fija
+enunciado:
+  es: Un equipo ha terminado 9, 11 y 10 funciones en sus tres primeras iteraciones. Le quedan 40. ¿Cuántas
+    iteraciones más necesitará, aproximadamente?
+  en: A team finished 9, 11 and 10 features in its first three iterations. It has 40 left. About how many
+    more iterations will it need?
+respuestas:
+  es:
+  - '4'
+  - cuatro
+  en:
+  - '4'
+  - four
+pistas:
+- es: Calcula primero cuántas funciones hace de media por iteración.
+  en: First work out how many features it does per iteration on average.
+explicacion:
+  es: De media hace (9 + 11 + 10) / 3 = 10 funciones por iteración; 40 / 10 = 4 iteraciones. La [[iteracion-de-duracion-fija|duración
+    fija]] permite medirlo.
+  en: On average it does (9 + 11 + 10) / 3 = 10 features per iteration; 40 / 10 = 4 iterations. The [[iteracion-de-duracion-fija|fixed
+    length]] makes this measurable.

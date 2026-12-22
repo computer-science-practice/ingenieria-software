@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- objetivo-y-solucion
+- ciclo-en-cascada
+enunciado:
+  es: ¿Por qué en el grupo 1 de Wysocki vale la cascada, aunque tolere mal los cambios?
+  en: Why does the waterfall suit Wysocki's group 1, even though it handles change badly?
+opciones:
+- texto:
+    es: Porque la cascada es la única que tiene etapa de requisitos
+    en: Because the waterfall is the only one with a requirements stage
+  porque:
+    es: Todos los ciclos tienen requisitos.
+    en: All cycles have requirements.
+- texto:
+    es: Porque el objetivo está por descubrir
+    en: Because the goal is still to be discovered
+  porque:
+    es: En el grupo 1 está claro.
+    en: In group 1 it is clear.
+- texto:
+    es: Porque se sabe qué hacer y cómo, así que no va a haber muchos cambios
+    en: Because what to do and how is known, so there will not be many changes
+  correcta: true
+  porque:
+    es: Su inconveniente apenas importa.
+    en: Its drawback hardly matters.
+- texto:
+    es: Porque en el grupo 1 los cambios son baratos en cualquier ciclo
+    en: Because in group 1 changes are cheap in any cycle
+  porque:
+    es: Un cambio tardío es caro en la cascada.
+    en: A late change is expensive in the waterfall.
+pistas:
+- es: ¿Qué inconveniente tiene la cascada? ¿Importa aquí?
+  en: What drawback does the waterfall have? Does it matter here?
+explicacion:
+  es: 'En el grupo 1 de [[objetivo-y-solucion|Wysocki]] vale un método sencillo como la [[ciclo-en-cascada|cascada]]:
+    tolera mal los cambios, pero no va a haber muchos.'
+  en: 'In [[objetivo-y-solucion|Wysocki''s]] group 1 a simple method like the [[ciclo-en-cascada|waterfall]]
+    works: it handles change badly, but there will not be much change.'

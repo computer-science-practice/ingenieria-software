@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ciclo-en-cascada
+enunciado:
+  es: En el ciclo en cascada, ¿qué etapa va justo después de la implementación?
+  en: In the waterfall life cycle, which stage comes right after implementation?
+opciones:
+- texto:
+    es: Pruebas
+    en: Testing
+  correcta: true
+  porque:
+    es: Comprueban que el producto cumple los requisitos.
+    en: They check the product meets the requirements.
+- texto:
+    es: Requisitos
+    en: Requirements
+  porque:
+    es: Es la primera etapa.
+    en: It is the first stage.
+- texto:
+    es: Mantenimiento
+    en: Maintenance
+  porque:
+    es: Va después de las pruebas.
+    en: It comes after testing.
+- texto:
+    es: Análisis y diseño
+    en: Analysis and design
+  porque:
+    es: Va antes de la implementación.
+    en: It comes before implementation.
+pistas:
+- es: Requisitos, análisis y diseño, implementación…
+  en: Requirements, analysis and design, implementation…
+explicacion:
+  es: 'La [[ciclo-en-cascada|cascada]] recorre una vez y en orden: requisitos, análisis y diseño, implementación,
+    pruebas y mantenimiento.'
+  en: The [[ciclo-en-cascada|waterfall]] goes once and in order through requirements, analysis and design,
+    implementation, testing and maintenance.

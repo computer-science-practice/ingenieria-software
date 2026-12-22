@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- desarrollo-lean
+enunciado:
+  es: Se decide la tecnología el primer día, cuando aún no se sabe qué hará el sistema. ¿Qué principio
+    lean se incumple?
+  en: The technology is chosen on day one, when it is not yet known what the system will do. Which lean
+    principle is broken?
+opciones:
+- texto:
+    es: Eliminar lo que no aporta
+    en: Eliminate waste
+  porque:
+    es: No se produce nada que sobre.
+    en: Nothing superfluous is produced.
+- texto:
+    es: Construir con integridad
+    en: Build integrity in
+  porque:
+    es: No habla de que el software se pueda cambiar.
+    en: It is not about software being changeable.
+- texto:
+    es: Entregar lo antes posible
+    en: Deliver as fast as possible
+  porque:
+    es: No tiene que ver con entregar.
+    en: It has nothing to do with delivery.
+- texto:
+    es: Decidir lo más tarde posible
+    en: Decide as late as possible
+  correcta: true
+  porque:
+    es: Se decide cuando menos información hay.
+    en: It is decided when there is least information.
+pistas:
+- es: ¿Cuándo hay más información para decidir?
+  en: When is there most information to decide?
+explicacion:
+  es: 'El [[desarrollo-lean|desarrollo lean]] pide decidir lo más tarde posible: justo antes de que no
+    decidir salga más caro.'
+  en: '[[desarrollo-lean|Lean development]] asks to decide as late as possible: just before not deciding
+    becomes more costly.'

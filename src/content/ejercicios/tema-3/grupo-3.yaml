@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- objetivo-y-solucion
+enunciado:
+  es: Una empresa compró hace años un programa de análisis de datos y ahora quiere averiguar para qué
+    le podría servir. ¿En qué grupo de Wysocki está?
+  en: A company bought a data analysis program years ago and now wants to find out what it could be useful
+    for. Which Wysocki group is it in?
+opciones:
+- texto:
+    es: 'Grupo 3: hay solución, pero se busca el problema'
+    en: 'Group 3: there is a solution, but the problem is being sought'
+  correcta: true
+  porque:
+    es: El programa ya existe; el objetivo no está claro.
+    en: The program already exists; the goal is not clear.
+- texto:
+    es: 'Grupo 1: objetivo claro y solución conocida'
+    en: 'Group 1: clear goal and known solution'
+  porque:
+    es: No está claro el objetivo.
+    en: The goal is not clear.
+- texto:
+    es: 'Grupo 4: ni objetivo ni solución'
+    en: 'Group 4: neither goal nor solution'
+  porque:
+    es: 'La solución sí la tiene: el programa.'
+    en: 'It does have the solution: the program.'
+- texto:
+    es: 'Grupo 2: objetivo claro y solución por descubrir'
+    en: 'Group 2: clear goal and solution to be found'
+  porque:
+    es: La solución ya la tiene.
+    en: It already has the solution.
+pistas:
+- es: ¿Qué tiene ya y qué le falta?
+  en: What does it already have and what does it lack?
+explicacion:
+  es: 'Los grupos 3 y 4 de [[objetivo-y-solucion|Wysocki]] son raros en el desarrollo de software: en
+    el 3 hay solución y se busca el problema.'
+  en: '[[objetivo-y-solucion|Wysocki''s]] groups 3 and 4 are rare in software development: in group 3
+    there is a solution and the problem is being sought.'
