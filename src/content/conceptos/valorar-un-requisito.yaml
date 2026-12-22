@@ -1,0 +1,10 @@
+nombre: { es: "Valorar un requisito", en: "Estimating a requirement" }
+tipo: definicion
+definicion:
+  es: "Estimar cuánto costará hacer un requisito, en tiempo y recursos. Cuando dos personas dan valores muy distintos, casi siempre es porque saben cosas distintas: lo primero es que todos trabajen con la misma información."
+  en: "Estimating how much a requirement will cost to build, in time and resources. When two people give very different values, it is almost always because they know different things: the first step is for everyone to work with the same information."
+ejemplo:
+  es: "Los desarrolladores creen que pagar con tarjeta es una semana de trabajo; el ayuntamiento sabe que antes hay que firmar un contrato con el banco, que tarda dos meses."
+  en: "The developers think card payment is a week's work; the council knows a contract with the bank has to be signed first, which takes two months."
+alias: { es: ["estimar", "estimación", "valoración de requisitos", "estimar el coste"], en: ["estimate", "estimation", "requirements estimation", "cost estimation"] }
+relacionados: [unidades-de-estimacion, comparacion-y-triangulacion, planning-poker]

@@ -1,0 +1,11 @@
+nombre: { es: "Retorno de la inversión", en: "Return on investment" }
+tipo: definicion
+definicion:
+  es: "Lo que gana la organización con el software (ahorros o ingresos) comparado con lo que costó. Se suele expresar como porcentaje de la inversión, o como el tiempo que tarda en recuperarse."
+  en: "What the organisation gains from the software (savings or income) compared with what it cost. It is usually expressed as a percentage of the investment, or as the time it takes to be recovered."
+formula: "$\\text{ROI} = \\dfrac{B - I}{I}$"
+ejemplo:
+  es: "Si la aplicación cuesta 60.000 € y ahorra 25.000 € al año, se recupera en $60.000 / 25.000 = 2{,}4$ años."
+  en: "If the app costs €60.000 and saves €25.000 a year, it pays for itself in $60.000 / 25.000 = 2{,}4$ years."
+alias: { es: ["ROI", "rentabilidad", "periodo de recuperación"], en: ["ROI", "payback period", "profitability"] }
+relacionados: [seleccionar-requisitos]

@@ -1,0 +1,15 @@
+nombre: { es: "Planning poker", en: "Planning poker" }
+tipo: metodo
+definicion:
+  es: "Una técnica ágil para estimar en grupo: cada persona elige en secreto una carta con su estimación, todos las enseñan a la vez, quienes dieron el valor más alto y el más bajo explican por qué, y se repite hasta llegar a un acuerdo."
+  en: "An agile technique for estimating as a group: each person secretly chooses a card with their estimate, everyone shows them at once, those who gave the highest and lowest values explain why, and it is repeated until agreement is reached."
+ejemplo:
+  es: "Salen 2, 3, 3 y 13. Quien puso 13 sabe que el banco exige una prueba de seguridad; en la segunda vuelta todos ponen 8."
+  en: "The cards show 2, 3, 3 and 13. Whoever played 13 knows the bank demands a security test; in the second round everyone plays 8."
+alias: { es: ["póquer de planificación", "cartas de estimación", "Fibonacci"], en: ["planning poker cards", "estimation cards", "Fibonacci"] }
+relacionados: [valorar-un-requisito, unidades-de-estimacion]
+errores:
+  - es: "Hacer la media de las cartas: valores distintos vienen de suposiciones distintas, y hay que aclararlas, no promediarlas."
+    en: "Averaging the cards: different values come from different assumptions, which must be cleared up, not averaged."
+  - es: "Decir el número en voz alta antes de que todos lo hayan elegido: los demás se dejan llevar."
+    en: "Saying the number out loud before everyone has chosen: the others get swayed."

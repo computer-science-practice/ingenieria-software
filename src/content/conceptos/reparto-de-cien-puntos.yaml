@@ -1,0 +1,13 @@
+nombre: { es: "Reparto de cien puntos", en: "Hundred-point allocation" }
+tipo: metodo
+definicion:
+  es: "Cada parte interesada reparte cien puntos (o cien euros imaginarios) entre los requisitos, según lo que valora cada uno, y se suman. Suben los requisitos muy importantes para alguien y los que importan algo a muchos."
+  en: "Each stakeholder shares out a hundred points (or a hundred imaginary euros) among the requirements, according to how much they value each one, and they are added up. Requirements very important to someone rise, and so do those that matter a little to many."
+ejemplo:
+  es: "Si los vecinos ponen 50 a pagar con tarjeta, la recepción 20 y la coordinadora 10, el requisito suma 80."
+  en: "If the residents give card payment 50, reception 20 and the coordinator 10, the requirement totals 80."
+alias: { es: ["técnica de los 100 dólares", "cien dólares", "votación con votos limitados", "100 puntos"], en: ["hundred-dollar test", "100 dollar technique", "limited voting", "100 points"] }
+relacionados: [priorizar-requisitos]
+errores:
+  - es: "No poner puntos a algo que importa porque \"seguro que otros ya lo votan\": si todos piensan igual, se queda abajo."
+    en: "Not giving points to something that matters because \"others will surely vote for it\": if everyone thinks the same, it ends up at the bottom."

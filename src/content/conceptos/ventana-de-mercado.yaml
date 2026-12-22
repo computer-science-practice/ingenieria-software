@@ -1,0 +1,10 @@
+nombre: { es: "Mercado potencial y ventana de mercado", en: "Potential market and market window" }
+tipo: definicion
+definicion:
+  es: "El mercado potencial es quién podría querer el producto; la ventana de mercado, el tiempo durante el que interesa. Añadir funciones amplía el mercado pero retrasa la salida; quitarlas adelanta la salida pero lo estrecha."
+  en: "The potential market is who might want the product; the market window, the time during which it is of interest. Adding features widens the market but delays the launch; removing them brings the launch forward but narrows it."
+ejemplo:
+  es: "Si la aplicación solo está en castellano, sale antes, pero no se la pueden vender a ayuntamientos de otros países."
+  en: "If the app is only in Spanish it comes out sooner, but it cannot be sold to councils in other countries."
+alias: { es: ["mercado potencial", "ventana de mercado", "tiempo de llegada al mercado"], en: ["potential market", "market window", "time to market"] }
+relacionados: [seleccionar-requisitos]

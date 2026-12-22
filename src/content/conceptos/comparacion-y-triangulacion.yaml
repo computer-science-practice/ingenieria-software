@@ -1,0 +1,13 @@
+nombre: { es: "Comparación y triangulación", en: "Comparison and triangulation" }
+tipo: metodo
+definicion:
+  es: "Estimar un requisito buscando otro parecido ya estimado y dándole un valor similar. La triangulación lo comprueba con uno más grande y otro más pequeño: el nuevo valor tiene que quedar entre los dos."
+  en: "Estimating a requirement by finding a similar one already estimated and giving it a similar value. Triangulation checks it against a larger one and a smaller one: the new value has to fall between the two."
+ejemplo:
+  es: "\"Anular una reserva\" se parece a \"cambiar la hora de una reserva\", que vale 3 puntos. Es más que \"ver mis reservas\" (2) y menos que \"reservar\" (5): 3 encaja."
+  en: "\"Cancel a booking\" is like \"change a booking's time\", worth 3 points. It is more than \"see my bookings\" (2) and less than \"book\" (5): 3 fits."
+alias: { es: ["comparación", "triangulación", "estimación por analogía"], en: ["comparison", "triangulation", "estimation by analogy"] }
+relacionados: [valorar-un-requisito, planning-poker]
+errores:
+  - es: "Usarla al principio de todo: sin estimaciones previas no hay con qué comparar."
+    en: "Using it right at the beginning: without previous estimates there is nothing to compare with."

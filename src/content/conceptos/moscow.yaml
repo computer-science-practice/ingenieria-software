@@ -1,0 +1,13 @@
+nombre: { es: "MoSCoW", en: "MoSCoW" }
+tipo: metodo
+definicion:
+  es: "Clasificar cada requisito en cuatro grupos: Must (imprescindible), Should (debería estar), Could (estaría bien) y Won't (esta vez no). Obliga a decir de antemano qué se deja fuera."
+  en: "Classifying each requirement into four groups: Must have, Should have, Could have and Won't have (this time). It forces you to say in advance what is left out."
+ejemplo:
+  es: "Reservar es Must; anular, Should; el aviso de lluvia, Could; reservar desde el reloj, Won't."
+  en: "Booking is Must; cancelling, Should; the rain warning, Could; booking from a watch, Won't."
+alias: { es: ["Must, Should, Could, Won't", "priorización MoSCoW"], en: ["Must, Should, Could, Won't", "MoSCoW prioritisation"] }
+relacionados: [priorizar-requisitos]
+errores:
+  - es: "Poner casi todo en Must: entonces la clasificación no ayuda a decidir nada."
+    en: "Putting almost everything in Must: then the classification does not help decide anything."

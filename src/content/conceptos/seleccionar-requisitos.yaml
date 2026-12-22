@@ -1,0 +1,13 @@
+nombre: { es: "Seleccionar requisitos", en: "Selecting requirements" }
+tipo: metodo
+definicion:
+  es: "Elegir qué requisitos entran en la próxima entrega o iteración: se recorren de más a menos prioritario y se añade cada uno mientras quepa en la capacidad disponible. Además de la prioridad y el coste, cuentan el riesgo, el mercado y el retorno de la inversión."
+  en: "Choosing which requirements go into the next release or iteration: they are gone through from most to least important and each one is added while it fits in the available capacity. Besides priority and cost, risk, the market and return on investment count."
+ejemplo:
+  es: "Con 20 puntos de capacidad y requisitos de 8, 5, 8 y 3 por orden de prioridad, entran el de 8, el de 5 y el de 3; el segundo de 8 ya no cabe."
+  en: "With 20 points of capacity and requirements of 8, 5, 8 and 3 in priority order, the 8, the 5 and the 3 go in; the second 8 no longer fits."
+alias: { es: ["selección de requisitos", "planificar una entrega", "capacidad"], en: ["requirements selection", "release planning", "capacity"] }
+relacionados: [priorizar-requisitos, valorar-un-requisito, ventana-de-mercado, retorno-de-la-inversion, dependencias-entre-requisitos]
+errores:
+  - es: "Dejar para el final un requisito arriesgado que solo depende del equipo: el riesgo no desaparece esperando; conviene afrontarlo pronto."
+    en: "Leaving until last a risky requirement that depends only on the team: the risk does not go away by waiting; it is better faced early."

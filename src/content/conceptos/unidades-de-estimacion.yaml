@@ -1,0 +1,13 @@
+nombre: { es: "Unidades de estimación", en: "Estimation units" }
+tipo: definicion
+definicion:
+  es: "Se estima en unidades reales (horas, días) o ficticias (puntos). Las reales se entienden enseguida; los puntos obligan a medir cuántas horas cuesta de verdad cada punto, y si esa cifra cambia, se recalcula todo el plan de golpe."
+  en: "Estimates are made in real units (hours, days) or fictitious ones (points). Real units are understood at once; points force you to measure how many hours each point really takes, and if that figure changes, the whole plan is recalculated in one go."
+ejemplo:
+  es: "Si los primeros 40 puntos costaron 240 horas, cada punto cuesta 6 horas, y los 150 que quedan costarán unas 900."
+  en: "If the first 40 points took 240 hours, each point costs 6 hours, and the remaining 150 will take about 900."
+alias: { es: ["puntos de historia", "puntos", "horas ideales", "velocidad"], en: ["story points", "points", "ideal hours", "velocity"] }
+relacionados: [valorar-un-requisito, iteracion-de-duracion-fija]
+errores:
+  - es: "Mezclar unidades: comparar puntos de un equipo con horas de otro, o puntos de dos equipos distintos."
+    en: "Mixing units: comparing one team's points with another's hours, or the points of two different teams."

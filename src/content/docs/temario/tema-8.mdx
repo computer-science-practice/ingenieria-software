@@ -1,0 +1,238 @@
+---
+title: 'Tema 8. Valorar, priorizar y elegir'
+description: Cómo se estima el coste de los requisitos (unidades, comparación y triangulación, planning poker), cómo se priorizan (reparto de cien puntos, MoSCoW) y cómo se eligen los que entran en cada entrega.
+sidebar:
+  label: '8. Valorar, priorizar y elegir'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Después del tema 7, la aplicación de reservas tiene una lista de cuarenta requisitos candidatos y
+presupuesto para hacer, como mucho, la mitad. ¿Cuáles entran? Para decidirlo hacen falta dos datos de
+cada requisito: **cuánto cuesta** y **cuánto vale**. Con los dos, y con lo que hay disponible, se
+elige. Esta es la parte de la [[gestion-del-proyecto|gestión del proyecto]] que más valor puede ganar
+o perder.
+
+## Valorar el coste
+
+<Explica concepto="valorar-un-requisito">
+
+**Valorar** un requisito es estimar cuánto costará hacerlo. La estimación será tan buena como la
+información de partida: una estimación basada en lo que costaron requisitos parecidos es mucho más
+fiable que una corazonada.
+
+El problema más común es que las opiniones no coinciden: a uno le parece facilísimo lo que a otro le
+parece un mundo. Casi siempre es porque saben cosas distintas. Los desarrolladores creen que pagar con
+tarjeta es una semana de trabajo; el ayuntamiento sabe que antes hay que firmar un contrato con el
+banco, que tarda dos meses. Antes de discutir números, hay que asegurarse de que todos trabajan con la
+misma información.
+
+</Explica>
+
+<Explica concepto="unidades-de-estimacion">
+
+Se puede estimar en dos tipos de unidad:
+
+- **Unidades reales**, como horas o días de trabajo. Se entienden enseguida: 2.000 horas dan una idea
+  de cuánta gente y cuánto tiempo hacen falta.
+- **Unidades ficticias**, como **puntos**. Un punto no es nada en sí mismo; solo dice que un requisito
+  de 4 puntos cuesta el doble que uno de 2.
+
+Los puntos parecen menos útiles, pero obligan a medir: al cabo de un tiempo se sabe cuántas horas
+cuesta de verdad cada punto, y con esa cifra se recalcula el plan. Por ejemplo:
+
+1. En la primera iteración, el equipo terminó requisitos por valor de 40 puntos y gastó 240 horas:
+   cada punto cuesta $240 / 40 = 6$ horas.
+2. Quedan 150 puntos: harán falta unas $150 \cdot 6 = 900$ horas.
+3. El equipo tiene tres personas que dedican 30 horas por semana cada una, es decir, 90 horas por
+   semana: el resto del proyecto llevará unas $900 / 90 = 10$ semanas.
+
+Si más adelante cada punto pasa a costar 7 horas, basta cambiar esa cifra; no hay que volver a estimar
+los requisitos uno a uno. Lo que no se puede hacer es mezclar unidades: comparar los puntos de un
+equipo con las horas de otro, o los puntos de dos equipos distintos.
+
+</Explica>
+
+<Explica concepto="comparacion-y-triangulacion">
+
+La técnica más básica es la **comparación**: buscar un requisito parecido ya estimado y darle un valor
+similar. "Anular una reserva" se parece a "cambiar la hora de una reserva", que vale 3 puntos.
+
+Para no equivocarse, se **triangula**: se compara con uno más grande y otro más pequeño. "Anular" es
+más que "ver mis reservas" (2 puntos) y menos que "reservar" (5): 3 encaja entre los dos. La
+triangulación es especialmente útil con puntos, para que un punto valga más o menos lo mismo en todas
+las estimaciones.
+
+Su límite es que necesita estimaciones anteriores: en el primer requisito del proyecto no hay con qué
+comparar.
+
+</Explica>
+
+<Explica concepto="planning-poker">
+
+El **planning poker** es una técnica ágil para estimar en grupo. Se llama así porque, como en el
+póquer, cada uno apuesta sin ver a los demás y al final todos enseñan las cartas:
+
+1. Se lee el requisito y se aclaran las dudas.
+2. Cada persona elige **en secreto** una carta con su estimación.
+3. Todos la enseñan **a la vez**.
+4. Si no coinciden, quienes pusieron el valor más alto y el más bajo explican por qué.
+5. Se vuelve al paso 2, hasta llegar a un acuerdo.
+
+Por ejemplo, para "pagar con tarjeta" salen 2, 3, 3 y 13. Quien puso 13 explica que el banco exige una
+prueba de seguridad antes de aceptar pagos; quien puso 2 no lo sabía. En la segunda vuelta, todos
+ponen 8.
+
+Las cartas no tienen todos los números: suelen ser 1, 2, 3, 5, 8, 13, 20, 40, 100, una serie que
+recuerda a la de Fibonacci. Así se refleja que cuanto más grande es una estimación, menos precisa es:
+tiene sentido discutir si algo cuesta 1 o 2, pero no si cuesta 21 o 22.
+
+Dos reglas importan más que las cartas:
+
+- **La estimación es secreta hasta el final**, para que nadie se deje llevar por los demás.
+- **No se hace la media.** Un 2 y un 13 no se arreglan con un 7: vienen de suposiciones distintas, y
+  hay que descubrir cuál es la buena.
+
+</Explica>
+
+## Priorizar por valor
+
+<Explica concepto="priorizar-requisitos">
+
+El valor es más fácil que el coste en un sentido: no hace falta medirlo, basta con saber qué requisito
+vale más que cuál. Por eso se habla de **priorizar**, no de estimar el valor. Priorizar también sirve
+para decidir entre requisitos que se contradicen: entra el que más vale.
+
+Lo difícil es otra cosa:
+
+- El valor depende de a quién se pregunte. Para los vecinos lo más importante es pagar con el móvil;
+  para la coordinadora, los informes de uso.
+- A nadie le gusta renunciar a nada. Si se pregunta "¿esto es importante?", todo lo es.
+
+Por eso se usan técnicas que obligan a elegir.
+
+</Explica>
+
+<Explica concepto="reparto-de-cien-puntos">
+
+En el **reparto de cien puntos** (también llamado técnica de los cien dólares), cada parte interesada
+recibe cien puntos y los reparte entre los requisitos según lo que le importa cada uno. Luego se suman.
+Por ejemplo, con tres partes interesadas y cuatro requisitos:
+
+| Requisito | Vecinos | Recepción | Coordinadora | Total |
+|---|---|---|---|---|
+| Lista de espera | 30 | 50 | 20 | 100 |
+| Pagar con tarjeta | 50 | 20 | 10 | 80 |
+| Informes de uso | 0 | 20 | 60 | 80 |
+| Aviso de lluvia | 20 | 10 | 10 | 40 |
+
+1. Cada fila suma lo que le dieron las tres partes interesadas; cada columna suma 100.
+2. La lista de espera queda primera sin ser la favorita de nadie más que de la recepción: importa
+   bastante a todos.
+3. Los informes empatan con el pago con tarjeta gracias, sobre todo, a la coordinadora: importan mucho
+   a una sola parte.
+
+Así suben los requisitos muy importantes para alguien y los que importan algo a muchos. Tiene dos
+riesgos: que un requisito importante solo para un grupo pequeño quede demasiado abajo, y que alguien
+vote con estrategia, por ejemplo, sin poner puntos a algo que le importa porque "seguro que otros ya lo
+votan".
+
+</Explica>
+
+<Explica concepto="moscow">
+
+Otra técnica muy usada es **MoSCoW**, que clasifica cada requisito en cuatro grupos (las mayúsculas
+del nombre son sus iniciales en inglés):
+
+- **Must have**, imprescindible: sin él no merece la pena entregar. Reservar una pista.
+- **Should have**, importante, pero se puede entregar sin él. Anular una reserva.
+- **Could have**, estaría bien si da tiempo. El aviso de lluvia.
+- **Won't have**, esta vez no. Reservar desde el reloj.
+
+Su mérito es que obliga a decir de antemano qué se deja fuera. Su trampa, poner casi todo en Must: así
+la clasificación no ayuda a decidir nada.
+
+</Explica>
+
+## Elegir
+
+<Explica concepto="seleccionar-requisitos">
+
+Con el coste y la prioridad de cada requisito ya se puede **seleccionar**: decidir qué entra en la
+próxima entrega o, en un método iterativo, en la próxima iteración. La forma más sencilla es recorrer
+la lista de más a menos prioritario y añadir cada requisito mientras quepa en la capacidad disponible.
+
+Por ejemplo, el equipo tiene 20 puntos de capacidad para la próxima iteración:
+
+| Prioridad | Requisito | Coste | Acumulado | ¿Entra? |
+|---|---|---|---|---|
+| 1 | Pagar con tarjeta | 8 | 8 | Sí |
+| 2 | Lista de espera | 5 | 13 | Sí |
+| 3 | Aviso de lluvia | 8 | 21 | No: se pasa de 20 |
+| 4 | Ver pistas en un mapa | 3 | 16 | Sí |
+| 5 | Informes de uso | 5 | 21 | No: se pasa de 20 |
+
+Cuando un requisito no cabe hay dos opciones: saltarlo y seguir con el siguiente, como en la tabla, o
+sacar uno ya elegido para hacerle sitio. Aquí sobran 4 puntos: no cabe nada más, pero quitando el mapa
+(3) y la lista de espera (5) cabría el aviso de lluvia (8). Si eso es mejor o peor depende de cuánto
+vale cada uno. Y hay que mirar las [[dependencias-entre-requisitos|dependencias]]: si el mapa solo
+tuviera sentido con otro requisito que no entra, no valdría la pena.
+
+Además de la prioridad y el coste, cuentan los **riesgos**. Si un requisito usa una tecnología que el
+equipo no conoce, conviene hacerlo pronto: el riesgo no desaparece esperando, y si resulta imposible,
+mejor saberlo cuando se ha gastado poco. En cambio, si el riesgo es que un proveedor entregue tarde
+una pieza, puede convenir dejar el requisito para más adelante, cuando ya la haya entregado.
+
+</Explica>
+
+<Explica concepto="ventana-de-mercado">
+
+Si el software se va a vender, cuentan también dos ideas de mercado:
+
+- El **mercado potencial**: quién podría quererlo. Si la aplicación solo está en castellano, nunca se
+  la venderán a ayuntamientos de otros países.
+- La **ventana de mercado**: el tiempo durante el que el producto interesa. Lo que es novedoso este
+  año puede no interesar a nadie dentro de dos.
+
+Las dos tiran en sentidos contrarios: añadir funciones amplía el mercado, pero retrasa la salida y
+puede hacer que se pierda la ventana; quitarlas adelanta la salida, pero estrecha el mercado. Muchas
+veces un producto peor ha ganado a uno mejor por llegar antes o más barato.
+
+</Explica>
+
+<Explica concepto="retorno-de-la-inversion">
+
+El último criterio es económico: el **retorno de la inversión** (*Return On Investment*, ROI), lo que
+gana la organización con el software comparado con lo que costó. Si $I$ es la inversión y $B$ lo que
+se ha ganado (ahorros o ingresos):
+
+$$
+\text{ROI} = \dfrac{B - I}{I}
+$$
+
+La aplicación de reservas cuesta 60.000 € y le ahorra al ayuntamiento 25.000 € al año en personal que
+atendía el teléfono:
+
+1. Se recupera en $60.000 / 25.000 = 2{,}4$ años.
+2. A los tres años ha ahorrado $3 \cdot 25.000 = 75.000$ €, así que el retorno es
+   $\dfrac{75.000 - 60.000}{60.000} = 0{,}25$, un 25 %.
+
+Un requisito puede parecer muy importante y ser difícil de justificar con números; otro, menos
+llamativo, puede ahorrar dinero desde el primer día. A igualdad de lo demás, conviene empezar por el
+que recupera antes lo invertido.
+
+</Explica>
+
+## Para practicar
+
+1. Un equipo terminó 30 puntos en una iteración y gastó 210 horas. Quedan 120 puntos y el equipo
+   dedica 70 horas por semana. ¿Cuántas semanas quedan, aproximadamente?
+2. En un planning poker salen 3, 5, 5 y 20. ¿Qué se hace a continuación? ¿Por qué no se pone 8, que es
+   más o menos la media?
+3. Dos partes interesadas reparten cien puntos entre tres requisitos: la primera da 60, 30 y 10; la
+   segunda, 0, 40 y 60. Ordena los requisitos. ¿Qué requisito ha subido gracias a una sola parte?
+4. Con 15 puntos de capacidad y estos requisitos por orden de prioridad (coste entre paréntesis), A (6),
+   B (7), C (4), D (2), ¿cuáles entran si se recorre la lista en orden y se salta lo que no cabe?
+5. Un sistema cuesta 40.000 € y ahorra 10.000 € al año. ¿En cuánto tiempo se recupera? ¿Cuál es el
+   ROI a los seis años?

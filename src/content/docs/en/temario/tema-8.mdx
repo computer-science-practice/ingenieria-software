@@ -1,0 +1,238 @@
+---
+title: 'Topic 8. Estimating, prioritising and selecting'
+description: How the cost of requirements is estimated (units, comparison and triangulation, planning poker), how they are prioritised (hundred-point allocation, MoSCoW) and how the ones that go into each release are chosen.
+sidebar:
+  label: '8. Estimating, prioritising and selecting'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+After topic 7, the booking app has a list of forty candidate requirements and a budget to build, at
+most, half of them. Which go in? Deciding needs two facts about each requirement: **how much it
+costs** and **how much it is worth**. With both, and with what is available, the choice is made. This
+is the part of [[gestion-del-proyecto|project management]] that can win or lose the most value.
+
+## Estimating the cost
+
+<Explica concepto="valorar-un-requisito">
+
+**Estimating** a requirement means forecasting how much it will cost to build. The estimate will be as
+good as the information it starts from: an estimate based on what similar requirements cost is much
+more reliable than a hunch.
+
+The most common problem is that opinions do not agree: what seems trivial to one person seems huge to
+another. Almost always it is because they know different things. The developers think card payment is
+a week's work; the council knows a contract with the bank has to be signed first, which takes two
+months. Before arguing about numbers, make sure everyone is working with the same information.
+
+</Explica>
+
+<Explica concepto="unidades-de-estimacion">
+
+Estimates can be made in two kinds of unit:
+
+- **Real units**, such as hours or days of work. They are understood at once: 2.000 hours give an idea
+  of how many people and how much time are needed.
+- **Fictitious units**, such as **points**. A point is nothing in itself; it only says that a 4-point
+  requirement costs twice a 2-point one.
+
+Points seem less useful, but they force you to measure: after a while it is known how many hours each
+point really costs, and the plan is recalculated with that figure. For example:
+
+1. In the first iteration, the team finished requirements worth 40 points and spent 240 hours: each
+   point costs $240 / 40 = 6$ hours.
+2. There are 150 points left: about $150 \cdot 6 = 900$ hours will be needed.
+3. The team has three people who each give 30 hours a week, that is, 90 hours a week: the rest of the
+   project will take about $900 / 90 = 10$ weeks.
+
+If later each point comes to cost 7 hours, only that figure changes; the requirements do not have to be
+estimated again one by one. What must not be done is mix units: comparing one team's points with
+another's hours, or the points of two different teams.
+
+</Explica>
+
+<Explica concepto="comparacion-y-triangulacion">
+
+The most basic technique is **comparison**: finding a similar requirement already estimated and giving
+a similar value. "Cancel a booking" is like "change a booking's time", which is worth 3 points.
+
+To avoid mistakes, you **triangulate**: compare with a larger one and a smaller one. "Cancel" is more
+than "see my bookings" (2 points) and less than "book" (5): 3 fits between them. Triangulation is
+especially useful with points, so that a point is worth more or less the same in every estimate.
+
+Its limit is that it needs earlier estimates: for the project's first requirement there is nothing to
+compare with.
+
+</Explica>
+
+<Explica concepto="planning-poker">
+
+**Planning poker** is an agile technique for estimating as a group. It is called that because, as in
+poker, everyone bets without seeing the others and at the end everyone shows their cards:
+
+1. The requirement is read and doubts are cleared up.
+2. Each person **secretly** chooses a card with their estimate.
+3. Everyone shows it **at the same time**.
+4. If they do not match, those who played the highest and lowest values explain why.
+5. Back to step 2, until agreement is reached.
+
+For example, for "pay by card" the cards show 2, 3, 3 and 13. Whoever played 13 explains that the bank
+demands a security test before accepting payments; whoever played 2 did not know. In the second round,
+everyone plays 8.
+
+The cards do not have every number: they are usually 1, 2, 3, 5, 8, 13, 20, 40, 100, a series
+reminiscent of Fibonacci's. This reflects that the larger an estimate is, the less precise it is: it
+makes sense to discuss whether something costs 1 or 2, but not whether it costs 21 or 22.
+
+Two rules matter more than the cards:
+
+- **The estimate stays secret until the end**, so nobody is swayed by the others.
+- **No averaging.** A 2 and a 13 are not fixed with a 7: they come from different assumptions, and you
+  have to find out which one is right.
+
+</Explica>
+
+## Prioritising by value
+
+<Explica concepto="priorizar-requisitos">
+
+Value is easier than cost in one way: it does not need measuring, it is enough to know which
+requirement is worth more than which. That is why we talk about **prioritising**, not estimating value.
+Prioritising also serves to decide between requirements that contradict each other: the one worth more
+goes in.
+
+The hard part is something else:
+
+- Value depends on whom you ask. For the residents the most important thing is paying by phone; for
+  the coordinator, the usage reports.
+- Nobody likes giving anything up. If you ask "is this important?", everything is.
+
+That is why techniques that force a choice are used.
+
+</Explica>
+
+<Explica concepto="reparto-de-cien-puntos">
+
+In the **hundred-point allocation** (also called the hundred-dollar technique), each stakeholder gets a
+hundred points and shares them out among the requirements according to how much each one matters to
+them. Then they are added up. For example, with three stakeholders and four requirements:
+
+| Requirement | Residents | Reception | Coordinator | Total |
+|---|---|---|---|---|
+| Waiting list | 30 | 50 | 20 | 100 |
+| Pay by card | 50 | 20 | 10 | 80 |
+| Usage reports | 0 | 20 | 60 | 80 |
+| Rain warning | 20 | 10 | 10 | 40 |
+
+1. Each row adds what the three stakeholders gave it; each column adds up to 100.
+2. The waiting list comes first without being anyone's favourite except reception's: it matters quite
+   a lot to everyone.
+3. The reports tie with card payment thanks, above all, to the coordinator: they matter a great deal to
+   a single stakeholder.
+
+This way, requirements very important to someone rise, and so do those that matter a little to many. It
+has two risks: that a requirement important only to a small group ends up too low, and that someone
+votes tactically, for example giving no points to something they care about because "others will surely
+vote for it".
+
+</Explica>
+
+<Explica concepto="moscow">
+
+Another widely used technique is **MoSCoW**, which classifies each requirement into four groups (the
+capitals in the name are their initials):
+
+- **Must have**, essential: without it delivery is not worth it. Booking a court.
+- **Should have**, important, but delivery is possible without it. Cancelling a booking.
+- **Could have**, nice if there is time. The rain warning.
+- **Won't have**, not this time. Booking from a watch.
+
+Its merit is that it forces you to say in advance what is left out. Its trap is putting almost
+everything in Must: then the classification does not help decide anything.
+
+</Explica>
+
+## Selecting
+
+<Explica concepto="seleccionar-requisitos">
+
+With the cost and priority of each requirement, you can now **select**: decide what goes into the next
+release or, in an iterative method, the next iteration. The simplest way is to go through the list from
+most to least important and add each requirement while it fits in the available capacity.
+
+For example, the team has 20 points of capacity for the next iteration:
+
+| Priority | Requirement | Cost | Running total | Goes in? |
+|---|---|---|---|---|
+| 1 | Pay by card | 8 | 8 | Yes |
+| 2 | Waiting list | 5 | 13 | Yes |
+| 3 | Rain warning | 8 | 21 | No: goes over 20 |
+| 4 | See courts on a map | 3 | 16 | Yes |
+| 5 | Usage reports | 5 | 21 | No: goes over 20 |
+
+When a requirement does not fit there are two options: skip it and carry on with the next, as in the
+table, or take out one already chosen to make room. Here 4 points are left over: nothing else fits, but
+removing the map (3) and the waiting list (5) would make room for the rain warning (8). Whether that is
+better or worse depends on how much each is worth. And the [[dependencias-entre-requisitos|dependencies]]
+must be checked: if the map only made sense with another requirement that is not going in, it would not
+be worth it.
+
+Besides priority and cost, **risks** count. If a requirement uses a technology the team does not know,
+it is better done early: the risk does not go away by waiting, and if it turns out impossible, better to
+find out when little has been spent. On the other hand, if the risk is that a supplier will deliver a
+piece late, it may be better to leave the requirement for later, when the piece has been delivered.
+
+</Explica>
+
+<Explica concepto="ventana-de-mercado">
+
+If the software is going to be sold, two market ideas also count:
+
+- The **potential market**: who might want it. If the app is only in Spanish, it will never be sold to
+  councils in other countries.
+- The **market window**: the time during which the product is of interest. What is new this year may
+  interest nobody in two years.
+
+The two pull in opposite directions: adding features widens the market, but delays the launch and may
+miss the window; removing them brings the launch forward, but narrows the market. A worse product has
+often beaten a better one by arriving sooner or cheaper.
+
+</Explica>
+
+<Explica concepto="retorno-de-la-inversion">
+
+The last criterion is economic: the **return on investment** (ROI), what the organisation gains from
+the software compared with what it cost. If $I$ is the investment and $B$ what has been gained (savings
+or income):
+
+$$
+\text{ROI} = \dfrac{B - I}{I}
+$$
+
+The booking app costs €60.000 and saves the council €25.000 a year in staff who used to answer the
+phone:
+
+1. It pays for itself in $60.000 / 25.000 = 2{,}4$ years.
+2. After three years it has saved $3 \cdot 25.000 = 75.000$ €, so the return is
+   $\dfrac{75.000 - 60.000}{60.000} = 0{,}25$, that is 25 %.
+
+A requirement may seem very important and be hard to justify with numbers; another, less eye-catching,
+may save money from day one. All else being equal, it is better to start with the one that recovers the
+investment sooner.
+
+</Explica>
+
+## Practice
+
+1. A team finished 30 points in an iteration and spent 210 hours. There are 120 points left and the
+   team gives 70 hours a week. About how many weeks are left?
+2. In a planning poker round the cards show 3, 5, 5 and 20. What happens next? Why not play 8, which is
+   roughly the average?
+3. Two stakeholders share out a hundred points among three requirements: the first gives 60, 30 and 10;
+   the second, 0, 40 and 60. Order the requirements. Which requirement rose thanks to a single
+   stakeholder?
+4. With 15 points of capacity and these requirements in priority order (cost in brackets), A (6), B (7),
+   C (4), D (2), which go in if the list is gone through in order, skipping what does not fit?
+5. A system costs €40.000 and saves €10.000 a year. How long does it take to pay for itself? What is the
+   ROI after six years?

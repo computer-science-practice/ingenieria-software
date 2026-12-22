@@ -1,0 +1,7 @@
+nombre: { es: "Priorizar requisitos", en: "Prioritising requirements" }
+tipo: definicion
+definicion:
+  es: "Ordenar los requisitos por el valor que aportan. No hace falta medir el valor de cada uno, solo saber cuál vale más que cuál. Lo difícil es que el valor depende de a quién se pregunte, y que a nadie le gusta renunciar a nada."
+  en: "Ordering requirements by the value they bring. There is no need to measure each one's value, only to know which is worth more than which. The hard part is that value depends on whom you ask, and nobody likes giving anything up."
+alias: { es: ["priorización", "prioridad", "valor de un requisito"], en: ["prioritisation", "priority", "requirement value"] }
+relacionados: [reparto-de-cien-puntos, moscow, seleccionar-requisitos]
