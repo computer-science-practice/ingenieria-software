@@ -1,0 +1,214 @@
+---
+title: 'Topic 9. Writing requirements and user stories'
+description: How requirements are documented, what qualities a specification should have, good practice in writing them and the user stories of agile methods, with their acceptance tests.
+sidebar:
+  label: '9. Writing requirements and user stories'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+It is now known which requirements go in. Now they have to be written, and written well: a badly
+written requirement gets programmed badly even if it was well understood in the meeting. This topic is
+about how requirements are documented: first in a classic specification, then as user stories, the
+usual form in agile methods. Topic 10 presents a third form, use cases.
+
+## The requirements specification
+
+<Explica concepto="especificacion-de-requisitos">
+
+The **requirements specification** is the artefact, usually a document, that gathers the chosen
+requirements. It serves as the agreement between those who order the system and those who develop it,
+and as a tool for them to understand each other.
+
+How much detail and formality it needs depends on the project, above all on how easy it is to talk:
+
+- If the sports centres' coordinator works in the same room as the team, as some agile methods ask, a
+  list of requirements with just enough to remember what was discussed will do.
+- If the council writes the requirements and outsources the programming to a company in another
+  country, in another time zone, a very detailed, unambiguous document is needed, because asking is
+  slow.
+- If an existing system is being replaced, less is needed: when in doubt, you look at how the old
+  system does it.
+
+What it will cost to change things later also matters: a program inside a device that cannot be
+updated needs much more careful requirements than a website. Documenting too little is as dangerous as
+spending the budget on a document nobody will read.
+
+</Explica>
+
+<Explica concepto="cualidades-de-una-especificacion">
+
+What makes a specification good? The IEEE 830 standard, from 1998, summed it up in eight qualities.
+Today it is replaced by ISO/IEC/IEEE 29148, which keeps the same idea. Although it had waterfall in
+mind, it works for any life cycle:
+
+| Quality | What it means | How it fails |
+|---|---|---|
+| Correct | Each requirement is a real need | Something nobody needs is asked for |
+| Unambiguous | Each requirement can be understood in only one way | "It can be cancelled shortly before" |
+| Complete | All the requirements and all the cases are there | It does not say what happens if it rains |
+| Consistent | No requirement contradicts another | One says seven days ahead and another, a month |
+| Ranked | Each requirement has its importance and stability | Nobody knows what is essential |
+| Verifiable | Each requirement can be checked | "The app will be fast" |
+| Modifiable | It can be changed easily and without inconsistencies | The same fact repeated in five places |
+| Traceable | Each requirement can be followed through the rest of the project | Requirements without identifiers |
+
+Some are hard to achieve completely. Correctness is not known until the system works and the
+stakeholders see their needs met. Absolute completeness is impossible, because the combinations of
+situations can be infinite. To avoid ambiguity, a **glossary** that defines the terms that could be
+understood in several ways helps, and in extreme cases formal languages are used, such as OCL
+(topic 17).
+
+**Redundancy** is not an error in itself, but it threatens modifiability: if the same fact is in five
+places and is changed in four, the specification is no longer consistent.
+
+</Explica>
+
+<Explica concepto="trazabilidad">
+
+**Traceability** deserves its own explanation. A specification is traceable if each requirement has a
+clear identifier and can be followed to everything that comes from it: the designs, the code, the
+tests. It matters above all when the project is well under way, because requirements change. If the
+deadline for cancelling without penalty changes, traceability says the cancellation screen, the
+penalty calculation and three tests must be touched. Without it, you have to search by eye, and
+something gets forgotten.
+
+</Explica>
+
+## Writing each requirement well
+
+<Explica concepto="buenas-practicas-al-escribir-requisitos">
+
+A few practices help achieve those qualities:
+
+1. **Meaningful identifiers.** "CANCEL-TWO-HOURS" says what it is about; "R-23.4" forces you to look it
+   up every time.
+2. **The point of view of whoever uses the system.** "The booking data is validated and stored in the
+   database" is an internal task: on its own it gives nothing to anyone. Better: "the member books a
+   free court and the booking is in their name".
+3. **The right level of detail.** Neither a thousand tiny requirements nor ten huge ones. In an
+   iterative process, those for the next iteration are detailed a lot and distant ones little; in
+   waterfall, all of them in great detail.
+4. **Not presupposing the interface.** "The member chooses the court from a drop-down list" decides
+   something not yet designed and perhaps not the best. "The member chooses the court" leaves the
+   solution open.
+5. **Acceptance conditions.** With each requirement, how it will be checked that it is met. It is the
+   best way to make it verifiable.
+6. **A template**, so no section is forgotten.
+
+</Explica>
+
+<Explica concepto="plantilla-de-especificacion">
+
+A **specification template** is a ready-made table of contents of what the document should contain,
+with an explanation of each section. The best known are IEEE 830's and the **Volere** template, whose
+categories of non-functional requirements already appeared in topic 6. Volere organises the document
+into five blocks:
+
+1. **Project drivers:** its purpose, the clients and other stakeholders, the users.
+2. **Constraints:** mandatory ones, names and definitions (the glossary), facts and assumptions.
+3. **Functional requirements:** the scope of the project and the product, and the functional and data
+   requirements.
+4. **Non-functional requirements**, by category.
+5. **Other issues:** open issues, off-the-shelf solutions, risks, costs, migration, training, ideas for
+   later.
+
+</Explica>
+
+## User stories
+
+<Explica concepto="historia-de-usuario">
+
+In agile methods requirements are usually written as **user stories**: a requirement told in one
+sentence from the point of view of whoever needs it. The most common form is:
+
+> As a **[role]**, I want **[something]** so that **[benefit]**.
+
+> As a member, I want to join the waiting list for a full court so that I can play if someone cancels.
+
+The role is one of the [[rol-de-usuario|user roles]] from topic 7; the benefit explains why it is
+wanted, and helps prioritise and look for other solutions.
+
+A story has three parts, known as the **three Cs**:
+
+- **Card**: the sentence, often written on a paper card. It is only a reminder that the story exists,
+  useful for planning.
+- **Conversation**: the talks with the stakeholders in which the details are clarified.
+- **Confirmation**: the tests that say when the story is finished.
+
+The card is not the story: it represents it. Its advantage and its drawback are the same: everything
+rests on talking. Communication is more agile and the requirements end up closer to what is really
+needed, but the details are not written down… except in the tests.
+
+</Explica>
+
+<Explica concepto="pruebas-de-aceptacion">
+
+What is agreed in the conversations is written down as **acceptance tests**. They are often written in
+the form "Given [situation], when [action], then [result]". For the waiting list:
+
+1. Given the 18:00 court is full, when a member asks to join, then they are last on the list.
+2. Given the member is already on the list, when they ask to join again, then they are told they are
+   already on it and are not added twice.
+3. Given there is a list with members, when someone cancels, then the first is notified and the
+   booking is held in their name for 15 minutes.
+4. Given the first has the booking held, when 15 minutes pass without them confirming, then the booking passes to the second on
+   the list.
+5. Given the slot has already started, when someone cancels, then nobody is notified.
+
+The tests are the written part of the story, and in a form that can be checked; there are tools that
+run them automatically. Ideally the stakeholders themselves write them, or at least review them,
+because they are in their language.
+
+</Explica>
+
+<Explica concepto="invest">
+
+To know whether a story is well written, the **INVEST** rule is used, from the initials of its six
+qualities:
+
+- **Independent:** it can be done without waiting for others, in any order.
+- **Negotiable:** it is the starting point for a conversation, not a closed contract.
+- **Valuable:** it gives something to some user or stakeholder.
+- **Estimable:** it is understood well enough to estimate its cost.
+- **Small:** it fits in one iteration.
+- **Testable:** it has acceptance tests.
+
+"As a member, I want the app to be pleasant" is not testable. "As a developer, I want to create the
+bookings table" is not valuable to anyone outside the team. Note: stories also work for non-functional
+requirements: "As head of IT, I want the app to run on our current servers so that we do not have to
+buy new ones" is a valid story.
+
+</Explica>
+
+<Explica concepto="epica">
+
+Some stories are too big for one iteration. They are called **epics**, and before building them they
+have to be split. For example, "as a member, I want to pay for my bookings" can be split into:
+
+1. As a member, I want to pay by card so that I do not have to go to reception.
+2. As a member, I want to pay with the sports centre voucher so that I can spend the balance I already
+   have.
+3. As a member, I want to see what I have paid this month so that I can keep track of my spending.
+
+Each one meets INVEST on its own. The product backlog (Scrum's Product Backlog) is thus shaped like an
+**iceberg**: at the top, the visible part, the stories for the next iteration, small and detailed;
+below, large, vague epics that will be split when their turn comes. Detailing all of them from the
+start would be wasted time, because distant ones will change before they are built.
+
+</Explica>
+
+## Practice
+
+1. Which quality of a good specification does each requirement break? "Bookings will be kept for a
+   reasonable time"; "a member can book seven days ahead" alongside "a member can book a month ahead";
+   "the system will calculate the price" without saying how.
+2. Rewrite with good practice: "When the green button in the corner is pressed, the system inserts the
+   booking into the BOOKINGS table".
+3. Write as a user story: reception needs to see all the day's bookings to know who is going to arrive.
+4. Write three acceptance tests, in the form "Given…, when…, then…", for the story "As a member, I want
+   to cancel a booking so that someone else can use the court".
+5. Which INVEST quality does each story break? "As a user, I want to manage everything about the sports
+   centre"; "As a member, I want booking to be fast"; "As a programmer, I want to use the latest version
+   of Java".

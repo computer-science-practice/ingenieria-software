@@ -1,0 +1,13 @@
+nombre: { es: "Historia de usuario", en: "User story" }
+tipo: definicion
+definicion:
+  es: "Un requisito contado en una frase desde el punto de vista de quien lo necesita, normalmente \"Como [rol], quiero [algo] para [beneficio]\". Tiene tres partes: la tarjeta con la frase, las conversaciones que aclaran los detalles y las pruebas que confirman que está hecha."
+  en: "A requirement told in one sentence from the point of view of whoever needs it, usually \"As a [role], I want [something] so that [benefit]\". It has three parts: the card with the sentence, the conversations that clarify the details and the tests that confirm it is done."
+ejemplo:
+  es: "\"Como socio, quiero apuntarme a la lista de espera de una pista llena para poder jugar si alguien anula.\""
+  en: "\"As a member, I want to join the waiting list for a full court so that I can play if someone cancels.\""
+alias: { es: ["historias de usuario", "tarjeta, conversación y confirmación", "tres C", "Como… quiero… para…"], en: ["user stories", "card, conversation, confirmation", "three Cs", "As a… I want… so that…"] }
+relacionados: [pruebas-de-aceptacion, invest, epica, artefactos-de-scrum, rol-de-usuario]
+errores:
+  - es: "Creer que la tarjeta es toda la historia: es solo un recordatorio; los detalles están en las conversaciones y en las pruebas."
+    en: "Believing the card is the whole story: it is only a reminder; the details are in the conversations and the tests."

@@ -1,0 +1,13 @@
+nombre: { es: "Buenas prácticas al escribir requisitos", en: "Good practice in writing requirements" }
+tipo: definicion
+definicion:
+  es: "Dar a cada requisito un identificador que diga algo; escribirlo desde el punto de vista de quien usa el sistema, no del desarrollador; elegir bien el detalle; no presuponer cómo será la interfaz; añadir sus condiciones de aceptación; y usar una plantilla."
+  en: "Giving each requirement an identifier that says something; writing it from the point of view of whoever uses the system, not the developer; choosing the right level of detail; not presupposing what the interface will be like; adding its acceptance conditions; and using a template."
+ejemplo:
+  es: "\"El socio elige la pista en un desplegable\" presupone la interfaz; \"el socio elige la pista\" deja abierta la mejor forma de hacerlo."
+  en: "\"The member chooses the court from a drop-down list\" presupposes the interface; \"the member chooses the court\" leaves open the best way to do it."
+alias: { es: ["identificador de requisito", "granularidad", "condiciones de aceptación"], en: ["requirement identifier", "granularity", "acceptance conditions"] }
+relacionados: [cualidades-de-una-especificacion, plantilla-de-especificacion]
+errores:
+  - es: "Escribir requisitos como tareas internas, como \"los datos de la reserva se validan y se guardan en la base de datos\": no aportan nada a quien usa el sistema por sí solos."
+    en: "Writing requirements as internal tasks, such as \"the booking data is validated and stored in the database\": on their own they give nothing to whoever uses the system."

@@ -1,0 +1,10 @@
+nombre: { es: "Pruebas de aceptación", en: "Acceptance tests" }
+tipo: definicion
+definicion:
+  es: "Las comprobaciones que deciden si una historia está terminada. Recogen por escrito lo acordado en las conversaciones, y se suelen escribir como \"Dado [situación], cuando [acción], entonces [resultado]\"."
+  en: "The checks that decide whether a story is finished. They record in writing what was agreed in the conversations, and are often written as \"Given [situation], when [action], then [result]\"."
+ejemplo:
+  es: "\"Dado que la pista de las 18:00 está llena y yo soy el primero de la lista, cuando alguien anula, entonces recibo un aviso y la reserva queda guardada a mi nombre durante 15 minutos.\""
+  en: "\"Given the 18:00 court is full and I am first on the list, when someone cancels, then I get a notice and the booking is held in my name for 15 minutes.\""
+alias: { es: ["criterios de aceptación", "prueba de aceptación", "Dado, cuando, entonces", "confirmación"], en: ["acceptance criteria", "acceptance test", "Given, When, Then", "confirmation"] }
+relacionados: [historia-de-usuario, requisito-verificable, gestion-de-la-calidad]

@@ -1,0 +1,10 @@
+nombre: { es: "Trazabilidad", en: "Traceability" }
+tipo: definicion
+definicion:
+  es: "Poder seguir cada requisito, por su identificador, hasta los diseños, el código y las pruebas que salen de él, y al revés. Cuando un requisito cambia, dice qué más hay que cambiar."
+  en: "Being able to follow each requirement, by its identifier, to the designs, code and tests that come from it, and back. When a requirement changes, it says what else has to change."
+ejemplo:
+  es: "Si cambia ANULAR-DOS-HORAS, la trazabilidad dice que afecta a la pantalla de anulación, al cálculo de penalizaciones y a tres pruebas."
+  en: "If CANCEL-TWO-HOURS changes, traceability says it affects the cancellation screen, the penalty calculation and three tests."
+alias: { es: ["trazable", "matriz de trazabilidad"], en: ["traceable", "traceability matrix"] }
+relacionados: [cualidades-de-una-especificacion, gestion-de-la-configuracion]

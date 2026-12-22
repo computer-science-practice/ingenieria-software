@@ -1,0 +1,13 @@
+nombre: { es: "Cualidades de una buena especificación", en: "Qualities of a good specification" }
+tipo: definicion
+definicion:
+  es: "Según la práctica que recogían la norma IEEE 830 y hoy la ISO/IEC/IEEE 29148, una especificación debe ser correcta, no ambigua, completa, consistente, con cada requisito etiquetado por importancia y estabilidad, verificable, modificable y trazable."
+  en: "Following the practice set out in IEEE 830 and today in ISO/IEC/IEEE 29148, a specification should be correct, unambiguous, complete, consistent, with each requirement ranked by importance and stability, verifiable, modifiable and traceable."
+ejemplo:
+  es: "\"El socio puede anular la reserva poco antes\" es ambiguo: ¿cuánto es poco? \"Hasta dos horas antes\" no lo es."
+  en: "\"The member can cancel the booking shortly before\" is ambiguous: how short is shortly? \"Up to two hours before\" is not."
+alias: { es: ["IEEE 830", "ISO/IEC/IEEE 29148", "ambigüedad", "consistencia", "completitud", "especificación correcta", "glosario"], en: ["IEEE 830", "ISO/IEC/IEEE 29148", "ambiguity", "consistency", "completeness", "correct specification", "glossary"] }
+relacionados: [especificacion-de-requisitos, trazabilidad, requisito-verificable]
+errores:
+  - es: "Confundir correcta con consistente: consistente es que no haya contradicciones; correcta, que cada requisito sea una necesidad real."
+    en: "Confusing correct with consistent: consistent means there are no contradictions; correct, that each requirement is a real need."

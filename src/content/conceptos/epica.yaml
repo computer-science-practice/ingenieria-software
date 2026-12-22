@@ -1,0 +1,13 @@
+nombre: { es: "Épica", en: "Epic" }
+tipo: definicion
+definicion:
+  es: "Una historia de usuario demasiado grande para hacerla en una iteración, que habrá que dividir en historias más pequeñas. En la pila del producto, las historias cercanas son pequeñas y detalladas, y las lejanas, grandes y vagas: tiene forma de iceberg."
+  en: "A user story too big to be done in one iteration, which will have to be split into smaller stories. In the product backlog, upcoming stories are small and detailed, and distant ones large and vague: it is shaped like an iceberg."
+ejemplo:
+  es: "\"Como socio, quiero pagar mis reservas\" se divide en pagar con tarjeta, pagar con el bono del polideportivo y ver lo que he pagado."
+  en: "\"As a member, I want to pay for my bookings\" is split into paying by card, paying with the sports centre voucher and seeing what I have paid."
+alias: { es: ["épicas", "epic", "dividir una historia", "iceberg", "pila del producto"], en: ["epics", "splitting a story", "iceberg", "product backlog"] }
+relacionados: [historia-de-usuario, invest, artefactos-de-scrum]
+errores:
+  - es: "Detallar desde el principio todas las historias de la pila: las lejanas cambiarán antes de hacerse, y ese trabajo se pierde."
+    en: "Detailing every story in the backlog from the start: distant ones will change before they are built, and that work is lost."

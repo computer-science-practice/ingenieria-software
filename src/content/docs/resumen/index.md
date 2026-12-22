@@ -21,7 +21,7 @@ Versión condensada de cada tema, pensada para repasar.
 6. [Requisitos y partes interesadas](tema-6/)
 7. [Cómo se obtienen los requisitos](tema-7/)
 8. [Valorar, priorizar y elegir](tema-8/)
-9. Escribir requisitos e historias de usuario
+9. [Escribir requisitos e historias de usuario](tema-9/)
 10. Casos de uso escritos
 
 ## Modelar el comportamiento

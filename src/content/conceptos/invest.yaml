@@ -1,0 +1,10 @@
+nombre: { es: "INVEST", en: "INVEST" }
+tipo: regla
+definicion:
+  es: "Las seis cualidades de una buena historia de usuario: Independiente, Negociable, Valiosa, Estimable, pequeña (Small) y comprobable (Testable)."
+  en: "The six qualities of a good user story: Independent, Negotiable, Valuable, Estimable, Small and Testable."
+ejemplo:
+  es: "\"Como socio, quiero que la aplicación sea agradable\" no es comprobable; \"como desarrollador, quiero crear la tabla de reservas\" no aporta valor a ningún usuario."
+  en: "\"As a member, I want the app to be pleasant\" is not testable; \"as a developer, I want to create the bookings table\" gives no value to any user."
+alias: { es: ["criterios INVEST", "buena historia de usuario"], en: ["INVEST criteria", "good user story"] }
+relacionados: [historia-de-usuario, epica]

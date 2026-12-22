@@ -1,0 +1,13 @@
+nombre: { es: "Especificación de requisitos", en: "Requirements specification" }
+tipo: definicion
+definicion:
+  es: "El artefacto, normalmente un documento, que recoge los requisitos elegidos para el proyecto. Es el acuerdo entre quienes lo encargan y quienes lo desarrollan. Su detalle y su formalidad dependen del proyecto: más cuanto peor es la comunicación entre las dos partes."
+  en: "The artefact, usually a document, that gathers the requirements chosen for the project. It is the agreement between those who order it and those who develop it. Its detail and formality depend on the project: more the worse the communication between the two sides."
+ejemplo:
+  es: "A un equipo ágil con la coordinadora en la misma sala le basta con una lista de historias; si el desarrollo se encarga a una empresa de otro país, hace falta un documento detallado y sin ambigüedades."
+  en: "An agile team with the coordinator in the same room can make do with a list of stories; if development is outsourced to a company in another country, a detailed, unambiguous document is needed."
+alias: { es: ["ERS", "SRS", "documento de requisitos", "catálogo de requisitos", "especificación"], en: ["SRS", "software requirements specification", "requirements document", "specification"] }
+relacionados: [cualidades-de-una-especificacion, plantilla-de-especificacion, historia-de-usuario]
+errores:
+  - es: "Pensar que más detalle siempre es mejor: tan peligroso es documentar de menos como gastar el presupuesto en un documento que nadie necesita."
+    en: "Thinking more detail is always better: documenting too little is as dangerous as spending the budget on a document nobody needs."

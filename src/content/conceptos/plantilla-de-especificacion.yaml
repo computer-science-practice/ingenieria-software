@@ -1,0 +1,7 @@
+nombre: { es: "Plantilla de especificación", en: "Specification template" }
+tipo: definicion
+definicion:
+  es: "Un índice ya hecho de lo que debe contener una especificación, con una explicación de cada apartado. Ayuda a que el documento esté completo y bien estructurado. Las más conocidas son la de la norma IEEE 830 (hoy ISO/IEC/IEEE 29148) y la plantilla Volere."
+  en: "A ready-made table of contents of what a specification should contain, with an explanation of each section. It helps the document to be complete and well structured. The best known are the IEEE 830 standard's (today ISO/IEC/IEEE 29148) and the Volere template."
+alias: { es: ["plantilla Volere", "plantilla IEEE 830"], en: ["Volere template", "IEEE 830 template"] }
+relacionados: [especificacion-de-requisitos, categorias-de-requisitos-no-funcionales]

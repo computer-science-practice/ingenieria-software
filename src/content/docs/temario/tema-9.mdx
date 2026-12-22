@@ -1,0 +1,215 @@
+---
+title: 'Tema 9. Escribir requisitos e historias de usuario'
+description: Cómo se documentan los requisitos, qué cualidades debe tener una especificación, buenas prácticas al escribirlos y las historias de usuario de los métodos ágiles, con sus pruebas de aceptación.
+sidebar:
+  label: '9. Escribir requisitos e historias de usuario'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Ya se sabe qué requisitos entran. Ahora hay que escribirlos, y escribirlos bien: un requisito mal
+escrito se programa mal aunque se haya entendido bien en la reunión. Este tema trata de cómo se
+documentan los requisitos: primero en una especificación clásica, después como historias de usuario,
+la forma habitual en los métodos ágiles. El tema 10 presenta una tercera forma, los casos de uso.
+
+## La especificación de requisitos
+
+<Explica concepto="especificacion-de-requisitos">
+
+La **especificación de requisitos** es el artefacto, normalmente un documento, que recoge los
+requisitos elegidos. Sirve de acuerdo entre quienes encargan el sistema y quienes lo desarrollan, y
+de herramienta para que se entiendan.
+
+Cuánto detalle y cuánta formalidad necesita depende del proyecto, sobre todo de lo fácil que sea
+hablar:
+
+- Si la coordinadora de los polideportivos trabaja en la misma sala que el equipo, como piden algunos
+  métodos ágiles, basta una lista de requisitos con lo justo para recordar de qué se habló.
+- Si el ayuntamiento escribe los requisitos y encarga la programación a una empresa de otro país, con
+  otro horario, hace falta un documento muy detallado y sin ambigüedades, porque preguntar es lento.
+- Si se trata de sustituir un sistema que ya existe, hace falta menos: ante una duda, se mira cómo lo
+  hace el sistema viejo.
+
+También influye lo que cueste cambiar después: el programa que va dentro de un aparato y no se puede
+actualizar necesita unos requisitos mucho más cuidados que una web. Tan peligroso es documentar de
+menos como gastar el presupuesto en un documento que nadie va a leer.
+
+</Explica>
+
+<Explica concepto="cualidades-de-una-especificacion">
+
+¿Qué hace buena a una especificación? La norma IEEE 830, de 1998, lo resumió en ocho cualidades. Hoy la
+sustituye la ISO/IEC/IEEE 29148, que mantiene la misma idea. Aunque pensaba en la cascada, sirve para
+cualquier ciclo de vida:
+
+| Cualidad | Qué significa | Cómo falla |
+|---|---|---|
+| Correcta | Cada requisito es una necesidad real | Se pide algo que nadie necesita |
+| No ambigua | Cada requisito se entiende de una sola forma | "Se puede anular poco antes" |
+| Completa | Están todos los requisitos y todos los casos | No dice qué pasa si llueve |
+| Consistente | Ningún requisito contradice a otro | Uno dice siete días de antelación y otro, un mes |
+| Etiquetada | Cada requisito lleva su importancia y su estabilidad | No se sabe qué es imprescindible |
+| Verificable | Cada requisito se puede comprobar | "La aplicación será rápida" |
+| Modificable | Se puede cambiar fácilmente y sin incoherencias | El mismo dato repetido en cinco sitios |
+| Trazable | Cada requisito se puede seguir en el resto del proyecto | Requisitos sin identificador |
+
+Algunas son difíciles de conseguir del todo. La corrección no se sabe hasta que el sistema funciona y
+las partes interesadas ven cubiertas sus necesidades. La completitud absoluta es imposible, porque las
+combinaciones de situaciones pueden ser infinitas. Para evitar la ambigüedad ayuda un **glosario** que
+defina los términos que podrían entenderse de varias formas, y en casos extremos se usan lenguajes
+formales, como OCL (tema 17).
+
+La **redundancia** no es un error en sí, pero amenaza la modificabilidad: si el mismo dato está en
+cinco sitios y se cambia en cuatro, la especificación deja de ser consistente.
+
+</Explica>
+
+<Explica concepto="trazabilidad">
+
+La **trazabilidad** merece una explicación aparte. Una especificación es trazable si cada requisito
+tiene un identificador claro y se puede seguir hasta todo lo que sale de él: los diseños, el código,
+las pruebas. Importa sobre todo cuando el proyecto ya está avanzado, porque los requisitos cambian. Si
+cambia el plazo para anular sin penalización, la trazabilidad dice que hay que tocar la pantalla de
+anulación, el cálculo de penalizaciones y tres pruebas. Sin ella, hay que buscarlo a ojo, y algo se
+olvida.
+
+</Explica>
+
+## Escribir bien cada requisito
+
+<Explica concepto="buenas-practicas-al-escribir-requisitos">
+
+Unas cuantas prácticas ayudan a conseguir esas cualidades:
+
+1. **Identificadores con significado.** "ANULAR-DOS-HORAS" dice de qué trata; "R-23.4" obliga a
+   buscarlo cada vez.
+2. **El punto de vista de quien usa el sistema.** "Los datos de la reserva se validan y se guardan en
+   la base de datos" es una tarea interna: por sí sola no aporta nada a nadie. Mejor: "el socio
+   reserva una pista libre y la reserva queda a su nombre".
+3. **El detalle justo.** Ni mil requisitos minúsculos ni diez enormes. En un proceso iterativo, los
+   de la próxima iteración se detallan mucho y los lejanos, poco; en cascada, todos con mucho detalle.
+4. **No presuponer la interfaz.** "El socio elige la pista en un desplegable" decide algo que todavía
+   no se ha diseñado y que quizá no es lo mejor. "El socio elige la pista" deja abierta la solución.
+5. **Condiciones de aceptación.** Con cada requisito, cómo se comprobará que se cumple. Es la mejor
+   forma de que sea verificable.
+6. **Una plantilla**, para no olvidar apartados.
+
+</Explica>
+
+<Explica concepto="plantilla-de-especificacion">
+
+Una **plantilla de especificación** es un índice ya hecho de lo que debe contener el documento, con una
+explicación de cada apartado. Las más conocidas son la de la IEEE 830 y la plantilla **Volere**, cuyas
+categorías de requisitos no funcionales ya aparecieron en el tema 6. Volere organiza el documento en
+cinco bloques:
+
+1. **Lo que mueve el proyecto:** su propósito, los clientes y demás partes interesadas, los usuarios.
+2. **Las restricciones:** las obligatorias, los nombres y definiciones (el glosario), los hechos y
+   suposiciones.
+3. **Los requisitos funcionales:** el alcance del proyecto y del producto, y los requisitos
+   funcionales y de datos.
+4. **Los requisitos no funcionales**, por categorías.
+5. **Otras cuestiones:** temas abiertos, soluciones ya hechas, riesgos, costes, migración, formación,
+   ideas para más adelante.
+
+</Explica>
+
+## Historias de usuario
+
+<Explica concepto="historia-de-usuario">
+
+En los métodos ágiles los requisitos se suelen escribir como **historias de usuario**: un requisito
+contado en una frase desde el punto de vista de quien lo necesita. La forma más habitual es:
+
+> Como **[rol]**, quiero **[algo]** para **[beneficio]**.
+
+> Como socio, quiero apuntarme a la lista de espera de una pista llena para poder jugar si alguien
+> anula.
+
+El rol es uno de los [[rol-de-usuario|roles de usuario]] del tema 7; el beneficio explica por qué se
+quiere, y ayuda a priorizar y a buscar otras soluciones.
+
+Una historia tiene tres partes, conocidas como las **tres C**:
+
+- **Tarjeta** (*card*): la frase, escrita a menudo en una tarjeta de cartón. Es solo un recordatorio
+  de que la historia existe, útil para planificar.
+- **Conversación**: las charlas con las partes interesadas en las que se aclaran los detalles.
+- **Confirmación**: las pruebas que dicen cuándo la historia está terminada.
+
+La tarjeta no es la historia: la representa. Su ventaja y su inconveniente son el mismo: todo se apoya
+en hablar. La comunicación es más ágil y los requisitos quedan más cerca de lo que se necesita de
+verdad, pero los detalles no quedan escritos… salvo en las pruebas.
+
+</Explica>
+
+<Explica concepto="pruebas-de-aceptacion">
+
+Lo que se acuerda en las conversaciones se escribe como **pruebas de aceptación**. Se suelen escribir
+con la forma "Dado [situación], cuando [acción], entonces [resultado]". Para la lista de espera:
+
+1. Dado que la pista de las 18:00 está llena, cuando un socio pide apuntarse, entonces queda el
+   último de la lista.
+2. Dado que el socio ya está en la lista, cuando vuelve a pedir apuntarse, entonces se le avisa de que
+   ya está y no se le apunta dos veces.
+3. Dado que hay una lista con socios, cuando alguien anula, entonces se avisa al primero y la reserva
+   queda guardada a su nombre durante 15 minutos.
+4. Dado que el primero tiene la reserva guardada, cuando pasan 15 minutos sin que confirme, entonces la reserva pasa al
+   segundo de la lista.
+5. Dado que la franja ya ha empezado, cuando alguien anula, entonces no se avisa a nadie.
+
+Las pruebas son la parte escrita de la historia, y además en una forma que se puede comprobar; hay
+herramientas que las ejecutan automáticamente. Lo ideal es que las escriban, o al menos las revisen,
+las propias partes interesadas, porque están en su lenguaje.
+
+</Explica>
+
+<Explica concepto="invest">
+
+Para saber si una historia está bien escrita se usa la regla **INVEST**, por las iniciales en inglés de
+sus seis cualidades:
+
+- **Independiente:** se puede hacer sin esperar a otras, en cualquier orden.
+- **Negociable:** es el punto de partida de una conversación, no un contrato cerrado.
+- **Valiosa:** aporta algo a algún usuario o parte interesada.
+- **Estimable:** se entiende lo bastante para estimar su coste.
+- **Pequeña** (*Small*): cabe en una iteración.
+- **Comprobable** (*Testable*): tiene pruebas de aceptación.
+
+"Como socio, quiero que la aplicación sea agradable" no es comprobable. "Como desarrollador, quiero
+crear la tabla de reservas" no es valiosa para nadie fuera del equipo. Ojo: las historias también
+sirven para requisitos no funcionales: "Como responsable de informática, quiero que la aplicación
+funcione en nuestros servidores actuales para no tener que comprar otros" es una historia válida.
+
+</Explica>
+
+<Explica concepto="epica">
+
+Algunas historias son demasiado grandes para una iteración. Se llaman **épicas**, y antes de hacerlas
+hay que dividirlas. Por ejemplo, "como socio, quiero pagar mis reservas" se puede dividir en:
+
+1. Como socio, quiero pagar con tarjeta para no tener que ir a la recepción.
+2. Como socio, quiero pagar con el bono del polideportivo para gastar el saldo que ya tengo.
+3. Como socio, quiero ver lo que he pagado este mes para controlar mi gasto.
+
+Cada una cumple INVEST por separado. La pila del producto (el Product Backlog de Scrum) tiene así
+forma de **iceberg**: arriba, en la parte visible, las historias de la próxima iteración, pequeñas y
+detalladas; abajo, épicas grandes y vagas que ya se dividirán cuando les llegue el turno. Detallarlas
+todas desde el principio sería tiempo perdido, porque las lejanas cambiarán antes de hacerse.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Qué cualidad de una buena especificación incumple cada requisito? "Las reservas se guardarán un
+   tiempo razonable"; "un socio puede reservar con siete días de antelación" junto a "un socio puede
+   reservar con un mes de antelación"; "el sistema calculará el precio" sin decir cómo.
+2. Reescribe con buenas prácticas: "Al pulsar el botón verde de la esquina, el sistema inserta la
+   reserva en la tabla RESERVAS".
+3. Escribe como historia de usuario: la recepción necesita ver todas las reservas del día para saber
+   quién va a llegar.
+4. Escribe tres pruebas de aceptación, con la forma "Dado…, cuando…, entonces…", para la historia
+   "Como socio, quiero anular una reserva para que otro pueda usar la pista".
+5. ¿Qué cualidad de INVEST incumple cada historia? "Como usuario, quiero gestionar todo lo del
+   polideportivo"; "Como socio, quiero que reservar sea rápido"; "Como programador, quiero usar la
+   última versión de Java".
