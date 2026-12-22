@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reutilizacion
+enunciado:
+  es: Antes de hacer la primera aplicación de reservas, un equipo decide hacer una pieza genérica de reservas
+    que sirva "para cualquier cosa que se reserve". ¿Qué consejo clásico incumple?
+  en: Before making its first booking app, a team decides to make a generic booking piece that works "for
+    anything that can be booked". Which classic advice does it break?
+opciones:
+- texto:
+    es: No reutilizar nunca piezas propias
+    en: Never reuse your own pieces
+  porque:
+    es: No es un consejo de la reutilización.
+    en: It is not reuse advice.
+- texto:
+    es: Hacer primero las pruebas y luego el código
+    en: Write the tests first and then the code
+  porque:
+    es: No tiene que ver con la reutilización.
+    en: It has nothing to do with reuse.
+- texto:
+    es: Usar siempre un servicio en vez de un componente
+    en: Always use a service instead of a component
+  porque:
+    es: No es un consejo del tema.
+    en: It is not advice from the topic.
+- texto:
+    es: No hacer genérico algo hasta haberlo resuelto bien una vez
+    en: Do not make something generic until you have solved it well once
+  correcta: true
+  porque:
+    es: Sin un caso concreto no se sabe qué tiene que ser general.
+    en: Without a concrete case you do not know what must be general.
+pistas:
+- es: ¿Sabe ya qué tiene que ser general?
+  en: Does it already know what must be general?
+explicacion:
+  es: Hacer una pieza [[reutilizacion|reutilizable]] cuesta más, y sin un caso concreto resuelto no se
+    sabe qué generalizar.
+  en: Making a [[reutilizacion|reusable]] piece costs more, and without a solved concrete case you do
+    not know what to generalise.

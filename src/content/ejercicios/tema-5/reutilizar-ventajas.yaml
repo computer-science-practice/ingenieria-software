@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reutilizacion
+enunciado:
+  es: ¿Cuáles son ventajas de reutilizar una pieza ya hecha?
+  en: Which are advantages of reusing an existing piece?
+opciones:
+- texto:
+    es: Se termina antes
+    en: You finish sooner
+  correcta: true
+  porque:
+    es: Hay menos que hacer.
+    en: There is less to do.
+- texto:
+    es: Cuesta menos
+    en: It costs less
+  correcta: true
+  porque:
+    es: El coste se reparte entre quienes la usan.
+    en: The cost is shared among its users.
+- texto:
+    es: Falla menos
+    en: It fails less
+  correcta: true
+  porque:
+    es: Ya se ha usado y probado.
+    en: It has already been used and tested.
+- texto:
+    es: Nunca hay que actualizarla
+    en: It never needs updating
+  porque:
+    es: Hay que llevar el control de las versiones.
+    en: Versions have to be tracked.
+pistas:
+- es: Piensa en tiempo, dinero y errores.
+  en: Think about time, money and errors.
+explicacion:
+  es: La [[reutilizacion|reutilización]] termina antes, cuesta menos, falla menos y da piezas mejores,
+    pero tiene costes propios.
+  en: '[[reutilizacion|Reuse]] finishes sooner, costs less, fails less and gives better pieces, but has
+    its own costs.'

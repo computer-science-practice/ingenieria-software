@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- reutilizacion
+enunciado:
+  es: ¿Con cuál de estas actualizaciones de una pieza hay que revisar tu código antes de instalarla?
+  en: Which of these updates of a piece requires checking your code before installing it?
+opciones:
+- texto:
+    es: De la 2.3.1 a la 3.0.0
+    en: From 2.3.1 to 3.0.0
+  correcta: true
+  porque:
+    es: 'Cambia la parte mayor: hay un cambio incompatible.'
+    en: 'The major part changes: there is an incompatible change.'
+- texto:
+    es: De la 2.3.1 a la 2.3.9
+    en: From 2.3.1 to 2.3.9
+  porque:
+    es: Solo son correcciones.
+    en: They are only fixes.
+- texto:
+    es: De la 2.3.1 a la 2.4.0
+    en: From 2.3.1 to 2.4.0
+  porque:
+    es: Añade algo compatible.
+    en: It adds something compatible.
+- texto:
+    es: De la 2.3.1 a la 2.3.2
+    en: From 2.3.1 to 2.3.2
+  porque:
+    es: Solo corrige un error.
+    en: It only fixes a bug.
+pistas:
+- es: ¿Qué parte del número avisa de que algo se puede romper?
+  en: Which part of the number warns that something may break?
+explicacion:
+  es: En el versionado semántico, la parte mayor sube con los cambios incompatibles. Ver [[reutilizacion|reutilización]].
+  en: In semantic versioning, the major part goes up with incompatible changes. See [[reutilizacion|reuse]].

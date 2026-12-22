@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- patron
+enunciado:
+  es: ¿Qué cuatro partes tiene, como mínimo, la descripción de un patrón?
+  en: What four parts does a pattern description have, at least?
+opciones:
+- texto:
+    es: Nombre, problema, solución y consecuencias
+    en: Name, problem, solution and consequences
+  correcta: true
+  porque:
+    es: Son las cuatro.
+    en: Those are the four.
+- texto:
+    es: Problema, requisitos, diseño y código
+    en: Problem, requirements, design and code
+  porque:
+    es: Faltan el nombre y las consecuencias.
+    en: Name and consequences are missing.
+- texto:
+    es: Nombre, código, pruebas y autor
+    en: Name, code, tests and author
+  porque:
+    es: Un patrón no es código.
+    en: A pattern is not code.
+- texto:
+    es: Interfaz, contrato, versión y licencia
+    en: Interface, contract, version and licence
+  porque:
+    es: Eso describe más bien un componente.
+    en: That rather describes a component.
+pistas:
+- es: Las consecuencias dicen cuándo conviene.
+  en: The consequences say when it is worth it.
+explicacion:
+  es: Un [[patron|patrón]] se documenta con nombre, problema, solución y consecuencias.
+  en: A [[patron|pattern]] is documented with name, problem, solution and consequences.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- patron
+enunciado:
+  es: ¿Qué consecuencia tiene aplicar el patrón Estado a una reserva que puede estar pendiente, pagada
+    o anulada?
+  en: What consequence does applying the State pattern to a booking that can be pending, paid or cancelled
+    have?
+opciones:
+- texto:
+    es: Cada operación se llena de condiciones
+    en: Each operation fills with conditions
+  porque:
+    es: Es justo lo que evita.
+    en: That is exactly what it avoids.
+- texto:
+    es: Ya no hace falta probar los estados
+    en: States no longer need testing
+  porque:
+    es: Hay que probarlos igual.
+    en: They still need testing.
+- texto:
+    es: Añadir un estado es fácil, a cambio de tener más clases
+    en: Adding a state is easy, at the cost of more classes
+  correcta: true
+  porque:
+    es: Cada estado es un objeto con su comportamiento.
+    en: Each state is an object with its behaviour.
+- texto:
+    es: Desaparecen todas las clases de la aplicación
+    en: All the app's classes disappear
+  porque:
+    es: 'Al contrario: hay más clases.'
+    en: 'The opposite: there are more classes.'
+pistas:
+- es: ¿Qué se gana y qué se paga?
+  en: What is gained and what is paid?
+explicacion:
+  es: Las consecuencias de un [[patron|patrón]] dicen qué se gana y qué se paga, para saber cuándo conviene.
+  en: A [[patron|pattern's]] consequences say what is gained and what is paid, so you know when it is
+    worth it.

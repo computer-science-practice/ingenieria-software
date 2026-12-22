@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- patron
+enunciado:
+  es: ¿Cómo se conoce a los autores del libro Design Patterns, de 1994?
+  en: How are the authors of the 1994 book Design Patterns known?
+opciones:
+- texto:
+    es: Los firmantes del manifiesto
+    en: The manifesto signatories
+  porque:
+    es: El manifiesto ágil es de 2001.
+    en: The agile manifesto is from 2001.
+- texto:
+    es: Los autores de UML
+    en: The authors of UML
+  porque:
+    es: Esos son Jacobson, Booch y Rumbaugh.
+    en: Those are Jacobson, Booch and Rumbaugh.
+- texto:
+    es: La banda de los cuatro
+    en: The Gang of Four
+  correcta: true
+  porque:
+    es: Gamma, Helm, Johnson y Vlissides.
+    en: Gamma, Helm, Johnson and Vlissides.
+- texto:
+    es: Los tres amigos
+    en: The three amigos
+  porque:
+    es: No son ellos.
+    en: That is not them.
+pistas:
+- es: En inglés, Gang of Four.
+  en: In English, Gang of Four.
+explicacion:
+  es: Los [[patron|patrones]] se popularizaron en el software con el libro de la banda de los cuatro (GoF).
+  en: '[[patron|Patterns]] became popular in software with the Gang of Four (GoF) book.'

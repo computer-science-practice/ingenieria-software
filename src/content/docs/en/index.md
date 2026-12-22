@@ -40,7 +40,7 @@ order.
 2. [Activities and roles in a project](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. [Life cycles: waterfall, iterative and incremental, agile](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
 4. [Development methods: the Unified Process, Scrum and Métrica 3](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
-5. [Reuse and abstraction: patterns, components, services, models, tools and standards](temario/tema-5/) · [summary](resumen/tema-5/)
+5. [Reuse and abstraction: patterns, components, services, models, tools and standards](temario/tema-5/) · [summary](resumen/tema-5/) · [exercises](ejercicios/tema-5/) · [exam](ejercicios/tema-5/examen/)
 
 ### Requirements
 

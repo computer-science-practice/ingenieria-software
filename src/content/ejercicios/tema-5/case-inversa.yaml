@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- herramienta-case
+enunciado:
+  es: Un equipo recibe un programa viejo sin documentación y usa una herramienta que dibuja su diagrama
+    de clases a partir del código. ¿Qué tipo de herramienta CASE es?
+  en: A team receives an old program with no documentation and uses a tool that draws its class diagram
+    from the code. What kind of CASE tool is it?
+opciones:
+- texto:
+    es: De gestión de la configuración
+    en: Configuration management
+  porque:
+    es: Controla versiones.
+    en: It controls versions.
+- texto:
+    es: De gestión de requisitos
+    en: Requirements management
+  porque:
+    es: Guarda requisitos.
+    en: It stores requirements.
+- texto:
+    es: De modelado
+    en: Modelling
+  porque:
+    es: Dibuja diagramas, pero no a partir del código.
+    en: It draws diagrams, but not from code.
+- texto:
+    es: De ingeniería inversa
+    en: Reverse engineering
+  correcta: true
+  porque:
+    es: Saca modelos de un programa que ya existe.
+    en: It extracts models from an existing program.
+pistas:
+- es: Va del código al modelo, no al revés.
+  en: It goes from code to model, not the other way.
+explicacion:
+  es: Entre las [[herramienta-case|herramientas CASE]], las de ingeniería inversa sacan modelos de un
+    programa existente.
+  en: Among [[herramienta-case|CASE tools]], reverse engineering ones extract models from an existing
+    program.

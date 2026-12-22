@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- reutilizacion
+enunciado:
+  es: Usas la versión 4.1.7 de una pieza y corrigen un error sin cambiar nada más. ¿Qué número tendrá?
+  en: You use version 4.1.7 of a piece and they fix a bug without changing anything else. What number
+    will it have?
+respuestas:
+  es:
+  - 4.1.8
+  en:
+  - 4.1.8
+pistas:
+- es: MAYOR.MENOR.PARCHE.
+  en: MAJOR.MINOR.PATCH.
+explicacion:
+  es: 'Con el versionado semántico, corregir un error sube el parche: 4.1.8. Se puede actualizar sin miedo.
+    Ver [[reutilizacion|reutilización]].'
+  en: 'With semantic versioning, fixing a bug raises the patch: 4.1.8. It can be updated safely. See [[reutilizacion|reuse]].'

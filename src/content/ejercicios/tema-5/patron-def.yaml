@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- patron
+enunciado:
+  es: ¿Qué es un patrón?
+  en: What is a pattern?
+opciones:
+- texto:
+    es: Una biblioteca de funciones de diseño
+    en: A library of design functions
+  porque:
+    es: Una biblioteca es código; un patrón es una idea.
+    en: A library is code; a pattern is an idea.
+- texto:
+    es: Una solución general, con nombre, a un problema que se repite
+    en: A named, general solution to a recurring problem
+  correcta: true
+  porque:
+    es: Se adapta cada vez que se aplica.
+    en: It is adapted each time it is applied.
+- texto:
+    es: Un diagrama UML obligatorio en cada proyecto
+    en: A UML diagram required in every project
+  porque:
+    es: No es obligatorio ni es un diagrama.
+    en: It is not mandatory or a diagram.
+- texto:
+    es: Una clase que se copia tal cual en cada proyecto
+    en: A class copied as is into every project
+  porque:
+    es: 'No es código concreto: es una plantilla.'
+    en: 'It is not concrete code: it is a template.'
+pistas:
+- es: Se reutiliza la idea, no el código.
+  en: The idea is reused, not the code.
+explicacion:
+  es: Un [[patron|patrón]] es una solución general con nombre a un problema que se repite; se documenta
+    con nombre, problema, solución y consecuencias.
+  en: A [[patron|pattern]] is a named general solution to a recurring problem; it is documented with name,
+    problem, solution and consequences.

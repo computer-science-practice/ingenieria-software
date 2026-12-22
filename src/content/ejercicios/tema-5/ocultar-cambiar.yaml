@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- interfaz-e-implementacion
+enunciado:
+  es: El equipo de un componente cambia cómo calcula por dentro los días libres, sin tocar sus operaciones.
+    ¿Qué tienen que cambiar quienes lo usan?
+  en: A component's team changes how it calculates free days inside, without touching its operations.
+    What must its users change?
+opciones:
+- texto:
+    es: Su propia implementación del cálculo
+    en: Their own implementation of the calculation
+  porque:
+    es: 'No calculan nada: lo hace el componente.'
+    en: 'They calculate nothing: the component does.'
+- texto:
+    es: Todas las llamadas al componente
+    en: All calls to the component
+  porque:
+    es: Las operaciones no han cambiado.
+    en: The operations have not changed.
+- texto:
+    es: 'Nada: solo ha cambiado la implementación'
+    en: 'Nothing: only the implementation changed'
+  correcta: true
+  porque:
+    es: La ocultación de información lo permite.
+    en: Information hiding makes this possible.
+- texto:
+    es: Solo la documentación
+    en: Only the documentation
+  porque:
+    es: No tienen nada que cambiar.
+    en: They have nothing to change.
+pistas:
+- es: ¿Ha cambiado lo que ven?
+  en: Has what they see changed?
+explicacion:
+  es: Separar [[interfaz-e-implementacion|interfaz e implementación]] permite cambiar una pieza por dentro
+    sin romper los sistemas que la usan.
+  en: Separating [[interfaz-e-implementacion|interface and implementation]] allows changing a piece inside
+    without breaking the systems using it.

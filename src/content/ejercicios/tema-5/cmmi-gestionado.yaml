@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cmmi
+enunciado:
+  es: 'Una empresa no documenta cómo trabaja: cada jefe de proyecto planifica a su manera, pero todos
+    planifican y siguen sus proyectos. ¿En qué nivel de CMMI está?'
+  en: 'A company does not document how it works: each project manager plans their own way, but all plan
+    and track their projects. Which CMMI level is it at?'
+opciones:
+- texto:
+    es: 3, definido
+    en: 3, defined
+  porque:
+    es: Falta un proceso común documentado.
+    en: A common documented process is missing.
+- texto:
+    es: 1, inicial
+    en: 1, initial
+  porque:
+    es: Ya planifican y siguen los proyectos.
+    en: They already plan and track projects.
+- texto:
+    es: 4, gestionado cuantitativamente
+    en: 4, quantitatively managed
+  porque:
+    es: No se mide el proceso.
+    en: The process is not measured.
+- texto:
+    es: 2, gestionado
+    en: 2, managed
+  correcta: true
+  porque:
+    es: Cada proyecto se planifica y se sigue.
+    en: Each project is planned and tracked.
+pistas:
+- es: ¿Hay un proceso de la organización que sigan todos?
+  en: Is there an organisation-wide process everyone follows?
+explicacion:
+  es: En el nivel 2 del [[cmmi|CMMI]] cada proyecto se planifica y se sigue; para el 3 falta un proceso
+    propio y documentado que sigan todos.
+  en: At [[cmmi|CMMI]] level 2 each project is planned and tracked; level 3 needs its own documented process
+    that everyone follows.

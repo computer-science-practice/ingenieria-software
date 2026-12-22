@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- herramienta-case
+enunciado:
+  es: ¿Qué hace un entorno de integración continua?
+  en: What does a continuous integration environment do?
+opciones:
+- texto:
+    es: Junta versiones, construcción y pruebas para comprobar cada cambio solo
+    en: It joins versions, build and tests to check each change automatically
+  correcta: true
+  porque:
+    es: Las herramientas valen más integradas.
+    en: Tools are worth more when integrated.
+- texto:
+    es: Saca modelos a partir de un programa existente
+    en: It extracts models from an existing program
+  porque:
+    es: Eso es ingeniería inversa.
+    en: That is reverse engineering.
+- texto:
+    es: Dibuja diagramas UML comprobando que están bien formados
+    en: It draws UML diagrams checking they are well-formed
+  porque:
+    es: Eso es una herramienta de modelado.
+    en: That is a modelling tool.
+- texto:
+    es: Planifica el proyecto y sigue los riesgos
+    en: It plans the project and tracks risks
+  porque:
+    es: Eso es gestión del proyecto.
+    en: That is project management.
+pistas:
+- es: Se integran varias herramientas.
+  en: Several tools are integrated.
+explicacion:
+  es: Las [[herramienta-case|herramientas CASE]] valen más integradas; la integración continua comprueba
+    cada cambio de forma automática.
+  en: '[[herramienta-case|CASE tools]] are worth more when integrated; continuous integration checks each
+    change automatically.'

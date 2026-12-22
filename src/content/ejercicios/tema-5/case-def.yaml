@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- herramienta-case
+enunciado:
+  es: ¿Qué son las herramientas CASE?
+  en: What are CASE tools?
+opciones:
+- texto:
+    es: Piezas reutilizables de código
+    en: Reusable pieces of code
+  porque:
+    es: No se reutilizan dentro del sistema.
+    en: They are not reused inside the system.
+- texto:
+    es: Normas del IEEE sobre calidad
+    en: IEEE quality standards
+  porque:
+    es: No son normas.
+    en: They are not standards.
+- texto:
+    es: Métodos de desarrollo para proyectos grandes
+    en: Development methods for large projects
+  porque:
+    es: Son programas, no métodos.
+    en: They are programs, not methods.
+- texto:
+    es: Programas que ayudan a aplicar la ingeniería del software
+    en: Programs that help apply software engineering
+  correcta: true
+  porque:
+    es: Ingeniería del software asistida por ordenador.
+    en: Computer Aided Software Engineering.
+pistas:
+- es: 'CASE: Computer Aided Software Engineering.'
+  en: 'CASE: Computer Aided Software Engineering.'
+explicacion:
+  es: Las [[herramienta-case|herramientas CASE]] apoyan la gestión, los requisitos, el modelado, la programación,
+    las pruebas y la configuración.
+  en: '[[herramienta-case|CASE tools]] support management, requirements, modelling, programming, testing
+    and configuration.'

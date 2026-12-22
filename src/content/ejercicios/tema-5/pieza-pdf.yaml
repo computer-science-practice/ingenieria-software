@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- biblioteca-o-marco
+- componente
+- servicio
+enunciado:
+  es: ¿Qué tipo de pieza es? Unas clases para crear documentos PDF; tu programa usa solo la que dibuja
+    tablas.
+  en: What kind of piece is it? Some classes to create PDF documents; your program uses only the one that
+    draws tables.
+opciones:
+- texto:
+    es: Un servicio
+    en: A service
+  porque:
+    es: Se ejecuta en otro sistema y se llama a distancia.
+    en: It runs on another system and is called remotely.
+- texto:
+    es: Un componente
+    en: A component
+  porque:
+    es: Una pieza entera que se despliega dentro de tu sistema.
+    en: A whole piece deployed inside your system.
+- texto:
+    es: Una biblioteca
+    en: A library
+  correcta: true
+  porque:
+    es: Tu código la llama cuando la necesita.
+    en: Your code calls it when needed.
+- texto:
+    es: Un marco de trabajo
+    en: A framework
+  porque:
+    es: Da el esqueleto y llama a tu código.
+    en: It gives the skeleton and calls your code.
+pistas:
+- es: ¿Quién llama a quién? ¿Dónde se ejecuta? ¿Se puede usar una parte suelta?
+  en: Who calls whom? Where does it run? Can a loose part be used?
+explicacion:
+  es: Con una [[biblioteca-o-marco|biblioteca]] tu código la llama; un marco llama a tu código; un [[componente|componente]]
+    se usa entero dentro de tu sistema; un [[servicio|servicio]] se ejecuta en otro sistema.
+  en: With a [[biblioteca-o-marco|library]] your code calls it; a framework calls your code; a [[componente|component]]
+    is used whole inside your system; a [[servicio|service]] runs on another system.

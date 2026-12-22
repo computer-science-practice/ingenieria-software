@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- biblioteca-o-marco
+enunciado:
+  es: ¿Cuál es el principal riesgo de construir una aplicación sobre un marco de trabajo?
+  en: What is the main risk of building an app on a framework?
+opciones:
+- texto:
+    es: 'Depende mucho de él: cambiar de marco es casi rehacerla'
+    en: 'It depends heavily on it: changing framework nearly means rebuilding it'
+  correcta: true
+  porque:
+    es: El marco da el esqueleto.
+    en: The framework gives the skeleton.
+- texto:
+    es: Que hay que llamarlo desde tu código en cada operación
+    en: That your code must call it in every operation
+  porque:
+    es: Es el marco el que llama a tu código.
+    en: The framework calls your code.
+- texto:
+    es: Que se ejecuta en otro sistema y puede caerse
+    en: That it runs on another system and may go down
+  porque:
+    es: Eso es un servicio.
+    en: That is a service.
+- texto:
+    es: Que no se puede usar con Java
+    en: That it cannot be used with Java
+  porque:
+    es: No hay tal limitación.
+    en: There is no such limitation.
+pistas:
+- es: ¿Qué pone el marco?
+  en: What does the framework provide?
+explicacion:
+  es: 'Un [[biblioteca-o-marco|marco]] reutiliza también el diseño, a cambio de una gran dependencia:
+    cambiarlo es casi rehacer la aplicación.'
+  en: 'A [[biblioteca-o-marco|framework]] also reuses design, in exchange for heavy dependence: changing
+    it nearly means rebuilding the app.'

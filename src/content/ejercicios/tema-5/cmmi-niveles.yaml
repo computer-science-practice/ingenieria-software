@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- cmmi
+enunciado:
+  es: ¿Cuántos niveles de madurez define el CMMI?
+  en: How many maturity levels does CMMI define?
+respuestas:
+  es:
+  - '5'
+  - cinco
+  en:
+  - '5'
+  - five
+pistas:
+- es: Del inicial al de optimización.
+  en: From initial to optimising.
+explicacion:
+  es: 'El [[cmmi|CMMI]] define cinco niveles: inicial, gestionado, definido, gestionado cuantitativamente
+    y en optimización.'
+  en: '[[cmmi|CMMI]] defines five levels: initial, managed, defined, quantitatively managed and optimising.'

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- mda
+enunciado:
+  es: ¿A qué nivel de MDA pertenece esta frase? "Una clase `Reserva` con la operación `anular()`."
+  en: Which MDA level does this sentence belong to? "A `Reserva` class with an `anular()` operation."
+opciones:
+- texto:
+    es: PSM
+    en: PSM
+  porque:
+    es: Para una tecnología concreta.
+    en: For a specific technology.
+- texto:
+    es: CIM
+    en: CIM
+  porque:
+    es: Modelo del dominio, sin ordenadores.
+    en: Domain model, with no computers.
+- texto:
+    es: PIM
+    en: PIM
+  correcta: true
+  porque:
+    es: Software, pero sin tecnología concreta.
+    en: Software, but with no specific technology.
+pistas:
+- es: ¿Habla de ordenadores? ¿Nombra una tecnología concreta?
+  en: Does it mention computers? Does it name a specific technology?
+explicacion:
+  es: '[[mda|MDA]] tiene tres niveles: CIM (el dominio), PIM (software sin plataforma) y PSM (para una
+    plataforma concreta).'
+  en: '[[mda|MDA]] has three levels: CIM (the domain), PIM (software with no platform) and PSM (for a
+    specific platform).'

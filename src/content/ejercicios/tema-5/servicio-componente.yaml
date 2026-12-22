@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- servicio
+- componente
+enunciado:
+  es: Sale una versión nueva del cobro con tarjeta. ¿Qué es cierto?
+  en: A new version of card payment comes out. What is true?
+opciones:
+- texto:
+    es: Si es un servicio, decides tú cuándo instalarla
+    en: If it is a service, you decide when to install it
+  porque:
+    es: Eso pasa con un componente.
+    en: That happens with a component.
+- texto:
+    es: Si es un servicio, se actualiza sin que tú hagas nada
+    en: If it is a service, it is updated without you doing anything
+  correcta: true
+  porque:
+    es: Sigue en el sistema de quien lo ofrece.
+    en: It stays on the provider's system.
+- texto:
+    es: En los dos casos tienes que reprogramar el cobro
+    en: In both cases you must reprogram payment
+  porque:
+    es: No tienes que reprogramar nada.
+    en: You do not have to reprogram anything.
+- texto:
+    es: Si es un componente, se actualiza sola
+    en: If it is a component, it updates itself
+  porque:
+    es: Lo despliegas tú.
+    en: You deploy it.
+pistas:
+- es: ¿Dónde se ejecuta cada uno?
+  en: Where does each one run?
+explicacion:
+  es: Un [[componente|componente]] lo despliegas tú y decides cuándo actualizarlo; un [[servicio|servicio]]
+    lo actualiza quien lo ofrece.
+  en: You deploy a [[componente|component]] and decide when to update it; a [[servicio|service]] is updated
+    by its provider.

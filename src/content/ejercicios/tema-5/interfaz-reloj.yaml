@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interfaz-e-implementacion
+enunciado:
+  es: En un reloj, que funcione a pila o a cuerda es…
+  en: In a watch, whether it runs on a battery or is wound up is…
+opciones:
+- texto:
+    es: implementación
+    en: implementation
+  correcta: true
+  porque:
+    es: Es cómo está hecho por dentro.
+    en: It is how it is made inside.
+- texto:
+    es: interfaz
+    en: interface
+  porque:
+    es: La interfaz es la esfera que dice la hora.
+    en: The interface is the face that tells the time.
+pistas:
+- es: ¿Lo necesita saber quien mira la hora?
+  en: Does someone checking the time need to know it?
+explicacion:
+  es: La [[interfaz-e-implementacion|interfaz]] es lo que se ve; la implementación, cómo está hecho por
+    dentro, y queda oculta.
+  en: The [[interfaz-e-implementacion|interface]] is what is seen; the implementation, how it is made
+    inside, which stays hidden.

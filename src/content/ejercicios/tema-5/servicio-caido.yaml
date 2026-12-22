@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- servicio
+enunciado:
+  es: El servicio de cobro del banco deja de funcionar una tarde. ¿Qué es cierto?
+  en: The bank's payment service stops working one afternoon. What is true?
+opciones:
+- texto:
+    es: La aplicación cobra igual, porque lleva el código dentro
+    en: The app charges anyway, because it has the code inside
+  porque:
+    es: Un servicio no se lleva dentro.
+    en: A service is not carried inside.
+- texto:
+    es: Hay que instalar una versión anterior del servicio
+    en: A previous version of the service must be installed
+  porque:
+    es: No lo instalas tú.
+    en: You do not install it.
+- texto:
+    es: Es un error de la aplicación de reservas
+    en: It is a booking app error
+  porque:
+    es: El fallo está en el sistema del banco.
+    en: The fault is in the bank's system.
+- texto:
+    es: La aplicación no puede cobrar, aunque no haya cambiado
+    en: The app cannot charge, though it has not changed
+  correcta: true
+  porque:
+    es: Depende de que el servicio funcione.
+    en: It depends on the service working.
+pistas:
+- es: ¿Dónde se ejecuta el cobro?
+  en: Where does the payment run?
+explicacion:
+  es: 'Un [[servicio|servicio]] sigue en el sistema de quien lo ofrece: tu aplicación no cambia, pero
+    depende de que funcione.'
+  en: 'A [[servicio|service]] stays on its provider''s system: your app does not change, but depends on
+    it working.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cmmi
+enunciado:
+  es: Una empresa mide su proceso con números y lo controla, pero no usa las medidas para mejorarlo. ¿Qué
+    le falta para el nivel más alto del CMMI?
+  en: A company measures its process with numbers and controls it, but does not use the measurements to
+    improve it. What does it need for the highest CMMI level?
+opciones:
+- texto:
+    es: Planificar y seguir cada proyecto
+    en: Planning and tracking each project
+  porque:
+    es: Eso ya es nivel 2.
+    en: That is already level 2.
+- texto:
+    es: Tener un proceso propio documentado
+    en: Having its own documented process
+  porque:
+    es: Eso ya es nivel 3.
+    en: That is already level 3.
+- texto:
+    es: Elegir un método concreto, como Scrum
+    en: Choosing a specific method, such as Scrum
+  porque:
+    es: El CMMI no dice qué método seguir.
+    en: CMMI does not say which method to follow.
+- texto:
+    es: Usar las medidas para mejorar el proceso
+    en: Using measurements to improve the process
+  correcta: true
+  porque:
+    es: Es el nivel 5, en optimización.
+    en: It is level 5, optimising.
+pistas:
+- es: Está en el nivel 4.
+  en: It is at level 4.
+explicacion:
+  es: 'El [[cmmi|CMMI]] no impone un método: dice qué tiene que conseguir el proceso. En el nivel 5 las
+    medidas se usan para mejorar.'
+  en: '[[cmmi|CMMI]] does not impose a method: it says what the process must achieve. At level 5 measurements
+    are used to improve.'

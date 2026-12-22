@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mda
+enunciado:
+  es: Dentro de diez años cambia la tecnología con que se hizo la aplicación de reservas, que se desarrolló
+    con MDA. ¿Qué se aprovecha?
+  en: In ten years the technology the booking app was built with changes; it was developed with MDA. What
+    can be reused?
+opciones:
+- texto:
+    es: El PIM, con reglas para la plataforma nueva
+    en: The PIM, with rules for the new platform
+  correcta: true
+  porque:
+    es: El PIM no depende de la plataforma.
+    en: The PIM does not depend on the platform.
+- texto:
+    es: El PSM, que vale para cualquier plataforma
+    en: The PSM, which works for any platform
+  porque:
+    es: El PSM es de una plataforma concreta.
+    en: The PSM is for a specific platform.
+- texto:
+    es: Solo el código generado
+    en: Only the generated code
+  porque:
+    es: El código es de la tecnología vieja.
+    en: The code is for the old technology.
+- texto:
+    es: 'Nada: hay que empezar de cero'
+    en: 'Nothing: it must start from scratch'
+  porque:
+    es: El modelo sigue valiendo.
+    en: The model is still valid.
+pistas:
+- es: ¿Qué modelo no habla de tecnología pero ya es software?
+  en: Which model does not mention technology but is already software?
+explicacion:
+  es: 'En [[mda|MDA]], el PIM pasa a un PSM con reglas de transformación, una por plataforma: si cambia
+    la tecnología, el modelo sigue valiendo.'
+  en: 'In [[mda|MDA]], the PIM becomes a PSM with transformation rules, one per platform: if technology
+    changes, the model is still valid.'

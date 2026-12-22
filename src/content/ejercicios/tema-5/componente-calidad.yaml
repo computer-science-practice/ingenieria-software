@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- componente
+enunciado:
+  es: ¿Por qué quien hace un componente tiene que cuidar su calidad más que en una clase normal?
+  en: Why must someone making a component care more about its quality than for a normal class?
+opciones:
+- texto:
+    es: Porque nadie puede leer su interfaz
+    en: Because nobody can read its interface
+  porque:
+    es: La interfaz es lo que se ve.
+    en: The interface is what is visible.
+- texto:
+    es: Porque un componente se ejecuta en otro sistema
+    en: Because a component runs on another system
+  porque:
+    es: Eso es un servicio.
+    en: That is a service.
+- texto:
+    es: Porque los componentes no se pueden probar
+    en: Because components cannot be tested
+  porque:
+    es: Sí se pueden probar.
+    en: They can be tested.
+- texto:
+    es: No sabe quién lo usará, y sus errores se reparten
+    en: They do not know who will use it, and its bugs spread
+  correcta: true
+  porque:
+    es: Tiene que aguantar un mal uso.
+    en: It must withstand misuse.
+pistas:
+- es: Piensa en quién lo usará.
+  en: Think about who will use it.
+explicacion:
+  es: 'Un [[componente|componente]] se piensa para que lo usen otros: tiene que aguantar un mal uso, y
+    sus errores se reparten.'
+  en: 'A [[componente|component]] is designed for others to use: it must withstand misuse, and its bugs
+    spread.'

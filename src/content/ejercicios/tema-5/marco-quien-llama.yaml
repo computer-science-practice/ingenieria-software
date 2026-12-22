@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- biblioteca-o-marco
+enunciado:
+  es: ¿Qué diferencia a un marco de trabajo de una biblioteca?
+  en: What sets a framework apart from a library?
+opciones:
+- texto:
+    es: El lenguaje en que están escritos
+    en: The language they are written in
+  porque:
+    es: Pueden estar escritos en el mismo lenguaje.
+    en: They can be written in the same language.
+- texto:
+    es: Dónde se ejecuta cada uno
+    en: Where each one runs
+  porque:
+    es: Eso sería un servicio.
+    en: That would be a service.
+- texto:
+    es: Cuántas clases tiene cada uno
+    en: How many classes each has
+  porque:
+    es: No es lo que los distingue.
+    en: That is not what tells them apart.
+- texto:
+    es: Quién llama a quién
+    en: Who calls whom
+  correcta: true
+  porque:
+    es: Es quién llama a quién.
+    en: It is who calls whom.
+pistas:
+- es: Piensa en una petición que llega del navegador.
+  en: Think of a request arriving from the browser.
+explicacion:
+  es: Con una [[biblioteca-o-marco|biblioteca]] tu código la llama; con un marco, el marco llama a tu
+    código y te da el esqueleto.
+  en: With a [[biblioteca-o-marco|library]] your code calls it; with a framework, the framework calls
+    your code and gives you the skeleton.

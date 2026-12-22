@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ingenieria-dirigida-por-modelos
+enunciado:
+  es: En la ingeniería dirigida por modelos, cambia lo que tiene que hacer el sistema. ¿Qué se hace?
+  en: In model-driven engineering, what the system must do changes. What is done?
+opciones:
+- texto:
+    es: Se cambia la plataforma
+    en: The platform is changed
+  porque:
+    es: Cambia lo que hace, no la tecnología.
+    en: What it does changes, not the technology.
+- texto:
+    es: Se cambia el código y se actualiza el modelo a mano
+    en: The code is changed and the model updated by hand
+  porque:
+    es: El código sale del modelo.
+    en: The code comes from the model.
+- texto:
+    es: Se cambia el modelo y se vuelve a generar el código
+    en: The model is changed and the code regenerated
+  correcta: true
+  porque:
+    es: El artefacto principal es el modelo.
+    en: The main artefact is the model.
+- texto:
+    es: Se cambia solo el código
+    en: Only the code is changed
+  porque:
+    es: Se perdería en la próxima generación.
+    en: It would be lost in the next generation.
+pistas:
+- es: ¿Cuál es el artefacto principal?
+  en: What is the main artefact?
+explicacion:
+  es: En la [[ingenieria-dirigida-por-modelos|ingeniería dirigida por modelos]] los modelos son lo principal;
+    el código se genera a partir de ellos.
+  en: In [[ingenieria-dirigida-por-modelos|model-driven engineering]] models are the main thing; code
+    is generated from them.

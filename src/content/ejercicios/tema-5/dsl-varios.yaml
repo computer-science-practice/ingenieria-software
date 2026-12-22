@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lenguaje-especifico-del-dominio
+enunciado:
+  es: ¿Cuál es la contrapartida de los lenguajes específicos del dominio?
+  en: What is the downside of domain-specific languages?
+opciones:
+- texto:
+    es: Cada uno cubre solo un trozo, y un sistema necesita varios
+    en: Each covers only a piece, and a system needs several
+  correcta: true
+  porque:
+    es: Son cómodos, pero limitados.
+    en: They are convenient, but limited.
+- texto:
+    es: No se pueden combinar con Java
+    en: They cannot be combined with Java
+  porque:
+    es: No hay tal limitación.
+    en: There is no such limitation.
+- texto:
+    es: Solo se pueden usar con diagramas
+    en: They can only be used with diagrams
+  porque:
+    es: Los modelos no tienen por qué ser gráficos.
+    en: Models need not be graphical.
+- texto:
+    es: Son más difíciles que un lenguaje general para su problema
+    en: They are harder than a general language for their problem
+  porque:
+    es: Para su problema son más cómodos.
+    en: For their problem they are more convenient.
+pistas:
+- es: SQL solo sirve para bases de datos.
+  en: SQL only works for databases.
+explicacion:
+  es: Un [[lenguaje-especifico-del-dominio|DSL]] es cómodo para su problema, pero cubre solo un trozo
+    del sistema.
+  en: A [[lenguaje-especifico-del-dominio|DSL]] is convenient for its problem, but covers only a piece
+    of the system.

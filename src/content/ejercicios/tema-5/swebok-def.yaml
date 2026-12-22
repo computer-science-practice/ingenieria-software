@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- swebok
+enunciado:
+  es: ¿Qué recoge el SWEBOK?
+  en: What does SWEBOK contain?
+opciones:
+- texto:
+    es: El conocimiento común de la ingeniería del software
+    en: The common knowledge of software engineering
+  correcta: true
+  porque:
+    es: Organizado en áreas.
+    en: Organised in areas.
+- texto:
+    es: La gestión de proyectos de cualquier tipo
+    en: Management of any kind of project
+  porque:
+    es: Eso es el PMBOK.
+    en: That is PMBOK.
+- texto:
+    es: Los niveles de madurez de una organización
+    en: An organisation's maturity levels
+  porque:
+    es: Eso es el CMMI.
+    en: That is CMMI.
+- texto:
+    es: La notación de los diagramas
+    en: Diagram notation
+  porque:
+    es: Eso es UML.
+    en: That is UML.
+pistas:
+- es: Body of Knowledge.
+  en: Body of Knowledge.
+explicacion:
+  es: El [[swebok|SWEBOK]], de la IEEE Computer Society, recoge lo que la profesión acepta como conocimiento
+    común, en áreas.
+  en: '[[swebok|SWEBOK]], from the IEEE Computer Society, gathers what the profession accepts as common
+    knowledge, in areas.'

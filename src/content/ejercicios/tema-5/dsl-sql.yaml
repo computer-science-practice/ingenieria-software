@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lenguaje-especifico-del-dominio
+enunciado:
+  es: SQL, que solo sirve para consultar bases de datos, es un ejemplo de…
+  en: SQL, which only serves to query databases, is an example of…
+opciones:
+- texto:
+    es: marco de trabajo
+    en: framework
+  porque:
+    es: No da un esqueleto de aplicación.
+    en: It does not give an application skeleton.
+- texto:
+    es: lenguaje específico del dominio
+    en: domain-specific language
+  correcta: true
+  porque:
+    es: Un lenguaje pequeño para un solo tipo de problema.
+    en: A small language for a single kind of problem.
+- texto:
+    es: lenguaje de propósito general
+    en: general-purpose language
+  porque:
+    es: Ese sería Java.
+    en: That would be Java.
+- texto:
+    es: herramienta CASE
+    en: CASE tool
+  porque:
+    es: Es un lenguaje, no una herramienta.
+    en: It is a language, not a tool.
+pistas:
+- es: ¿Sirve para cualquier problema?
+  en: Is it good for any problem?
+explicacion:
+  es: Un [[lenguaje-especifico-del-dominio|lenguaje específico del dominio]] (DSL) es pequeño y cómodo
+    para un solo tipo de problema.
+  en: A [[lenguaje-especifico-del-dominio|domain-specific language]] (DSL) is small and convenient for
+    one kind of problem.

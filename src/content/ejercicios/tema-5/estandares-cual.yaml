@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- swebok
+- cmmi
+- pmbok
+enunciado:
+  es: ¿Qué estándar consultarías para saber qué áreas acepta la profesión como conocimiento de la ingeniería
+    del software?
+  en: Which standard would you consult to know which areas the profession accepts as software engineering
+    knowledge?
+opciones:
+- texto:
+    es: CMMI
+    en: CMMI
+  porque:
+    es: Evalúa la madurez del proceso de una organización.
+    en: It assesses an organisation's process maturity.
+- texto:
+    es: UML
+    en: UML
+  porque:
+    es: Es una notación de modelado.
+    en: It is a modelling notation.
+- texto:
+    es: PMBOK
+    en: PMBOK
+  porque:
+    es: Es de gestión de proyectos de cualquier tipo.
+    en: It is about managing projects of any kind.
+- texto:
+    es: SWEBOK
+    en: SWEBOK
+  correcta: true
+  porque:
+    es: Recoge el conocimiento común de la profesión.
+    en: It gathers the profession's common knowledge.
+pistas:
+- es: Body of Knowledge, pero de software.
+  en: Body of Knowledge, but for software.
+explicacion:
+  es: El [[swebok|SWEBOK]] recoge el conocimiento; el [[cmmi|CMMI]] mide la madurez del proceso; el [[pmbok|PMBOK]]
+    guía la gestión de proyectos.
+  en: '[[swebok|SWEBOK]] gathers knowledge; [[cmmi|CMMI]] measures process maturity; [[pmbok|PMBOK]] guides
+    project management.'

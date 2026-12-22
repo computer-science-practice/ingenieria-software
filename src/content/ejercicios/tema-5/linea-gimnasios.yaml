@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- linea-de-productos
+enunciado:
+  es: 'Una empresa vende la aplicación de reservas a ayuntamientos y a gimnasios: mantiene una sola base,
+    y cada cliente activa sus módulos. ¿Qué es?'
+  en: 'A company sells the booking app to councils and gyms: it keeps a single base, and each client activates
+    its modules. What is it?'
+opciones:
+- texto:
+    es: Un marco de trabajo
+    en: A framework
+  porque:
+    es: El marco sirve para hacer aplicaciones distintas, no un producto configurable.
+    en: A framework is for making different apps, not a configurable product.
+- texto:
+    es: Una línea de productos
+    en: A product line
+  correcta: true
+  porque:
+    es: Una base común con partes configurables.
+    en: A common base with configurable parts.
+- texto:
+    es: Un servicio
+    en: A service
+  porque:
+    es: No se dice que se llame a distancia.
+    en: It is not said to be called remotely.
+- texto:
+    es: Un patrón
+    en: A pattern
+  porque:
+    es: Un patrón es una idea, no un producto.
+    en: A pattern is an idea, not a product.
+pistas:
+- es: Como los coches de un mismo modelo.
+  en: Like cars of the same model.
+explicacion:
+  es: Una [[linea-de-productos|línea de productos]] es una familia con base común y partes que se configuran
+    para cada cliente.
+  en: A [[linea-de-productos|product line]] is a family with a common base and parts configured for each
+    client.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- componente
+enunciado:
+  es: ¿Con qué dos cosas se describe un componente?
+  en: What two things describe a component?
+opciones:
+- texto:
+    es: Su código fuente y sus pruebas
+    en: Its source code and its tests
+  porque:
+    es: Su implementación queda oculta.
+    en: Its implementation stays hidden.
+- texto:
+    es: Su nombre y su versión
+    en: Its name and its version
+  porque:
+    es: No describen cómo usarlo.
+    en: They do not describe how to use it.
+- texto:
+    es: Su interfaz y su contrato
+    en: Its interface and its contract
+  correcta: true
+  porque:
+    es: Qué se puede llamar y qué hay que cumplir.
+    en: What can be called and what must be met.
+- texto:
+    es: Sus clases y sus atributos
+    en: Its classes and attributes
+  porque:
+    es: Son implementación.
+    en: They are implementation.
+pistas:
+- es: Lo que se puede llamar y lo que hay que cumplir.
+  en: What can be called and what must be met.
+explicacion:
+  es: Un [[componente|componente]] se describe con su interfaz (operaciones y datos) y su contrato (qué
+    cumplir antes y qué efecto tiene).
+  en: A [[componente|component]] is described by its interface (operations and data) and contract (what
+    to meet beforehand and what effect it has).

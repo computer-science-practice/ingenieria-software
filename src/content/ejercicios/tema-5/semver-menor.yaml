@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- reutilizacion
+enunciado:
+  es: Usas la versión 4.1.7 de una pieza y le añaden una función nueva sin romper las que había. ¿Qué
+    número tendrá?
+  en: You use version 4.1.7 of a piece and they add a new function without breaking existing ones. What
+    number will it have?
+respuestas:
+  es:
+  - 4.2.0
+  en:
+  - 4.2.0
+pistas:
+- es: Sube la parte del medio, y la de después vuelve a cero.
+  en: The middle part goes up, and the one after goes back to zero.
+explicacion:
+  es: 'Una función nueva compatible sube la parte menor y pone el parche a cero: 4.2.0. Ver [[reutilizacion|reutilización]].'
+  en: 'A new compatible function raises the minor part and resets the patch: 4.2.0. See [[reutilizacion|reuse]].'

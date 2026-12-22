@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- reutilizacion
+enunciado:
+  es: La aplicación usa la versión 2.3.1 de una pieza. Salen la 2.3.2, la 2.4.0 y la 3.0.0. ¿Hasta cuál
+    se puede actualizar sin revisar el código que la usa?
+  en: The app uses version 2.3.1 of a piece. 2.3.2, 2.4.0 and 3.0.0 come out. Up to which can it update
+    without checking the code that uses it?
+respuestas:
+  es:
+  - 2.4.0
+  en:
+  - 2.4.0
+pistas:
+- es: La parte mayor avisa de cambios incompatibles.
+  en: The major part warns of incompatible changes.
+explicacion:
+  es: La 2.3.2 corrige y la 2.4.0 añade algo compatible; la 3.0.0 cambia algo de forma incompatible. Ver
+    [[reutilizacion|reutilización]].
+  en: 2.3.2 fixes and 2.4.0 adds something compatible; 3.0.0 changes something incompatibly. See [[reutilizacion|reuse]].

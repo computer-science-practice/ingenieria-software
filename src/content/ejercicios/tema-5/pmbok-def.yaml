@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pmbok
+enunciado:
+  es: ¿Verdadero o falso? El PMBOK es una guía para gestionar proyectos de cualquier tipo, no solo de
+    software.
+  en: True or false? PMBOK is a guide to managing projects of any kind, not only software.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Quién la publica?
+  en: Who publishes it?
+explicacion:
+  es: El [[pmbok|PMBOK]] es del Project Management Institute y vale para cualquier proyecto.
+  en: '[[pmbok|PMBOK]] is from the Project Management Institute and applies to any project.'

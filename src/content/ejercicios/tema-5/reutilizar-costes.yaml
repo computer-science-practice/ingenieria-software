@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- reutilizacion
+enunciado:
+  es: ¿Cuáles de estos son inconvenientes de la reutilización?
+  en: Which of these are drawbacks of reuse?
+opciones:
+- texto:
+    es: Un error de la pieza aparece en todos los sistemas que la usan
+    en: A bug in the piece appears in every system using it
+  correcta: true
+  porque:
+    es: Todos comparten la misma pieza.
+    en: They all share the same piece.
+- texto:
+    es: Se tarda más en terminar el sistema
+    en: The system takes longer to finish
+  porque:
+    es: 'Al revés: hay menos que hacer.'
+    en: 'The opposite: there is less to do.'
+- texto:
+    es: Hacer una pieza reutilizable cuesta más que hacerla para un solo uso
+    en: Making a reusable piece costs more than making it for one use
+  correcta: true
+  porque:
+    es: Tiene que servir en contextos desconocidos.
+    en: It must work in unknown contexts.
+- texto:
+    es: La pieza falla más que una hecha a propósito
+    en: The piece fails more than a purpose-built one
+  porque:
+    es: 'Al revés: ya está probada.'
+    en: 'The opposite: it is already tested.'
+pistas:
+- es: Piensa en quien hace la pieza y en lo que comparten quienes la usan.
+  en: Think about who makes the piece and what its users share.
+explicacion:
+  es: 'La [[reutilizacion|reutilización]] tiene costes: piezas más caras de hacer, errores compartidos,
+    control de versiones y preguntas de quién paga y mantiene.'
+  en: '[[reutilizacion|Reuse]] has costs: pieces costlier to make, shared bugs, version control and questions
+    about who pays and maintains.'
