@@ -1,0 +1,13 @@
+nombre: { es: "Lluvia de ideas", en: "Brainstorming" }
+tipo: metodo
+definicion:
+  es: "Una técnica en grupo para encontrar partes interesadas o requisitos: se reúne a gente con puntos de vista distintos, se proponen todas las ideas posibles sin criticar ninguna, después se agrupan las que se parecen y al final se describe cada una."
+  en: "A group technique for finding stakeholders or requirements: people with different points of view are brought together, every possible idea is proposed without criticising any, then similar ones are grouped and finally each one is described."
+ejemplo:
+  es: "Si alguien dice \"socios\", otro puede añadir \"socios que no han reservado nunca\" y otro \"familiares de un socio\": todo vale en la primera fase."
+  en: "If someone says \"members\", another can add \"members who have never booked\" and another \"relatives of a member\": anything goes in the first phase."
+alias: { es: ["brainstorming", "tormenta de ideas"], en: ["brainstorm"] }
+relacionados: [parte-interesada, rol-de-usuario]
+errores:
+  - es: "Discutir las ideas mientras se proponen: corta la creatividad. Se critican después, al agruparlas."
+    en: "Debating ideas while they are being proposed: it stifles creativity. They are criticised afterwards, when grouping them."

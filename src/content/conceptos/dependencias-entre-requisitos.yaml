@@ -1,0 +1,10 @@
+nombre: { es: "Dependencias entre requisitos", en: "Dependencies between requirements" }
+tipo: definicion
+definicion:
+  es: "Un requisito puede necesitar que otro esté hecho antes, estar incluido en otro o cambiar de coste o de valor según si el otro se hace. Hay que apuntarlas al obtenerlos, porque cuentan al estimar, priorizar y elegir."
+  en: "A requirement may need another to be done first, be included in another, or change in cost or value depending on whether the other is done. They must be noted when eliciting, because they count when estimating, prioritising and selecting."
+ejemplo:
+  es: "\"Avisar a la lista de espera\" necesita que exista \"apuntarse a la lista de espera\". \"Pagar con tarjeta de débito\" cuesta menos si ya está \"pagar con tarjeta de crédito\"."
+  en: "\"Notify the waiting list\" needs \"join the waiting list\" to exist. \"Pay by debit card\" costs less if \"pay by credit card\" is already done."
+alias: { es: ["dependencia entre requisitos", "requisito que depende de otro"], en: ["requirement dependency", "requirement that depends on another"] }
+relacionados: [requisito-candidato]

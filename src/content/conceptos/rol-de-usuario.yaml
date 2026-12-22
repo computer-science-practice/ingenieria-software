@@ -1,0 +1,10 @@
+nombre: { es: "Rol de usuario", en: "User role" }
+tipo: definicion
+definicion:
+  es: "Un grupo de usuarios que usan el sistema de la misma forma y, por eso, tendrán requisitos parecidos. Cada rol se describe en pocas líneas: para qué usa el sistema, con qué frecuencia, cuánto sabe del dominio y cuánto de informática."
+  en: "A group of users who use the system in the same way and will therefore have similar requirements. Each role is described in a few lines: what it uses the system for, how often, how much it knows about the domain and how much about computing."
+ejemplo:
+  es: "\"Recepcionista: usa la aplicación toda la jornada; conoce muy bien las pistas y las normas; maneja con soltura el ordenador; necesita reservar rápido para quien está en el mostrador.\""
+  en: "\"Receptionist: uses the app all day; knows the courts and rules very well; is at ease with computers; needs to book quickly for whoever is at the counter.\""
+alias: { es: ["roles de usuario", "modelado de roles de usuario", "perfil de usuario", "tipo de usuario"], en: ["user roles", "user role modelling", "user profile", "user type"] }
+relacionados: [persona-ficticia, lluvia-de-ideas, parte-interesada]

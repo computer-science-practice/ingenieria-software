@@ -1,0 +1,10 @@
+nombre: { es: "Lista de comprobación de requisitos", en: "Requirements checklist" }
+tipo: metodo
+definicion:
+  es: "Una lista ya hecha de tipos de requisitos que se recorre para no olvidar ninguno. Es especialmente útil para los no funcionales, que no salen solos al describir lo que hace el sistema."
+  en: "A ready-made list of kinds of requirement that is gone through so as not to forget any. It is especially useful for non-functional ones, which do not come up by themselves when describing what the system does."
+ejemplo:
+  es: "Al recorrer la categoría de seguridad de la lista, alguien pregunta \"¿quién puede ver las reservas de otro socio?\", y aparece un requisito que nadie había dicho."
+  en: "Going through the security category of the list, someone asks \"who can see another member's bookings?\", and a requirement nobody had mentioned appears."
+alias: { es: ["listas predefinidas", "checklist", "plantilla de requisitos", "ISO/IEC/IEEE 29148", "IEEE 830"], en: ["checklist", "predefined lists", "requirements template", "ISO/IEC/IEEE 29148", "IEEE 830"] }
+relacionados: [categorias-de-requisitos-no-funcionales]

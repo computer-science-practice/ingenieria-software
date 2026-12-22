@@ -1,0 +1,10 @@
+nombre: { es: "Requisito candidato", en: "Candidate requirement" }
+tipo: definicion
+definicion:
+  es: "Un requisito recogido de una parte interesada que todavía no se ha decidido incluir en el sistema. Los candidatos pueden contradecirse entre sí: elegir entre ellos es parte de la gestión de requisitos."
+  en: "A requirement gathered from a stakeholder that has not yet been chosen for the system. Candidates may contradict each other: choosing between them is part of requirements management."
+ejemplo:
+  es: "Los vecinos piden poder reservar con un mes de antelación; la coordinadora, que no se pueda reservar con más de siete días. Los dos son candidatos, y no pueden entrar los dos."
+  en: "Residents ask to be able to book a month ahead; the coordinator, that nobody can book more than seven days ahead. Both are candidates, and both cannot go in."
+alias: { es: ["requisitos candidatos", "requisitos contradictorios", "conflicto entre requisitos"], en: ["candidate requirements", "conflicting requirements", "requirements conflict"] }
+relacionados: [requisito, parte-interesada, dependencias-entre-requisitos]

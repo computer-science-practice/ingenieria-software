@@ -1,0 +1,207 @@
+---
+title: 'Topic 7. Eliciting requirements'
+description: How stakeholders are found (brainstorming, user roles, personas and representatives) and how their requirements are found out (interviews, questionnaires, observation, prototypes and checklists).
+sidebar:
+  label: '7. Eliciting requirements'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Requirements are not written down anywhere waiting for someone to copy them. They are spread among many
+people, each one knows a part, some cannot explain it and others do not even know they know it. This
+topic explains how they are brought to light: first you find out whom to ask, and then you ask, observe
+and try things out.
+
+## Candidate requirements
+
+<Explica concepto="requisito-candidato">
+
+What this first stage produces are **candidate requirements**: requirements some
+[[parte-interesada|stakeholder]] has asked for, but which have not yet been chosen. They may contradict
+each other, and that is normal:
+
+- Residents ask to be able to book a month ahead, to make sure of getting the court.
+- The coordinator asks that nobody can book more than seven days ahead, so the same people do not
+  always hog the courts.
+
+Both are legitimate candidate requirements, because each answers a real need, but both cannot go in.
+Deciding between them is the work of topic 8. Here the important thing is not to lose any.
+
+</Explica>
+
+That is why elicitation goes in two steps: first the stakeholders are identified, and then their
+requirements. The first step is critical: a forgotten stakeholder can sink the project. If the app is
+paid for with a grant that demands minimum accessibility and nobody takes it into account, in the end
+there is no money.
+
+## Finding the stakeholders
+
+<Explica concepto="lluvia-de-ideas">
+
+At the start there is nowhere to begin, and **brainstorming** is often used. It serves to find
+stakeholders and requirements too. It goes in four steps:
+
+1. **Form the group**, with people in different roles (developers, users, the project manager) so they
+   complement each other.
+2. **Propose ideas**, as many as come to mind, without turns and without criticising any. Building on
+   others' ideas is fine: if someone says "members", another adds "members who have never booked".
+3. **Group:** join ideas that are almost the same. "Whoever orders the app" and "whoever pays for it"
+   may be one; "residents" is something else.
+4. **Refine:** describe each remaining idea a little, until the final list is reached.
+
+The key rule is in step 2: criticising ideas while they are being proposed cuts off the ones that
+would come next. They are criticised in step 3.
+
+</Explica>
+
+<Explica concepto="rol-de-usuario">
+
+There are so many users that they cannot all be asked one by one. The idea of **user roles** is to
+group them by how they use the system, and assume those in the same role will have similar
+requirements. Each role is described in a few lines: what it uses the system for, how often, how much
+it knows about the domain and how much about computing.
+
+- **Receptionist:** uses the app all day; knows the courts and rules very well; is at ease with
+  computers; needs to book quickly for whoever is at the counter.
+- **Occasional member:** books once or twice a month from their phone; does not know the rules by
+  heart; wants to book without thinking.
+- **Coordinator:** logs in rarely, to organise the courts and see how much they are used.
+
+Roles usually come out of a brainstorm.
+
+</Explica>
+
+<Explica concepto="persona-ficticia">
+
+A technique combined with roles is **personas**, spread by the designer Alan Cooper at the end of the
+1990s: for each role a specific person is invented, with a name, an age and a short story.
+
+> Carmen is 71, retired, and plays padel three mornings a week. She has a smartphone but only uses
+> messaging. Until now she booked by phone, and she does not understand why she now has to use an app.
+
+It is easier to ask "would Carmen know how to do this?" than "would an occasional member know how to do
+this?". Putting a face to the role helps you put yourself in their place.
+
+</Explica>
+
+<Explica concepto="representante-de-una-parte-interesada">
+
+Sometimes a stakeholder cannot be reached, and you have to talk to a **representative**: someone who
+speaks on their behalf. They are never as reliable as the stakeholder, because they may know them only
+partly and because they have their own interests. Each kind of representative has its risk:
+
+| Representative | Risk |
+|---|---|
+| The users' boss or manager | Uses the system differently, or not at all; cares more about reports than daily work |
+| The developers themselves | Do not know the daily work and focus on technology |
+| Salespeople | Prioritise what helps sell, and often know the client but not the users |
+| Trainers and support staff | Good representatives: they talk to users daily and know what they find hard |
+
+Developers are only good representatives when they build tools for other developers, and even then they
+have to separate what they want as users from what they feel like programming.
+
+</Explica>
+
+## Finding out the requirements
+
+<Explica concepto="entrevista">
+
+The most used technique is the **interview**: talking directly to the stakeholders. Whether it is
+useful depends on four things:
+
+- **Choosing well whom to interview:** varied people representing every stakeholder, not just the
+  ones closest to hand.
+- **Not asking leading questions.** "Do you want bookings confirmed in under a second?" has only one
+  possible answer. "How long would you find it acceptable to wait?" lets people answer for real.
+- **Not sticking to how things are done today.** If users do not know the app could suggest the court
+  they usually book, they will not ask for it. Possibilities have to be shown.
+- **Explaining what each alternative costs.** To "do you want a warning if it rains?" everyone says
+  yes; to "do you want a warning if it rains, even if it delays payment by phone by two months?" not
+  so many.
+
+</Explica>
+
+<Explica concepto="cuestionario">
+
+A **questionnaire** is a set of closed questions sent to many people at once. Because they are closed,
+they are of little use for discovering new requirements: only what is asked can be answered. But they
+are very useful for refining known ones when there are many users: a survey of 2.000 members says which
+of five possible features interests them most. They are usually used after the interviews.
+
+</Explica>
+
+<Explica concepto="observacion">
+
+Some requirements nobody mentions in an interview because users no longer even notice them.
+**Observation** means watching users while they work:
+
+- The receptionist writes the member's phone number on paper to copy it into another screen: the app
+  should remember it.
+- To see the day's bookings, she opens four menus in a row every time: there should be a shortcut.
+- At the pool it is so noisy that the lifeguard does not hear the phone alert when someone books a
+  lane: the alert has to be seen, not just heard.
+
+You can observe the current system, a partial version of the new one or a prototype. It serves above
+all for usability requirements.
+
+</Explica>
+
+<Explica concepto="prototipo">
+
+A **prototype** is a trial version that imitates what the product will be like. It serves to observe
+users, to help them understand what is being proposed (a prototype is easier to understand than a
+written requirement) and to compare alternatives. A few drawn, linked screens with nothing behind them
+are enough to see whether Carmen can book a court.
+
+What sets a prototype apart is that **it is not part of the final product**: once it has served its
+purpose, it is thrown away. That is why it is made quickly, incomplete and with whatever technology is
+fastest, even if it is not the product's. It must not be confused with the partial version in an
+[[iterativo-e-incremental|incremental]] cycle, which is part of the product. And the temptation to turn
+a prototype into the product because "it already works" must be resisted: it was made with no thought
+for maintaining it.
+
+</Explica>
+
+<Explica concepto="lista-de-comprobacion">
+
+The previous techniques mostly find functional requirements, because people describe what they want to
+do. For the non-functional ones, **checklists** are used: ready-made lists of kinds of requirement that
+are gone through one by one, asking each time "is there anything like this in our system?". The
+[[categorias-de-requisitos-no-funcionales|Volere template categories]] from topic 6 are one; the
+ISO/IEC/IEEE 29148 standard, on requirements engineering, has another.
+
+When security comes up, someone asks "who can see another member's bookings?", and a requirement
+nobody had mentioned appears.
+
+</Explica>
+
+## Dependencies between requirements
+
+<Explica concepto="dependencias-entre-requisitos">
+
+Requirements are rarely independent. When eliciting them it is worth noting how they relate:
+
+- **One needs another:** "notify the waiting list" makes no sense without "join the waiting list", so
+  the second goes first.
+- **One includes another:** if "book any court" is met, "book tennis courts" is met.
+- **One changes the cost of another:** "pay by debit card" costs much less if "pay by credit card" is
+  already done.
+- **One changes the value of another:** "see free courts on a map" is worth little if you cannot book
+  from the map.
+
+All of this counts when estimating, prioritising and selecting, which is the next topic.
+
+</Explica>
+
+## Practice
+
+1. Brainstorm the stakeholders of an app for secondary school pupils to hand in assignments. Group the
+   ones that repeat. Is there any that is not a user?
+2. Describe two user roles of that app and invent a persona for one of them.
+3. Rewrite these interview questions so they do not lead the answer: "Wouldn't it be useful to hand in
+   from your phone?"; "Would you like the system never to go down?".
+4. The head of studies offers to explain what the teachers need. What is the risk? Who might be a
+   better representative?
+5. Prototype or partial version? Some screens made with a drawing tool to show the pupils; the first
+   iteration, in which a real assignment can already be handed in.

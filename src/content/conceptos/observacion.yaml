@@ -1,0 +1,10 @@
+nombre: { es: "Observación", en: "Observation" }
+tipo: metodo
+definicion:
+  es: "Mirar a los usuarios mientras trabajan, con el sistema actual, una versión parcial o un prototipo. Descubre requisitos que nadie diría en una entrevista, sobre todo de usabilidad, porque los usuarios ya ni se dan cuenta de ellos."
+  en: "Watching users while they work, with the current system, a partial version or a prototype. It uncovers requirements nobody would mention in an interview, especially usability ones, because users no longer even notice them."
+ejemplo:
+  es: "Al observar la recepción se ve que la recepcionista apunta en un papel el teléfono del socio para copiarlo en otra pantalla: la aplicación debería recordarlo."
+  en: "Watching reception shows the receptionist writing the member's phone number on paper to copy it into another screen: the app should remember it."
+alias: { es: ["observar a los usuarios", "observación directa", "etnografía"], en: ["user observation", "direct observation", "ethnography"] }
+relacionados: [entrevista, prototipo]

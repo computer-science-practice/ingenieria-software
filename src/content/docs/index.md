@@ -43,7 +43,7 @@ orden.
 ### Requisitos
 
 6. [Requisitos y partes interesadas](temario/tema-6/) · [resumen](resumen/tema-6/)
-7. Cómo se obtienen los requisitos
+7. [Cómo se obtienen los requisitos](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. Valorar, priorizar y elegir
 9. Escribir requisitos e historias de usuario
 10. Casos de uso escritos

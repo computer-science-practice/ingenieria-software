@@ -1,0 +1,10 @@
+nombre: { es: "Cuestionario", en: "Questionnaire" }
+tipo: metodo
+definicion:
+  es: "Preguntas cerradas que se envían a muchas partes interesadas a la vez. Sirven poco para descubrir requisitos nuevos, pero mucho para afinar los que ya se conocen, por ejemplo, para saber cuánto importa cada uno."
+  en: "Closed questions sent to many stakeholders at once. They are of little use for discovering new requirements, but very useful for refining known ones, for example to find out how much each one matters."
+ejemplo:
+  es: "Una encuesta a 2.000 socios para ordenar cinco funciones posibles según lo que les interesan."
+  en: "A survey of 2,000 members to rank five possible features by how much they interest them."
+alias: { es: ["cuestionarios", "encuesta"], en: ["questionnaires", "survey"] }
+relacionados: [entrevista]

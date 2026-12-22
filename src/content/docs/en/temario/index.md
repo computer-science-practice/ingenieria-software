@@ -19,7 +19,7 @@ A full explanation of each topic in the subject. Topics are published one at a t
 ## Requirements
 
 6. [Requirements and stakeholders](tema-6/)
-7. Eliciting requirements
+7. [Eliciting requirements](tema-7/)
 8. Estimating, prioritising and selecting
 9. Writing requirements and user stories
 10. Written use cases

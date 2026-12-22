@@ -1,0 +1,214 @@
+---
+title: 'Tema 7. Cómo se obtienen los requisitos'
+description: Cómo se encuentran las partes interesadas (lluvia de ideas, roles de usuario, personas ficticias y representantes) y cómo se averiguan sus requisitos (entrevistas, cuestionarios, observación, prototipos y listas de comprobación).
+sidebar:
+  label: '7. Cómo se obtienen los requisitos'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Los requisitos no están escritos en ningún sitio esperando a que alguien los copie. Están repartidos
+entre muchas personas, cada una sabe una parte, algunas no saben explicarla y otras ni siquiera saben
+que la saben. Este tema cuenta cómo se sacan a la luz: primero se averigua a quién hay que preguntar y
+después se pregunta, se observa y se prueba.
+
+## Requisitos candidatos
+
+<Explica concepto="requisito-candidato">
+
+Lo que se obtiene en esta primera etapa son **requisitos candidatos**: requisitos que alguna
+[[parte-interesada|parte interesada]] ha pedido, pero que todavía no se ha decidido incluir. Pueden
+contradecirse, y es normal:
+
+- Los vecinos piden poder reservar con un mes de antelación, para asegurarse la pista.
+- La coordinadora pide que no se pueda reservar con más de siete días, para que no acaparen las pistas
+  siempre los mismos.
+
+Los dos son requisitos candidatos legítimos, porque cada uno responde a una necesidad real, pero no
+pueden entrar los dos. Decidir entre ellos es trabajo del tema 8. Aquí lo importante es no perder
+ninguno.
+
+</Explica>
+
+Por eso la obtención va en dos pasos: primero se identifican las partes interesadas y después sus
+requisitos. El primer paso es crítico: una parte interesada olvidada puede hundir el proyecto. Si
+la aplicación se paga con una subvención que exige unos mínimos de accesibilidad y nadie lo tiene en
+cuenta, al final no hay dinero.
+
+## Encontrar a las partes interesadas
+
+<Explica concepto="lluvia-de-ideas">
+
+Al principio no hay por dónde empezar, y suele usarse una **lluvia de ideas** (*brainstorming*). Sirve
+para encontrar partes interesadas y también requisitos. Va en cuatro pasos:
+
+1. **Formar el grupo**, con personas de papeles distintos (desarrolladores, usuarios, la jefa de
+   proyecto) para que se complementen.
+2. **Proponer ideas**, todas las que se ocurran, sin turnos y sin criticar ninguna. Vale apoyarse en
+   las ideas de otros: si alguien dice "socios", otro añade "socios que no han reservado nunca".
+3. **Agrupar:** juntar las ideas que son casi la misma. "Quien encarga la aplicación" y "quien la
+   paga" pueden ser una sola; "vecinos" es otra cosa.
+4. **Refinar:** describir un poco cada idea que queda, hasta tener la lista final.
+
+La regla clave está en el paso 2: criticar las ideas mientras se proponen corta las que vendrían
+después. Se critican en el paso 3.
+
+</Explica>
+
+<Explica concepto="rol-de-usuario">
+
+Los usuarios son tantos que no se puede preguntar a todos uno por uno. La idea de los **roles de
+usuario** es agruparlos según cómo usan el sistema, y suponer que los del mismo rol tendrán requisitos
+parecidos. Cada rol se describe en unas pocas líneas: para qué usa el sistema, con qué frecuencia,
+cuánto sabe del dominio y cuánto de informática.
+
+- **Recepcionista:** usa la aplicación toda la jornada; conoce muy bien las pistas y las normas; maneja
+  con soltura el ordenador; necesita reservar rápido para quien está en el mostrador.
+- **Socio ocasional:** reserva una o dos veces al mes desde el móvil; no conoce las normas de memoria;
+  quiere reservar sin pensar.
+- **Coordinadora:** entra pocas veces, para organizar las pistas y ver cuánto se usan.
+
+Los roles suelen salir de una lluvia de ideas.
+
+</Explica>
+
+<Explica concepto="persona-ficticia">
+
+Una técnica que se combina con los roles es la de las **personas ficticias** (en inglés, *personas*),
+que difundió el diseñador Alan Cooper a finales de los años noventa: para cada rol se inventa una
+persona concreta, con nombre, edad y una pequeña historia.
+
+> Carmen tiene 71 años, está jubilada y juega al pádel tres mañanas por semana. Tiene móvil, pero solo
+> usa la mensajería. Hasta ahora reservaba llamando por teléfono, y no entiende por qué ahora tiene
+> que hacerlo con una aplicación.
+
+Es más fácil preguntarse "¿sabría Carmen hacer esto?" que "¿sabría un socio ocasional hacer esto?".
+Ponerle cara al rol ayuda a ponerse en su lugar.
+
+</Explica>
+
+<Explica concepto="representante-de-una-parte-interesada">
+
+A veces no se puede hablar con una parte interesada, y hay que hacerlo con un **representante**:
+alguien que habla en su nombre. Nunca es tan fiable como la propia parte interesada, porque puede
+conocerla solo en parte y porque tiene sus propios intereses. Cada tipo de representante tiene su
+riesgo:
+
+| Representante | Riesgo |
+|---|---|
+| El jefe o responsable de los usuarios | Usa el sistema de otra forma, o no lo usa; le interesan más los informes que el día a día |
+| Los propios desarrolladores | No conocen el trabajo diario y se fijan en la tecnología |
+| Los comerciales | Priorizan lo que ayuda a vender, y a menudo conocen al cliente pero no a los usuarios |
+| Formadores y personal de soporte | Buenos representantes: hablan con los usuarios a diario y saben qué les cuesta |
+
+Los desarrolladores solo son buenos representantes cuando hacen herramientas para otros
+desarrolladores, y aun así tienen que separar lo que quieren como usuarios de lo que les apetece
+programar.
+
+</Explica>
+
+## Averiguar los requisitos
+
+<Explica concepto="entrevista">
+
+La técnica más usada es la **entrevista**: hablar directamente con las partes interesadas. Que sea útil
+depende de cuatro cosas:
+
+- **Elegir bien a quién se entrevista:** gente variada que represente a todas las partes
+  interesadas, no solo a las que están más a mano.
+- **No hacer preguntas que empujen la respuesta.** "¿Quieres que la reserva se confirme en menos de un
+  segundo?" tiene una sola respuesta posible. "¿Cuánto tiempo te parecería aceptable esperar?" deja
+  contestar de verdad.
+- **No limitarse a cómo se trabaja hoy.** Si los usuarios no saben que la aplicación podría proponerles
+  la pista que suelen reservar, no la pedirán. Hay que enseñar posibilidades.
+- **Explicar lo que cuesta cada alternativa.** A "¿quieres que avise si llueve?" todos dicen que sí;
+  a "¿quieres que avise si llueve, aunque retrase dos meses el pago con el móvil?" ya no tanto.
+
+</Explica>
+
+<Explica concepto="cuestionario">
+
+Un **cuestionario** son preguntas cerradas que se envían a mucha gente a la vez. Por ser cerradas
+sirven poco para descubrir requisitos nuevos: solo se puede contestar lo que se pregunta. Pero sirven
+mucho para afinar los que ya se conocen, cuando hay muchos usuarios: una encuesta a 2.000 socios dice
+cuál de cinco funciones posibles les interesa más. Se suelen usar después de las entrevistas.
+
+</Explica>
+
+<Explica concepto="observacion">
+
+Hay requisitos que nadie dice en una entrevista porque los usuarios ya ni se dan cuenta de ellos. La
+**observación** consiste en mirar a los usuarios mientras trabajan:
+
+- La recepcionista apunta en un papel el teléfono del socio para copiarlo en otra pantalla: la
+  aplicación debería recordarlo.
+- Para ver las reservas del día, abre cuatro menús seguidos cada vez: debería tener un acceso
+  directo.
+- En la piscina hay tanto ruido que el socorrista no oye el aviso del móvil cuando alguien reserva una
+  calle: el aviso tiene que verse, no solo oírse.
+
+Se puede observar el sistema actual, una versión parcial del nuevo o un prototipo. Sirve sobre todo
+para los requisitos de usabilidad.
+
+</Explica>
+
+<Explica concepto="prototipo">
+
+Un **prototipo** es una versión de prueba que imita cómo será el producto. Sirve para observar a los
+usuarios, para que entiendan lo que se les propone (un prototipo se entiende mejor que un requisito
+escrito) y para comparar alternativas. Unas pantallas dibujadas y enlazadas, sin nada detrás, bastan
+para ver si Carmen sabe reservar una pista.
+
+Lo que distingue un prototipo es que **no forma parte del producto final**: cuando ha servido, se tira.
+Por eso se hace deprisa, incompleto y con la tecnología que sea más rápida, aunque no sea la del
+producto. No hay que confundirlo con la versión parcial de un ciclo
+[[iterativo-e-incremental|incremental]], que sí forma parte del producto. Y hay que resistir la
+tentación de convertir un prototipo en el producto porque "ya funciona": se hizo sin pensar en
+mantenerlo.
+
+</Explica>
+
+<Explica concepto="lista-de-comprobacion">
+
+Las técnicas anteriores encuentran sobre todo requisitos funcionales, porque la gente describe lo que
+quiere hacer. Para los no funcionales se usan **listas de comprobación**: listas ya hechas de tipos de
+requisito que se recorren una a una, preguntando cada vez "¿hay algo de esto en nuestro sistema?". Las
+[[categorias-de-requisitos-no-funcionales|categorías de la plantilla Volere]] del tema 6 son una; la
+norma ISO/IEC/IEEE 29148, sobre ingeniería de requisitos, trae otra.
+
+Al llegar a la seguridad, alguien pregunta "¿quién puede ver las reservas de otro socio?", y aparece un
+requisito que nadie había dicho.
+
+</Explica>
+
+## Dependencias entre requisitos
+
+<Explica concepto="dependencias-entre-requisitos">
+
+Los requisitos no suelen ser independientes. Al obtenerlos conviene apuntar cómo se relacionan:
+
+- **Uno necesita otro:** "avisar a la lista de espera" no tiene sentido sin "apuntarse a la lista de
+  espera", así que el segundo va antes.
+- **Uno incluye a otro:** si se cumple "reservar cualquier pista", se cumple "reservar pistas de
+  tenis".
+- **Uno cambia el coste de otro:** "pagar con tarjeta de débito" cuesta mucho menos si ya está "pagar
+  con tarjeta de crédito".
+- **Uno cambia el valor de otro:** "ver las pistas libres en un mapa" vale poco si no se puede reservar
+  desde el mapa.
+
+Todo esto cuenta al valorar, priorizar y elegir, que es el tema siguiente.
+
+</Explica>
+
+## Para practicar
+
+1. Haz una lluvia de ideas de las partes interesadas de una aplicación para que los alumnos de un
+   instituto entreguen los trabajos. Agrupa las que se repitan. ¿Hay alguna que no sea usuaria?
+2. Describe dos roles de usuario de esa aplicación e inventa una persona ficticia para uno de ellos.
+3. Reescribe estas preguntas de entrevista para que no empujen la respuesta: "¿Verdad que sería útil
+   poder entregar desde el móvil?"; "¿Querrías que el sistema no se cayera nunca?".
+4. El jefe de estudios se ofrece a contar lo que necesitan los profesores. ¿Qué riesgo tiene? ¿Quién
+   podría ser mejor representante?
+5. ¿Prototipo o versión parcial? Unas pantallas hechas con una herramienta de dibujo para enseñarlas a
+   los alumnos; la primera iteración, en la que ya se puede entregar un trabajo de verdad.

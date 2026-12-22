@@ -1,0 +1,15 @@
+nombre: { es: "Prototipo", en: "Prototype" }
+tipo: definicion
+definicion:
+  es: "Una versión de prueba que imita cómo será el producto, para enseñarla a los usuarios, observarlos y explorar alternativas. No forma parte del producto final: se tira cuando ha servido, y por eso se hace rápido y con cualquier tecnología."
+  en: "A trial version that imitates what the product will be like, to show to users, observe them and explore alternatives. It is not part of the final product: it is thrown away once it has served its purpose, which is why it is made quickly and with any technology."
+ejemplo:
+  es: "Unas pantallas dibujadas y enlazadas, sin nada detrás, bastan para ver si Carmen sabe reservar una pista."
+  en: "A few drawn, linked screens with nothing behind them are enough to see whether Carmen can book a court."
+alias: { es: ["prototipado", "prototipo desechable", "maqueta", "boceto"], en: ["prototyping", "throwaway prototype", "mock-up", "wireframe"] }
+relacionados: [observacion, iterativo-e-incremental]
+errores:
+  - es: "Convertir el prototipo en el producto porque \"ya funciona\": se hizo deprisa y sin pensar en mantenerlo."
+    en: "Turning the prototype into the product because \"it already works\": it was made in a hurry, with no thought for maintaining it."
+  - es: "Confundirlo con una versión parcial de un ciclo incremental: esa sí forma parte del producto final."
+    en: "Confusing it with a partial version in an incremental cycle: that one is part of the final product."

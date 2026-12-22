@@ -1,0 +1,13 @@
+nombre: { es: "Representante de una parte interesada", en: "Stakeholder representative" }
+tipo: definicion
+definicion:
+  es: "Alguien que habla en nombre de una parte interesada a la que no se puede acceder directamente. Nunca es tan fiable como ella: puede conocerla solo en parte y tiene sus propios intereses."
+  en: "Someone who speaks on behalf of a stakeholder who cannot be reached directly. They are never as reliable as the stakeholder: they may know them only partly and have their own interests."
+ejemplo:
+  es: "El concejal de deportes puede hablar por los vecinos, pero le interesan más los informes de uso que reservar en dos toques."
+  en: "The sports councillor can speak for residents, but cares more about usage reports than about booking in two taps."
+alias: { es: ["representante", "portavoz", "intermediario"], en: ["representative", "proxy", "surrogate"] }
+relacionados: [parte-interesada, entrevista]
+errores:
+  - es: "Dejar que los propios desarrolladores decidan los requisitos de los usuarios: no conocen su día a día y tienden a fijarse en la tecnología."
+    en: "Letting the developers themselves decide the users' requirements: they do not know their daily work and tend to focus on the technology."

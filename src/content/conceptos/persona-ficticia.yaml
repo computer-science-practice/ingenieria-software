@@ -1,0 +1,10 @@
+nombre: { es: "Persona ficticia", en: "Persona" }
+tipo: definicion
+definicion:
+  es: "Una persona inventada, con nombre, edad y una pequeña historia, que representa un rol de usuario. Ayuda a ponerse en su lugar y a preguntarse qué necesitaría ella, en vez de pensar en un usuario abstracto."
+  en: "An invented person, with a name, an age and a short story, who represents a user role. It helps to put yourself in their place and ask what they would need, instead of thinking about an abstract user."
+ejemplo:
+  es: "\"Carmen, 71 años, jubilada, juega al pádel tres mañanas por semana. Tiene móvil, pero solo usa la mensajería. Hasta ahora reservaba llamando por teléfono.\""
+  en: "\"Carmen, 71, retired, plays padel three mornings a week. She has a smartphone but only uses messaging. Until now she booked by phone.\""
+alias: { es: ["personas", "técnica Personas", "arquetipo de usuario"], en: ["personas", "user archetype"] }
+relacionados: [rol-de-usuario]

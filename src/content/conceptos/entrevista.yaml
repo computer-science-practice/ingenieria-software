@@ -1,0 +1,13 @@
+nombre: { es: "Entrevista", en: "Interview" }
+tipo: metodo
+definicion:
+  es: "Hablar directamente con las partes interesadas para obtener sus requisitos. Funciona si se elige bien a quién entrevistar, no se hacen preguntas que empujan la respuesta, no se limita a cómo se trabaja hoy y se explica lo que cuesta cada alternativa."
+  en: "Talking directly to the stakeholders to obtain their requirements. It works if the interviewees are chosen well, no leading questions are asked, it is not limited to how things are done today and the cost of each alternative is explained."
+ejemplo:
+  es: "En vez de \"¿quieres que la reserva se confirme en menos de un segundo?\", que todo el mundo contesta que sí, se pregunta \"¿cuánto tiempo te parecería aceptable esperar?\"."
+  en: "Instead of \"do you want bookings confirmed in under a second?\", which everyone answers yes to, ask \"how long would you find it acceptable to wait?\"."
+alias: { es: ["entrevistas", "pregunta condicionada", "entrevistar"], en: ["interviews", "leading question", "interviewing"] }
+relacionados: [cuestionario, observacion, representante-de-una-parte-interesada]
+errores:
+  - es: "Preguntar si se quiere algo sin decir cuánto cuesta: casi todo el mundo dirá que sí."
+    en: "Asking whether something is wanted without saying how much it costs: almost everybody will say yes."
