@@ -1,0 +1,9 @@
+entidades:
+  actividad: { nombre: Actividad|Activity, en: [1, 0], abstracta: true, atributos: ["nombre: String|name: String", "precio: Importe|price: Amount", "plazas: Nat|places: Nat"] }
+  curso: { nombre: Curso|Course, en: [0, 1], atributos: ["fechaInicio: Fecha|startDate: Date", "sesiones: Nat|sessions: Nat"] }
+  torneo: { nombre: Torneo|Tournament, en: [2, 1], atributos: ["fecha: Fecha|date: Date", "premio: Importe [0..1]|prize: Amount [0..1]"] }
+  monitor: { nombre: Monitor|Instructor, en: [0, 2], atributos: ["nombre: String|name: String"] }
+relaciones:
+  - { de: monitor, a: curso, m: ["1", "*"] }
+jerarquias:
+  - { general: actividad, especificas: [curso, torneo], restriccion: "{disjoint, complete}" }

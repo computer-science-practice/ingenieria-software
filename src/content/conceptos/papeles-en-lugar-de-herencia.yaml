@@ -1,0 +1,10 @@
+nombre: { es: "Papeles en lugar de herencia", en: "Roles instead of inheritance" }
+tipo: definicion
+definicion:
+  es: "Cuando una persona (u otra cosa) puede tener varios papeles, a la vez o a lo largo del tiempo, se modela cada papel como una clase propia asociada a ella con multiplicidad 0..1, en lugar de como una subclase. Así se evitan la herencia dinámica y la solapada."
+  en: "When a person (or another thing) can have several roles, at once or over time, each role is modelled as a class of its own associated with it with multiplicity 0..1, instead of as a subclass. That avoids dynamic and overlapping inheritance."
+ejemplo:
+  es: "Persona 1 —— 0..1 Socio y Persona 1 —— 0..1 Monitor: un monitor puede hacerse socio sin cambiar de clase ni estar en dos subclases."
+  en: "Person 1 —— 0..1 Member and Person 1 —— 0..1 Instructor: an instructor can become a member without changing class or being in two subclasses."
+alias: { es: ["roles como clases", "papel", "rol de una persona"], en: ["roles as classes", "role", "person role"] }
+relacionados: [herencia-dinamica, restricciones-de-una-jerarquia, categorias-de-clases]

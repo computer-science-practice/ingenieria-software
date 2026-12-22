@@ -1,0 +1,162 @@
+---
+title: 'Topic 16. Inheritance in the domain'
+description: 'Generalisation and specialisation in the domain model: when to use it, abstract classes, hierarchy constraints and how to model states and roles without inheritance.'
+sidebar:
+  label: '16. Inheritance in the domain'
+  order: 16
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The sports centres do not only run courses: they also run tournaments. Both have a name, price and
+places, but the course has sessions and an instructor, and the tournament a date and perhaps a prize.
+Repeating what they share in two classes would be redundant; treating them as the same thing would
+lose what is particular to each. [[programacion-orientada-objetos/herencia|Inheritance]] solves the
+problem, as in programming, but in the domain it has its own pitfalls.
+
+## Generalisation and specialisation
+
+<Explica concepto="generalizacion-en-el-dominio">
+
+UML calls inheritance **generalisation**. It is drawn with a line from the subclass to the
+superclass, ending in a hollow triangle; if there are several subclasses, their lines are usually
+joined into one:
+
+<Diagrama nombre="tema-16/actividades" />
+
+Course and Tournament are **subclasses** of Activity, their **superclass**. What it means is precise:
+if each class is seen as the set of its instances, the set of courses is inside that of activities.
+So:
+
+- every course is an activity, and has a name, price and places without needing to repeat them;
+- everything said about activities, their attributes, their associations and their rules, holds **one
+  hundred per cent** for courses and tournaments;
+- what is particular to a subclass, such as the association with Instructor, holds only for it.
+
+The path can go both ways: **generalising** is discovering that two classes have something in common
+and moving it to a superclass; **specialising** is discovering that some instances of a class deserve a
+subclass.
+
+</Explica>
+
+<Explica concepto="cuando-especializar">
+
+Not every difference deserves a subclass. One does if its instances:
+
+- have **attributes** the others do not have: the tournament's prize;
+- have **associations** the others do not have: the course's instructor;
+- **behave** or are treated differently in something that matters: courses are charged on enrolment;
+  tournaments, when they start.
+
+If only a **value** changes, an attribute is enough. If all that mattered about courts were whether they
+are indoor, `indoor: Boolean` would be enough. If, in addition, indoor ones have heating and outdoor
+ones floodlights, there are subclasses:
+
+<Diagrama nombre="tema-16/pistas" />
+
+</Explica>
+
+<Explica concepto="falsa-herencia">
+
+The opposite mistake is **false inheritance**: using generalisation just to reuse attributes. Making
+Tournament a subclass of Course because both have a name and price would say a tournament is a course,
+with its sessions and its instructor, and it is not. The test is the sentence "every X is a Y": if it
+is false for some X, or if something about Y does not hold for X, the generalisation is wrong. It is
+the same idea as programming's
+[[programacion-orientada-objetos/principio-de-sustitucion|substitution principle]].
+
+</Explica>
+
+## Abstract classes and constraints
+
+<Explica concepto="clase-abstracta-en-el-dominio">
+
+Faced with a generalisation, you have to ask whether there can be instances of the superclass that are
+not instances of any subclass. At the sports centre, every activity is a course or a tournament: there
+are no "plain" activities. Then the superclass is **abstract**, and its name is written in *italics*,
+like Activity in the first diagram. If there could be activities that are neither courses nor
+tournaments (an open day, for example), Activity would be an ordinary, **concrete** class.
+
+</Explica>
+
+<Explica concepto="restricciones-de-una-jerarquia">
+
+Two questions are asked about the subclasses of the same superclass, and the answers are written in
+braces next to the triangle:
+
+| Question | Yes | No |
+|---|---|---|
+| Can an instance be in two subclasses at once? | `{overlapping}` | `{disjoint}` |
+| Is every instance of the superclass in some subclass? | `{complete}` | `{incomplete}` |
+
+Courts are `{disjoint, complete}`: every court is indoor or outdoor, and not both. If some court could be
+of another kind (one with a retractable roof), the hierarchy would be `{incomplete}`. If nothing is
+said, UML 2.5 assumes `{disjoint, incomplete}`.
+
+A `{complete}` hierarchy is equivalent to saying the superclass is abstract. And `{complete}` does not
+forbid adding subclasses in the future: it says that, with those there are today, every instance is in
+one of them. It is the same as the [[diseno-bases-datos/disjunta-o-solapada|disjoint or overlapping
+hierarchy]] and the [[diseno-bases-datos/completa-o-incompleta|complete or incomplete]] one in database
+design.
+
+</Explica>
+
+## States and roles: better without inheritance
+
+<Explica concepto="herencia-dinamica">
+
+A frequent temptation is to use subclasses for an object's **states**. When a court becomes free, the
+booking is held for the first person on the waiting list until they pay; meanwhile it has a deadline,
+and when they pay, a payment date:
+
+<Diagrama nombre="tema-16/estado-mal" />
+
+It looks tidy, but it forces a booking to **change class** when it is paid: it stops being a
+HeldBooking and becomes a PaidBooking. This is called **dynamic inheritance**, and it has two problems.
+It is unnatural: in almost no language does an object change class. And it invites mistakes: does the
+paid booking no longer have a deadline? It might be worth knowing, to see how long it took to pay, and
+the model has lost it.
+
+A single class with optional attributes filled in according to the state is usually better:
+
+<Diagrama nombre="tema-16/estado-bien" />
+
+The payment date acts as a **discriminator**: the booking is paid if it has one. If there are more than
+two states, a `state` attribute of a type with the possible values (topic 17), or a separate class for
+the state. State changes are drawn, if needed, with topic 13's state diagram.
+
+</Explica>
+
+<Explica concepto="papeles-en-lugar-de-herencia">
+
+Something similar happens with people's **roles**. Members and instructors are people, with an ID card
+number and a name, so generalising seems natural:
+
+<Diagrama nombre="tema-16/papeles-mal" />
+
+But an instructor can become a member, and would then have to be in two subclasses at once
+(`{overlapping}`), and a member who starts working as an instructor would have to change class.
+Overlapping and dynamic hierarchies are hard to understand and to carry into the program. The solution
+is to model each role as a **class of its own**, associated with the person:
+
+<Diagrama nombre="tema-16/papeles-bien" />
+
+Each person can be a member or not (0..1) and an instructor or not (0..1), at once or at different
+times, without changing class. It is what topic 14's list of categories suggested by separating people
+from their roles.
+
+</Explica>
+
+## Practice
+
+1. Is each generalisation correct? a) Tournament is a subclass of Course. b) PadelCourt is a subclass of
+   Court. c) Instructor is a subclass of SportsCentre.
+2. Activities can be courses, tournaments or outings, and none is of two kinds at once. What constraints
+   does the hierarchy have? Is Activity abstract?
+3. Does it deserve a subclass? a) Tennis courts, if only the sport changes. b) Retired members, who pay
+   half and have a pension number. c) Weekend bookings.
+4. A course can be open (people can enrol), full or cancelled (with the reason). Model those states
+   without inheritance.
+5. What problems would making Instructor and Receptionist subclasses of Employee have, if a person can
+   move from receptionist to instructor? How would you model it?

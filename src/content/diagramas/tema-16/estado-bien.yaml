@@ -1,0 +1,2 @@
+entidades:
+  reserva: { nombre: Reserva|Booking, en: [0, 0], atributos: ["dia: Fecha|day: Date", "horaInicio: Hora|startTime: Time", "fechaLimite: Momento [0..1]|deadline: DateTime [0..1]", "fechaPago: Momento [0..1]|paidAt: DateTime [0..1]"] }

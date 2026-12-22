@@ -1,0 +1,10 @@
+nombre: { es: "Clase abstracta en el modelo del dominio", en: "Abstract class in the domain model" }
+tipo: definicion
+definicion:
+  es: "Una superclase de la que no hay ejemplares directos: todo ejemplar es de alguna de sus subclases. Su nombre se escribe en cursiva."
+  en: "A superclass with no direct instances: every instance belongs to one of its subclasses. Its name is written in italics."
+ejemplo:
+  es: "Actividad es abstracta: toda actividad es un curso o un torneo, y no hay actividades \"a secas\"."
+  en: "Activity is abstract: every activity is a course or a tournament, and there are no \"plain\" activities."
+alias: { es: ["clase abstracta", "cursiva", "clase concreta"], en: ["abstract class", "italics", "concrete class"] }
+relacionados: [generalizacion-en-el-dominio, restricciones-de-una-jerarquia, { id: programacion-orientada-objetos/clase-abstracta, nombre: { es: "Clase abstracta", en: "Abstract class" } }]

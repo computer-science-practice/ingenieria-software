@@ -34,5 +34,5 @@ Versión condensada de cada tema, pensada para repasar.
 
 14. [Del enunciado a las clases](tema-14/)
 15. [Asociaciones](tema-15/)
-16. Herencia en el dominio
+16. [Herencia en el dominio](tema-16/)
 17. Restricciones e información derivada

@@ -1,0 +1,7 @@
+# Herencia dinámica: una reserva retenida para la lista de espera cambiaría de clase al pagarse.
+entidades:
+  reserva: { nombre: Reserva|Booking, en: [1, 0], atributos: ["dia: Fecha|day: Date", "horaInicio: Hora|startTime: Time"] }
+  retenida: { nombre: ReservaRetenida|HeldBooking, en: [0, 1], atributos: ["fechaLimite: Momento|deadline: DateTime"] }
+  pagada: { nombre: ReservaPagada|PaidBooking, en: [2, 1], atributos: ["fechaPago: Momento|paidAt: DateTime"] }
+jerarquias:
+  - { general: reserva, especificas: [retenida, pagada], restriccion: "{disjoint, complete}" }

@@ -1,0 +1,160 @@
+---
+title: 'Tema 16. Herencia en el dominio'
+description: 'Generalización y especialización en el modelo del dominio: cuándo usarla, clases abstractas, restricciones de una jerarquía y cómo modelar estados y papeles sin herencia.'
+sidebar:
+  label: '16. Herencia en el dominio'
+  order: 16
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Los polideportivos no solo organizan cursos: también torneos. Los dos tienen nombre, precio y plazas,
+pero el curso tiene sesiones y un monitor, y el torneo, una fecha y quizá un premio. Repetir lo común en
+dos clases sería redundante; tratarlos como lo mismo perdería lo propio de cada uno. La
+[[programacion-orientada-objetos/herencia|herencia]] resuelve el problema, igual que en la
+programación, pero en el dominio tiene sus propias trampas.
+
+## Generalización y especialización
+
+<Explica concepto="generalizacion-en-el-dominio">
+
+UML llama **generalización** a la herencia. Se dibuja con una línea desde la subclase hasta la
+superclase, terminada en un triángulo hueco; si hay varias subclases, sus líneas se suelen juntar en
+una:
+
+<Diagrama nombre="tema-16/actividades" />
+
+Curso y Torneo son **subclases** de Actividad, su **superclase**. Lo que significa es preciso: si cada
+clase se ve como el conjunto de sus ejemplares, el conjunto de los cursos está dentro del de las
+actividades. Por eso:
+
+- todo curso es una actividad, y tiene nombre, precio y plazas sin necesidad de repetirlos;
+- todo lo que se diga de las actividades, sus atributos, sus asociaciones y sus reglas, vale **al cien
+  por cien** para cursos y torneos;
+- lo propio de una subclase, como la asociación con Monitor, solo vale para ella.
+
+El camino puede hacerse en los dos sentidos: **generalizar** es descubrir que dos clases tienen algo en
+común y sacarlo a una superclase; **especializar** es descubrir que algunos ejemplares de una clase
+merecen una subclase.
+
+</Explica>
+
+<Explica concepto="cuando-especializar">
+
+No toda diferencia merece una subclase. Una la merece si sus ejemplares:
+
+- tienen **atributos** que los demás no tienen: el premio del torneo;
+- tienen **asociaciones** que los demás no tienen: el monitor del curso;
+- se **comportan** o se tratan de forma distinta en algo que importa: los cursos se cobran al
+  inscribirse; los torneos, al empezar.
+
+Si solo cambia un **valor**, basta un atributo. Si de las pistas solo interesara saber si son cubiertas,
+`cubierta: Boolean` bastaría. Si además las cubiertas tienen calefacción y las descubiertas focos, sí
+hay subclases:
+
+<Diagrama nombre="tema-16/pistas" />
+
+</Explica>
+
+<Explica concepto="falsa-herencia">
+
+El error contrario es la **falsa herencia**: usar la generalización solo para aprovechar atributos.
+Hacer Torneo subclase de Curso porque los dos tienen nombre y precio diría que un torneo es un curso,
+con sus sesiones y su monitor, y no lo es. La prueba es la frase "todo X es un Y": si para algún X es
+falsa, o si algo de Y no vale para X, la generalización está mal. Es la misma idea que el
+[[programacion-orientada-objetos/principio-de-sustitucion|principio de sustitución]] de la programación.
+
+</Explica>
+
+## Clases abstractas y restricciones
+
+<Explica concepto="clase-abstracta-en-el-dominio">
+
+Ante una generalización hay que preguntarse si puede haber ejemplares de la superclase que no lo sean
+de ninguna subclase. En el polideportivo, toda actividad es un curso o un torneo: no hay actividades "a
+secas". Entonces la superclase es **abstracta**, y su nombre se escribe en *cursiva*, como Actividad en
+el primer diagrama. Si pudiera haber actividades que no son ni cursos ni torneos (una jornada de
+puertas abiertas, por ejemplo), Actividad sería una clase normal, **concreta**.
+
+</Explica>
+
+<Explica concepto="restricciones-de-una-jerarquia">
+
+Sobre las subclases de una misma superclase se hacen dos preguntas, y las respuestas se escriben entre
+llaves junto al triángulo:
+
+| Pregunta | Sí | No |
+|---|---|---|
+| ¿Puede un ejemplar estar en dos subclases a la vez? | `{overlapping}` | `{disjoint}` |
+| ¿Está todo ejemplar de la superclase en alguna subclase? | `{complete}` | `{incomplete}` |
+
+Las pistas son `{disjoint, complete}`: toda pista es cubierta o descubierta, y no las dos cosas. Si
+alguna pista pudiera ser de otro tipo (una con techo que se abre), la jerarquía sería `{incomplete}`. Si
+no se dice nada, UML 2.5 entiende `{disjoint, incomplete}`.
+
+Una jerarquía `{complete}` equivale a decir que la superclase es abstracta. Y `{complete}` no prohíbe
+añadir subclases en el futuro: dice que, con las que hay hoy, todo ejemplar está en alguna. Es lo mismo
+que la [[diseno-bases-datos/disjunta-o-solapada|jerarquía disjunta o solapada]] y la
+[[diseno-bases-datos/completa-o-incompleta|completa o incompleta]] del diseño de bases de datos.
+
+</Explica>
+
+## Estados y papeles: mejor sin herencia
+
+<Explica concepto="herencia-dinamica">
+
+Una tentación frecuente es usar subclases para los **estados** de un objeto. Cuando una pista se libera,
+la reserva se guarda al primero de la lista de espera hasta que pague; mientras tanto tiene una fecha
+límite, y cuando paga, una fecha de pago:
+
+<Diagrama nombre="tema-16/estado-mal" />
+
+Parece ordenado, pero obliga a que una reserva **cambie de clase** al pagarse: deja de ser
+ReservaRetenida y pasa a ser ReservaPagada. Es lo que se llama **herencia dinámica**, y tiene dos
+problemas. Es poco natural: en casi ningún lenguaje un objeto cambia de clase. Y propicia errores: ¿la
+reserva pagada ya no tiene fecha límite? Quizá interese saberla para ver cuánto tardó en pagar, y el
+modelo la ha perdido.
+
+Suele ser mejor una sola clase con atributos opcionales que se rellenan según el estado:
+
+<Diagrama nombre="tema-16/estado-bien" />
+
+La fecha de pago hace de **discriminador**: la reserva está pagada si la tiene. Si hay más de dos
+estados, un atributo `estado` de un tipo con los valores posibles (tema 17), o una clase aparte para el
+estado. Los cambios de estado se dibujan, si hace falta, con el diagrama de estados del tema 13.
+
+</Explica>
+
+<Explica concepto="papeles-en-lugar-de-herencia">
+
+Algo parecido pasa con los **papeles** de las personas. Socios y monitores son personas, con DNI y
+nombre, así que parece natural generalizar:
+
+<Diagrama nombre="tema-16/papeles-mal" />
+
+Pero un monitor puede hacerse socio, y entonces tendría que estar en dos subclases a la vez
+(`{overlapping}`), y un socio que empieza a trabajar como monitor tendría que cambiar de clase. Las
+jerarquías solapadas y las dinámicas son difíciles de entender y de llevar al programa. La solución es
+modelar cada papel como una **clase propia**, asociada a la persona:
+
+<Diagrama nombre="tema-16/papeles-bien" />
+
+Cada persona puede ser socio o no (0..1) y monitor o no (0..1), a la vez o en distintos momentos, sin
+cambiar de clase. Es lo que proponía la lista de categorías del tema 14 al separar a las personas de
+sus papeles.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Es correcta cada generalización? a) Torneo es subclase de Curso. b) PistaDePadel es subclase de
+   Pista. c) Monitor es subclase de Polideportivo.
+2. Las actividades pueden ser cursos, torneos o excursiones, y ninguna es de dos tipos a la vez. ¿Qué
+   restricciones tiene la jerarquía? ¿Es abstracta Actividad?
+3. ¿Merece una subclase? a) Las pistas de tenis, si solo cambia el deporte. b) Los socios jubilados,
+   que pagan la mitad y tienen un número de pensionista. c) Las reservas de los fines de semana.
+4. Un curso puede estar abierto (se puede inscribir gente), lleno o cancelado (con el motivo). Modela
+   esos estados sin herencia.
+5. ¿Qué problemas tendría hacer Monitor y Recepcionista subclases de Empleado, si una persona puede
+   pasar de recepcionista a monitor? ¿Cómo lo modelarías?

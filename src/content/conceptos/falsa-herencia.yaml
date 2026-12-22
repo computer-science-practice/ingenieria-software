@@ -1,0 +1,10 @@
+nombre: { es: "Falsa herencia", en: "False inheritance" }
+tipo: definicion
+definicion:
+  es: "Una generalización que no se cumple del todo: algún ejemplar de la subclase no es un ejemplar de la superclase, o algo de la superclase no vale para todas sus subclases. Si una clase se ve como un conjunto de ejemplares, el de la subclase tiene que estar entero dentro del de la superclase."
+  en: "A generalisation that does not fully hold: some instance of the subclass is not an instance of the superclass, or something about the superclass does not apply to all its subclasses. If a class is seen as a set of instances, the subclass's set must be entirely inside the superclass's."
+ejemplo:
+  es: "Torneo como subclase de Curso para aprovechar sus atributos: un torneo no tiene sesiones ni monitor, así que no es un curso."
+  en: "Tournament as a subclass of Course to reuse its attributes: a tournament has no sessions or instructor, so it is not a course."
+alias: { es: ["herencia falsa", "herencia por comodidad"], en: ["inheritance for convenience"] }
+relacionados: [generalizacion-en-el-dominio, { id: programacion-orientada-objetos/principio-de-sustitucion, nombre: { es: "Principio de sustitución", en: "Substitution principle" } }]

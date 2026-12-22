@@ -1,0 +1,7 @@
+entidades:
+  socio: { nombre: Socio|Member, en: [0, 0], atributos: ["fechaAlta: Fecha|joinDate: Date"] }
+  persona: { nombre: Persona|Person, en: [1, 0], atributos: ["dni: Dni|idCard: IdCard", "nombre: String|name: String"] }
+  monitor: { nombre: Monitor|Instructor, en: [2, 0], atributos: ["titulacion: String|qualification: String"] }
+relaciones:
+  - { de: socio, a: persona, m: ["0..1", "1"] }
+  - { de: persona, a: monitor, m: ["1", "0..1"] }

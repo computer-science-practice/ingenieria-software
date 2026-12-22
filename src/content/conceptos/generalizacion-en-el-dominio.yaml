@@ -1,0 +1,10 @@
+nombre: { es: "Generalización en el modelo del dominio", en: "Generalisation in the domain model" }
+tipo: definicion
+definicion:
+  es: "La relación entre una clase general (superclase) y otra más específica (subclase), dibujada con una línea terminada en un triángulo hueco junto a la superclase. Todo ejemplar de la subclase es también ejemplar de la superclase, y todo lo que se dice de la superclase (atributos, asociaciones, reglas) vale para la subclase."
+  en: "The relationship between a general class (superclass) and a more specific one (subclass), drawn with a line ending in a hollow triangle next to the superclass. Every instance of the subclass is also an instance of the superclass, and everything said about the superclass (attributes, associations, rules) holds for the subclass."
+ejemplo:
+  es: "Curso y Torneo son tipos de Actividad: los dos tienen nombre, precio y plazas; solo el curso tiene monitor."
+  en: "Course and Tournament are kinds of Activity: both have a name, price and places; only the course has an instructor."
+alias: { es: ["generalización", "herencia", "especialización", "superclase", "subclase"], en: ["generalisation", "generalization", "inheritance", "specialisation", "superclass", "subclass"] }
+relacionados: [cuando-especializar, falsa-herencia, restricciones-de-una-jerarquia, { id: programacion-orientada-objetos/herencia, nombre: { es: "Herencia", en: "Inheritance" } }, { id: diseno-bases-datos/jerarquia, nombre: { es: "Jerarquía de entidades", en: "Entity hierarchy" } }]

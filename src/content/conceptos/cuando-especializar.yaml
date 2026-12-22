@@ -1,0 +1,10 @@
+nombre: { es: "Cuándo especializar una clase", en: "When to specialise a class" }
+tipo: definicion
+definicion:
+  es: "Una subclase merece la pena si sus ejemplares tienen atributos que los demás no tienen, asociaciones que los demás no tienen, o se comportan o se tratan de forma distinta en algo que importa. Si solo cambia un valor, basta un atributo."
+  en: "A subclass is worth it if its instances have attributes the others do not have, associations the others do not have, or behave or are treated differently in something that matters. If only a value changes, an attribute is enough."
+ejemplo:
+  es: "PistaCubierta tiene calefacción y PistaDescubierta, focos: hay atributos propios. Si de las pistas solo interesara saber si son cubiertas, bastaría cubierta: Boolean."
+  en: "IndoorCourt has heating and OutdoorCourt, floodlights: they have attributes of their own. If all that mattered were whether courts are indoor, indoor: Boolean would be enough."
+alias: { es: ["especialización", "generalizar", "identificar la herencia"], en: ["specialisation", "generalising", "finding inheritance"] }
+relacionados: [generalizacion-en-el-dominio, clase-o-atributo, { id: diseno-bases-datos/cuando-hacer-una-jerarquia, nombre: { es: "Cuándo hacer una jerarquía", en: "When to make a hierarchy" } }, { id: programacion-orientada-objetos/cuando-heredar, nombre: { es: "Cuándo heredar", en: "When to inherit" } }]

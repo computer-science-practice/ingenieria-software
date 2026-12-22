@@ -1,0 +1,6 @@
+entidades:
+  persona: { nombre: Persona|Person, en: [1, 0], atributos: ["dni: Dni|idCard: IdCard", "nombre: String|name: String"] }
+  socio: { nombre: Socio|Member, en: [0, 1], atributos: ["fechaAlta: Fecha|joinDate: Date"] }
+  monitor: { nombre: Monitor|Instructor, en: [2, 1], atributos: ["titulacion: String|qualification: String"] }
+jerarquias:
+  - { general: persona, especificas: [socio, monitor], restriccion: "{overlapping, incomplete}" }

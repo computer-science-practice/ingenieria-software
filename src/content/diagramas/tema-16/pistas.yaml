@@ -1,0 +1,6 @@
+entidades:
+  pista: { nombre: Pista|Court, en: [1, 0], atributos: ["numero: Nat|number: Nat"] }
+  cubierta: { nombre: PistaCubierta|IndoorCourt, en: [0, 1], atributos: ["calefaccion: Boolean|heating: Boolean"] }
+  descubierta: { nombre: PistaDescubierta|OutdoorCourt, en: [2, 1], atributos: ["focos: Boolean|floodlights: Boolean"] }
+jerarquias:
+  - { general: pista, especificas: [cubierta, descubierta], restriccion: "{disjoint, complete}" }

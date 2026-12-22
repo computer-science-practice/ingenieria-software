@@ -1,0 +1,13 @@
+nombre: { es: "Restricciones de una jerarquía", en: "Hierarchy constraints" }
+tipo: definicion
+definicion:
+  es: "Dos preguntas sobre las subclases de una misma superclase, que se escriben entre llaves junto al triángulo. ¿Puede un ejemplar estar en dos subclases a la vez? Si no, {disjoint}; si sí, {overlapping}. ¿Está todo ejemplar de la superclase en alguna subclase? Si sí, {complete}; si no, {incomplete}."
+  en: "Two questions about the subclasses of the same superclass, written in braces next to the triangle. Can an instance be in two subclasses at once? If not, {disjoint}; if so, {overlapping}. Is every instance of the superclass in some subclass? If so, {complete}; if not, {incomplete}."
+ejemplo:
+  es: "Pista: {disjoint, complete}, porque toda pista es cubierta o descubierta, y no las dos cosas."
+  en: "Court: {disjoint, complete}, because every court is indoor or outdoor, and not both."
+alias: { es: ["{disjoint}", "{overlapping}", "{complete}", "{incomplete}", "disjunta", "solapada", "completa", "incompleta"], en: ["{disjoint}", "{overlapping}", "{complete}", "{incomplete}", "disjoint", "overlapping", "complete", "incomplete"] }
+relacionados: [generalizacion-en-el-dominio, clase-abstracta-en-el-dominio, { id: diseno-bases-datos/disjunta-o-solapada, nombre: { es: "Jerarquía disjunta o solapada", en: "Disjoint or overlapping hierarchy" } }, { id: diseno-bases-datos/completa-o-incompleta, nombre: { es: "Jerarquía completa o incompleta", en: "Complete or incomplete hierarchy" } }]
+errores:
+  - es: "Pensar que {complete} quiere decir que no se pueden añadir más subclases en el futuro: quiere decir que hoy todo ejemplar está en alguna de las que hay."
+    en: "Thinking {complete} means no more subclasses can be added in the future: it means that today every instance is in one of those there are."

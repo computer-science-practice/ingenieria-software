@@ -34,5 +34,5 @@ A condensed version of each topic, for revision.
 
 14. [From the problem statement to the classes](tema-14/)
 15. [Associations](tema-15/)
-16. Inheritance in the domain
+16. [Inheritance in the domain](tema-16/)
 17. Constraints and derived information

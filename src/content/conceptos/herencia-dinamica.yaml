@@ -1,0 +1,10 @@
+nombre: { es: "Herencia dinámica", en: "Dynamic inheritance" }
+tipo: definicion
+definicion:
+  es: "Usar subclases para los estados de un objeto, de modo que el objeto tendría que cambiar de clase al cambiar de estado. Es poco natural y propicia errores, como olvidar datos que siguen importando en el nuevo estado. Suele ser mejor un atributo que indique el estado (o atributos opcionales que se rellenan en cada estado) o una clase aparte para el estado."
+  en: "Using subclasses for an object's states, so that the object would have to change class when it changes state. It is unnatural and invites mistakes, such as forgetting data that still matters in the new state. An attribute indicating the state (or optional attributes filled in at each state) or a separate class for the state is usually better."
+ejemplo:
+  es: "ReservaRetenida y ReservaPagada obligan a que la reserva cambie de clase al pagarse. Mejor una sola Reserva con fechaPago: Momento [0..1]: está pagada si tiene fecha de pago."
+  en: "HeldBooking and PaidBooking force the booking to change class when it is paid. Better a single Booking with paidAt: DateTime [0..1]: it is paid if it has a payment date."
+alias: { es: ["clasificación dinámica", "cambiar de clase", "estados como subclases", "discriminador"], en: ["dynamic classification", "changing class", "states as subclasses", "discriminator"] }
+relacionados: [generalizacion-en-el-dominio, diagrama-de-estados, papeles-en-lugar-de-herencia, { id: programacion-orientada-objetos/estado-de-un-objeto, nombre: { es: "Estado de un objeto", en: "State of an object" } }]
