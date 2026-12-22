@@ -14,20 +14,20 @@ opciones:
     es: Antes no hay forma segura de saberlo.
     en: Before that there is no sure way to know.
 - texto:
-    es: Cuando la firma el cliente
-    en: When the client signs it
+    es: Cuando la firma el cliente que la encargó
+    en: When the client who commissioned it signs it
   porque:
     es: Firmar no la hace correcta.
     en: Signing does not make it correct.
 - texto:
-    es: Cuando no tiene requisitos repetidos
-    en: When it has no repeated requirements
+    es: Cuando no tiene ningún requisito repetido
+    en: When it has no repeated requirement
   porque:
     es: Eso es otra cualidad.
     en: That is another quality.
 - texto:
-    es: Al terminar de escribirla
-    en: When it is finished being written
+    es: Al terminar de escribirla y revisarla
+    en: When it is finished being written and reviewed
   porque:
     es: Aún no se ha visto si cubre las necesidades.
     en: It is not yet seen whether it meets the needs.

@@ -9,8 +9,8 @@ enunciado:
     is a well-written acceptance test?
 opciones:
 - texto:
-    es: La anulación tiene que funcionar bien
-    en: Cancellation must work well
+    es: La anulación de reservas tiene que funcionar siempre bien
+    en: Booking cancellation must always work well
   porque:
     es: No se puede comprobar.
     en: It cannot be checked.
@@ -22,8 +22,8 @@ opciones:
     es: Situación, acción y resultado comprobables.
     en: Checkable situation, action and result.
 - texto:
-    es: Dado que tengo una reserva, entonces la anulo
-    en: Given I have a booking, then I cancel it
+    es: Dado que tengo una reserva mañana, entonces la anulo
+    en: Given I have a booking tomorrow, then I cancel it
   porque:
     es: Falta el cuando y el resultado.
     en: The when and the result are missing.
