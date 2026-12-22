@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- ley-de-brooks
+enunciado:
+  es: Un proyecto de 6 personas va con un mes de retraso y se propone añadir 6 más. Si cada persona puede
+    tener que hablar con cada una de las demás, ¿cuántas parejas más que coordinar habrá?
+  en: A 6-person project is a month late and it is proposed to add 6 more. If each person may need to
+    talk to every other one, how many more pairs will there be to coordinate?
+respuestas:
+  es:
+  - '51'
+  en:
+  - '51'
+pistas:
+- es: Calcula las parejas con 6 y con 12 personas.
+  en: Work out the pairs with 6 and with 12 people.
+explicacion:
+  es: 'Con 6 personas hay 6 · 5 / 2 = 15 parejas; con 12, 12 · 11 / 2 = 66. Son 66 − 15 = 51 más: el equipo
+    se dobla y las parejas se multiplican por más de cuatro. Ver [[ley-de-brooks|ley de Brooks]].'
+  en: 'With 6 people there are 6 · 5 / 2 = 15 pairs; with 12, 12 · 11 / 2 = 66. That is 66 − 15 = 51 more:
+    the team doubles and the pairs multiply by more than four. See [[ley-de-brooks|Brooks''s law]].'

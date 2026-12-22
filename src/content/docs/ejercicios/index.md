@@ -12,3 +12,4 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 ## La ingeniería del software
 
 1. [Qué es la ingeniería del software](tema-1/) · [examen](tema-1/examen/)
+2. [Actividades y roles de un proyecto](tema-2/) · [examen](tema-2/examen/)

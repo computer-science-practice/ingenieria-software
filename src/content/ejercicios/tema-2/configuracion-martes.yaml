@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-de-la-configuracion
+enunciado:
+  es: Un vecino dice que el error apareció "desde el martes". ¿Qué permite recuperar la versión del martes
+    para buscar el error?
+  en: A resident says the error appeared "since Tuesday". What makes it possible to recover Tuesday's
+    version to look for the error?
+opciones:
+- texto:
+    es: El modelo del sistema
+    en: The system model
+  porque:
+    es: Un modelo no guarda las versiones del código.
+    en: A model does not keep code versions.
+- texto:
+    es: La gestión de la configuración
+    en: Configuration management
+  correcta: true
+  porque:
+    es: Sabe qué versión de cada archivo forma cada versión.
+    en: It knows which version of each file makes up each version.
+- texto:
+    es: La gestión de la calidad
+    en: Quality management
+  porque:
+    es: Fija criterios y mide; no guarda versiones.
+    en: It sets criteria and measures; it does not keep versions.
+- texto:
+    es: El responsable de producto
+    en: The product owner
+  porque:
+    es: Decide qué se construye, no guarda versiones.
+    en: They decide what is built, not keep versions.
+pistas:
+- es: ¿Qué hay que saber para reconstruir una versión antigua?
+  en: What do you need to know to rebuild an old version?
+explicacion:
+  es: La [[gestion-de-la-configuracion|gestión de la configuración]] sabe qué hay en cada versión y cómo
+    se aplicaron los cambios; el mantenimiento correctivo depende mucho de ella.
+  en: '[[gestion-de-la-configuracion|Configuration management]] knows what is in each version and how
+    changes were applied; corrective maintenance depends heavily on it.'

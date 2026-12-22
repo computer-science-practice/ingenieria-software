@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- arquitecto
+enunciado:
+  es: ¿Qué rol hace esta tarea? Decide que la aplicación tendrá una web y una aplicación móvil que hablan
+    con el mismo servidor, programado en Java.
+  en: Which role does this task? Decides the app will have a website and a mobile app talking to the same
+    server, programmed in Java.
+opciones:
+- texto:
+    es: Jefe de proyecto
+    en: Project manager
+  porque:
+    es: Vigila el alcance, el plazo y el coste.
+    en: Watches scope, schedule and cost.
+- texto:
+    es: Analista orgánico
+    en: Technical analyst
+  porque:
+    es: Diseña en detalle cómo se construye cada parte.
+    en: Designs in detail how each part is built.
+- texto:
+    es: Programador
+    en: Programmer
+  porque:
+    es: Escribe el código y hace sus primeras pruebas.
+    en: Writes the code and does its first tests.
+- texto:
+    es: Arquitecto
+    en: Architect
+  correcta: true
+  porque:
+    es: Decide las partes del sistema y la tecnología.
+    en: Decides the parts of the system and the technology.
+pistas:
+- es: ¿Es una decisión sobre una parte concreta o sobre todo el sistema?
+  en: Is it a decision about one specific part or the whole system?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[arquitecto|arquitecto]]: decide las partes del
+    sistema y la tecnología.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[arquitecto|architect]]: decides
+    the parts of the system and the technology.'

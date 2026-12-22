@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-desarrollo
+enunciado:
+  es: ¿Qué tres cosas dice un método de desarrollo?
+  en: What three things does a development method describe?
+opciones:
+- texto:
+    es: Qué lenguaje de programación, qué base de datos y qué servidor se usan
+    en: Which programming language, database and server are used
+  porque:
+    es: Eso son decisiones de arquitectura de un proyecto, no un método.
+    en: Those are a project's architectural decisions, not a method.
+- texto:
+    es: Qué tareas se hacen, qué roles hay y qué artefactos usa y produce cada tarea
+    en: Which tasks are done, which roles exist and which artefacts each task uses and produces
+  correcta: true
+  porque:
+    es: Es lo que describe un método.
+    en: That is what a method describes.
+- texto:
+    es: Qué diagramas UML hay que dibujar y con qué herramienta
+    en: Which UML diagrams to draw and with which tool
+  porque:
+    es: Eso, como mucho, es una parte.
+    en: That is, at most, one part.
+- texto:
+    es: Cuánto cuesta, cuánto dura y cuántas personas hacen falta
+    en: How much it costs, how long it takes and how many people are needed
+  porque:
+    es: Eso es la estimación de un proyecto concreto.
+    en: That is the estimate of a specific project.
+pistas:
+- es: Un método describe el proceso, no un proyecto concreto.
+  en: A method describes the process, not a specific project.
+explicacion:
+  es: Un [[metodo-de-desarrollo|método de desarrollo]] dice qué tareas se hacen y en qué orden, qué roles
+    hay y qué artefactos necesita y produce cada tarea.
+  en: A [[metodo-de-desarrollo|development method]] says which tasks are done and in what order, which
+    roles exist and which artefacts each task needs and produces.

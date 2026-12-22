@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- experto-del-dominio
+enunciado:
+  es: ¿Qué rol hace esta tarea? Explica cómo se reparten las pistas cuando llueve y las de fuera no se
+    pueden usar.
+  en: Which role does this task? Explains how courts are shared out when it rains and the outdoor ones
+    cannot be used.
+opciones:
+- texto:
+    es: Responsable de producto
+    en: Product owner
+  porque:
+    es: Decide qué se construye y en qué orden.
+    en: Decides what is built and in what order.
+- texto:
+    es: Jefe de proyecto
+    en: Project manager
+  porque:
+    es: Vigila el alcance, el plazo y el coste.
+    en: Watches scope, schedule and cost.
+- texto:
+    es: Experto del dominio
+    en: Domain expert
+  correcta: true
+  porque:
+    es: Conoce bien el área de la que trata el software.
+    en: Knows the area the software is about well.
+- texto:
+    es: Analista funcional
+    en: Functional analyst
+  porque:
+    es: Convierte lo que cuentan los expertos en un modelo sin contradicciones.
+    en: Turns what the experts say into a model without contradictions.
+pistas:
+- es: ¿Quién sabe más de cómo funciona un polideportivo?
+  en: Who knows most about how a sports centre works?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[experto-del-dominio|experto del dominio]]: conoce
+    bien el área de la que trata el software.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[experto-del-dominio|domain expert]]:
+    knows the area the software is about well.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-mantenimiento
+enunciado:
+  es: Sale una versión nueva del sistema operativo de los móviles y hay que cambiar la aplicación para
+    que siga funcionando. Según la norma ISO/IEC 14764, ¿qué mantenimiento es?
+  en: A new version of the phones' operating system comes out and the app must be changed to keep working.
+    According to ISO/IEC 14764, what maintenance is it?
+opciones:
+- texto:
+    es: Preventivo
+    en: Preventive
+  porque:
+    es: No corrige un error antes de que falle.
+    en: It does not fix an error before it fails.
+- texto:
+    es: Adaptativo
+    en: Adaptive
+  correcta: true
+  porque:
+    es: Adapta el software a un entorno que cambia.
+    en: It adapts software to a changing environment.
+- texto:
+    es: Correctivo
+    en: Corrective
+  porque:
+    es: No corrige un error encontrado.
+    en: It does not fix a found error.
+- texto:
+    es: Perfectivo
+    en: Perfective
+  porque:
+    es: No mejora ni amplía lo que hace.
+    en: It does not improve or extend what it does.
+pistas:
+- es: '¿Qué ha cambiado: la aplicación o lo que hay alrededor?'
+  en: 'What changed: the app or its surroundings?'
+explicacion:
+  es: La norma divide el [[tipos-de-mantenimiento|mantenimiento]] en correctivo, preventivo, adaptativo
+    y perfectivo; el evolutivo cubre los dos últimos.
+  en: The standard divides [[tipos-de-mantenimiento|maintenance]] into corrective, preventive, adaptive
+    and perfective; evolutionary covers the last two.

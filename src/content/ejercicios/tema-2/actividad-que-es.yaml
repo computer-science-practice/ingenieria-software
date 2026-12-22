@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- actividades-del-desarrollo
+enunciado:
+  es: Fijar que "una reserva se confirma en menos de dos segundos con 500 vecinos conectados" y medir
+    si se cumple, ¿a qué actividad pertenece?
+  en: 'Setting that "a booking is confirmed in under two seconds with 500 residents connected" and measuring
+    whether it is met: which activity does it belong to?'
+opciones:
+- texto:
+    es: Construcción y pruebas
+    en: Construction and testing
+  porque:
+    es: Construir es programar y probar; fijar el criterio es calidad.
+    en: Constructing is programming and testing; setting the criterion is quality.
+- texto:
+    es: Calidad
+    en: Quality
+  correcta: true
+  porque:
+    es: Fija qué tiene que cumplir el producto y lo mide.
+    en: It sets what the product must meet and measures it.
+- texto:
+    es: Gestión del proyecto
+    en: Project management
+  porque:
+    es: La gestión vigila plazo y coste, no los criterios del producto.
+    en: Management watches schedule and cost, not product criteria.
+- texto:
+    es: Modelado
+    en: Modelling
+  porque:
+    es: No representa el sistema con modelos.
+    en: It does not represent the system with models.
+pistas:
+- es: Es un criterio de aceptación.
+  en: It is an acceptance criterion.
+explicacion:
+  es: Las [[actividades-del-desarrollo|actividades del desarrollo]] son gestión, requisitos, modelado,
+    construcción y pruebas, y calidad. Fijar criterios y medirlos es [[gestion-de-la-calidad|gestión de
+    la calidad]].
+  en: The [[actividades-del-desarrollo|development activities]] are management, requirements, modelling,
+    construction and testing, and quality. Setting criteria and measuring them is [[gestion-de-la-calidad|quality
+    management]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- analista-organico
+enunciado:
+  es: ¿Qué rol hace esta tarea? Dentro de la arquitectura ya decidida, diseña cómo se organiza por dentro
+    la parte que calcula las tarifas, hasta que se pueda programar.
+  en: Which role does this task? Within the architecture already decided, designs how the part that calculates
+    prices is organised inside, until it can be programmed.
+opciones:
+- texto:
+    es: Arquitecto
+    en: Architect
+  porque:
+    es: Decide las partes del sistema y la tecnología.
+    en: Decides the parts of the system and the technology.
+- texto:
+    es: Analista funcional
+    en: Functional analyst
+  porque:
+    es: Convierte lo que cuentan los expertos en un modelo sin contradicciones.
+    en: Turns what the experts say into a model without contradictions.
+- texto:
+    es: Analista orgánico
+    en: Technical analyst
+  correcta: true
+  porque:
+    es: Diseña en detalle cómo se construye cada parte.
+    en: Designs in detail how each part is built.
+- texto:
+    es: Programador
+    en: Programmer
+  porque:
+    es: Escribe el código y hace sus primeras pruebas.
+    en: Writes the code and does its first tests.
+pistas:
+- es: ¿Dice qué tiene que hacer el sistema, o cómo se construye una parte?
+  en: Does it say what the system must do, or how one part is built?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[analista-organico|analista orgánico]]: diseña
+    en detalle cómo se construye cada parte.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[analista-organico|technical
+    analyst]]: designs in detail how each part is built.'

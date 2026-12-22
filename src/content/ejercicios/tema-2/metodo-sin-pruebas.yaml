@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- actividades-del-desarrollo
+enunciado:
+  es: ¿Verdadero o falso? Un método puede saltarse la actividad de pruebas si da mucho peso al modelado.
+  en: True or false? A method may skip the testing activity if it gives a lot of weight to modelling.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Puede un método completo saltarse alguna actividad?
+  en: Can a complete method skip any activity?
+explicacion:
+  es: Un método puede dar más peso a unas [[actividades-del-desarrollo|actividades]] que a otras, o repartirlas
+    en el tiempo, pero no puede saltarse ninguna.
+  en: A method may give more weight to some [[actividades-del-desarrollo|activities]] than others, or
+    spread them over time, but cannot skip any.

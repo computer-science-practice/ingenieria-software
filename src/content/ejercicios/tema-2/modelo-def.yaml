@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo
+enunciado:
+  es: ¿Qué es un modelo en ingeniería del software?
+  en: What is a model in software engineering?
+opciones:
+- texto:
+    es: Una copia completa del sistema que recoge todos sus detalles, sin dejar nada fuera
+    en: A complete copy of the system that captures all its details, leaving nothing out
+  porque:
+    es: 'Un modelo simplifica: no lo recoge todo.'
+    en: 'A model simplifies: it does not capture everything.'
+- texto:
+    es: La primera versión del programa, que luego se va mejorando hasta entregarla
+    en: The first version of the program, which is then improved until delivery
+  porque:
+    es: Un modelo no es el programa.
+    en: A model is not the program.
+- texto:
+    es: La plantilla de un documento de requisitos
+    en: The template of a requirements document
+  porque:
+    es: Un modelo representa el sistema.
+    en: A model represents the system.
+- texto:
+    es: Una representación simplificada del sistema que muestra solo lo que importa para un propósito
+    en: A simplified representation of the system showing only what matters for a purpose
+  correcta: true
+  porque:
+    es: Por eso deja fuera mucho a propósito.
+    en: That is why it leaves a lot out on purpose.
+pistas:
+- es: ¿Dice un modelo de las reservas de qué color son los botones?
+  en: Does a booking model say what colour the buttons are?
+explicacion:
+  es: Un [[modelo|modelo]] es una representación simplificada; sirve para entender, comunicar y diseñar.
+  en: A [[modelo|model]] is a simplified representation; it is used to understand, communicate and design.

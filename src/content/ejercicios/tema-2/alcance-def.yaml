@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- alcance-tiempo-y-coste
+enunciado:
+  es: ¿Cuáles son las tres variables que equilibra la gestión de un proyecto?
+  en: What are the three variables project management balances?
+opciones:
+- texto:
+    es: Requisitos, diseño y pruebas
+    en: Requirements, design and testing
+  porque:
+    es: Son actividades, no las variables.
+    en: They are activities, not the variables.
+- texto:
+    es: Hardware, software y datos
+    en: Hardware, software and data
+  porque:
+    es: No son variables de gestión.
+    en: They are not management variables.
+- texto:
+    es: Alcance, tiempo y coste
+    en: Scope, time and cost
+  correcta: true
+  porque:
+    es: Si una cambia, otra tiene que compensar.
+    en: If one changes, another must compensate.
+- texto:
+    es: Clientes, usuarios y equipo
+    en: Customers, users and team
+  porque:
+    es: Son personas, no las variables.
+    en: They are people, not the variables.
+pistas:
+- es: Qué se hace, cuándo y con cuánto.
+  en: What is done, when and with how much.
+explicacion:
+  es: Gestionar es equilibrar [[alcance-tiempo-y-coste|alcance, tiempo y coste]]; si nadie toca nada,
+    sufre la calidad.
+  en: Managing is balancing [[alcance-tiempo-y-coste|scope, time and cost]]; if nobody changes anything,
+    quality suffers.

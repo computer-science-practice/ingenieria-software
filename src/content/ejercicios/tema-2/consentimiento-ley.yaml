@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-mantenimiento
+enunciado:
+  es: Una ley nueva obliga a guardar el consentimiento de cada socio para usar sus datos, y hay que cambiar
+    la aplicación. ¿Qué mantenimiento es?
+  en: A new law requires storing each member's consent to use their data, and the app must be changed.
+    What maintenance is it?
+opciones:
+- texto:
+    es: 'No es mantenimiento: es un proyecto nuevo'
+    en: 'It is not maintenance: it is a new project'
+  porque:
+    es: Cambiar el software tras entregarlo es mantenimiento.
+    en: Changing software after delivery is maintenance.
+- texto:
+    es: 'Evolutivo: es una necesidad que aparece después de la entrega'
+    en: 'Evolutionary: it is a need arising after delivery'
+  correcta: true
+  porque:
+    es: El entorno, aquí la ley, ha cambiado.
+    en: The environment, here the law, has changed.
+- texto:
+    es: 'Correctivo: la aplicación incumple la ley, así que tiene un error'
+    en: 'Corrective: the app breaks the law, so it has an error'
+  porque:
+    es: 'Cuando se entregó, cumplía: no es un error.'
+    en: 'When delivered it complied: it is not an error.'
+- texto:
+    es: 'Preventivo: corrige un error antes de que falle'
+    en: 'Preventive: it fixes an error before it fails'
+  porque:
+    es: 'No había error: ha cambiado la ley.'
+    en: 'There was no error: the law changed.'
+pistas:
+- es: ¿Cumplía la aplicación lo que se pedía cuando se entregó?
+  en: Did the app meet what was asked when it was delivered?
+explicacion:
+  es: Adaptar el software a un entorno que cambia es [[tipos-de-mantenimiento|mantenimiento]] adaptativo,
+    una parte del evolutivo.
+  en: Adapting software to a changing environment is adaptive [[tipos-de-mantenimiento|maintenance]],
+    part of evolutionary maintenance.

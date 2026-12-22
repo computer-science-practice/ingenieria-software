@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rol
+enunciado:
+  es: En un equipo de tres personas, Laura decide la arquitectura y también programa. ¿Qué es cierto?
+  en: In a team of three, Laura decides the architecture and also programs. What is true?
+opciones:
+- texto:
+    es: El arquitecto y el programador son el mismo rol
+    en: Architect and programmer are the same role
+  porque:
+    es: Son roles distintos con tareas distintas.
+    en: They are different roles with different tasks.
+- texto:
+    es: Una persona puede tener varios roles
+    en: One person can hold several roles
+  correcta: true
+  porque:
+    es: Un rol es un papel, no una persona.
+    en: A role is a part, not a person.
+- texto:
+    es: Entonces no hay rol de arquitecto en el proyecto
+    en: Then there is no architect role in the project
+  porque:
+    es: El rol existe; lo hace Laura.
+    en: The role exists; Laura plays it.
+- texto:
+    es: 'No es posible: cada persona tiene un único rol'
+    en: 'It is not possible: each person has a single role'
+  porque:
+    es: En un equipo pequeño es habitual tener varios.
+    en: In a small team it is common to hold several.
+pistas:
+- es: ¿Es un rol una persona o un papel?
+  en: Is a role a person or a part?
+explicacion:
+  es: 'Un [[rol|rol]] es un papel: una persona puede tener varios, y un rol lo pueden tener muchas personas.'
+  en: 'A [[rol|role]] is a part: one person can hold several, and many people can hold one role.'

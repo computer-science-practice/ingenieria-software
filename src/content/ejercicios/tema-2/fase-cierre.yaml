@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fases-de-un-proyecto
+- gestion-de-la-calidad
+enunciado:
+  es: El ayuntamiento comprueba que la aplicación cumple los criterios fijados, se cierra el contrato
+    y se entrega a quien la va a operar. ¿Qué fase de la guía PMBOK es?
+  en: The council checks the app meets the agreed criteria, the contract is closed and it is handed over
+    to whoever will run it. Which PMBOK phase is it?
+opciones:
+- texto:
+    es: Cierre
+    en: Closing
+  correcta: true
+  porque:
+    es: Incluye la aceptación, los contratos y la entrega.
+    en: It includes acceptance, contracts and handover.
+- texto:
+    es: Seguimiento y control
+    en: Monitoring and controlling
+  porque:
+    es: Compara avance con plan durante el proyecto.
+    en: It compares progress with plan during the project.
+- texto:
+    es: Iniciación
+    en: Initiating
+  porque:
+    es: Decide si se hace el proyecto.
+    en: It decides whether to do the project.
+- texto:
+    es: Ejecución
+    en: Executing
+  porque:
+    es: Ejecutar es hacer el trabajo.
+    en: Executing is doing the work.
+pistas:
+- es: ¿Está empezando o acabando?
+  en: Is it starting or ending?
+explicacion:
+  es: En el cierre se comprueba el producto contra los criterios de aceptación de la [[gestion-de-la-calidad|gestión
+    de la calidad]], se cierran contratos y se entrega. Ver [[fases-de-un-proyecto|fases de un proyecto]].
+  en: In closing, the product is checked against the acceptance criteria from [[gestion-de-la-calidad|quality
+    management]], contracts are closed and it is handed over. See [[fases-de-un-proyecto|project phases]].

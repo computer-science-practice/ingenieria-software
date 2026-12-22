@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- probador
+- programador
+enunciado:
+  es: ¿Por qué suele probar el software una persona distinta de quien lo programó?
+  en: Why is software usually tested by someone other than whoever programmed it?
+opciones:
+- texto:
+    es: Porque probar es tarea del jefe de proyecto
+    en: Because testing is the project manager's task
+  porque:
+    es: El jefe de proyecto no es un rol técnico.
+    en: The project manager is not a technical role.
+- texto:
+    es: Porque el programador no sabe ejecutar pruebas
+    en: Because the programmer cannot run tests
+  porque:
+    es: El programador hace sus primeras pruebas.
+    en: The programmer does their own first tests.
+- texto:
+    es: Porque es más fácil ver los errores ajenos que los propios
+    en: Because it is easier to see other people's errors than your own
+  correcta: true
+  porque:
+    es: Es la razón que da el tema.
+    en: It is the reason given in the topic.
+- texto:
+    es: Porque lo exige la ley de Brooks
+    en: Because Brooks's law requires it
+  porque:
+    es: La ley de Brooks habla de añadir personas.
+    en: Brooks's law is about adding people.
+pistas:
+- es: Piensa en revisar un texto que has escrito tú.
+  en: Think about proofreading a text you wrote yourself.
+explicacion:
+  es: 'El [[programador|programador]] hace sus primeras pruebas, pero el [[probador|probador]] suele ser
+    otra persona: ve mejor los errores ajenos.'
+  en: 'The [[programador|programmer]] does their first tests, but the [[probador|tester]] is usually someone
+    else: they see others'' errors better.'

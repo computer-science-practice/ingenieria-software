@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- experto-del-dominio
+- responsable-de-producto
+enunciado:
+  es: La coordinadora de los polideportivos conoce las reservas mejor que nadie y, en un método ágil,
+    trabaja con el equipo todo el proyecto. ¿Qué es cierto?
+  en: The sports centres' coordinator knows bookings better than anyone and, in an agile method, works
+    with the team throughout the project. What is true?
+opciones:
+- texto:
+    es: No puede estar en el equipo porque no sabe programar
+    en: She cannot be on the team because she cannot program
+  porque:
+    es: Los ágiles quieren al experto dentro del equipo.
+    en: Agile methods want the expert inside the team.
+- texto:
+    es: Solo se la consulta al principio del proyecto
+    en: She is only consulted at the start of the project
+  porque:
+    es: Eso pasa en otros métodos, no en los ágiles.
+    en: That happens in other methods, not agile ones.
+- texto:
+    es: Hace de experta del dominio, aunque no sea técnica
+    en: She acts as domain expert, even though she is not technical
+  correcta: true
+  porque:
+    es: Lo que importa es que conoce el área.
+    en: What matters is that she knows the area.
+- texto:
+    es: Es analista orgánica, porque diseña cómo se construye
+    en: She is a technical analyst, because she designs how it is built
+  porque:
+    es: No diseña la construcción.
+    en: She does not design construction.
+pistas:
+- es: ¿Hace falta ser técnico para ser experto del dominio?
+  en: Do you need to be technical to be a domain expert?
+explicacion:
+  es: El [[experto-del-dominio|experto del dominio]] conoce el área y no suele ser técnico; unos métodos
+    lo consultan al principio y otros, como los ágiles, lo quieren dentro del equipo.
+  en: The [[experto-del-dominio|domain expert]] knows the area and is usually not technical; some methods
+    consult them at the start and others, like agile ones, want them inside the team.

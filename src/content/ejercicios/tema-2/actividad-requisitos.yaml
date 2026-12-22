@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- actividades-del-desarrollo
+enunciado:
+  es: Hablar con la coordinadora para saber qué pasa si un vecino no se presenta a su reserva, ¿de qué
+    actividad es?
+  en: 'Talking to the coordinator to find out what happens if a resident does not show up for their booking:
+    which activity is it?'
+opciones:
+- texto:
+    es: Calidad
+    en: Quality
+  porque:
+    es: No fija criterios ni los mide.
+    en: It does not set or measure criteria.
+- texto:
+    es: Requisitos
+    en: Requirements
+  correcta: true
+  porque:
+    es: Averigua qué tiene que hacer el sistema.
+    en: It finds out what the system must do.
+- texto:
+    es: Gestión del proyecto
+    en: Project management
+  porque:
+    es: No planifica ni vigila el proyecto.
+    en: It does not plan or watch the project.
+- texto:
+    es: Modelado
+    en: Modelling
+  porque:
+    es: Todavía no se representa nada con modelos.
+    en: Nothing is being represented with models yet.
+pistas:
+- es: ¿Se está averiguando algo o se está construyendo?
+  en: Is something being found out or built?
+explicacion:
+  es: La actividad de requisitos averigua qué tiene que hacer el sistema hablando con quienes lo usarán.
+    Ver [[actividades-del-desarrollo|actividades del desarrollo]].
+  en: The requirements activity finds out what the system must do by talking to those who will use it.
+    See [[actividades-del-desarrollo|development activities]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- analista-funcional
+enunciado:
+  es: ¿Qué rol hace esta tarea? Descubre que recepción dice que una reserva dura una hora y la coordinadora
+    que hora y media, y lo resuelve con ellas.
+  en: Which role does this task? Discovers that the front desk says a booking lasts one hour and the coordinator
+    says an hour and a half, and resolves it with them.
+opciones:
+- texto:
+    es: Jefe de proyecto
+    en: Project manager
+  porque:
+    es: Vigila el alcance, el plazo y el coste.
+    en: Watches scope, schedule and cost.
+- texto:
+    es: Experto del dominio
+    en: Domain expert
+  porque:
+    es: Conoce bien el área de la que trata el software.
+    en: Knows the area the software is about well.
+- texto:
+    es: Responsable de producto
+    en: Product owner
+  porque:
+    es: Decide qué se construye y en qué orden.
+    en: Decides what is built and in what order.
+- texto:
+    es: Analista funcional
+    en: Functional analyst
+  correcta: true
+  porque:
+    es: Convierte lo que cuentan los expertos en un modelo sin contradicciones.
+    en: Turns what the experts say into a model without contradictions.
+pistas:
+- es: ¿Quién reúne lo que cuentan los expertos en un único modelo?
+  en: Who gathers what the experts say into a single model?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[analista-funcional|analista funcional]]: convierte
+    lo que cuentan los expertos en un modelo sin contradicciones.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[analista-funcional|functional
+    analyst]]: turns what the experts say into a model without contradictions.'

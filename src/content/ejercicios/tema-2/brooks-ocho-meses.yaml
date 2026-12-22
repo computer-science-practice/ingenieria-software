@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-brooks
+enunciado:
+  es: Un trabajo de 8 meses de una persona, ¿se hace en 1 mes con 8 personas?
+  en: Can 8 months of one person's work be done in 1 month with 8 people?
+opciones:
+- texto:
+    es: Sí, siempre que las 8 personas sean igual de buenas que la primera
+    en: Yes, as long as all 8 people are as good as the first one
+  porque:
+    es: Aunque lo sean, hay que coordinarlas.
+    en: Even if they are, they must be coordinated.
+- texto:
+    es: 'No: con 8 personas hay 8 parejas que coordinar'
+    en: 'No: with 8 people there are 8 pairs to coordinate'
+  porque:
+    es: Con 8 personas hay 8 · 7 / 2 = 28 parejas.
+    en: With 8 people there are 8 · 7 / 2 = 28 pairs.
+- texto:
+    es: 'No: hay que explicarles el trabajo y aparecen 28 parejas que coordinar'
+    en: 'No: the work has to be explained to them and there are 28 pairs to coordinate'
+  correcta: true
+  porque:
+    es: Las dos razones de la ley de Brooks.
+    en: The two reasons behind Brooks's law.
+- texto:
+    es: Sí, si el trabajo se divide en 8 partes iguales, una por persona
+    en: Yes, if the work is split into 8 equal parts, one per person
+  porque:
+    es: 'Las partes tienen que encajar: hay que coordinarse.'
+    en: 'The parts must fit together: coordination is needed.'
+pistas:
+- es: ¿Cuántas parejas hay con 8 personas?
+  en: How many pairs are there with 8 people?
+explicacion:
+  es: 'Por la [[ley-de-brooks|ley de Brooks]], más personas no reparten el trabajo sin más: hay que formarlas
+    y coordinar n(n − 1) / 2 parejas.'
+  en: 'By [[ley-de-brooks|Brooks''s law]], more people do not simply split the work: they must be trained
+    and n(n − 1) / 2 pairs coordinated.'

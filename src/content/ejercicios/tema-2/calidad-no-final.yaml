@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-de-la-calidad
+enunciado:
+  es: '¿Verdadero o falso? La gestión de la calidad es la última fase del proyecto: se hace cuando el
+    programa ya está terminado.'
+  en: 'True or false? Quality management is the last phase of the project: it is done once the program
+    is finished.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuándo se fijan los criterios de aceptación?
+  en: When are acceptance criteria set?
+explicacion:
+  es: 'La [[gestion-de-la-calidad|gestión de la calidad]] es una actividad de todo el proyecto: fija criterios
+    de aceptación, mide y comprueba que se sigue el proceso.'
+  en: '[[gestion-de-la-calidad|Quality management]] is an activity throughout the project: it sets acceptance
+    criteria, measures and checks the process is followed.'

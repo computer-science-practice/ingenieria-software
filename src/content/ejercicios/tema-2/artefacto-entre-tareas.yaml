@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- artefacto
+- metodo-de-desarrollo
+enunciado:
+  es: ¿Cuál de estos artefactos sale de una tarea de requisitos y entra en una de modelado?
+  en: Which of these artefacts comes out of a requirements task and goes into a modelling task?
+opciones:
+- texto:
+    es: El informe de errores del probador
+    en: The tester's error report
+  porque:
+    es: Sale de las pruebas.
+    en: It comes out of testing.
+- texto:
+    es: La versión instalada en los servidores
+    en: The version installed on the servers
+  porque:
+    es: Sale del despliegue.
+    en: It comes out of deployment.
+- texto:
+    es: Las notas de la entrevista con la coordinadora
+    en: The notes of the interview with the coordinator
+  correcta: true
+  porque:
+    es: Con ellas se dibuja después el modelo.
+    en: The model is drawn from them later.
+- texto:
+    es: El código del cálculo de tarifas
+    en: The price calculation code
+  porque:
+    es: Sale de la construcción.
+    en: It comes out of construction.
+pistas:
+- es: ¿Qué se produce al hablar con quienes usarán el sistema?
+  en: What is produced when talking to those who will use the system?
+explicacion:
+  es: Un [[metodo-de-desarrollo|método]] dice qué [[artefacto|artefactos]] necesita y produce cada tarea;
+    a menudo, lo que produce una es lo que necesita la siguiente.
+  en: A [[metodo-de-desarrollo|method]] says which [[artefacto|artefacts]] each task needs and produces;
+    often, what one produces is what the next needs.

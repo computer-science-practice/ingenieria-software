@@ -12,3 +12,4 @@ checked instantly. Many are about a short case, a requirement or a UML diagram.
 ## Software engineering
 
 1. [What software engineering is](tema-1/) · [exam](tema-1/examen/)
+2. [Activities and roles in a project](tema-2/) · [exam](tema-2/examen/)

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- uml
+enunciado:
+  es: ¿Qué es UML?
+  en: What is UML?
+opciones:
+- texto:
+    es: Una notación estándar para dibujar modelos de software
+    en: A standard notation for drawing software models
+  correcta: true
+  porque:
+    es: Dice cómo se dibuja, no qué método seguir.
+    en: It says how to draw, not which method to follow.
+- texto:
+    es: Un método de desarrollo con sus fases y roles
+    en: A development method with its phases and roles
+  porque:
+    es: UML no impone un método.
+    en: UML does not impose a method.
+- texto:
+    es: Una herramienta para gestionar las versiones del código
+    en: A tool to manage code versions
+  porque:
+    es: Eso es gestión de la configuración.
+    en: That is configuration management.
+- texto:
+    es: Un lenguaje de programación orientado a objetos
+    en: An object-oriented programming language
+  porque:
+    es: 'No se programa en UML: se modela.'
+    en: 'You do not program in UML: you model.'
+pistas:
+- es: La M de UML es de "modeling".
+  en: The M in UML is for "modeling".
+explicacion:
+  es: '[[uml|UML]] es el lenguaje unificado de modelado: una notación estándar que publica el OMG, usada
+    por métodos muy distintos.'
+  en: '[[uml|UML]] is the Unified Modeling Language: a standard notation published by the OMG, used by
+    very different methods.'

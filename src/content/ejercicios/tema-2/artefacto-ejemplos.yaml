@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- artefacto
+enunciado:
+  es: ¿Cuáles de estas cosas son artefactos de un proyecto de software?
+  en: Which of these are artefacts of a software project?
+opciones:
+- texto:
+    es: Las pruebas del cálculo de tarifas
+    en: The tests for the price calculation
+  correcta: true
+  porque:
+    es: Las pruebas también son artefactos.
+    en: Tests are artefacts too.
+- texto:
+    es: La reunión de los lunes
+    en: The Monday meeting
+  porque:
+    es: Es una tarea, no lo que produce.
+    en: It is a task, not what it produces.
+- texto:
+    es: Las notas de una entrevista con recepción
+    en: The notes of an interview with the front desk
+  correcta: true
+  porque:
+    es: Se producen y se usan después.
+    en: They are produced and used later.
+- texto:
+    es: Un diagrama de casos de uso
+    en: A use case diagram
+  correcta: true
+  porque:
+    es: Es un modelo producido en el proyecto.
+    en: It is a model produced in the project.
+pistas:
+- es: Un artefacto es algo que se produce o se usa.
+  en: An artefact is something produced or used.
+explicacion:
+  es: 'Un [[artefacto|artefacto]] es cualquier cosa que se produce o se usa al desarrollar: notas, requisitos,
+    diagramas, código, pruebas, manuales.'
+  en: 'An [[artefacto|artefact]] is anything produced or used during development: notes, requirements,
+    diagrams, code, tests, manuals.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- probador
+enunciado:
+  es: ¿Qué rol hace esta tarea? Descubre, al ejecutar las pruebas que preparó, que la aplicación deja
+    reservar con fecha del año pasado.
+  en: Which role does this task? Discovers, when running the tests they prepared, that the app allows
+    booking with last year's date.
+opciones:
+- texto:
+    es: Responsable del despliegue
+    en: Deployment manager
+  porque:
+    es: Instala cada versión en los servidores reales.
+    en: Installs each version on the real servers.
+- texto:
+    es: Probador
+    en: Tester
+  correcta: true
+  porque:
+    es: Prepara y ejecuta las pruebas e informa de los errores.
+    en: Prepares and runs tests and reports errors.
+- texto:
+    es: Analista funcional
+    en: Functional analyst
+  porque:
+    es: Convierte lo que cuentan los expertos en un modelo sin contradicciones.
+    en: Turns what the experts say into a model without contradictions.
+- texto:
+    es: Programador
+    en: Programmer
+  porque:
+    es: Escribe el código y hace sus primeras pruebas.
+    en: Writes the code and does its first tests.
+pistas:
+- es: ¿Quién prepara y ejecuta las pruebas?
+  en: Who prepares and runs the tests?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[probador|probador]]: prepara y ejecuta las pruebas
+    e informa de los errores.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[probador|tester]]: prepares
+    and runs tests and reports errors.'

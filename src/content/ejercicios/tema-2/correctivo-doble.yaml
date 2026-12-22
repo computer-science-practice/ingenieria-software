@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-mantenimiento
+enunciado:
+  es: La aplicación deja reservar dos veces la misma pista a la misma hora. Arreglarlo es mantenimiento…
+  en: The app lets the same court be booked twice at the same time. Fixing it is… maintenance
+opciones:
+- texto:
+    es: correctivo
+    en: corrective
+  correcta: true
+  porque:
+    es: Es un error del software ya entregado.
+    en: It is an error in software already delivered.
+- texto:
+    es: evolutivo
+    en: evolutionary
+  porque:
+    es: 'No es una necesidad nueva: es un fallo.'
+    en: 'It is not a new need: it is a defect.'
+pistas:
+- es: ¿Es un error o algo que se pide nuevo?
+  en: Is it an error or something newly requested?
+explicacion:
+  es: El [[tipos-de-mantenimiento|mantenimiento]] correctivo arregla errores; el evolutivo atiende necesidades
+    nuevas.
+  en: Corrective [[tipos-de-mantenimiento|maintenance]] fixes errors; evolutionary maintenance meets new
+    needs.

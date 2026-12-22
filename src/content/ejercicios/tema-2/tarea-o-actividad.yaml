@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- actividad-y-tarea
+enunciado:
+  es: '"Dibujar el diagrama de casos de uso" es…'
+  en: '"Drawing the use case diagram" is…'
+opciones:
+- texto:
+    es: una tarea
+    en: a task
+  correcta: true
+  porque:
+    es: Es un trabajo concreto que define un método.
+    en: It is a specific piece of work defined by a method.
+- texto:
+    es: una actividad
+    en: an activity
+  porque:
+    es: Una actividad agrupa tareas relacionadas, como el modelado.
+    en: An activity groups related tasks, such as modelling.
+pistas:
+- es: ¿Es un trabajo concreto o un grupo de trabajos?
+  en: Is it a specific piece of work or a group of them?
+explicacion:
+  es: Una [[actividad-y-tarea|tarea]] es un trabajo concreto; una actividad, un grupo de tareas relacionadas
+    que existe en todos los métodos.
+  en: A [[actividad-y-tarea|task]] is a specific piece of work; an activity, a group of related tasks
+    present in every method.

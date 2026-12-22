@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- fases-de-un-proyecto
+enunciado:
+  es: Cada viernes, la jefa de proyecto compara lo hecho con lo planificado y reorganiza la semana siguiente.
+    ¿En qué fase de la guía PMBOK está?
+  en: Every Friday, the project manager compares what was done with what was planned and reorganises the
+    next week. Which PMBOK phase is she in?
+opciones:
+- texto:
+    es: Ejecución
+    en: Executing
+  porque:
+    es: Ejecutar es hacer el trabajo.
+    en: Executing is doing the work.
+- texto:
+    es: Planificación
+    en: Planning
+  porque:
+    es: 'No decide las tareas por primera vez: corrige sobre la marcha.'
+    en: 'It is not deciding the tasks for the first time: it corrects on the go.'
+- texto:
+    es: Seguimiento y control
+    en: Monitoring and controlling
+  correcta: true
+  porque:
+    es: Compara el avance con lo planificado y corrige.
+    en: It compares progress with the plan and corrects.
+- texto:
+    es: Cierre
+    en: Closing
+  porque:
+    es: El proyecto no ha acabado.
+    en: The project has not ended.
+pistas:
+- es: ¿Está haciendo el trabajo o comparándolo con lo previsto?
+  en: Is she doing the work or comparing it with the plan?
+explicacion:
+  es: Las [[fases-de-un-proyecto|fases]] de la guía PMBOK son iniciación, planificación, ejecución, seguimiento
+    y control, y cierre.
+  en: The PMBOK [[fases-de-un-proyecto|phases]] are initiating, planning, executing, monitoring and controlling,
+    and closing.

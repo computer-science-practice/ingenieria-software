@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proyecto-y-servicio
+enunciado:
+  es: Hacer cada noche la copia de seguridad de las reservas, ¿es un proyecto o un servicio?
+  en: 'Backing up the bookings every night: is it a project or a service?'
+opciones:
+- texto:
+    es: Un servicio
+    en: A service
+  correcta: true
+  porque:
+    es: No tiene final y repite las mismas tareas.
+    en: It has no end and repeats the same tasks.
+- texto:
+    es: Un proyecto
+    en: A project
+  porque:
+    es: Un proyecto tiene final y da un resultado único.
+    en: A project has an end and gives a unique result.
+pistas:
+- es: ¿Tiene un final?
+  en: Does it have an end?
+explicacion:
+  es: 'El desarrollo es un [[proyecto-y-servicio|proyecto]]: principio, final y resultado único. La operación
+    es un servicio: no acaba y repite las mismas tareas.'
+  en: 'Development is a [[proyecto-y-servicio|project]]: a start, an end and a unique result. Operation
+    is a service: it does not end and repeats the same tasks.'

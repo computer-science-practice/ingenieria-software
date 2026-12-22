@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- responsable-de-producto
+enunciado:
+  es: ¿Qué rol hace esta tarea? Decide que el aviso de lluvia se construye antes que el pago con el móvil.
+  en: Which role does this task? Decides the rain warning is built before mobile payment.
+opciones:
+- texto:
+    es: Experto del dominio
+    en: Domain expert
+  porque:
+    es: Conoce bien el área de la que trata el software.
+    en: Knows the area the software is about well.
+- texto:
+    es: Responsable de producto
+    en: Product owner
+  correcta: true
+  porque:
+    es: Decide qué se construye y en qué orden.
+    en: Decides what is built and in what order.
+- texto:
+    es: Arquitecto
+    en: Architect
+  porque:
+    es: Decide las partes del sistema y la tecnología.
+    en: Decides the parts of the system and the technology.
+- texto:
+    es: Jefe de proyecto
+    en: Project manager
+  porque:
+    es: Vigila el alcance, el plazo y el coste.
+    en: Watches scope, schedule and cost.
+pistas:
+- es: ¿Quién representa a clientes y usuarios ante el equipo?
+  en: Who represents customers and users before the team?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[responsable-de-producto|responsable de producto]]:
+    decide qué se construye y en qué orden.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[responsable-de-producto|product
+    owner]]: decides what is built and in what order.'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- alcance-tiempo-y-coste
+enunciado:
+  es: A mitad del proyecto, el ayuntamiento pide también el pago con el móvil. ¿Cuáles son respuestas
+    posibles para mantener la calidad?
+  en: Halfway through, the council also asks for mobile payment. Which are possible responses to keep
+    quality?
+opciones:
+- texto:
+    es: No cambiar nada más y entregar lo mismo, en el mismo plazo
+    en: Changing nothing else and delivering the same, on the same date
+  porque:
+    es: Entonces se resiente la calidad.
+    en: Then quality suffers.
+- texto:
+    es: Poner más medios
+    en: Adding more resources
+  correcta: true
+  porque:
+    es: Cambia el coste.
+    en: It changes cost.
+- texto:
+    es: Quitar otra cosa del alcance
+    en: Removing something else from scope
+  correcta: true
+  porque:
+    es: Compensa el alcance.
+    en: It balances scope.
+- texto:
+    es: Retrasar la entrega
+    en: Delaying delivery
+  correcta: true
+  porque:
+    es: Cambia el tiempo para compensar.
+    en: It changes time to compensate.
+pistas:
+- es: Si una variable cambia, otra tiene que compensar.
+  en: If one variable changes, another must compensate.
+explicacion:
+  es: 'Con más [[alcance-tiempo-y-coste|alcance]] solo caben tres respuestas: más tiempo, más coste o
+    menos de otra cosa. Si no, sufre la calidad.'
+  en: 'With more [[alcance-tiempo-y-coste|scope]] there are only three responses: more time, more cost
+    or less of something else. Otherwise, quality suffers.'

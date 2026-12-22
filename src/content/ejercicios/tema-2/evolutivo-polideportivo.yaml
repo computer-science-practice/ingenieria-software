@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-mantenimiento
+enunciado:
+  es: El ayuntamiento abre un polideportivo nuevo y hay que añadirlo a la aplicación. ¿Qué mantenimiento
+    es y cómo se suele organizar?
+  en: The council opens a new sports centre and it must be added to the app. What maintenance is it and
+    how is it usually organised?
+opciones:
+- texto:
+    es: Evolutivo, como un proyecto pequeño
+    en: Evolutionary, as a small project
+  correcta: true
+  porque:
+    es: Es una necesidad nueva tras la entrega.
+    en: It is a new need after delivery.
+- texto:
+    es: Correctivo, como un proyecto pequeño
+    en: Corrective, as a small project
+  porque:
+    es: No es un error, y el correctivo es un servicio.
+    en: It is not an error, and corrective is a service.
+- texto:
+    es: Evolutivo, como un servicio continuo
+    en: Evolutionary, as an ongoing service
+  porque:
+    es: El evolutivo se parece a un desarrollo pequeño.
+    en: Evolutionary maintenance resembles a small development.
+- texto:
+    es: Correctivo, como un servicio continuo
+    en: Corrective, as an ongoing service
+  porque:
+    es: No es un error.
+    en: It is not an error.
+pistas:
+- es: ¿Algo falla, o se pide algo nuevo?
+  en: Is something failing, or is something new being asked for?
+explicacion:
+  es: El [[tipos-de-mantenimiento|mantenimiento]] evolutivo se organiza como un proyecto; el correctivo,
+    como un servicio continuo, porque los errores llegan en cualquier momento.
+  en: Evolutionary [[tipos-de-mantenimiento|maintenance]] is organised as a project; corrective as an
+    ongoing service, because errors arrive at any time.

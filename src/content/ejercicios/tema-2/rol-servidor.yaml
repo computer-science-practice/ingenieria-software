@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- responsable-del-despliegue
+enunciado:
+  es: ¿Qué rol hace esta tarea? Instala la versión nueva en los servidores del ayuntamiento, pasa las
+    reservas de la anterior y comprueba que allí también funciona.
+  en: Which role does this task? Installs the new version on the council's servers, moves over the bookings
+    from the previous one and checks it works there too.
+opciones:
+- texto:
+    es: Responsable de producto
+    en: Product owner
+  porque:
+    es: Decide qué se construye y en qué orden.
+    en: Decides what is built and in what order.
+- texto:
+    es: Programador
+    en: Programmer
+  porque:
+    es: Escribe el código y hace sus primeras pruebas.
+    en: Writes the code and does its first tests.
+- texto:
+    es: Probador
+    en: Tester
+  porque:
+    es: Prepara y ejecuta las pruebas e informa de los errores.
+    en: Prepares and runs tests and reports errors.
+- texto:
+    es: Responsable del despliegue
+    en: Deployment manager
+  correcta: true
+  porque:
+    es: Instala cada versión en los servidores reales.
+    en: Installs each version on the real servers.
+pistas:
+- es: ¿Quién pone cada versión en manos de los usuarios?
+  en: Who puts each version in users' hands?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[responsable-del-despliegue|responsable del despliegue]]:
+    instala cada versión en los servidores reales.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[responsable-del-despliegue|deployment
+    manager]]: installs each version on the real servers.'

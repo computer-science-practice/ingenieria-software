@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analista-funcional
+- analista-organico
+enunciado:
+  es: ¿Qué diferencia al analista funcional del orgánico?
+  en: What sets the functional analyst apart from the technical analyst?
+opciones:
+- texto:
+    es: El orgánico habla con los expertos y el funcional decide la tecnología
+    en: The technical one talks to the experts and the functional one decides the technology
+  porque:
+    es: Es casi al revés, y la tecnología la decide el arquitecto.
+    en: It is nearly the reverse, and the architect decides the technology.
+- texto:
+    es: El funcional dice qué tiene que hacer el sistema; el orgánico, cómo se construye cada parte
+    en: The functional one says what the system must do; the technical one, how each part is built
+  correcta: true
+  porque:
+    es: Es la diferencia entre los dos.
+    en: That is the difference between them.
+- texto:
+    es: Son el mismo rol con dos nombres
+    en: They are the same role with two names
+  porque:
+    es: Hacen cosas distintas.
+    en: They do different things.
+- texto:
+    es: El funcional programa y el orgánico diseña
+    en: The functional one programs and the technical one designs
+  porque:
+    es: El funcional no programa.
+    en: The functional analyst does not program.
+pistas:
+- es: Qué frente a cómo.
+  en: What versus how.
+explicacion:
+  es: El [[analista-funcional|analista funcional]] modela qué hace el sistema; el [[analista-organico|orgánico]]
+    diseña cómo se construye cada parte, y a menudo lo hacen los programadores.
+  en: The [[analista-funcional|functional analyst]] models what the system does; the [[analista-organico|technical
+    analyst]] designs how each part is built, often done by programmers.

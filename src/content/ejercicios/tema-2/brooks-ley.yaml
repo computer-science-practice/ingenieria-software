@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-brooks
+enunciado:
+  es: Según la ley de Brooks, ¿qué pasa al añadir personas a un proyecto de software que va con retraso?
+  en: According to Brooks's law, what happens when you add people to a late software project?
+opciones:
+- texto:
+    es: No cambia nada
+    en: Nothing changes
+  porque:
+    es: 'Sí cambia: se retrasa más.'
+    en: 'It does change: it gets later.'
+- texto:
+    es: Recupera el retraso en proporción a las personas añadidas
+    en: It recovers the delay in proportion to the people added
+  porque:
+    es: El trabajo de software no se reparte así.
+    en: Software work does not divide like that.
+- texto:
+    es: Se retrasa todavía más
+    en: It becomes even later
+  correcta: true
+  porque:
+    es: Hay que explicarles el proyecto y hay más conversaciones.
+    en: The project has to be explained to them and there are more conversations.
+- texto:
+    es: Se adelanta, pero cuesta más
+    en: It speeds up, but costs more
+  porque:
+    es: No se adelanta.
+    en: It does not speed up.
+pistas:
+- es: ¿Rinden las personas nuevas desde el primer día?
+  en: Are new people productive from day one?
+explicacion:
+  es: 'La [[ley-de-brooks|ley de Brooks]]: añadir personas a un proyecto que va con retraso lo retrasa
+    todavía más.'
+  en: '[[ley-de-brooks|Brooks''s law]]: adding people to a late software project makes it later.'

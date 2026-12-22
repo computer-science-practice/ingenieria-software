@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-del-proyecto
+enunciado:
+  es: '"Nadie del equipo ha usado nunca la pasarela de pago que pide el ayuntamiento." Anotarlo al empezar
+    es…'
+  en: '"Nobody on the team has ever used the payment gateway the council wants." Noting this at the start
+    is…'
+opciones:
+- texto:
+    es: estudiar la viabilidad
+    en: studying feasibility
+  porque:
+    es: No se decide si hacer el proyecto.
+    en: It does not decide whether to do the project.
+- texto:
+    es: fijar un objetivo
+    en: setting a goal
+  porque:
+    es: Un objetivo dice si el proyecto ha salido bien.
+    en: A goal says whether the project succeeded.
+- texto:
+    es: identificar un riesgo
+    en: identifying a risk
+  correcta: true
+  porque:
+    es: Es una tecnología que nadie conoce.
+    en: It is a technology nobody knows.
+- texto:
+    es: poner un hito
+    en: setting a milestone
+  porque:
+    es: Un hito es un punto del calendario.
+    en: A milestone is a point in the schedule.
+pistas:
+- es: ¿Es algo que podría salir mal?
+  en: Is it something that could go wrong?
+explicacion:
+  es: Identificar los riesgos, técnicos o no, es una tarea de la [[gestion-del-proyecto|gestión del proyecto]].
+  en: Identifying risks, technical or not, is a [[gestion-del-proyecto|project management]] task.

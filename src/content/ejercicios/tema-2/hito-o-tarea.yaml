@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- gestion-del-proyecto
+enunciado:
+  es: '"El 1 de marzo, las reservas de pistas funcionan." En la gestión del proyecto, esta frase es…'
+  en: '"On 1 March, court bookings work." In project management, this sentence is…'
+opciones:
+- texto:
+    es: 'un riesgo: algo que puede salir mal durante el proyecto'
+    en: 'a risk: something that may go wrong during the project'
+  porque:
+    es: No dice qué puede fallar.
+    en: It does not say what may fail.
+- texto:
+    es: un criterio de aceptación del producto terminado
+    en: an acceptance criterion for the finished product
+  porque:
+    es: Habla de una fecha intermedia, no del producto final.
+    en: It is about an intermediate date, not the final product.
+- texto:
+    es: una estimación del coste total que tendrá el proyecto
+    en: an estimate of the project's total cost
+  porque:
+    es: No dice cuánto costará.
+    en: It does not say how much it will cost.
+- texto:
+    es: 'un hito: un punto del calendario en el que se comprueba cómo va todo'
+    en: 'a milestone: a point in the schedule where progress is checked'
+  correcta: true
+  porque:
+    es: Fija una fecha y lo que tiene que estar hecho.
+    en: It sets a date and what must be done by then.
+pistas:
+- es: ¿Tiene una fecha?
+  en: Does it have a date?
+explicacion:
+  es: 'Poner hitos es una tarea de la [[gestion-del-proyecto|gestión del proyecto]]: puntos del calendario
+    en los que se comprueba el avance.'
+  en: 'Setting milestones is a [[gestion-del-proyecto|project management]] task: points in the schedule
+    where progress is checked.'

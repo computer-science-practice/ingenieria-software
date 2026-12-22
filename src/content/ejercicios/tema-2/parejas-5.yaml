@@ -1,0 +1,21 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- ley-de-brooks
+enunciado:
+  es: Si cada persona puede tener que hablar con cada una de las demás, ¿cuántas parejas hay en un equipo
+    de 5 personas?
+  en: If each person may need to talk to every other one, how many pairs are there in a team of 5 people?
+respuestas:
+  es:
+  - '10'
+  - diez
+  en:
+  - '10'
+  - ten
+pistas:
+- es: Cada una de las 5 habla con las otras 4, y cada pareja se cuenta dos veces.
+  en: Each of the 5 talks to the other 4, and each pair is counted twice.
+explicacion:
+  es: 'Con n personas hay n(n − 1) / 2 parejas: 5 · 4 / 2 = 10. Ver [[ley-de-brooks|ley de Brooks]].'
+  en: 'With n people there are n(n − 1) / 2 pairs: 5 · 4 / 2 = 10. See [[ley-de-brooks|Brooks''s law]].'

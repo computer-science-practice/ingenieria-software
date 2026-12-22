@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- proyecto-y-servicio
+enunciado:
+  es: Pasar la aplicación de reservas a un servidor nuevo, con fecha de inicio y de fin, ¿es un proyecto
+    o un servicio?
+  en: 'Moving the booking app to a new server, with a start and end date: is it a project or a service?'
+opciones:
+- texto:
+    es: Un proyecto
+    en: A project
+  correcta: true
+  porque:
+    es: Tiene principio, final y un resultado único.
+    en: It has a start, an end and a unique result.
+- texto:
+    es: Un servicio
+    en: A service
+  porque:
+    es: Un servicio no acaba ni da un resultado único.
+    en: A service does not end or give a unique result.
+pistas:
+- es: ¿Termina en algún momento?
+  en: Does it end at some point?
+explicacion:
+  es: Un [[proyecto-y-servicio|proyecto]] tiene principio y final claros y da un resultado único; un servicio
+    continúa y repite tareas.
+  en: A [[proyecto-y-servicio|project]] has a clear start and end and gives a unique result; a service
+    carries on and repeats tasks.

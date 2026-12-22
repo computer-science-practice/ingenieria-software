@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-mantenimiento
+enunciado:
+  es: Revisando el código, alguien ve que el cálculo de las fechas fallará el 29 de febrero, aunque todavía
+    no ha fallado nunca, y lo corrige. Según la norma ISO/IEC 14764, ¿qué mantenimiento es?
+  en: Reviewing the code, someone sees that the date calculation will fail on 29 February, although it
+    has never failed yet, and fixes it. According to ISO/IEC 14764, what maintenance is it?
+opciones:
+- texto:
+    es: Correctivo
+    en: Corrective
+  porque:
+    es: El correctivo arregla errores que ya se han encontrado al fallar.
+    en: Corrective fixes errors found when they failed.
+- texto:
+    es: Adaptativo
+    en: Adaptive
+  porque:
+    es: El entorno no ha cambiado.
+    en: The environment has not changed.
+- texto:
+    es: Perfectivo
+    en: Perfective
+  porque:
+    es: No mejora ni amplía la aplicación.
+    en: It does not improve or extend the app.
+- texto:
+    es: Preventivo
+    en: Preventive
+  correcta: true
+  porque:
+    es: Corrige un error antes de que cause un fallo.
+    en: It fixes an error before it causes a failure.
+pistas:
+- es: ¿Ha fallado ya?
+  en: Has it failed already?
+explicacion:
+  es: El [[tipos-de-mantenimiento|mantenimiento]] preventivo corrige errores antes de que causen un fallo.
+  en: Preventive [[tipos-de-mantenimiento|maintenance]] fixes errors before they cause a failure.

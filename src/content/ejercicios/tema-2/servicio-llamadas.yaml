@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proyecto-y-servicio
+- tipos-de-mantenimiento
+enunciado:
+  es: ¿Cuáles de estos trabajos se organizan como un servicio, y no como un proyecto?
+  en: Which of these jobs are organised as a service, not a project?
+opciones:
+- texto:
+    es: Arreglar los errores que vayan apareciendo
+    en: Fixing errors as they appear
+  correcta: true
+  porque:
+    es: El correctivo es un servicio continuo.
+    en: Corrective maintenance is an ongoing service.
+- texto:
+    es: Desarrollar la aplicación de reservas
+    en: Developing the booking app
+  porque:
+    es: El desarrollo es un proyecto.
+    en: Development is a project.
+- texto:
+    es: Atender las llamadas de quienes no pueden reservar
+    en: Answering calls from people who cannot book
+  correcta: true
+  porque:
+    es: No tiene final y se repite.
+    en: It has no end and repeats.
+- texto:
+    es: Añadir el pago con el móvil
+    en: Adding mobile payment
+  porque:
+    es: 'Es evolutivo: un desarrollo pequeño.'
+    en: 'It is evolutionary: a small development.'
+pistas:
+- es: ¿Cuáles no tienen un final?
+  en: Which have no end?
+explicacion:
+  es: La operación y el mantenimiento correctivo son [[proyecto-y-servicio|servicios]]; el desarrollo
+    y el mantenimiento evolutivo, [[tipos-de-mantenimiento|proyectos]].
+  en: Operation and corrective maintenance are [[proyecto-y-servicio|services]]; development and evolutionary
+    maintenance are [[tipos-de-mantenimiento|projects]].

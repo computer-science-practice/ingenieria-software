@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- uml
+- modelo
+enunciado:
+  es: ¿Por qué usan UML métodos de desarrollo muy distintos?
+  en: Why do very different development methods use UML?
+opciones:
+- texto:
+    es: Porque un diagrama de clases solo sirve para bases de datos
+    en: Because a class diagram is only useful for databases
+  porque:
+    es: Sirve también para el modelo del dominio y para el diseño.
+    en: It is also useful for the domain model and for design.
+- texto:
+    es: Porque cada método tiene su propia versión de UML
+    en: Because each method has its own version of UML
+  porque:
+    es: Es una notación estándar única.
+    en: It is a single standard notation.
+- texto:
+    es: Porque UML incluye un método con fases y roles que todos siguen
+    en: Because UML includes a method with phases and roles everyone follows
+  porque:
+    es: UML no impone ningún método.
+    en: UML imposes no method.
+- texto:
+    es: Porque UML solo dice cómo se dibuja, sin imponer un método ni qué diagramas hacer
+    en: Because UML only says how to draw, without imposing a method or which diagrams to make
+  correcta: true
+  porque:
+    es: Es la razón de su éxito.
+    en: That is the reason for its success.
+pistas:
+- es: ¿Qué dice UML y qué no dice?
+  en: What does UML say and what does it not say?
+explicacion:
+  es: '[[uml|UML]] es una notación para [[modelo|modelos]], no un método: por eso el mismo diagrama de
+    clases sirve en métodos muy distintos.'
+  en: '[[uml|UML]] is a notation for [[modelo|models]], not a method: that is why the same class diagram
+    serves very different methods.'

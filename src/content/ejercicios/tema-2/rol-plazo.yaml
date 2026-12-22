@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- jefe-de-proyecto
+enunciado:
+  es: ¿Qué rol hace esta tarea? Ve que el proyecto va dos semanas tarde y negocia con el ayuntamiento
+    dejar el pago con el móvil para más adelante.
+  en: Which role does this task? Sees the project is two weeks late and negotiates with the council to
+    leave mobile payment for later.
+opciones:
+- texto:
+    es: Jefe de proyecto
+    en: Project manager
+  correcta: true
+  porque:
+    es: Vigila el alcance, el plazo y el coste.
+    en: Watches scope, schedule and cost.
+- texto:
+    es: Responsable de producto
+    en: Product owner
+  porque:
+    es: Decide qué se construye y en qué orden.
+    en: Decides what is built and in what order.
+- texto:
+    es: Analista funcional
+    en: Functional analyst
+  porque:
+    es: Convierte lo que cuentan los expertos en un modelo sin contradicciones.
+    en: Turns what the experts say into a model without contradictions.
+- texto:
+    es: Arquitecto
+    en: Architect
+  porque:
+    es: Decide las partes del sistema y la tecnología.
+    en: Decides the parts of the system and the technology.
+pistas:
+- es: ¿Quién vigila el alcance, el plazo y el coste?
+  en: Who watches scope, schedule and cost?
+explicacion:
+  es: 'Cada [[rol|rol]] tiene sus tareas, y esta es del [[jefe-de-proyecto|jefe de proyecto]]: vigila
+    el alcance, el plazo y el coste.'
+  en: 'Each [[rol|role]] has its own tasks, and this one belongs to the [[jefe-de-proyecto|project manager]]:
+    watches scope, schedule and cost.'

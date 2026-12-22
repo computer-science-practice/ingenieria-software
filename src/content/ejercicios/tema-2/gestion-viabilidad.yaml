@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- gestion-del-proyecto
+enunciado:
+  es: Antes de encargar la aplicación, el ayuntamiento estudia si le conviene más comprar una ya hecha.
+    ¿Qué tarea de gestión es?
+  en: Before commissioning the app, the council studies whether buying a ready-made one would suit it
+    better. Which management task is it?
+opciones:
+- texto:
+    es: Poner hitos
+    en: Setting milestones
+  porque:
+    es: Los hitos son puntos de control del calendario.
+    en: Milestones are checkpoints in the schedule.
+- texto:
+    es: Estudiar la viabilidad
+    en: Studying feasibility
+  correcta: true
+  porque:
+    es: Ve si el proyecto es la mejor forma de cubrir la necesidad.
+    en: It checks whether the project is the best way to meet the need.
+- texto:
+    es: Identificar riesgos
+    en: Identifying risks
+  porque:
+    es: Los riesgos son lo que puede salir mal.
+    en: Risks are what can go wrong.
+- texto:
+    es: Estimar
+    en: Estimating
+  porque:
+    es: Estimar es prever coste y tiempo.
+    en: Estimating is predicting cost and time.
+pistas:
+- es: ¿Se pregunta si hacer el proyecto o cómo hacerlo?
+  en: Is it asking whether to do the project or how?
+explicacion:
+  es: 'Una tarea de la [[gestion-del-proyecto|gestión del proyecto]] es estudiar la viabilidad: ver si
+    el proyecto es la mejor forma de cubrir la necesidad.'
+  en: 'One [[gestion-del-proyecto|project management]] task is studying feasibility: whether the project
+    is the best way to meet the need.'
