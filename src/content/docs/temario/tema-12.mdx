@@ -1,0 +1,173 @@
+---
+title: 'Tema 12. Diagramas de actividades'
+description: 'Cómo se dibuja un proceso con UML: acciones y flujos, decisiones y fusiones, caminos en paralelo, carriles y cuándo merece la pena hacerlo.'
+sidebar:
+  label: '12. Diagramas de actividades'
+  order: 12
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El diagrama de casos de uso del tema 11 dice qué casos hay, pero no cómo se desarrolla ninguno. Para
+eso está el texto del tema 10. A veces, sin embargo, un proceso tiene tantos caminos, o tanta gente
+haciendo cosas a la vez, que el texto se vuelve difícil de seguir. Entonces ayuda un **diagrama de
+actividades**, que dibuja el proceso paso a paso.
+
+## Acciones y flujos
+
+<Explica concepto="diagrama-de-actividades">
+
+Un **diagrama de actividades** muestra un proceso como una secuencia de pasos. Se parece mucho a los
+[[fundamentos-programacion/diagrama-de-flujo|diagramas de flujo]] que se usan para explicar
+algoritmos, pero añade cosas que estos no tienen: caminos en paralelo y quién hace cada paso. Pone el
+acento en el **orden** y la **coordinación** de lo que se hace, más que en los datos.
+
+Sirve para cualquier proceso: un caso de uso, un grupo de casos de uso o el funcionamiento de toda
+una organización.
+
+</Explica>
+
+<Explica concepto="acciones-y-flujos">
+
+Los dos elementos básicos son:
+
+- La **acción**: algo que alguien hace. Se dibuja como un rectángulo de esquinas redondeadas con un
+  verbo: "Elegir una franja".
+- El **flujo**: una flecha de una acción a la siguiente. Cuando la primera termina, empieza la
+  segunda.
+
+Este es el escenario principal de "Reservar una pista" como diagrama de actividades:
+
+<Diagrama nombre="tema-12/reservar" />
+
+Cada paso del escenario es una acción, y los flujos dan el orden.
+
+</Explica>
+
+<Explica concepto="nodos-inicial-y-finales">
+
+El diagrama de arriba empieza en un círculo negro, el **nodo inicial**, y acaba en un círculo negro
+dentro de otro, el **final de actividad**. Así se ve enseguida por dónde empezar a leer. Puede haber
+varios finales, uno por cada forma de terminar.
+
+Hay un segundo tipo de final, el **final de flujo**, un círculo con una cruz. La diferencia importa
+cuando hay caminos en paralelo, que se ven más abajo:
+
+- el **final de actividad** termina todo el proceso, aunque otros caminos sigan en marcha;
+- el **final de flujo** termina solo el camino que llega a él, y los demás siguen.
+
+Por ejemplo, si al reservar se envía en paralelo un correo de cortesía, ese camino debe acabar en un
+final de flujo: si acabara en un final de actividad, podría cortar la reserva a medias.
+
+</Explica>
+
+## Decisiones
+
+<Explica concepto="decision-y-fusion">
+
+La gran ventaja sobre el texto es que se ven todos los caminos a la vez. Una **decisión** es un rombo
+con un flujo de entrada y varios de salida. Cada salida lleva una **condición de guarda** entre
+corchetes, y se sigue la única cuya guarda se cumple. Por eso las guardas tienen que **excluirse**
+entre sí y cubrir todos los casos; si hace falta, una de ellas puede ser `[else]`, que vale cuando
+ninguna otra se cumple.
+
+Una **fusión** es el mismo rombo al revés: varios flujos de entrada que se juntan en uno de salida.
+Se sigue en cuanto llega cualquiera de ellos. Así queda "Reservar una pista" con sus extensiones:
+
+<Diagrama nombre="tema-12/reservar-decisiones" />
+
+- La primera decisión separa los dos caminos: sin franjas, a la lista de espera; con franjas, a
+  elegir una.
+- La fusión del centro junta dos caminos: el que viene de elegir la franja y el que vuelve cuando se
+  rechaza el cobro.
+- La última decisión cierra el bucle: si se rechaza el cobro, se vuelve a pedir los datos.
+
+¿Por qué no llevar la flecha de [rechazado] directamente a "Dar los datos de pago"? Porque en UML 2
+una acción con varias flechas de entrada espera a que lleguen **todas**, y aquí nunca llegarían las
+dos. Cuando varios caminos alternativos llevan a la misma acción, se juntan antes con una fusión.
+
+</Explica>
+
+## Caminos en paralelo
+
+<Explica concepto="bifurcacion-y-union">
+
+Con las decisiones, los caminos se excluyen: se sigue uno u otro, nunca dos a la vez. A veces, en
+cambio, dos cosas pasan **en paralelo**: ninguna tiene que esperar a la otra. Para eso hay dos barras
+gruesas:
+
+- La **bifurcación** tiene un flujo de entrada y varios de salida, y se siguen **todos** a la vez.
+- La **unión** tiene varios flujos de entrada y uno de salida, y no sigue hasta que han llegado
+  **todos**.
+
+En el alta de un nuevo socio en el polideportivo, una vez comprobado que el vecino está empadronado,
+pagar la cuota y hacer la foto del carné son independientes:
+
+<Diagrama nombre="tema-12/alta-socio" />
+
+El socio no se activa hasta que las dos cosas están hechas, da igual en qué orden. "En paralelo" no
+quiere decir "al mismo tiempo exacto": quiere decir que el orden entre ellas no importa.
+
+Conviene no confundir los cuatro elementos:
+
+| | Entradas | Salidas | Qué hace |
+|---|---|---|---|
+| Decisión (rombo) | Una | Varias | Sigue **una**, según las guardas |
+| Fusión (rombo) | Varias | Una | Sigue en cuanto llega **una** |
+| Bifurcación (barra) | Una | Varias | Sigue **todas** a la vez |
+| Unión (barra) | Varias | Una | Espera a que lleguen **todas** |
+
+</Explica>
+
+<Explica concepto="carril">
+
+El diagrama del alta tiene además **carriles**: columnas con el nombre de quien hace las acciones que
+hay en ellas. El vecino pide el alta y paga; la recepción comprueba el empadronamiento, hace la foto y
+entrega el carné; la aplicación activa al socio.
+
+Los carriles muestran de un vistazo **quién es responsable** de cada paso y dónde pasa el trabajo de
+uno a otro: cada flecha que cruza de un carril a otro es un traspaso, y los traspasos son donde más
+fácilmente se pierden cosas. Pueden ser actores, departamentos o el propio sistema. Se pueden dibujar
+también en filas.
+
+</Explica>
+
+## Cuándo merece la pena
+
+<Explica concepto="cuando-usar-un-diagrama-de-actividades">
+
+Un diagrama de actividades no sustituye a la descripción escrita: la complementa, igual que el de
+casos de uso. Y no siempre merece la pena hacerlo. La mayoría de los casos de uso de nivel de usuario
+son tan sencillos que el texto basta: dibujar "Anular una reserva", de cuatro pasos y una extensión, no
+aclara nada.
+
+Merece la pena cuando el proceso tiene:
+
+- **muchos caminos**, que en el texto quedan repartidos entre extensiones;
+- **trabajo en paralelo**, que el texto, siempre en secuencia, cuenta mal;
+- **varios participantes**, cuyos traspasos se ven mejor con carriles.
+
+Por eso se usa mucho para los **procesos de negocio**, con ámbito de organización, como el alta de un
+socio: ahí participan personas, departamentos y sistemas, y es donde el diagrama aporta más.
+
+UML tiene más elementos para estos diagramas (señales, subactividades, objetos que pasan de una acción
+a otra…), pero sirven para comportamientos más complejos que los de un caso de uso, y la asignatura
+no los usa.
+
+</Explica>
+
+## Para practicar
+
+1. Dibuja (en papel) el diagrama de actividades de "Anular una reserva": el socio elige la reserva; si
+   faltan menos de dos horas, se anula sin devolver el dinero; si no, se anula y se devuelve. En los
+   dos casos se avisa al primero de la lista de espera.
+2. ¿Qué tienen de malo estas guardas a la salida de una decisión? [edad < 18], [edad > 65],
+   [edad > 18 y edad < 65].
+3. ¿Decisión, fusión, bifurcación o unión? a) La recepción no entrega el carné hasta tener la foto y
+   el pago. b) Si el socio tiene bono, paga con él; si no, con tarjeta. c) Al cerrar una pista por
+   obras, se avisa a los socios con reserva y, a la vez, se avisa al personal de mantenimiento.
+4. Un camino en paralelo envía una encuesta de satisfacción y no tiene nada más que hacer. ¿Con qué
+   final debe terminar? ¿Qué pasaría con el otro?
+5. ¿Merece la pena un diagrama de actividades para "Consultar las franjas libres"? ¿Y para la
+   organización de la liga de pádel, desde la inscripción de las parejas hasta la entrega de premios?

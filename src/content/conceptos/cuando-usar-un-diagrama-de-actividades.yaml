@@ -1,0 +1,10 @@
+nombre: { es: "Cuándo usar un diagrama de actividades", en: "When to use an activity diagram" }
+tipo: definicion
+definicion:
+  es: "Un diagrama de actividades complementa una descripción escrita, no la sustituye. Merece la pena para procesos con muchos caminos, con trabajo en paralelo o con varios participantes, como los procesos de negocio con ámbito de organización. La mayoría de los casos de uso de nivel de usuario son tan sencillos que el texto basta."
+  en: "An activity diagram complements a written description, it does not replace it. It is worth it for processes with many paths, with parallel work or with several participants, such as business processes with organisation scope. Most user-level use cases are so simple that the text is enough."
+ejemplo:
+  es: "El alta de un socio, con tres participantes y pasos en paralelo, gana con un diagrama; \"Anular una reserva\", de cuatro pasos, no."
+  en: "Signing up a member, with three participants and parallel steps, gains from a diagram; \"Cancel a booking\", with four steps, does not."
+alias: { es: ["diagrama de proceso de negocio", "modelar procesos"], en: ["business process diagram", "process modelling"] }
+relacionados: [diagrama-de-actividades, ambito-de-un-caso-de-uso, modelo-de-casos-de-uso]

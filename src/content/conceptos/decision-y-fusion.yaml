@@ -1,0 +1,15 @@
+nombre: { es: "Decisión y fusión", en: "Decision and merge" }
+tipo: definicion
+definicion:
+  es: "Una decisión es un rombo con un flujo de entrada y varios de salida, cada uno con una condición de guarda entre corchetes; se sigue el único cuya guarda se cumple, así que deben excluirse entre sí. Una fusión es el mismo rombo al revés: varios caminos de entrada que se juntan en uno de salida."
+  en: "A decision is a diamond with one incoming flow and several outgoing ones, each with a guard condition in square brackets; the only one whose guard holds is followed, so they must be mutually exclusive. A merge is the same diamond the other way round: several incoming paths that come together in one outgoing."
+ejemplo:
+  es: "Tras pedir el cobro: [autorizado] lleva a guardar la reserva; [rechazado] vuelve, por una fusión, a dar los datos de pago."
+  en: "After asking for the charge: [authorised] leads to storing the booking; [rejected] goes back, through a merge, to giving the payment details."
+alias: { es: ["decisión", "fusión", "rombo", "condición de guarda", "guarda", "[else]"], en: ["decision", "merge", "diamond", "guard condition", "guard", "[else]"] }
+relacionados: [diagrama-de-actividades, bifurcacion-y-union, escenario]
+errores:
+  - es: "Escribir guardas que se solapan o que no cubren todos los casos, como [más de 10] y [menos de 20]: ¿qué camino se sigue con 15? ¿Y con 25?"
+    en: "Writing guards that overlap or do not cover every case, such as [more than 10] and [less than 20]: which path is taken with 15? And with 25?"
+  - es: "Llevar varios caminos alternativos directamente a la misma acción: en UML 2 una acción con varias entradas espera a todas, así que hay que juntarlos antes con una fusión."
+    en: "Taking several alternative paths straight to the same action: in UML 2 an action with several incoming flows waits for all of them, so they must first be brought together with a merge."

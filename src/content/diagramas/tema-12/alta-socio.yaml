@@ -1,0 +1,28 @@
+tipo: actividades
+carriles: [Vecino|Resident, { nombre: Recepción|Reception, columnas: 2 }, Aplicación|App]
+nodos:
+  inicio: { tipo: inicio, en: [0, 0] }
+  pedir: { texto: Pedir el alta|Ask to join, en: [0, 1] }
+  padron: { texto: Comprobar el empadronamiento|Check residence, en: [1, 2] }
+  empadronado: { tipo: decision, en: [1, 3] }
+  fin1: { tipo: fin, en: [2, 3] }
+  bifurca: { tipo: paralelo, en: [1, 4] }
+  pagar: { texto: Pagar la cuota|Pay the fee, en: [0, 5] }
+  foto: { texto: Hacer la foto del carné|Take the card photo, en: [1, 5] }
+  une: { tipo: paralelo, en: [1, 6] }
+  activar: { texto: Activar al socio|Activate the member, en: [3, 7] }
+  entregar: { texto: Entregar el carné|Hand over the card, en: [1, 8] }
+  fin2: { tipo: fin, en: [1, 9] }
+flujos:
+  - [inicio, pedir]
+  - [pedir, padron]
+  - [padron, empadronado]
+  - { de: empadronado, a: fin1, guarda: no empadronado|not a resident }
+  - { de: empadronado, a: bifurca, guarda: empadronado|resident }
+  - [bifurca, pagar]
+  - [bifurca, foto]
+  - [pagar, une]
+  - [foto, une]
+  - [une, activar]
+  - [activar, entregar]
+  - [entregar, fin2]

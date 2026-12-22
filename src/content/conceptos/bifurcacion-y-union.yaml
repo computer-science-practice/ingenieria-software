@@ -1,0 +1,15 @@
+nombre: { es: "Bifurcación y unión", en: "Fork and join" }
+tipo: definicion
+definicion:
+  es: "Una bifurcación es una barra gruesa con un flujo de entrada y varios de salida que se siguen todos a la vez, en paralelo. Una unión es la barra con varios flujos de entrada y uno de salida, que no sigue hasta que han llegado todos."
+  en: "A fork is a thick bar with one incoming flow and several outgoing ones that are all followed at once, in parallel. A join is the bar with several incoming flows and one outgoing, which does not continue until all of them have arrived."
+ejemplo:
+  es: "Tras comprobar el empadronamiento, el vecino paga la cuota mientras la recepción le hace la foto; el socio no se activa hasta que las dos cosas están hechas."
+  en: "After checking residence, the resident pays the fee while reception takes the photo; the member is not activated until both are done."
+alias: { es: ["bifurcación", "unión", "paralelo", "concurrencia", "fork", "join", "barra de sincronización"], en: ["fork", "join", "parallel", "concurrency", "synchronisation bar"] }
+relacionados: [decision-y-fusion, diagrama-de-actividades]
+errores:
+  - es: "Confundir unión con fusión: la fusión sigue en cuanto llega un camino; la unión espera a todos."
+    en: "Confusing join with merge: the merge continues as soon as one path arrives; the join waits for all of them."
+  - es: "Confundir bifurcación con decisión: en la decisión se sigue un solo camino; en la bifurcación, todos."
+    en: "Confusing fork with decision: in a decision only one path is taken; in a fork, all of them."

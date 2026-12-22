@@ -1,0 +1,13 @@
+nombre: { es: "Nodo inicial y nodos finales", en: "Initial and final nodes" }
+tipo: definicion
+definicion:
+  es: "El nodo inicial, un círculo negro, marca dónde empieza el proceso. El final de actividad, un círculo negro dentro de otro, lo termina por completo, aunque queden caminos en paralelo. El final de flujo, un círculo con una cruz, termina solo el camino que llega a él. Puede haber varios finales."
+  en: "The initial node, a black circle, marks where the process starts. The activity final, a black circle inside another, ends it completely, even if parallel paths remain. The flow final, a circle with a cross, ends only the path that reaches it. There can be several finals."
+ejemplo:
+  es: "En \"Reservar una pista\" hay dos finales de actividad: uno tras apuntarse a la lista de espera y otro tras guardar la reserva."
+  en: "In \"Book a court\" there are two activity finals: one after joining the waiting list and another after storing the booking."
+alias: { es: ["nodo inicial", "final de actividad", "final de flujo", "inicio", "fin"], en: ["initial node", "activity final", "flow final", "start", "end"] }
+relacionados: [acciones-y-flujos, bifurcacion-y-union]
+errores:
+  - es: "Usar el final de actividad para acabar un camino en paralelo: corta también todos los demás."
+    en: "Using the activity final to end a parallel path: it also cuts all the others."

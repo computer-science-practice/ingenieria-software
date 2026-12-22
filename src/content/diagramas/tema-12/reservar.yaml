@@ -1,0 +1,16 @@
+tipo: actividades
+nodos:
+  inicio: { tipo: inicio, en: [0, 0] }
+  datos: { texto: "Indicar polideportivo, deporte y día|Give sports centre, sport and day", en: [0, 1] }
+  franjas: { texto: Mostrar las franjas libres|Show the free slots, en: [0, 2] }
+  elegir: { texto: Elegir una franja|Choose a slot, en: [0, 3] }
+  cobrar: { texto: Cobrar la reserva|Charge for the booking, en: [0, 4] }
+  guardar: { texto: Guardar la reserva y confirmarla|Store and confirm the booking, en: [0, 5] }
+  fin: { tipo: fin, en: [0, 6] }
+flujos:
+  - [inicio, datos]
+  - [datos, franjas]
+  - [franjas, elegir]
+  - [elegir, cobrar]
+  - [cobrar, guardar]
+  - [guardar, fin]

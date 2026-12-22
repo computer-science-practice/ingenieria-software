@@ -1,0 +1,10 @@
+nombre: { es: "Acciones y flujos", en: "Actions and flows" }
+tipo: definicion
+definicion:
+  es: "Una acción es algo que alguien hace, dibujado como un rectángulo de esquinas redondeadas con un verbo. Un flujo es una flecha de una acción a la siguiente: cuando la primera termina, empieza la segunda."
+  en: "An action is something someone does, drawn as a rectangle with rounded corners containing a verb. A flow is an arrow from one action to the next: when the first finishes, the second starts."
+ejemplo:
+  es: "\"Elegir una franja\" → \"Cobrar la reserva\": el cobro empieza cuando el socio ha elegido."
+  en: "\"Choose a slot\" → \"Charge for the booking\": the charge starts when the member has chosen."
+alias: { es: ["acción", "flujo", "transición", "flujo de control"], en: ["action", "flow", "transition", "control flow"] }
+relacionados: [diagrama-de-actividades, nodos-inicial-y-finales]

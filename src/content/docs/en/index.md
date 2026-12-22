@@ -50,7 +50,7 @@ order.
 ### Modelling behaviour
 
 11. [Use case diagrams](temario/tema-11/) · [summary](resumen/tema-11/)
-12. Activity diagrams
+12. [Activity diagrams](temario/tema-12/) · [summary](resumen/tema-12/)
 13. Modelling the interface: screens, navigation and contracts
 
 ### Domain model

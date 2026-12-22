@@ -1,0 +1,10 @@
+nombre: { es: "Diagrama de actividades", en: "Activity diagram" }
+tipo: definicion
+definicion:
+  es: "El diagrama de UML que muestra un proceso como una secuencia de acciones unidas por flujos, con sus decisiones, sus caminos en paralelo y, si se quiere, quién hace cada acción. Pone el acento en el orden y la coordinación de lo que se hace."
+  en: "The UML diagram that shows a process as a sequence of actions joined by flows, with its decisions, its parallel paths and, if wanted, who does each action. It puts the emphasis on the order and coordination of what is done."
+ejemplo:
+  es: "Los pasos de \"Reservar una pista\", desde indicar el polideportivo hasta recibir la confirmación, con el camino alternativo de la lista de espera."
+  en: "The steps of \"Book a court\", from giving the sports centre to receiving the confirmation, with the alternative path of the waiting list."
+alias: { es: ["diagramas de actividades", "actividad"], en: ["activity diagrams", "activity"] }
+relacionados: [acciones-y-flujos, decision-y-fusion, bifurcacion-y-union, carril, cuando-usar-un-diagrama-de-actividades, { id: fundamentos-programacion/diagrama-de-flujo, nombre: { es: "Diagrama de flujo", en: "Flowchart" } }]

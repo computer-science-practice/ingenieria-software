@@ -1,0 +1,172 @@
+---
+title: 'Topic 12. Activity diagrams'
+description: 'How a process is drawn with UML: actions and flows, decisions and merges, parallel paths, swimlanes and when it is worth doing.'
+sidebar:
+  label: '12. Activity diagrams'
+  order: 12
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topic 11's use case diagram says which cases there are, but not how any of them unfolds. That is what
+topic 10's text is for. Sometimes, however, a process has so many paths, or so many people doing things
+at once, that the text becomes hard to follow. Then an **activity diagram** helps, drawing the process
+step by step.
+
+## Actions and flows
+
+<Explica concepto="diagrama-de-actividades">
+
+An **activity diagram** shows a process as a sequence of steps. It is very similar to the
+[[fundamentos-programacion/diagrama-de-flujo|flowcharts]] used to explain algorithms, but it adds
+things they do not have: parallel paths and who does each step. It puts the emphasis on the **order**
+and **coordination** of what is done, rather than on the data.
+
+It works for any process: a use case, a group of use cases or the workings of a whole organisation.
+
+</Explica>
+
+<Explica concepto="acciones-y-flujos">
+
+The two basic elements are:
+
+- The **action**: something someone does. It is drawn as a rectangle with rounded corners containing a
+  verb: "Choose a slot".
+- The **flow**: an arrow from one action to the next. When the first finishes, the second starts.
+
+This is the main scenario of "Book a court" as an activity diagram:
+
+<Diagrama nombre="tema-12/reservar" />
+
+Each step of the scenario is an action, and the flows give the order.
+
+</Explica>
+
+<Explica concepto="nodos-inicial-y-finales">
+
+The diagram above starts at a black circle, the **initial node**, and ends at a black circle inside
+another, the **activity final**. That way you can see at once where to start reading. There can be
+several finals, one for each way of ending.
+
+There is a second kind of final, the **flow final**, a circle with a cross. The difference matters when
+there are parallel paths, which are shown below:
+
+- the **activity final** ends the whole process, even if other paths are still running;
+- the **flow final** ends only the path that reaches it, and the others carry on.
+
+For example, if a courtesy email is sent in parallel when booking, that path should end in a flow
+final: if it ended in an activity final, it could cut the booking off halfway.
+
+</Explica>
+
+## Decisions
+
+<Explica concepto="decision-y-fusion">
+
+The great advantage over the text is that all the paths can be seen at once. A **decision** is a
+diamond with one incoming flow and several outgoing ones. Each outgoing flow has a **guard condition**
+in square brackets, and the only one whose guard holds is followed. That is why the guards must
+**exclude** each other and cover every case; if needed, one of them can be `[else]`, which holds when
+no other does.
+
+A **merge** is the same diamond the other way round: several incoming flows that come together in one
+outgoing. It continues as soon as any of them arrives. This is "Book a court" with its extensions:
+
+<Diagrama nombre="tema-12/reservar-decisiones" />
+
+- The first decision separates the two paths: without slots, to the waiting list; with slots, to
+  choosing one.
+- The merge in the middle joins two paths: the one coming from choosing the slot and the one coming
+  back when the charge is rejected.
+- The last decision closes the loop: if the charge is rejected, the details are asked for again.
+
+Why not take the [rejected] arrow straight to "Give the payment details"? Because in UML 2 an action
+with several incoming arrows waits for **all** of them to arrive, and here both would never arrive.
+When several alternative paths lead to the same action, they are brought together first with a merge.
+
+</Explica>
+
+## Parallel paths
+
+<Explica concepto="bifurcacion-y-union">
+
+With decisions, paths exclude each other: one or the other is followed, never two at once. Sometimes,
+however, two things happen **in parallel**: neither has to wait for the other. For that there are two
+thick bars:
+
+- The **fork** has one incoming flow and several outgoing ones, and **all** of them are followed at
+  once.
+- The **join** has several incoming flows and one outgoing, and does not continue until **all** of
+  them have arrived.
+
+When signing up a new member at the sports centre, once it has been checked that the person is a
+registered resident, paying the fee and taking the card photo are independent:
+
+<Diagrama nombre="tema-12/alta-socio" />
+
+The member is not activated until both things are done, in whatever order. "In parallel" does not mean
+"at exactly the same time": it means the order between them does not matter.
+
+It is best not to confuse the four elements:
+
+| | Inputs | Outputs | What it does |
+|---|---|---|---|
+| Decision (diamond) | One | Several | Follows **one**, according to the guards |
+| Merge (diamond) | Several | One | Continues as soon as **one** arrives |
+| Fork (bar) | One | Several | Follows **all** at once |
+| Join (bar) | Several | One | Waits for **all** to arrive |
+
+</Explica>
+
+<Explica concepto="carril">
+
+The sign-up diagram also has **swimlanes**: columns with the name of whoever does the actions in them.
+The resident asks to join and pays; reception checks residence, takes the photo and hands over the
+card; the app activates the member.
+
+Swimlanes show at a glance **who is responsible** for each step and where work passes from one to
+another: each arrow that crosses from one lane to another is a handover, and handovers are where things
+most easily get lost. They can be actors, departments or the system itself. They can also be drawn as
+rows.
+
+</Explica>
+
+## When it is worth it
+
+<Explica concepto="cuando-usar-un-diagrama-de-actividades">
+
+An activity diagram does not replace the written description: it complements it, just like the use
+case diagram. And it is not always worth doing. Most user-level use cases are so simple that the text
+is enough: drawing "Cancel a booking", with four steps and one extension, clarifies nothing.
+
+It is worth it when the process has:
+
+- **many paths**, which in the text are spread across extensions;
+- **parallel work**, which the text, always in sequence, tells badly;
+- **several participants**, whose handovers are seen better with swimlanes.
+
+That is why it is used a lot for **business processes**, with organisation scope, such as signing up a
+member: people, departments and systems take part, and that is where the diagram adds most.
+
+UML has more elements for these diagrams (signals, sub-activities, objects passing from one action to
+another…), but they are for behaviour more complex than a use case's, and the subject does not use
+them.
+
+</Explica>
+
+## Practice
+
+1. Draw (on paper) the activity diagram for "Cancel a booking": the member chooses the booking; if
+   there are less than two hours to go, it is cancelled without a refund; otherwise, it is cancelled and
+   refunded. In both cases the first person on the waiting list is notified.
+2. What is wrong with these guards on the outputs of a decision? [age < 18], [age > 65],
+   [age > 18 and age < 65].
+3. Decision, merge, fork or join? a) Reception does not hand over the card until it has the photo and
+   the payment. b) If the member has a voucher, they pay with it; otherwise, by card. c) When a court
+   is closed for works, the members with bookings are notified and, at the same time, the maintenance
+   staff are notified.
+4. A parallel path sends a satisfaction survey and has nothing else to do. Which final should it end
+   with? What would happen to the other path?
+5. Is an activity diagram worth it for "View free slots"? And for organising the padel league, from
+   registering the pairs to handing out the prizes?

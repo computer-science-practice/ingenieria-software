@@ -1,0 +1,10 @@
+nombre: { es: "Carril", en: "Swimlane" }
+tipo: definicion
+definicion:
+  es: "Una columna (o fila) del diagrama de actividades con el nombre de quien hace las acciones que hay en ella: un actor, un departamento o el propio sistema. Muestra quién es responsable de cada paso y dónde pasa el trabajo de uno a otro."
+  en: "A column (or row) of the activity diagram with the name of whoever does the actions in it: an actor, a department or the system itself. It shows who is responsible for each step and where work passes from one to another."
+ejemplo:
+  es: "En el alta de un socio, tres carriles: el vecino pide el alta y paga; la recepción comprueba el empadronamiento, hace la foto y entrega el carné; la aplicación activa al socio."
+  en: "In signing up a member, three swimlanes: the resident asks to join and pays; reception checks residence, takes the photo and hands over the card; the app activates the member."
+alias: { es: ["carriles", "calle", "partición", "swimlane"], en: ["swimlanes", "partition", "activity partition", "lane"] }
+relacionados: [diagrama-de-actividades, actor]

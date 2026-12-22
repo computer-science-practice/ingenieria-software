@@ -1,0 +1,29 @@
+tipo: actividades
+nodos:
+  inicio: { tipo: inicio, en: [1, 0] }
+  datos: { texto: "Indicar polideportivo, deporte y día|Give sports centre, sport and day", en: [1, 1] }
+  franjas: { texto: Mostrar las franjas libres|Show the free slots, en: [1, 2] }
+  hay: { tipo: decision, en: [1, 3] }
+  espera: { texto: Apuntarse a la lista de espera|Join the waiting list, en: [0, 4] }
+  fin1: { tipo: fin, en: [0, 5] }
+  elegir: { texto: Elegir una franja|Choose a slot, en: [1, 4] }
+  union: { tipo: decision, en: [1, 5] }
+  pago: { texto: Dar los datos de pago|Give the payment details, en: [1, 6] }
+  cobrar: { texto: Pedir el cobro a la pasarela|Ask the gateway for the charge, en: [1, 7] }
+  ok: { tipo: decision, en: [1, 8] }
+  guardar: { texto: Guardar la reserva y confirmarla|Store and confirm the booking, en: [1, 9] }
+  fin2: { tipo: fin, en: [1, 10] }
+flujos:
+  - [inicio, datos]
+  - [datos, franjas]
+  - [franjas, hay]
+  - { de: hay, a: espera, guarda: no hay franjas|no slots }
+  - { de: hay, a: elegir, guarda: hay franjas|slots available }
+  - [espera, fin1]
+  - [elegir, union]
+  - [union, pago]
+  - [pago, cobrar]
+  - [cobrar, ok]
+  - { de: ok, a: union, guarda: rechazado|rejected }
+  - { de: ok, a: guardar, guarda: autorizado|authorised }
+  - [guardar, fin2]

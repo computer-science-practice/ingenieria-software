@@ -27,7 +27,7 @@ A condensed version of each topic, for revision.
 ## Modelling behaviour
 
 11. [Use case diagrams](tema-11/)
-12. Activity diagrams
+12. [Activity diagrams](tema-12/)
 13. Modelling the interface: screens, navigation and contracts
 
 ## Domain model
