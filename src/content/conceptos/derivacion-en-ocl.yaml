@@ -1,0 +1,10 @@
+nombre: { es: "Derivación y contratos en OCL", en: "Derivation and contracts in OCL" }
+tipo: definicion
+definicion:
+  es: "La regla de un atributo derivado se escribe context Clase::atributo : Tipo derive: expresión. Los contratos de las operaciones, context Clase::operacion(parametros) con pre: y post:; en la postcondición, result es lo que devuelve y atributo@pre, el valor que tenía antes."
+  en: "The rule of a derived attribute is written context Class::attribute : Type derive: expression. Operation contracts, context Class::operation(parameters) with pre: and post:; in the postcondition, result is what it returns and attribute@pre, the value it had before."
+ejemplo:
+  es: "context Curso::plazasLibres : Nat derive: self.plazas - self.inscripciones->size()"
+  en: "context Course::freePlaces : Nat derive: self.places - self.enrolments->size()"
+alias: { es: ["derive", "pre", "post", "result", "@pre"], en: ["derive", "pre", "post", "result", "@pre"] }
+relacionados: [informacion-derivada, contrato-de-una-operacion, ocl]

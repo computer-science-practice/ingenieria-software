@@ -1,0 +1,10 @@
+nombre: { es: "Invariante en OCL", en: "Invariant in OCL" }
+tipo: definicion
+definicion:
+  es: "Una condición que debe cumplir siempre todo ejemplar de una clase. Se escribe context Clase inv nombre: condición, y dentro de la condición self es el ejemplar del que se habla."
+  en: "A condition every instance of a class must always meet. It is written context Class inv name: condition, and inside the condition self is the instance being talked about."
+ejemplo:
+  es: "context Curso inv conPlazas: self.plazas > 0"
+  en: "context Course inv hasPlaces: self.places > 0"
+alias: { es: ["invariante", "inv", "self"], en: ["invariant", "inv", "self"] }
+relacionados: [ocl, restriccion-de-integridad, { id: programacion-orientada-objetos/invariante-de-clase, nombre: { es: "Invariante de clase", en: "Class invariant" } }]

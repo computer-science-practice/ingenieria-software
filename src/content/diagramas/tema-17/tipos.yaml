@@ -1,0 +1,4 @@
+entidades:
+  pista: { nombre: Pista|Court, en: [0, 0], atributos: ["numero: Nat|number: Nat", "deporte: Deporte|sport: Sport", "precioHora: Importe|hourlyPrice: Amount"] }
+  deporte: { nombre: Deporte|Sport, en: [1, 0], estereotipo: enumeration, atributos: [tenis|tennis, padel, baloncesto|basketball, futbolSala|futsal] }
+  importe: { nombre: Importe|Amount, en: [2, 0], estereotipo: dataType, atributos: ["cantidad: Real|quantity: Real", "moneda: String|currency: String"] }

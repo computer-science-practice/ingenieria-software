@@ -58,4 +58,4 @@ order.
 14. [From the problem statement to the classes](temario/tema-14/) · [summary](resumen/tema-14/)
 15. [Associations](temario/tema-15/) · [summary](resumen/tema-15/)
 16. [Inheritance in the domain](temario/tema-16/) · [summary](resumen/tema-16/)
-17. Constraints and derived information
+17. [Constraints and derived information](temario/tema-17/) · [summary](resumen/tema-17/)

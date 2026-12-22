@@ -1,0 +1,13 @@
+nombre: { es: "Operaciones sobre colecciones en OCL", en: "Collection operations in OCL" }
+tipo: definicion
+definicion:
+  es: "Sobre una colección se aplican operaciones con una flecha: ->size() (cuántos hay), ->isEmpty() y ->notEmpty(), ->includes(x), ->forAll(x | condición) (todos la cumplen), ->exists(x | condición) (alguno la cumple), ->select(x | condición) (los que la cumplen), ->isUnique(x | expresión) (no se repite) y ->sum(). Clase.allInstances() da todos los ejemplares de una clase."
+  en: "Operations are applied to a collection with an arrow: ->size() (how many there are), ->isEmpty() and ->notEmpty(), ->includes(x), ->forAll(x | condition) (all meet it), ->exists(x | condition) (some meets it), ->select(x | condition) (those that meet it), ->isUnique(x | expression) (it is not repeated) and ->sum(). Class.allInstances() gives all the instances of a class."
+ejemplo:
+  es: "context Socio inv: self.inscripciones->select(i | not i.pagada)->size() <= 2: como mucho dos inscripciones sin pagar."
+  en: "context Member inv: self.enrolments->select(e | not e.paid)->size() <= 2: at most two unpaid enrolments."
+alias: { es: ["->size()", "->forAll", "->exists", "->select", "->isUnique", "allInstances", "flecha"], en: ["->size()", "->forAll", "->exists", "->select", "->isUnique", "allInstances", "arrow"] }
+relacionados: [navegacion-en-ocl, ocl]
+errores:
+  - es: "Usar el punto en lugar de la flecha para las operaciones de colecciones: self.inscripciones.size() no es lo mismo que self.inscripciones->size()."
+    en: "Using the dot instead of the arrow for collection operations: self.enrolments.size() is not the same as self.enrolments->size()."

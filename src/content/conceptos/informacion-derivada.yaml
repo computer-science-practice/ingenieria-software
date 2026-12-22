@@ -1,0 +1,13 @@
+nombre: { es: "Información derivada", en: "Derived information" }
+tipo: definicion
+definicion:
+  es: "Un atributo o una asociación cuyo valor se puede calcular a partir de otra información del modelo. Se marca con una barra delante del nombre (/edad) y se acompaña siempre de su regla de derivación, en lenguaje natural o en OCL."
+  en: "An attribute or an association whose value can be calculated from other information in the model. It is marked with a slash before the name (/age) and is always accompanied by its derivation rule, in natural language or in OCL."
+ejemplo:
+  es: "/plazasLibres en Curso: las plazas menos el número de inscripciones."
+  en: "/freePlaces in Course: the places minus the number of enrolments."
+alias: { es: ["atributo derivado", "asociación derivada", "regla de derivación", "barra"], en: ["derived attribute", "derived association", "derivation rule", "slash"] }
+relacionados: [restriccion-de-integridad, derivacion-en-ocl, { id: diseno-bases-datos/atributo-derivado, nombre: { es: "Atributo derivado", en: "Derived attribute" } }, { id: diseno-bases-datos/relacion-derivada, nombre: { es: "Relación derivada", en: "Derived relationship" } }]
+errores:
+  - es: "Marcar un atributo como derivado sin decir cómo se calcula: sin la regla, el modelo no dice nada útil."
+    en: "Marking an attribute as derived without saying how it is calculated: without the rule, the model says nothing useful."

@@ -1,0 +1,10 @@
+nombre: { es: "Sintaxis completa de un atributo", en: "Full attribute syntax" }
+tipo: definicion
+definicion:
+  es: "En UML un atributo puede escribirse con todas sus partes: visibilidad nombre: Tipo [multiplicidad] = valorPorDefecto {propiedades}. En el modelo del dominio se usan el nombre, el tipo, la multiplicidad y, a veces, el valor por defecto y propiedades como {id} o {readOnly}; la visibilidad y el ámbito de clase (subrayado) son cosas de diseño."
+  en: "In UML an attribute can be written with all its parts: visibility name: Type [multiplicity] = defaultValue {properties}. In the domain model the name, type, multiplicity and, sometimes, the default value and properties such as {id} or {readOnly} are used; visibility and class scope (underlined) are design matters."
+ejemplo:
+  es: "pagada: Boolean = false: toda inscripción empieza sin pagar. fechaAlta: Fecha {readOnly}: no cambia una vez puesta."
+  en: "paid: Boolean = false: every enrolment starts unpaid. joinDate: Date {readOnly}: it does not change once set."
+alias: { es: ["valor por defecto", "{readOnly}", "visibilidad", "ámbito de clase"], en: ["default value", "{readOnly}", "visibility", "class scope"] }
+relacionados: [atributo-de-una-clase, identificador-de-una-clase, { id: programacion-orientada-objetos/atributo-de-clase, nombre: { es: "Atributo de clase", en: "Class attribute" } }]

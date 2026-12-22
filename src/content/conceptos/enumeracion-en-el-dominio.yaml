@@ -1,0 +1,10 @@
+nombre: { es: "Enumeración en el modelo del dominio", en: "Enumeration in the domain model" }
+tipo: definicion
+definicion:
+  es: "Un tipo de datos con una lista cerrada de valores posibles. Se dibuja como una caja con <<enumeration>> y los valores en lugar de los atributos, y en OCL se nombra cada valor como Tipo::valor."
+  en: "A data type with a closed list of possible values. It is drawn as a box with <<enumeration>> and the values instead of the attributes, and in OCL each value is named Type::value."
+ejemplo:
+  es: "Deporte, con tenis, padel, baloncesto y futbolSala; EstadoReserva, con confirmada, anulada, jugada y noPresentada."
+  en: "Sport, with tennis, padel, basketball and futsal; BookingState, with confirmed, cancelled, played and noShow."
+alias: { es: ["enumeración", "<<enumeration>>", "lista de valores"], en: ["enumeration", "<<enumeration>>", "list of values"] }
+relacionados: [tipo-de-datos, herencia-dinamica, { id: programacion-orientada-objetos/enumeracion, nombre: { es: "Enumeración", en: "Enumeration" } }]

@@ -1,0 +1,10 @@
+nombre: { es: "OCL", en: "OCL" }
+tipo: definicion
+definicion:
+  es: "El lenguaje de restricciones de objetos (Object Constraint Language), un estándar del OMG que acompaña a UML para escribir sin ambigüedad lo que el diagrama no puede decir: invariantes, reglas de derivación y precondiciones y postcondiciones de las operaciones. Es declarativo: dice qué debe cumplirse, no cómo conseguirlo."
+  en: "The Object Constraint Language, an OMG standard that accompanies UML for writing unambiguously what the diagram cannot say: invariants, derivation rules and preconditions and postconditions of operations. It is declarative: it says what must hold, not how to achieve it."
+ejemplo:
+  es: "context Curso inv: self.inscripciones->size() <= self.plazas"
+  en: "context Course inv: self.enrolments->size() <= self.places"
+alias: { es: ["Object Constraint Language", "lenguaje de restricciones de objetos", "context"], en: ["Object Constraint Language", "context"] }
+relacionados: [invariante-en-ocl, navegacion-en-ocl, colecciones-en-ocl, restriccion-de-integridad, uml]

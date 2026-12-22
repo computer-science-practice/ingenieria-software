@@ -1,0 +1,10 @@
+nombre: { es: "Modelo del dominio completo", en: "Complete domain model" }
+tipo: definicion
+definicion:
+  es: "Lo que se entrega como modelo del dominio: el diagrama de clases (o varios, si es grande), la lista de restricciones de integridad que no se ven en él, las reglas de derivación de la información derivada y, si hace falta, un glosario de los términos."
+  en: "What is delivered as the domain model: the class diagram (or several, if it is large), the list of integrity constraints not shown in it, the derivation rules for derived information and, if needed, a glossary of terms."
+ejemplo:
+  es: "El diagrama de las reservas, con sus identificadores; las restricciones \"no hay dos reservas de la misma pista a la misma hora\" y \"las inscripciones no superan las plazas\"; la regla de /plazasLibres."
+  en: "The bookings diagram, with its identifiers; the constraints \"no two bookings for the same court at the same time\" and \"enrolments do not exceed places\"; the rule for /freePlaces."
+alias: { es: ["modelo conceptual completo", "entregable del modelo del dominio"], en: ["full conceptual model", "domain model deliverable"] }
+relacionados: [modelo-del-dominio, restriccion-de-integridad, informacion-derivada, cualidades-de-una-especificacion]

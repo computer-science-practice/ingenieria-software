@@ -1,0 +1,10 @@
+nombre: { es: "Tipo de datos", en: "Data type" }
+tipo: definicion
+definicion:
+  es: "Un tipo cuyos valores no tienen identidad: dos valores iguales son el mismo valor, no se crean ni se borran y no cambian (cambiar la hora de una reserva es poner otra hora, no modificar las 18:00). Puede ser primitivo (números, textos, fechas) o estructurado, con varios campos; estos se dibujan, si se quiere, como una caja con <<dataType>>."
+  en: "A type whose values have no identity: two equal values are the same value, they are not created or deleted and they do not change (changing a booking's time is setting another time, not modifying 18:00). It can be primitive (numbers, text, dates) or structured, with several fields; these are drawn, if wanted, as a box with <<dataType>>."
+ejemplo:
+  es: "Importe, con cantidad y moneda: dos importes de 15 € son el mismo valor. Dos socios con los mismos datos, en cambio, son dos socios."
+  en: "Amount, with quantity and currency: two amounts of 15 € are the same value. Two members with the same data, on the other hand, are two members."
+alias: { es: ["tipos de datos", "<<dataType>>", "tipo primitivo", "tipo estructurado", "valor"], en: ["data types", "<<dataType>>", "primitive type", "structured type", "value"] }
+relacionados: [tipos-de-los-atributos, clase-o-atributo, enumeracion-en-el-dominio, { id: programacion-orientada-objetos/objeto-inmutable, nombre: { es: "Objeto inmutable", en: "Immutable object" } }]

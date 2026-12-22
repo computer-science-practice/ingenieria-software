@@ -1,0 +1,274 @@
+---
+title: 'Tema 17. Restricciones e información derivada'
+description: 'Lo que el diagrama de clases no dice: restricciones de integridad, identificadores, información derivada, tipos de datos y enumeraciones, y cómo escribir todo ello con OCL.'
+sidebar:
+  label: '17. Restricciones e información derivada'
+  order: 17
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Con clases, asociaciones y herencia se dibuja casi todo el dominio, pero no todo. Que no haya dos
+reservas de la misma pista a la misma hora, o que un curso no tenga más inscritos que plazas, son reglas
+que ningún dibujo expresa. Este último tema trata de esas reglas, de los datos que se calculan a partir
+de otros y de los tipos de los atributos, y presenta OCL, el lenguaje que acompaña a UML para escribirlo
+todo sin ambigüedad.
+
+## Restricciones de integridad
+
+<Explica concepto="restriccion-de-integridad">
+
+Un sistema de información sirve si sus datos son de fiar: si no se contradicen ni les falta nada. Las
+reglas que los datos deben cumplir **siempre** son las **restricciones de integridad**. Algunas ya se
+ven en el diagrama:
+
+- las multiplicidades: cada reserva es de exactamente una pista;
+- `{ordered}`, `{disjoint}`, `{complete}`…;
+- los identificadores, que se ven a continuación.
+
+Muchas otras no caben en el dibujo y hay que **escribirlas** aparte, como parte del modelo:
+
+1. No puede haber dos reservas confirmadas de la misma pista el mismo día a la misma hora.
+2. Un curso no puede tener más inscripciones que plazas.
+3. Un socio no puede tener más de dos inscripciones sin pagar.
+4. Para inscribirse en un curso con edad mínima, hay que tenerla.
+
+Escritas en español se entienden enseguida, pero pueden ser ambiguas: ¿"el mismo día a la misma hora"
+quiere decir la misma hora de inicio, o que las franjas se solapen? Para eso existe OCL, más abajo.
+
+</Explica>
+
+<Explica concepto="identificador-de-una-clase">
+
+La restricción más frecuente es la de **identificador**: un atributo (o varios) cuyo valor no puede
+repetirse en dos ejemplares de la clase. Se marca con `{id}`:
+
+<Diagrama nombre="tema-17/claves" />
+
+No puede haber dos socios con el mismo DNI ni dos cursos con el mismo código. Inscripcion no tiene
+identificador propio: cada inscripción se distingue por su socio y su curso, y por su propia identidad.
+Es la misma idea que la [[diseno-bases-datos/clave-candidata|clave candidata]] de una base de datos,
+pero aquí es una regla del dominio, no una decisión sobre tablas.
+
+</Explica>
+
+## Información derivada
+
+<Explica concepto="informacion-derivada">
+
+Algunos datos interesan pero se pueden **calcular** a partir de otros. La edad de un socio sale de su
+fecha de nacimiento; las plazas libres de un curso, de sus plazas y sus inscripciones. Es **información
+derivada**, y se marca con una barra delante del nombre: `/edad`, `/plazasLibres` en el diagrama de
+arriba. Las asociaciones también pueden ser derivadas, con la barra delante de su nombre o de sus roles.
+
+¿Para qué ponerlas, si se pueden calcular? Porque son conceptos del dominio que la gente usa ("¿quedan
+plazas libres?"), y porque así las restricciones y los contratos pueden nombrarlas. Pero la barra sola
+no dice cómo se calculan: toda información derivada va acompañada de su **regla de derivación**.
+
+- /edad: los años completos entre la fecha de nacimiento y hoy.
+- /plazasLibres: las plazas menos el número de inscripciones.
+
+</Explica>
+
+## Tipos de datos
+
+<Explica concepto="tipo-de-datos">
+
+Los tipos de los atributos del tema 14 (Nat, Fecha, Importe, Direccion…) son **tipos de datos**, y se
+comportan distinto de las clases:
+
+- Sus valores **no tienen identidad**: no tiene sentido hablar de dos 15 € distintos ni de borrar las
+  18:00. Dos socios con los mismos datos, en cambio, son dos socios.
+- Sus valores **no cambian**: cambiar la hora de una reserva es ponerle otra hora, no modificar las
+  18:00; si se modificaran, cambiarían todas las reservas de las 18:00.
+
+Pueden ser **primitivos** (números, textos, fechas) o **estructurados**, con varios campos, como un
+importe (cantidad y moneda) o una dirección (calle, número, código postal, municipio). Los
+estructurados se pueden dibujar como una caja con `<<dataType>>`, para mostrar sus campos. Sus campos
+se escriben como atributos, nunca como asociaciones.
+
+</Explica>
+
+<Explica concepto="enumeracion-en-el-dominio">
+
+Un tipo de datos con una lista **cerrada** de valores es una **enumeración**. Se dibuja con
+`<<enumeration>>` y los valores en lugar de los atributos:
+
+<Diagrama nombre="tema-17/tipos" />
+
+El deporte de una pista solo puede ser uno de esos cuatro. Las enumeraciones son también la forma
+natural de los estados del tema 16: `estado: EstadoReserva`, con los valores confirmada, anulada,
+jugada y noPresentada, los mismos estados del diagrama del tema 13.
+
+</Explica>
+
+<Explica concepto="sintaxis-completa-de-un-atributo">
+
+Con esto ya se puede ver la forma completa de un atributo en UML:
+
+```text
+visibilidad nombre: Tipo [multiplicidad] = valorPorDefecto {propiedades}
+```
+
+En el modelo del dominio se usan el nombre, el tipo y la multiplicidad, y a veces:
+
+- un **valor por defecto**: `pagada: Boolean = false`, porque toda inscripción empieza sin pagar;
+- **propiedades** como `{id}` o `{readOnly}` (no cambia una vez puesto): `fechaAlta: Fecha {readOnly}`.
+
+La **visibilidad** (`+`, `-`…) y los atributos de clase (subrayados) se dejan para el diseño, como se
+dijo en el tema 14.
+
+</Explica>
+
+## OCL
+
+<Explica concepto="ocl">
+
+**OCL** (*Object Constraint Language*, lenguaje de restricciones de objetos) es un estándar del OMG
+que acompaña a UML. Sirve para escribir con precisión lo que el diagrama no dice: restricciones, reglas
+de derivación y contratos. Es **declarativo**: dice qué tiene que cumplirse, no cómo conseguirlo, y
+nunca cambia nada.
+
+No hace falta usarlo siempre. Escribir las reglas en español basta en muchos proyectos; OCL merece la
+pena cuando la ambigüedad sale cara, o cuando las reglas se van a comprobar o a convertir en código con
+herramientas. Lo que sigue es lo básico.
+
+</Explica>
+
+<Explica concepto="invariante-en-ocl">
+
+Una restricción de integridad se escribe como un **invariante**: una condición que todo ejemplar de una
+clase cumple siempre.
+
+```text
+context Curso inv conPlazas:
+  self.plazas > 0
+```
+
+`context` dice de qué clase se habla; `inv`, que es un invariante, con un nombre opcional; y `self` es
+cada ejemplar de la clase. Se lee: "todo curso tiene al menos una plaza". Las condiciones usan los
+operadores de siempre (`=`, `<>`, `<`, `>=`, `and`, `or`, `not`) y además `implies`: "A implies B"
+quiere decir "si A, entonces B".
+
+</Explica>
+
+<Explica concepto="navegacion-en-ocl">
+
+Desde `self` se llega a los atributos y a los ejemplares asociados con un **punto** y el nombre del
+atributo o del **rol** del tema 15:
+
+- `self.fechaNacimiento`: un valor.
+- `self.curso`, desde una inscripción: un curso, porque al otro lado hay exactamente uno.
+- `self.inscripciones`, desde un socio: una **colección**, porque puede haber varias.
+
+Se puede encadenar. La restricción 4 queda así:
+
+```text
+context Inscripcion inv edadSuficiente:
+  self.curso.edadMinima->notEmpty() implies self.socio.edad >= self.curso.edadMinima
+```
+
+"Si el curso tiene edad mínima, el socio de la inscripción tiene al menos esa edad." Como `edadMinima`
+es opcional (`[0..1]`), primero se comprueba que exista.
+
+</Explica>
+
+<Explica concepto="colecciones-en-ocl">
+
+Sobre una colección se aplican operaciones con una **flecha**, `->`, en lugar del punto:
+
+| Operación | Resultado |
+|---|---|
+| `c->size()` | Cuántos elementos hay |
+| `c->isEmpty()`, `c->notEmpty()` | Si está vacía o no |
+| `c->includes(x)` | Si `x` está en ella |
+| `c->forAll(x \| condición)` | Si todos la cumplen |
+| `c->exists(x \| condición)` | Si alguno la cumple |
+| `c->select(x \| condición)` | Los que la cumplen |
+| `c->isUnique(x \| expresión)` | Si la expresión no se repite |
+| `Clase.allInstances()` | Todos los ejemplares de la clase |
+
+Con ellas se escriben las restricciones de antes:
+
+```text
+context Curso inv cabenLosInscritos:
+  self.inscripciones->size() <= self.plazas
+
+context Socio inv pocasSinPagar:
+  self.inscripciones->select(i | not i.pagada)->size() <= 2
+
+context Socio inv dniUnico:
+  Socio.allInstances()->isUnique(s | s.dni)
+
+context Pista inv sinSolapes:
+  self.reservas->forAll(r1, r2 |
+    r1 <> r2 and r1.estado = EstadoReserva::confirmada and r2.estado = EstadoReserva::confirmada
+    implies r1.dia <> r2.dia or r1.horaInicio <> r2.horaInicio)
+```
+
+La última es la restricción 1, y OCL obliga a decidir lo que el español dejaba en el aire: aquí se
+compara la hora de inicio. Se lee: "para cualquier par de reservas distintas de la pista, si las dos
+están confirmadas, no coinciden a la vez en día y hora". Los valores de una enumeración se escriben
+`Tipo::valor`. La restricción `dniUnico` es la misma que ya decía `{id}`: OCL no hace falta para ella,
+pero muestra cómo se haría.
+
+</Explica>
+
+<Explica concepto="derivacion-en-ocl">
+
+Las reglas de derivación se escriben con `derive`:
+
+```text
+context Curso::plazasLibres : Nat
+  derive: self.plazas - self.inscripciones->size()
+```
+
+Y los [[contrato-de-una-operacion|contratos]] del tema 13, con `pre` y `post`. En la postcondición,
+`result` es lo que devuelve la operación y `@pre` da el valor que algo tenía antes de llamarla:
+
+```text
+context Sistema::inscribir(s: Socio, c: Curso)
+  pre:  c.plazasLibres > 0 and not s.inscripciones.curso->includes(c)
+  post: c.inscripciones->size() = c.inscripciones@pre->size() + 1
+
+context Sistema::contarReservasDelDia(p: Polideportivo, d: Fecha) : Nat
+  post: result = p.pistas.reservas->select(r | r.dia = d)->size()
+```
+
+`s.inscripciones.curso` navega desde el socio por sus inscripciones hasta los cursos, y da la colección
+de los cursos en los que ya está inscrito.
+
+</Explica>
+
+## El modelo completo
+
+<Explica concepto="modelo-del-dominio-completo">
+
+Con esto, el **modelo del dominio** completo tiene cuatro partes:
+
+1. El **diagrama de clases**, o varios si es grande (como con los casos de uso, una clase puede salir
+   en varios diagramas y solo en uno se detallan sus atributos).
+2. Las **restricciones de integridad** que no se ven en el diagrama, en español o en OCL.
+3. Las **reglas de derivación** de la información derivada.
+4. Si hace falta, un **glosario** con los términos del dominio, para que nadie entienda una palabra de
+   dos maneras (tema 9).
+
+Junto con el modelo de casos de uso (temas 10 a 12) y el de la interfaz (tema 13), es la especificación
+del sistema a partir de la cual se diseña y se programa. Ahí termina el análisis, y la asignatura.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Se ve en el diagrama o hay que escribirla? a) Cada pista es de un polideportivo. b) Una pista
+   descubierta no se puede reservar si hay aviso de lluvia. c) No hay dos polideportivos con el mismo
+   nombre.
+2. Añade a Torneo un atributo derivado con el número de parejas inscritas y escribe su regla de
+   derivación en español y en OCL (suponiendo el rol `parejas`).
+3. ¿Clase o tipo de datos? a) Direccion. b) Monitor. c) FranjaHoraria, con hora de inicio y de fin.
+4. Escribe en OCL: a) Un curso tiene al menos una sesión. b) Todas las sesiones de un curso son después
+   de su fecha de inicio. c) Ningún socio está a la vez inscrito y en la lista de espera de un mismo
+   curso (roles `cursos` y `esperas` del tema 15).
+5. Escribe en OCL el contrato de `anularReserva(r: Reserva)`: solo se pueden anular reservas
+   confirmadas, y después la reserva está anulada.

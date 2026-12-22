@@ -1,0 +1,13 @@
+nombre: { es: "Restricción de integridad", en: "Integrity constraint" }
+tipo: definicion
+definicion:
+  es: "Una regla que los datos del sistema deben cumplir siempre para no ser contradictorios ni incompletos. Algunas se ven en el diagrama (multiplicidades, {ordered}, restricciones de una jerarquía, identificadores); las demás se escriben aparte, en lenguaje natural o en OCL, y forman parte del modelo del dominio."
+  en: "A rule the system's data must always meet so as not to be contradictory or incomplete. Some are seen in the diagram (multiplicities, {ordered}, hierarchy constraints, identifiers); the rest are written separately, in natural language or in OCL, and are part of the domain model."
+ejemplo:
+  es: "Gráfica: cada reserva es de exactamente una pista. Escrita: no puede haber dos reservas de la misma pista el mismo día a la misma hora."
+  en: "Graphical: each booking is for exactly one court. Written: there cannot be two bookings for the same court on the same day at the same time."
+alias: { es: ["restricciones de integridad", "regla de integridad", "regla de negocio", "restricción textual", "restricción escrita"], en: ["integrity constraints", "integrity rule", "business rule", "textual constraint", "written constraint"] }
+relacionados: [identificador-de-una-clase, ocl, modelo-del-dominio, { id: diseno-bases-datos/restriccion-escrita, nombre: { es: "Restricción escrita", en: "Written constraint" } }]
+errores:
+  - es: "Creer que el diagrama recoge todas las reglas: lo que no cabe en él hay que escribirlo, o se pierde."
+    en: "Believing the diagram captures all the rules: what does not fit in it must be written down, or it is lost."

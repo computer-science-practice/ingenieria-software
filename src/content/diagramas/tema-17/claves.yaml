@@ -1,0 +1,8 @@
+# Identificadores e información derivada en una parte del modelo.
+entidades:
+  socio: { nombre: Socio|Member, en: [0, 0], atributos: ["dni: Dni {id}|idCard: IdCard {id}", "nombre: String|name: String", "fechaNacimiento: Fecha|birthDate: Date", "/edad: Nat|/age: Nat"] }
+  inscripcion: { nombre: Inscripcion|Enrolment, en: [1, 0], atributos: ["fecha: Fecha|date: Date", "pagada: Boolean|paid: Boolean"] }
+  curso: { nombre: Curso|Course, en: [2, 0], atributos: ["codigo: String {id}|code: String {id}", "plazas: Nat|places: Nat", "/plazasLibres: Nat|/freePlaces: Nat", "edadMinima: Nat [0..1]|minimumAge: Nat [0..1]"] }
+relaciones:
+  - { de: socio, a: inscripcion, m: ["1", "*"], roles: [socio|member, inscripciones|enrolments] }
+  - { de: inscripcion, a: curso, m: ["*", "1"], roles: [inscripciones|enrolments, curso|course] }

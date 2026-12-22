@@ -1,0 +1,276 @@
+---
+title: 'Topic 17. Constraints and derived information'
+description: 'What the class diagram does not say: integrity constraints, identifiers, derived information, data types and enumerations, and how to write it all with OCL.'
+sidebar:
+  label: '17. Constraints and derived information'
+  order: 17
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+With classes, associations and inheritance almost all of the domain can be drawn, but not all of it.
+That there are no two bookings for the same court at the same time, or that a course has no more
+enrolments than places, are rules no drawing expresses. This last topic is about those rules, about
+data calculated from other data and about attribute types, and it introduces OCL, the language that
+accompanies UML for writing it all unambiguously.
+
+## Integrity constraints
+
+<Explica concepto="restriccion-de-integridad">
+
+An information system is useful if its data can be trusted: if it does not contradict itself and
+nothing is missing. The rules the data must **always** meet are **integrity constraints**. Some are
+already seen in the diagram:
+
+- multiplicities: each booking is for exactly one court;
+- `{ordered}`, `{disjoint}`, `{complete}`…;
+- identifiers, covered next.
+
+Many others do not fit in the drawing and must be **written down** separately, as part of the model:
+
+1. There cannot be two confirmed bookings for the same court on the same day at the same time.
+2. A course cannot have more enrolments than places.
+3. A member cannot have more than two unpaid enrolments.
+4. To enrol in a course with a minimum age, you must have reached it.
+
+Written in plain language they are understood at once, but they can be ambiguous: does "on the same
+day at the same time" mean the same start time, or that the slots overlap? That is what OCL, below, is
+for.
+
+</Explica>
+
+<Explica concepto="identificador-de-una-clase">
+
+The most frequent constraint is the **identifier**: an attribute (or several) whose value cannot be
+repeated in two instances of the class. It is marked with `{id}`:
+
+<Diagrama nombre="tema-17/claves" />
+
+There cannot be two members with the same ID card number or two courses with the same code. Enrolment
+has no identifier of its own: each enrolment is told apart by its member and its course, and by its own
+identity. It is the same idea as a database's [[diseno-bases-datos/clave-candidata|candidate key]], but
+here it is a rule of the domain, not a decision about tables.
+
+</Explica>
+
+## Derived information
+
+<Explica concepto="informacion-derivada">
+
+Some data matters but can be **calculated** from other data. A member's age comes from their date of
+birth; a course's free places, from its places and its enrolments. This is **derived information**, and
+it is marked with a slash before the name: `/age`, `/freePlaces` in the diagram above. Associations can
+also be derived, with the slash before their name or their roles.
+
+Why include them, if they can be calculated? Because they are domain concepts people use ("are there
+any free places left?"), and because that way constraints and contracts can name them. But the slash
+alone does not say how they are calculated: all derived information comes with its **derivation
+rule**.
+
+- /age: the complete years between the date of birth and today.
+- /freePlaces: the places minus the number of enrolments.
+
+</Explica>
+
+## Data types
+
+<Explica concepto="tipo-de-datos">
+
+The attribute types in topic 14 (Nat, Date, Amount, Address…) are **data types**, and they behave
+differently from classes:
+
+- Their values **have no identity**: it makes no sense to speak of two different 15 € or of deleting
+  18:00. Two members with the same data, on the other hand, are two members.
+- Their values **do not change**: changing a booking's time is giving it another time, not modifying
+  18:00; if it were modified, all the 18:00 bookings would change.
+
+They can be **primitive** (numbers, text, dates) or **structured**, with several fields, such as an
+amount (quantity and currency) or an address (street, number, postcode, town). Structured ones can be
+drawn as a box with `<<dataType>>`, to show their fields. Their fields are written as attributes, never
+as associations.
+
+</Explica>
+
+<Explica concepto="enumeracion-en-el-dominio">
+
+A data type with a **closed** list of values is an **enumeration**. It is drawn with
+`<<enumeration>>` and the values instead of the attributes:
+
+<Diagrama nombre="tema-17/tipos" />
+
+A court's sport can only be one of those four. Enumerations are also the natural form for topic 16's
+states: `state: BookingState`, with the values confirmed, cancelled, played and noShow, the same
+states as in topic 13's diagram.
+
+</Explica>
+
+<Explica concepto="sintaxis-completa-de-un-atributo">
+
+With this, the full form of an attribute in UML can be seen:
+
+```text
+visibility name: Type [multiplicity] = defaultValue {properties}
+```
+
+The domain model uses the name, the type and the multiplicity, and sometimes:
+
+- a **default value**: `paid: Boolean = false`, because every enrolment starts unpaid;
+- **properties** such as `{id}` or `{readOnly}` (it does not change once set): `joinDate: Date
+  {readOnly}`.
+
+**Visibility** (`+`, `-`…) and class attributes (underlined) are left for design, as topic 14 said.
+
+</Explica>
+
+## OCL
+
+<Explica concepto="ocl">
+
+**OCL** (*Object Constraint Language*) is an OMG standard that accompanies UML. It is used to write
+precisely what the diagram does not say: constraints, derivation rules and contracts. It is
+**declarative**: it says what must hold, not how to achieve it, and it never changes anything.
+
+It does not always have to be used. Writing the rules in plain language is enough in many projects;
+OCL is worth it when ambiguity is costly, or when the rules are going to be checked or turned into code
+with tools. What follows is the basics.
+
+</Explica>
+
+<Explica concepto="invariante-en-ocl">
+
+An integrity constraint is written as an **invariant**: a condition every instance of a class always
+meets.
+
+```text
+context Course inv hasPlaces:
+  self.places > 0
+```
+
+`context` says which class is being talked about; `inv`, that it is an invariant, with an optional name;
+and `self` is each instance of the class. It reads: "every course has at least one place". Conditions
+use the usual operators (`=`, `<>`, `<`, `>=`, `and`, `or`, `not`) and also `implies`: "A implies B"
+means "if A, then B".
+
+</Explica>
+
+<Explica concepto="navegacion-en-ocl">
+
+From `self` you reach the attributes and the associated instances with a **dot** and the name of the
+attribute or of topic 15's **role**:
+
+- `self.birthDate`: a value.
+- `self.course`, from an enrolment: a course, because there is exactly one on the other side.
+- `self.enrolments`, from a member: a **collection**, because there can be several.
+
+It can be chained. Constraint 4 looks like this:
+
+```text
+context Enrolment inv oldEnough:
+  self.course.minimumAge->notEmpty() implies self.member.age >= self.course.minimumAge
+```
+
+"If the course has a minimum age, the enrolment's member is at least that age." Since `minimumAge` is
+optional (`[0..1]`), it is first checked that it exists.
+
+</Explica>
+
+<Explica concepto="colecciones-en-ocl">
+
+Operations are applied to a collection with an **arrow**, `->`, instead of the dot:
+
+| Operation | Result |
+|---|---|
+| `c->size()` | How many elements there are |
+| `c->isEmpty()`, `c->notEmpty()` | Whether it is empty or not |
+| `c->includes(x)` | Whether `x` is in it |
+| `c->forAll(x \| condition)` | Whether all meet it |
+| `c->exists(x \| condition)` | Whether some meets it |
+| `c->select(x \| condition)` | Those that meet it |
+| `c->isUnique(x \| expression)` | Whether the expression is not repeated |
+| `Class.allInstances()` | All the instances of the class |
+
+With them the earlier constraints are written:
+
+```text
+context Course inv enrolledFit:
+  self.enrolments->size() <= self.places
+
+context Member inv fewUnpaid:
+  self.enrolments->select(e | not e.paid)->size() <= 2
+
+context Member inv uniqueIdCard:
+  Member.allInstances()->isUnique(m | m.idCard)
+
+context Court inv noClashes:
+  self.bookings->forAll(b1, b2 |
+    b1 <> b2 and b1.state = BookingState::confirmed and b2.state = BookingState::confirmed
+    implies b1.day <> b2.day or b1.startTime <> b2.startTime)
+```
+
+The last one is constraint 1, and OCL forces a decision on what plain language left open: here the
+start time is compared. It reads: "for any pair of different bookings for the court, if both are
+confirmed, they do not coincide in both day and time". Enumeration values are written `Type::value`.
+The `uniqueIdCard` constraint is the same one `{id}` already stated: OCL is not needed for it, but it
+shows how it would be done.
+
+</Explica>
+
+<Explica concepto="derivacion-en-ocl">
+
+Derivation rules are written with `derive`:
+
+```text
+context Course::freePlaces : Nat
+  derive: self.places - self.enrolments->size()
+```
+
+And topic 13's [[contrato-de-una-operacion|contracts]], with `pre` and `post`. In the postcondition,
+`result` is what the operation returns and `@pre` gives the value something had before it was called:
+
+```text
+context System::enrol(m: Member, c: Course)
+  pre:  c.freePlaces > 0 and not m.enrolments.course->includes(c)
+  post: c.enrolments->size() = c.enrolments@pre->size() + 1
+
+context System::countBookingsOfDay(s: SportsCentre, d: Date) : Nat
+  post: result = s.courts.bookings->select(b | b.day = d)->size()
+```
+
+`m.enrolments.course` navigates from the member through their enrolments to the courses, and gives the
+collection of the courses they are already enrolled in.
+
+</Explica>
+
+## The complete model
+
+<Explica concepto="modelo-del-dominio-completo">
+
+With this, the complete **domain model** has four parts:
+
+1. The **class diagram**, or several if it is large (as with use cases, a class can appear in several
+   diagrams and its attributes are detailed in only one).
+2. The **integrity constraints** not shown in the diagram, in plain language or in OCL.
+3. The **derivation rules** for derived information.
+4. If needed, a **glossary** with the domain's terms, so that nobody understands a word in two ways
+   (topic 9).
+
+Together with the use case model (topics 10 to 12) and the interface model (topic 13), it is the
+system specification from which the design and programming are done. That is where analysis ends, and
+the subject too.
+
+</Explica>
+
+## Practice
+
+1. Is it seen in the diagram or must it be written down? a) Each court belongs to a sports centre. b)
+   An outdoor court cannot be booked if there is a rain warning. c) There are no two sports centres with
+   the same name.
+2. Add to Tournament a derived attribute with the number of pairs registered and write its derivation
+   rule in plain language and in OCL (assuming the role `pairs`).
+3. Class or data type? a) Address. b) Instructor. c) TimeSlot, with a start and end time.
+4. Write in OCL: a) A course has at least one session. b) All of a course's sessions are after its start
+   date. c) No member is both enrolled in and on the waiting list of the same course (roles `courses`
+   and `waitingFor` from topic 15).
+5. Write in OCL the contract of `cancelBooking(b: Booking)`: only confirmed bookings can be cancelled,
+   and afterwards the booking is cancelled.

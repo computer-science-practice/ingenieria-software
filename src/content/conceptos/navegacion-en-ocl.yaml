@@ -1,0 +1,10 @@
+nombre: { es: "Navegación en OCL", en: "Navigation in OCL" }
+tipo: definicion
+definicion:
+  es: "Desde un ejemplar se llega a sus atributos y a sus ejemplares asociados con un punto y el nombre del atributo o del rol: self.nombre, self.inscripciones. Si al otro lado hay como mucho uno, se obtiene un valor; si puede haber varios, una colección. Se puede encadenar: self.inscripciones.curso."
+  en: "From an instance you reach its attributes and its associated instances with a dot and the name of the attribute or role: self.name, self.enrolments. If there is at most one on the other side, you get a value; if there can be several, a collection. It can be chained: self.enrolments.course."
+ejemplo:
+  es: "context Inscripcion inv: self.curso.edadMinima->notEmpty() implies self.socio.edad >= self.curso.edadMinima"
+  en: "context Enrolment inv: self.course.minimumAge->notEmpty() implies self.member.age >= self.course.minimumAge"
+alias: { es: ["navegar", "punto", "nombre de rol en OCL"], en: ["navigating", "dot", "role name in OCL"] }
+relacionados: [ocl, nombre-de-rol, colecciones-en-ocl]

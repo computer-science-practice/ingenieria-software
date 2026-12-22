@@ -1,0 +1,10 @@
+nombre: { es: "Identificador de una clase", en: "Identifier of a class" }
+tipo: definicion
+definicion:
+  es: "El atributo o conjunto de atributos cuyo valor no puede repetirse en dos ejemplares de la clase. Se marca con {id} junto al atributo. Casi toda clase del dominio tiene uno; si una no lo tiene, se puede seguir distinguiendo sus ejemplares por su identidad."
+  en: "The attribute or set of attributes whose value cannot be repeated in two instances of the class. It is marked with {id} next to the attribute. Almost every domain class has one; if one does not, its instances can still be told apart by their identity."
+ejemplo:
+  es: "dni: Dni {id} en Socio: no puede haber dos socios con el mismo DNI."
+  en: "idCard: IdCard {id} in Member: there cannot be two members with the same ID card number."
+alias: { es: ["{id}", "clave", "clave de una clase", "identificador"], en: ["{id}", "key", "class key", "identifier"] }
+relacionados: [restriccion-de-integridad, { id: diseno-bases-datos/clave-candidata, nombre: { es: "Clave candidata", en: "Candidate key" } }, { id: programacion-orientada-objetos/identidad-de-un-objeto, nombre: { es: "Identidad de un objeto", en: "Identity of an object" } }]
