@@ -1,0 +1,15 @@
+/* Estilos propios de Ingeniería del Software. */
+
+/* Paleta: el morado orquídea de su logo (tono 296). Más claro en modo oscuro y más oscuro en modo
+   claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(298, 55%, 13%);
+	--sl-color-accent: hsl(296, 70%, 40%);
+	--sl-color-accent-high: hsl(295, 75%, 78%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(295, 65%, 92%);
+	--sl-color-accent: hsl(298, 80%, 26%);
+	--sl-color-accent-high: hsl(299, 80%, 18%);
+}
