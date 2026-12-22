@@ -1,0 +1,202 @@
+---
+title: 'Topic 6. Requirements and stakeholders'
+description: What a requirement is and how to write it so that it can be checked, who the stakeholders are, the difference between functional and non-functional requirements and the categories of non-functional ones.
+sidebar:
+  label: '6. Requirements and stakeholders'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topic 3 showed the booking app's most expensive error: discovering at the end that a booking lasts an
+hour and a half and not an hour. It was not a programming error; the program did exactly what it was
+asked. The error was in what was asked. That is why the subject's second block is devoted entirely to
+requirements: what they are (this topic), how they are found out (topic 7), how they are chosen
+(topic 8) and how they are written (topics 9 and 10).
+
+## What a requirement is
+
+<Explica concepto="requisito">
+
+A **requirement** is an observable characteristic of the system that meets a need or expresses a
+constraint of someone with an interest in it. For example: "a member can book a court up to seven
+days in advance".
+
+Requirements serve to separate the solutions that are acceptable from those that are not: a system
+that allows booking a month in advance does not meet that requirement. That is why they say **what**
+the system has to achieve, not how it is built inside.
+
+In Spanish the right word is *requisito*, not *requerimiento*: a *requerimiento* is the act of
+requiring, while a *requisito* is the condition something has to meet. Databases also have their
+[[diseno-bases-datos/requisitos|requirements]], which are part of the system's.
+
+</Explica>
+
+<Explica concepto="requisito-verificable">
+
+To know whether the system meets a requirement, the requirement has to refer to something that can be
+**observed**. "The app will be easy to use" cannot be checked: it is an opinion. It has to be turned
+into something measurable:
+
+| Requirement without a measurement | Verifiable requirement |
+|---|---|
+| The app will be fast | A booking is confirmed in under two seconds with 500 residents connected |
+| It will be easy to use | A resident who has never used it books a court in under three minutes, unaided |
+| It will almost always be available | It will be available 99,9 % of the time |
+
+Besides, to be a requirement, the characteristic has to matter to someone. "The home page takes more
+than a minute to load" is observable, but nobody wants it that way.
+
+</Explica>
+
+## Stakeholders
+
+<Explica concepto="parte-interesada">
+
+Who has those needs and constraints? The **stakeholders**: any person or organisation the system
+affects or that has an interest or influence in it. In the booking app:
+
+- the **residents**, who book;
+- **reception**, who serve people who turn up without a booking;
+- the sports centres' **coordinator**, who organises the courts and classes;
+- the council's **IT department**, who will have to maintain the servers;
+- the **sports department**, which pays for the project;
+- the **bank**, which takes the payments;
+- the **data protection agency**, which watches that the law is complied with.
+
+Users are always stakeholders, but not all stakeholders are users. The difference matters: the IT
+department does not care how booking works, but it may demand that the app run on the servers it
+already knows how to administer. Residents do not care about that, but it is a requirement of the
+system. If only users are asked, it is lost.
+
+</Explica>
+
+<Explica concepto="trabajo-con-requisitos">
+
+Whatever the method, four things are always done with requirements:
+
+1. **Eliciting them:** finding out what the stakeholders want (topic 7).
+2. **Managing them:** estimating how much each one costs, deciding which matter most, detecting those
+   that contradict each other and choosing the ones that will be built (topic 8).
+3. **Documenting them:** writing them in a document or a model (topics 9 to 13).
+4. **Verifying** that the finished system meets them, with tests.
+
+What changes from one method to another is how much is documented and when. A waterfall method writes
+a complete requirements document before designing; an agile one writes just enough for the next
+iteration.
+
+</Explica>
+
+## Functional and non-functional
+
+<Explica concepto="requisito-funcional">
+
+Requirements are divided into two large groups. **Functional requirements** say what the system has
+to **do**: what data it keeps, what it calculates, how it responds to what reaches it from outside.
+
+- "A member can book a court up to seven days in advance."
+- "If a member cancels less than two hours in advance, they are charged half."
+- "Reception can see the day's bookings for every court."
+
+</Explica>
+
+<Explica concepto="requisito-no-funcional">
+
+**Non-functional requirements** do not describe a behaviour. They put **constraints** on the possible
+solutions or ask for a **quality** of the whole system:
+
+- "The app will work in browsers from the last two years."
+- "It will be available 99,9 % of the time."
+- "It will comply with the data protection law."
+
+They can be recognised because they usually affect the whole system and not one function: the app is
+not "available" only when booking, but in everything. Having a number does not make a requirement
+non-functional: "half is charged for a late cancellation" has a number, but it describes what one
+particular function does.
+
+</Explica>
+
+A worked example. The coordinator says: "I want members to be able to join a waiting list when a court
+is full, to get a notice on their phone in under a minute if it frees up, and for everything to be in
+Spanish and Valencian". She has said three things, but there are four requirements:
+
+1. "A member can join the waiting list for a full slot": it says what the system does, so it is
+   **functional**.
+2. "If a slot frees up, the first on the list is notified": also **functional**.
+3. "The notice arrives in under a minute": it does not describe a new function, but how fast an
+   existing one must be; it is **non-functional** (performance).
+4. "The app is in Spanish and Valencian": it affects the whole system; **non-functional** (cultural).
+
+The second idea hid two requirements: one saying what is done and another saying how fast it has to
+be.
+
+<Explica concepto="requisito-de-producto-o-de-proceso">
+
+There is another way to classify, which does not replace the previous one:
+
+- **Product requirements** talk about the system delivered: "a booking is confirmed in under two
+  seconds".
+- **Process requirements** talk about how it is developed: "it will be programmed in Java", "a version
+  will be delivered every month".
+
+Process requirements are usually non-functional; product requirements can be of either kind.
+
+</Explica>
+
+## The categories of non-functional requirements
+
+<Explica concepto="categorias-de-requisitos-no-funcionales">
+
+Non-functional requirements are easy to forget, because nobody thinks of them when describing what they
+want. To avoid leaving any out, lists of categories are used. A well-known one is the list in the
+**Volere** template, a free template for requirements documents:
+
+| Category | What it is about | Example in the booking app |
+|---|---|---|
+| Look and feel | How it looks: style, corporate image | It uses the council's colours and coat of arms |
+| Usability | Ease of use and learning, accessibility, languages | It can be used with a screen reader |
+| Performance | Speed, capacity, precision, reliability, availability | It serves 500 residents at once on Monday at 9 |
+| Operational and environmental | Where and with which other systems it works | It talks to the bank using its payment format |
+| Maintainability and support | What whoever maintains it and helps users needs | Each error stores a code that reception can look up |
+| Security | Who accesses what, privacy, logging, defence against attacks | Who cancels each booking is recorded |
+| Cultural | Local customs and political decisions | Dates are shown as day/month/year |
+| Legal | Laws and standards to comply with | It complies with the data protection law |
+
+Usability includes **accessibility**: that people with disabilities can use it. In public
+administrations it is also a legal requirement, and there are standards, such as the WCAG guidelines,
+that say what to check.
+
+</Explica>
+
+<Explica concepto="fiabilidad-y-disponibilidad">
+
+Two performance requirements that are often confused:
+
+- **Reliability** says how long the system works without failing: "it does not go down more than once
+  a month".
+- **Availability** says what share of the time it is in service: "99,9 % of the time".
+
+Availability can be turned into hours. With an availability $D$, over a time $T$ the system may be down
+at most $(1 - D) \cdot T$:
+
+1. A year has $365 \cdot 24 = 8.760$ hours.
+2. At 99,9 %, it may be down $(1 - 0{,}999) \cdot 8.760 = 0{,}001 \cdot 8.760 = 8{,}76$ hours a year.
+3. At 99 %, $0{,}01 \cdot 8.760 = 87{,}6$ hours: more than three and a half days.
+
+That extra "9" is expensive: going from 99 % to 99,9 % means having spare servers and updating without
+stopping the system. That is why you have to ask how much availability is really needed.
+
+</Explica>
+
+## Practice
+
+1. Make verifiable: "the app will be secure"; "searches will be fast"; "the app will be intuitive".
+2. Make a list of stakeholders for an app to book appointments at a health centre. Which are not users?
+   For one of them, write a requirement users would never ask for.
+3. Classify as functional or non-functional, and the non-functional ones by category: "you can pay by
+   card"; "payment uses the bank's format"; "the app keeps bookings for the last three years"; "the app
+   works on phones with small screens"; "a member cannot have more than two bookings at once".
+4. Product or process? "Scrum will be used with two-week sprints"; "the app works offline and
+   synchronises when the connection returns".
+5. A system must be available 99,99 % of the time. How many minutes may it be down per year? And in a
+   30-day month if availability is 99,9 %?

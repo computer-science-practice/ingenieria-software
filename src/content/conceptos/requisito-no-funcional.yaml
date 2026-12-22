@@ -1,0 +1,13 @@
+nombre: { es: "Requisito no funcional", en: "Non-functional requirement" }
+tipo: definicion
+definicion:
+  es: "Un requisito que no describe un comportamiento, sino una restricción sobre las soluciones posibles o una cualidad del sistema entero: rendimiento, seguridad, usabilidad, normas que cumplir…"
+  en: "A requirement that does not describe a behaviour but a constraint on the possible solutions or a quality of the whole system: performance, security, usability, rules to comply with…"
+ejemplo:
+  es: "\"La aplicación debe funcionar en los navegadores de los últimos dos años\" afecta a todas sus funciones, no a una."
+  en: "\"The app must work in browsers from the last two years\" affects all its functions, not one."
+alias: { es: ["requisitos no funcionales", "atributo de calidad", "restricción"], en: ["non-functional requirements", "quality attribute", "constraint"] }
+relacionados: [requisito-funcional, categorias-de-requisitos-no-funcionales, requisito-verificable]
+errores:
+  - es: "Llamar no funcional a un requisito que habla de una función concreta solo porque incluye un número: \"se cobra la mitad si se anula tarde\" es funcional."
+    en: "Calling a requirement non-functional just because it contains a number, even though it is about a particular function: \"half is charged for a late cancellation\" is functional."

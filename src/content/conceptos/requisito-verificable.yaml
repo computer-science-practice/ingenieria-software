@@ -1,0 +1,13 @@
+nombre: { es: "Requisito verificable", en: "Verifiable requirement" }
+tipo: definicion
+definicion:
+  es: "Un requisito tiene que referirse a algo que se pueda observar, para poder comprobar si el sistema lo cumple. Si dice algo subjetivo, como \"fácil de usar\", hay que convertirlo en una medida."
+  en: "A requirement must refer to something that can be observed, so that it can be checked whether the system meets it. If it says something subjective, such as \"easy to use\", it has to be turned into a measurement."
+ejemplo:
+  es: "\"La aplicación será rápida\" no se puede comprobar; \"una reserva se confirma en menos de dos segundos\" sí."
+  en: "\"The app will be fast\" cannot be checked; \"a booking is confirmed in under two seconds\" can."
+alias: { es: ["característica observable", "requisito medible", "requisito comprobable"], en: ["observable characteristic", "measurable requirement", "testable requirement"] }
+relacionados: [requisito, requisito-no-funcional]
+errores:
+  - es: "Dejar adjetivos como \"rápido\", \"seguro\" o \"intuitivo\" sin una medida: nadie podrá decir si se cumplen."
+    en: "Leaving adjectives such as \"fast\", \"secure\" or \"intuitive\" without a measurement: nobody will be able to say whether they are met."

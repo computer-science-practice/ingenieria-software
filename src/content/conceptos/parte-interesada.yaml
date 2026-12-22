@@ -1,0 +1,13 @@
+nombre: { es: "Parte interesada", en: "Stakeholder" }
+tipo: definicion
+definicion:
+  es: "Cualquier persona u organización a la que el sistema afecta o que tiene interés o influencia en él. Los usuarios son partes interesadas, pero no las únicas: también lo son quien lo paga, quien lo mantiene o quien fija las leyes que debe cumplir."
+  en: "Any person or organisation the system affects or that has an interest or influence in it. Users are stakeholders, but not the only ones: so are whoever pays for it, whoever maintains it or whoever sets the laws it must meet."
+ejemplo:
+  es: "En la aplicación de reservas: los vecinos, la recepción, la coordinadora de los polideportivos, el departamento de informática del ayuntamiento, el banco que cobra y la agencia de protección de datos."
+  en: "In the booking app: the residents, reception, the sports centres' coordinator, the council's IT department, the bank that takes payments and the data protection agency."
+alias: { es: ["stakeholder", "interesado", "implicado", "partes interesadas"], en: ["stakeholders", "interested party"] }
+relacionados: [requisito, experto-del-dominio]
+errores:
+  - es: "Buscar requisitos solo entre los usuarios: el departamento de informática puede exigir un lenguaje o un servidor que a los usuarios les da igual."
+    en: "Looking for requirements only among users: the IT department may demand a language or a server that users do not care about."

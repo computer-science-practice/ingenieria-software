@@ -1,0 +1,10 @@
+nombre: { es: "Categorías de requisitos no funcionales", en: "Categories of non-functional requirements" }
+tipo: definicion
+definicion:
+  es: "Una lista para no olvidar ninguno, como la de la plantilla Volere: aspecto, usabilidad (y accesibilidad), rendimiento, operacionales y de entorno, mantenimiento y soporte, seguridad, culturales y legales."
+  en: "A list so that none is forgotten, like the one in the Volere template: look and feel, usability (and accessibility), performance, operational and environmental, maintainability and support, security, cultural and legal."
+ejemplo:
+  es: "\"Las fechas se muestran como día/mes/año\" es cultural; \"se cumple la ley de protección de datos\" es legal; \"se guarda quién anula cada reserva\" es de seguridad."
+  en: "\"Dates are shown as day/month/year\" is cultural; \"the data protection law is complied with\" is legal; \"who cancels each booking is recorded\" is security."
+alias: { es: ["Volere", "usabilidad", "accesibilidad", "rendimiento", "seguridad", "requisitos legales", "mantenibilidad", "portabilidad", "escalabilidad", "auditoría"], en: ["Volere", "usability", "accessibility", "performance", "security", "legal requirements", "maintainability", "portability", "scalability", "audit"] }
+relacionados: [requisito-no-funcional, fiabilidad-y-disponibilidad]

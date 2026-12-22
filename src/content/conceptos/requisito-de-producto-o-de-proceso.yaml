@@ -1,0 +1,10 @@
+nombre: { es: "Requisito de producto o de proceso", en: "Product or process requirement" }
+tipo: definicion
+definicion:
+  es: "Los requisitos de producto se refieren al sistema que se entrega; los de proceso, a cómo se desarrolla: el lenguaje, el método, las fechas de entrega."
+  en: "Product requirements refer to the system delivered; process requirements, to how it is developed: the language, the method, the delivery dates."
+ejemplo:
+  es: "\"Las reservas se confirman en menos de dos segundos\" es de producto; \"se entregará una versión cada mes\" es de proceso."
+  en: "\"Bookings are confirmed in under two seconds\" is a product requirement; \"a version will be delivered every month\" is a process requirement."
+alias: { es: ["requisito de producto", "requisito de proceso"], en: ["product requirement", "process requirement"] }
+relacionados: [requisito-no-funcional]

@@ -1,0 +1,11 @@
+nombre: { es: "Fiabilidad y disponibilidad", en: "Reliability and availability" }
+tipo: definicion
+definicion:
+  es: "La fiabilidad mide cuánto tiempo funciona el sistema sin fallar; la disponibilidad, qué parte del tiempo está en servicio. Con una disponibilidad $D$, en un tiempo $T$ puede estar parado como mucho $(1 - D) \\cdot T$."
+  en: "Reliability measures how long the system works without failing; availability, what share of the time it is in service. With an availability $D$, over a time $T$ it may be down at most $(1 - D) \\cdot T$."
+formula: "$T_{\\max} = (1 - D) \\cdot T$"
+ejemplo:
+  es: "Con un 99,9 % de disponibilidad, en un año de 8.760 horas puede estar parado hasta 8,76 horas."
+  en: "With 99,9 % availability, in a year of 8.760 hours it may be down for up to 8,76 hours."
+alias: { es: ["fiabilidad", "disponibilidad", "tiempo entre fallos", "robustez"], en: ["reliability", "availability", "mean time between failures", "robustness"] }
+relacionados: [categorias-de-requisitos-no-funcionales]

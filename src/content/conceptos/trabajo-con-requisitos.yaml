@@ -1,0 +1,7 @@
+nombre: { es: "Trabajo con los requisitos", en: "Requirements work" }
+tipo: definicion
+definicion:
+  es: "Lo que se hace con los requisitos en cualquier método: obtenerlos de las partes interesadas, gestionarlos (valorarlos, priorizarlos y elegir), documentarlos y, al final, verificar que el sistema los cumple."
+  en: "What is done with requirements in any method: eliciting them from the stakeholders, managing them (estimating, prioritising and selecting), documenting them and, at the end, verifying that the system meets them."
+alias: { es: ["ingeniería de requisitos", "obtención de requisitos", "gestión de requisitos", "documentación de requisitos", "verificación"], en: ["requirements engineering", "requirements elicitation", "requirements management", "requirements documentation", "verification"] }
+relacionados: [requisito, actividades-del-desarrollo]

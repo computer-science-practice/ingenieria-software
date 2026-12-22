@@ -1,0 +1,209 @@
+---
+title: 'Tema 6. Requisitos y partes interesadas'
+description: Qué es un requisito y cómo se escribe para que se pueda comprobar, quiénes son las partes interesadas, la diferencia entre requisitos funcionales y no funcionales y las categorías de los no funcionales.
+sidebar:
+  label: '6. Requisitos y partes interesadas'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+En el tema 3 apareció el error más caro de la aplicación de reservas: descubrir al final que una
+reserva dura hora y media y no una hora. No era un error de programación; el programa hacía
+exactamente lo que se le pidió. El error estaba en lo que se pidió. Por eso el segundo bloque de la
+asignatura se dedica entero a los requisitos: qué son (este tema), cómo se averiguan (tema 7), cómo se
+eligen (tema 8) y cómo se escriben (temas 9 y 10).
+
+## Qué es un requisito
+
+<Explica concepto="requisito">
+
+Un **requisito** es una característica observable del sistema que cubre una necesidad o expresa una
+restricción de alguien con interés en él. Por ejemplo: "un socio puede reservar una pista con hasta
+siete días de antelación".
+
+Los requisitos sirven para separar las soluciones que valen de las que no: un sistema que deja
+reservar con un mes de antelación no cumple ese requisito. Por eso dicen **qué** tiene que conseguir el
+sistema, no cómo está hecho por dentro.
+
+La palabra correcta es *requisito*, no *requerimiento*: un requerimiento es la acción de requerir,
+mientras que un requisito es la condición que algo tiene que cumplir. Las bases de datos también tienen
+sus [[diseno-bases-datos/requisitos|requisitos]], que son una parte de los del sistema.
+
+</Explica>
+
+<Explica concepto="requisito-verificable">
+
+Para saber si el sistema cumple un requisito, el requisito tiene que referirse a algo que se pueda
+**observar**. "La aplicación será fácil de usar" no se puede comprobar: es una opinión. Hay que
+convertirlo en algo que se mida:
+
+| Requisito sin medida | Requisito verificable |
+|---|---|
+| La aplicación será rápida | Una reserva se confirma en menos de dos segundos con 500 vecinos conectados |
+| Será fácil de usar | Un vecino que no la ha usado nunca reserva una pista en menos de tres minutos, sin ayuda |
+| Estará casi siempre disponible | Estará disponible el 99,9 % del tiempo |
+
+Además, para ser un requisito, la característica tiene que interesarle a alguien. "La página de
+inicio tarda más de un minuto en cargar" es observable, pero nadie la quiere así.
+
+</Explica>
+
+## Las partes interesadas
+
+<Explica concepto="parte-interesada">
+
+¿Quién tiene esas necesidades y restricciones? Las **partes interesadas** (en inglés, *stakeholders*):
+cualquier persona u organización a la que el sistema afecta o que tiene interés o influencia en él. En
+la aplicación de reservas:
+
+- los **vecinos**, que reservan;
+- la **recepción**, que atiende a quien llega sin reserva;
+- la **coordinadora** de los polideportivos, que organiza las pistas y las clases;
+- el **departamento de informática** del ayuntamiento, que tendrá que mantener los servidores;
+- la **concejalía de deportes**, que paga el proyecto;
+- el **banco**, que cobra;
+- la **agencia de protección de datos**, que vigila que se cumpla la ley.
+
+Los usuarios siempre son partes interesadas, pero no todas las partes interesadas son usuarios. La
+diferencia importa: al departamento de informática le da igual cómo se reserva, pero puede exigir que
+la aplicación funcione en los servidores que ya sabe administrar. A los vecinos eso les da igual, pero
+es un requisito del sistema. Si solo se pregunta a los usuarios, se pierde.
+
+</Explica>
+
+<Explica concepto="trabajo-con-requisitos">
+
+Sea cual sea el método, con los requisitos siempre se hacen cuatro cosas:
+
+1. **Obtenerlos:** averiguar qué quieren las partes interesadas (tema 7).
+2. **Gestionarlos:** valorar cuánto cuesta cada uno, decidir cuáles importan más, detectar los que se
+   contradicen y elegir los que se harán (tema 8).
+3. **Documentarlos:** escribirlos en un documento o un modelo (temas 9 a 13).
+4. **Verificar** que el sistema terminado los cumple, con pruebas.
+
+Lo que cambia de un método a otro es cuánto se documenta y cuándo. Un método en cascada escribe un
+documento de requisitos completo antes de diseñar; uno ágil escribe lo justo para la próxima
+iteración.
+
+</Explica>
+
+## Funcionales y no funcionales
+
+<Explica concepto="requisito-funcional">
+
+Los requisitos se dividen en dos grandes grupos. Los **requisitos funcionales** dicen qué tiene que
+**hacer** el sistema: qué datos guarda, qué calcula, cómo responde a lo que le llega de fuera.
+
+- "Un socio puede reservar una pista con hasta siete días de antelación."
+- "Si un socio anula con menos de dos horas de antelación, se le cobra la mitad."
+- "La recepción puede ver las reservas del día de todas las pistas."
+
+</Explica>
+
+<Explica concepto="requisito-no-funcional">
+
+Los **requisitos no funcionales** no describen un comportamiento. Ponen **restricciones** a las
+soluciones posibles o piden una **cualidad** a todo el sistema:
+
+- "La aplicación funcionará en los navegadores de los últimos dos años."
+- "Estará disponible el 99,9 % del tiempo."
+- "Cumplirá la ley de protección de datos."
+
+Se reconocen porque suelen afectar a todo el sistema y no a una función: la aplicación no es
+"disponible" solo al reservar, sino en todo. Que un requisito tenga un número no lo hace no
+funcional: "se cobra la mitad si se anula tarde" lleva un número, pero describe lo que hace una
+función concreta.
+
+</Explica>
+
+Un ejemplo resuelto. La coordinadora dice: "Quiero que los socios puedan apuntarse a una lista de
+espera cuando una pista está llena, que les llegue un aviso al móvil en menos de un minuto si se
+libera, y que todo esté en castellano y en valenciano". Ha dicho tres cosas, pero hay cuatro
+requisitos:
+
+1. "Un socio puede apuntarse a la lista de espera de una franja llena": dice qué hace el sistema, así
+   que es **funcional**.
+2. "Si se libera una franja, se avisa al primero de la lista": también **funcional**.
+3. "El aviso llega en menos de un minuto": no describe una función nueva, sino lo rápido que tiene que
+   ser una que ya existe; es **no funcional** (rendimiento).
+4. "La aplicación está en castellano y en valenciano": afecta a todo el sistema; **no funcional**
+   (cultural).
+
+La segunda idea escondía dos requisitos: uno que dice qué se hace y otro que dice lo rápido que tiene
+que ser.
+
+<Explica concepto="requisito-de-producto-o-de-proceso">
+
+Hay otra forma de clasificar, que no sustituye a la anterior:
+
+- Los **requisitos de producto** hablan del sistema que se entrega: "una reserva se confirma en menos
+  de dos segundos".
+- Los **requisitos de proceso** hablan de cómo se desarrolla: "se programará en Java", "se entregará
+  una versión cada mes".
+
+Los de proceso suelen ser no funcionales; los de producto pueden ser de los dos tipos.
+
+</Explica>
+
+## Las categorías de los no funcionales
+
+<Explica concepto="categorias-de-requisitos-no-funcionales">
+
+Los requisitos no funcionales son fáciles de olvidar, porque nadie piensa en ellos cuando describe lo
+que quiere. Para no dejarse ninguno se usan listas de categorías. Una muy conocida es la de la
+plantilla **Volere**, una plantilla libre para documentos de requisitos:
+
+| Categoría | De qué trata | Ejemplo en la aplicación de reservas |
+|---|---|---|
+| Aspecto | Cómo se ve: estilo, imagen corporativa | Usa los colores y el escudo del ayuntamiento |
+| Usabilidad | Facilidad de uso y aprendizaje, accesibilidad, idiomas | Se puede usar con un lector de pantalla |
+| Rendimiento | Velocidad, capacidad, precisión, fiabilidad, disponibilidad | Atiende a 500 vecinos a la vez el lunes a las 9 |
+| Operacionales y de entorno | Dónde y con qué otros sistemas funciona | Se comunica con el banco con su formato de pagos |
+| Mantenimiento y soporte | Qué necesita quien la mantiene y ayuda a los usuarios | Cada error guarda un código que la recepción puede consultar |
+| Seguridad | Quién accede a qué, privacidad, registro, defensa ante ataques | Se registra quién anula cada reserva |
+| Culturales | Costumbres del lugar y decisiones políticas | Las fechas se muestran como día/mes/año |
+| Legales | Leyes y normas que hay que cumplir | Cumple la ley de protección de datos |
+
+Dentro de la usabilidad está la **accesibilidad**: que la puedan usar personas con discapacidad. En
+las administraciones públicas es además un requisito legal, y hay estándares, como las pautas WCAG,
+que dicen qué comprobar.
+
+</Explica>
+
+<Explica concepto="fiabilidad-y-disponibilidad">
+
+Dos requisitos de rendimiento que se confunden a menudo:
+
+- La **fiabilidad** dice cuánto tiempo funciona el sistema sin fallar: "no se cae más de una vez al
+  mes".
+- La **disponibilidad** dice qué parte del tiempo está en servicio: "el 99,9 % del tiempo".
+
+La disponibilidad se puede convertir en horas. Con una disponibilidad $D$, en un tiempo $T$ el
+sistema puede estar parado como mucho $(1 - D) \cdot T$:
+
+1. Un año tiene $365 \cdot 24 = 8.760$ horas.
+2. Con un 99,9 %, puede estar parado $(1 - 0{,}999) \cdot 8.760 = 0{,}001 \cdot 8.760 = 8{,}76$ horas
+   al año.
+3. Con un 99 %, $0{,}01 \cdot 8.760 = 87{,}6$ horas: más de tres días y medio.
+
+Ese "9" de más cuesta mucho: pasar del 99 % al 99,9 % obliga a tener servidores de repuesto y a
+actualizar sin parar el sistema. Por eso hay que preguntar cuánta disponibilidad hace falta de
+verdad.
+
+</Explica>
+
+## Para practicar
+
+1. Convierte en verificables: "la aplicación será segura"; "las búsquedas serán rápidas"; "la
+   aplicación será intuitiva".
+2. Haz una lista de partes interesadas de una aplicación para pedir cita en un centro de salud. ¿Cuáles
+   no son usuarios? Para una de ellas, escribe un requisito que los usuarios nunca pedirían.
+3. Clasifica en funcional o no funcional, y los no funcionales por categoría: "se puede pagar con
+   tarjeta"; "el pago se hace con el formato del banco"; "la aplicación guarda las reservas de los
+   últimos tres años"; "la aplicación funciona en móviles con pantalla pequeña"; "un socio no puede
+   tener más de dos reservas a la vez".
+4. ¿De producto o de proceso? "Se usará Scrum con sprints de dos semanas"; "la aplicación funciona sin
+   conexión y sincroniza al recuperarla".
+5. Un sistema debe estar disponible el 99,99 % del tiempo. ¿Cuántos minutos puede estar parado al
+   año? ¿Y en un mes de 30 días si la disponibilidad es del 99,9 %?

@@ -1,0 +1,13 @@
+nombre: { es: "Requisito", en: "Requirement" }
+tipo: definicion
+definicion:
+  es: "Una característica observable del sistema que cubre una necesidad o expresa una restricción de alguien con interés en él. Sirve para decidir qué soluciones valen (las que la cumplen) y cuáles no."
+  en: "An observable characteristic of the system that meets a need or expresses a constraint of someone with an interest in it. It serves to decide which solutions are acceptable (those that meet it) and which are not."
+ejemplo:
+  es: "\"Un socio puede reservar una pista con hasta siete días de antelación\" es un requisito de la aplicación de reservas."
+  en: "\"A member can book a court up to seven days in advance\" is a requirement of the booking app."
+alias: { es: ["requisitos", "requerimiento", "especificación de requisitos"], en: ["requirements", "requirement specification"] }
+relacionados: [requisito-verificable, parte-interesada, requisito-funcional, requisito-no-funcional, { id: diseno-bases-datos/requisitos, nombre: { es: "Requisitos de una base de datos", en: "Database requirements" } }]
+errores:
+  - es: "Decir \"requerimiento\": un requerimiento es la acción de requerir; lo que el sistema tiene que cumplir es un requisito."
+    en: "In Spanish, saying \"requerimiento\" (the act of requiring) instead of \"requisito\" (what the system must meet)."

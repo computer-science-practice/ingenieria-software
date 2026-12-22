@@ -41,7 +41,7 @@ order.
 
 ### Requirements
 
-6. Requirements and stakeholders
+6. [Requirements and stakeholders](temario/tema-6/) · [summary](resumen/tema-6/)
 7. Eliciting requirements
 8. Estimating, prioritising and selecting
 9. Writing requirements and user stories

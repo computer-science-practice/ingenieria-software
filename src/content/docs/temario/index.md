@@ -18,7 +18,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 
 ## Requisitos
 
-6. Requisitos y partes interesadas
+6. [Requisitos y partes interesadas](tema-6/)
 7. Cómo se obtienen los requisitos
 8. Valorar, priorizar y elegir
 9. Escribir requisitos e historias de usuario

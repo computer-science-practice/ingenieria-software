@@ -1,0 +1,10 @@
+nombre: { es: "Requisito funcional", en: "Functional requirement" }
+tipo: definicion
+definicion:
+  es: "Un requisito que dice qué tiene que hacer el sistema: qué datos guarda, qué calcula y cómo responde a lo que le llega de fuera."
+  en: "A requirement that says what the system has to do: what data it keeps, what it calculates and how it responds to what reaches it from outside."
+ejemplo:
+  es: "\"Si un socio anula con menos de dos horas de antelación, se le cobra la mitad de la reserva.\""
+  en: "\"If a member cancels less than two hours in advance, they are charged half the booking.\""
+alias: { es: ["requisitos funcionales", "funcionalidad"], en: ["functional requirements", "functionality"] }
+relacionados: [requisito-no-funcional, requisito]
