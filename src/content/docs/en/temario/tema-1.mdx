@@ -1,0 +1,250 @@
+---
+title: 'Topic 1. What software engineering is'
+description: What software is and how it differs from a physical product, what kinds there are, what an information system is, why developing it needed an engineering discipline and why there is no silver bullet.
+sidebar:
+  label: '1. What software engineering is'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A teacher writes, in one afternoon, a program that works out the final marks of their class. Only they
+use it, and if it fails, they fix it in five minutes. Now think of the app a town council uses to book
+the courts of its ten sports centres: thousands of residents use it, several people write it over
+months, and it has to take payments, send notices of cancellations and keep working when the prices
+change. Both are programs, but the second cannot be made the way the first was.
+
+This topic explains what software is, why it is so hard to do well as it grows and what software
+engineering proposes. The sports centre will be the example throughout the topic.
+
+## What software is
+
+<Explica concepto="software">
+
+A computer has two parts. **Hardware** is what can be touched: the processor, the memory, the screen,
+the card reader at reception. **Software** is what cannot be touched, and it is not only the code of
+the programs. It also includes:
+
+- **The data** they work with: the list of courts, the timetables, the prices.
+- **The documentation**: how to install it, how to use it, how it is built inside so it can be changed.
+
+The definition given by the IEEE glossary of software engineering (the IEEE 610.12 standard, from 1990)
+goes the same way: the programs, procedures and, where there are any, the documentation and data
+related to the operation of a computer system.
+
+</Explica>
+
+A program exists in two forms. Whoever writes it works with the **source code**, in a language people
+can read, such as C or Java. The processor, on the other hand, only runs very simple instructions, in
+machine code. [[fundamentos-programacion/compilacion|Compilation]] translates one form into the other.
+When this subject talks about changing software, it means the source code.
+
+## How it differs from a physical product
+
+<Explica concepto="caracteristicas-del-software">
+
+Much of what is known about making cars or building bridges does not work for software, because
+software has its own features:
+
+- **It cannot be touched.** There is no raw material: all the work is thinking and writing. That makes
+  it hard to see how much is left to finish; on a building site, by contrast, you can see which floors
+  are up.
+- **Copying it costs almost nothing.** Installing the booking app in ten sports centres costs the same
+  as in one. Almost all the cost is in developing and maintaining it, not in making copies.
+- **It does not wear out, but it deteriorates.** A tennis court wears with use; the program does not.
+  But each time it is changed to add something or fix a fault, a new error may slip in, and after many
+  rushed changes the program ends up worse than at the start.
+- **A fault is in every copy.** If a car part comes out faulty, that part is replaced. If the app
+  charges Saturday bookings wrongly, it does so in all ten sports centres at once, and there is no
+  spare part: the error has to be found in the code and corrected.
+- **It has to change often.** The operating system, the browsers, data protection laws and what users
+  ask for all change. A program that does not adapt stops being useful much sooner than a bridge.
+
+</Explica>
+
+## Many kinds of software
+
+<Explica concepto="tipos-de-software">
+
+There is software in almost everything, and each kind is developed in a different way. A common way
+to classify it is by what it is for:
+
+| Kind | What it is for | Example |
+|---|---|---|
+| System | Serves other programs, not the person using the computer | An operating system, a compiler |
+| Application | Meets a need of whoever uses it | The booking app, a payroll program |
+| Scientific and engineering | Calculates and simulates with mathematical models | Weather forecasting |
+| Embedded | Sits inside a device and controls it | The program of a washing machine or of a car's brakes |
+| Web and mobile | Used through a browser or a phone | An online shop |
+| Artificial intelligence | Learns from data or reasons with knowledge | A phone's speech recognition |
+
+The kinds overlap: the booking app is application software and, at the same time, a web app. What
+matters is that each kind brings its own problems. Fixing a fault on a website means uploading a new
+version to the server; fixing the brake program of thousands of cars already sold may mean calling
+them all into the garage. The second needs far more testing before delivery.
+
+</Explica>
+
+<Explica concepto="a-medida-o-generico">
+
+Within application software there is another difference that matters a lot in this subject:
+
+- **Bespoke:** made for one specific client, who pays for it and says what they need. The app the
+  council orders for its sports centres is bespoke.
+- **Generic**, or a product: made to be sold to many clients. A spreadsheet or an invoicing program for
+  any small business is generic. Nobody orders it: whoever develops it decides what it includes, and
+  each client uses only part of it.
+
+With bespoke software, what has to be built is found out by talking to the client. With generic
+software there is no client to say it, but it still has to be found out, by asking potential users.
+
+</Explica>
+
+## Information systems
+
+<Explica concepto="sistema-de-informacion">
+
+This subject focuses on bespoke application software that supports an **information system**: the
+people, procedures, data and technology an organisation uses to collect, store and use the information
+it needs to operate and to decide.
+
+An information system is not the same as a **computer system** (the computers and their programs).
+The sports centre's booking system includes:
+
+- the receptionist who serves people who turn up without a booking;
+- the rule that nobody books more than two hours in a row;
+- the paper sheet where group classes are written down;
+- and the booking app, which is the computer part.
+
+Before the app, that information system already existed, all on paper and in people's heads.
+Developing the app means deciding which part of that system moves to the computer and how it fits with
+the rest. If the receptionist is forgotten, the app can be perfect and still be useless.
+
+</Explica>
+
+## Developing software
+
+<Explica concepto="desarrollo-de-software">
+
+**Software development** is everything done to go from an idea ("we want residents to book courts from
+their phones") to a working program. Programming is only one part. You also have to:
+
+- find out what the sports centre needs: how long a booking lasts, who can cancel it, what happens if
+  someone does not turn up;
+- decide how the program is organised inside;
+- test that it does what it should;
+- write the manuals and the help;
+- coordinate the people working on it so they do not get in each other's way.
+
+</Explica>
+
+[Programming Fundamentals](https://computer-science-practice.github.io/fundamentos-programacion/en/)
+already showed the [[fundamentos-programacion/fases-de-la-programacion|stages of programming]]:
+specify, design, write and test. With a small program, one person does them in an afternoon. With a
+system like the sports centre's, each of those stages becomes a job for several people, and topic 2
+studies them one by one.
+
+## The software crisis
+
+<Explica concepto="crisis-del-software">
+
+In the 1960s computers became much more powerful and the programs people asked for became much
+larger. They were still written as before, with no method, and the results were bad far too often:
+
+- projects that finished much later than planned, or were cancelled;
+- costs well above budget;
+- programs with so many errors they could not be used;
+- programs that worked but did not do what the client needed.
+
+In October 1968, NATO brought together experts from many countries in Garmisch (Germany) to discuss
+the problem. The conference was deliberately called *Software Engineering*: the idea was that making
+software had to be more like an engineering discipline and less like a craft. There, people spoke
+openly of a **software crisis**, and both that name and the name software engineering spread from
+then on.
+
+</Explica>
+
+The crisis was not solved at a stroke. Since then, languages, tools and methods have appeared that
+improve things little by little, and projects that finish late or over budget still exist today.
+
+## What software engineering is
+
+<Explica concepto="ingenieria-del-software">
+
+The same IEEE 610.12 standard defines **software engineering** as the application of a systematic,
+disciplined, quantifiable approach to the development, operation and maintenance of software; that is,
+the application of engineering to software. And it adds a second meaning: the study of such
+approaches.
+
+Each word of the definition says something:
+
+- **Systematic:** a known method is followed, with defined steps, instead of improvising each time.
+- **Disciplined:** the method really is followed, even when there is a rush.
+- **Quantifiable:** what is done is measured, so that what comes next can be predicted.
+
+And it covers the whole life of the software, not just building it:
+
+- **Development:** from the idea to the working program.
+- **Operation:** the program in use, every day, in its real environment: the council's servers, the
+  backups, helping people who cannot manage to book.
+- **Maintenance:** the changes after delivery, to fix errors or adapt it to what changes. In a program
+  that lasts years, maintenance usually costs more than development.
+
+</Explica>
+
+An example of why measuring matters. The team building the booking app writes down the hours each
+screen takes. The first six took 48 hours in total:
+
+1. Each screen took, on average, $48 / 6 = 8$ hours.
+2. The council asks for four more screens, similar to the previous ones.
+3. A reasonable estimate is $4 \cdot 8 = 32$ hours, and with that number a deadline and a price can be
+   given.
+
+Without that data, the deadline would be a hunch. Estimating well is much more than dividing, and
+topic 8 deals with it more carefully, but the idea is this: what is not measured cannot be predicted.
+
+## There is no silver bullet
+
+<Explica concepto="complejidad-esencial-y-accidental">
+
+In 1986 Fred Brooks presented a paper that became famous, "No Silver Bullet" (a silver bullet being,
+in legend, the only weapon that kills a werewolf). His thesis: no single advance, either in technology
+or in management, would make software development ten times better within a decade.
+
+To explain it, he told apart two kinds of complexity:
+
+- **Essential complexity** belongs to the problem itself. That two bookings cannot overlap except for
+  group classes, that members pay less on weekdays or that a late cancellation is charged at half price
+  are the sports centre's rules: no tool makes them go away.
+- **Accidental complexity** comes from the way of working: writing machine code, waiting hours for the
+  program to compile, hand-writing what a library already does. That can be reduced, and high-level
+  languages and good tools have reduced it a great deal.
+
+</Explica>
+
+Brooks's argument can be checked with a calculation. Suppose a share $a$ of the effort is accidental
+and a perfect tool removes it entirely. What is left is $1 - a$, so the work speeds up
+$\dfrac{1}{1 - a}$ times.
+
+1. If 30 % of the effort is accidental, $a = 0{,}3$ and the work speeds up
+   $\dfrac{1}{0{,}7} \approx 1{,}43$ times. It is an improvement, but far from ten times.
+2. For it to speed up ten times you need $\dfrac{1}{1 - a} = 10$, that is, $1 - a = 0{,}1$ and
+   $a = 0{,}9$: 90 % of all the effort would have to be accidental.
+
+Brooks thought that even then most of the effort was essential, so the perfect tool would not be
+enough either. That is why software engineering does not look for a silver bullet, but for many small
+improvements: understanding the problem well before programming (topics 6 to 10), drawing models that
+can be reviewed (topics 11 to 17) and organising the work with a method (topics 2 to 5).
+
+## Practice
+
+1. A step-counting wristband has a screen, a sensor, a program that counts the steps and a phone app
+   that keeps the history. What is hardware and what is software? What kind is each program?
+2. A public library's app starts fining people who return their books on time, and only since it was
+   changed to add film loans. Which characteristic of software explains what has happened?
+3. A hiking club handles sign-ups for its outings with a sheet on the noticeboard, an email from the
+   secretary and a spreadsheet. Describe its information system. What is its computer system?
+4. Classify each one as bespoke or generic: an accounting program sold in shops, the app a hospital
+   orders for its operating theatres, a web browser.
+5. If 60 % of the effort in a project were accidental, how many times would the work speed up with a
+   tool that removed it entirely? Is that enough for a tenfold improvement?

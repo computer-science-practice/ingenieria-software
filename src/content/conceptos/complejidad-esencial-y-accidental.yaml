@@ -1,0 +1,13 @@
+nombre: { es: "Complejidad esencial y accidental", en: "Essential and accidental complexity" }
+tipo: definicion
+definicion:
+  es: "La complejidad esencial es la del propio problema y no se puede quitar; la accidental viene de las herramientas y la forma de trabajar, y sí se puede reducir. Brooks (1986) sostenía que, como la mayor parte es esencial, ningún avance aislado mejora el desarrollo diez veces: no hay soluciones mágicas."
+  en: "Essential complexity belongs to the problem itself and cannot be removed; accidental complexity comes from the tools and the way of working, and can be reduced. Brooks (1986) argued that, since most of it is essential, no single advance makes development ten times better: there is no silver bullet."
+ejemplo:
+  es: "Que dos reservas no se puedan solapar salvo en las clases de grupo es complejidad esencial. Tener que escribir a mano el código que guarda cada reserva es accidental: una buena biblioteca lo quita."
+  en: "That two bookings cannot overlap except for group classes is essential complexity. Having to write by hand the code that stores each booking is accidental: a good library removes it."
+alias: { es: ["No hay balas de plata", "No Silver Bullet", "Brooks", "complejidad esencial", "complejidad accidental"], en: ["No Silver Bullet", "Brooks", "essential complexity", "accidental complexity"] }
+relacionados: [crisis-del-software, caracteristicas-del-software]
+errores:
+  - es: "Esperar que un lenguaje o una herramienta nueva resuelva los problemas de un proyecto: solo ataca la parte accidental, y lo difícil de verdad es entender y ordenar el problema."
+    en: "Expecting a new language or tool to solve a project's problems: it only attacks the accidental part, and the really hard thing is understanding and organising the problem."

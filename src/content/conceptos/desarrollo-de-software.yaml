@@ -1,0 +1,13 @@
+nombre: { es: "Desarrollo de software", en: "Software development" }
+tipo: definicion
+definicion:
+  es: "Todo lo que se hace para pasar de la idea de un programa al programa funcionando: averiguar qué hace falta, diseñarlo, programarlo, probarlo, documentarlo y coordinar a quienes trabajan en él. Programar es solo una parte."
+  en: "Everything done to go from the idea of a program to the working program: finding out what is needed, designing it, programming it, testing it, documenting it and coordinating the people who work on it. Programming is only one part."
+ejemplo:
+  es: "Antes de escribir una línea de la aplicación de reservas, alguien tiene que preguntar en el polideportivo cuánto dura una reserva y quién puede anularla."
+  en: "Before a line of the booking app is written, someone has to ask at the sports centre how long a booking lasts and who can cancel it."
+alias: { es: ["desarrollar software", "construcción de software"], en: ["developing software", "software construction"] }
+relacionados: [software, ingenieria-del-software, { id: fundamentos-programacion/fases-de-la-programacion, nombre: { es: "Fases de la programación", en: "Stages of programming" } }]
+errores:
+  - es: "Llamar desarrollo solo a programar: los errores más caros suelen venir de no haber entendido qué había que construir."
+    en: "Calling only programming development: the most expensive errors usually come from not having understood what had to be built."

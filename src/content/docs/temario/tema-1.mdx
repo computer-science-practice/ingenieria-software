@@ -1,0 +1,255 @@
+---
+title: 'Tema 1. Qué es la ingeniería del software'
+description: Qué es el software y en qué se diferencia de un producto físico, qué tipos hay, qué es un sistema de información, por qué hizo falta una ingeniería para desarrollarlo y por qué no hay soluciones mágicas.
+sidebar:
+  label: '1. Qué es la ingeniería del software'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Un profesor escribe en una tarde un programa que calcula las notas finales de su clase. Lo usa él solo,
+y si falla, lo arregla en cinco minutos. Ahora piensa en la aplicación con la que un ayuntamiento
+reserva las pistas de sus diez polideportivos: la usan miles de vecinos, la escriben varias personas
+durante meses, tiene que cobrar, avisar de las anulaciones y seguir funcionando cuando cambien las
+tarifas. Las dos cosas son programas, pero la segunda no se puede hacer como la primera.
+
+Este tema explica qué es el software, por qué cuesta tanto hacerlo bien cuando crece y qué propone la
+ingeniería del software. El polideportivo servirá de ejemplo durante todo el tema.
+
+## Qué es el software
+
+<Explica concepto="software">
+
+Un ordenador tiene dos partes. El **hardware** es lo que se puede tocar: el procesador, la memoria, la
+pantalla, el lector de tarjetas de la recepción. El **software** es lo que no se puede tocar, y no es
+solo el código de los programas. Incluye también:
+
+- **Los datos** con que trabajan: la lista de pistas, los horarios, las tarifas.
+- **La documentación**: cómo se instala, cómo se usa, cómo está hecho por dentro para poder cambiarlo.
+
+La definición que da el glosario de ingeniería del software del IEEE (la norma IEEE 610.12, de 1990)
+va en la misma línea: los programas, los procedimientos y, si los hay, la documentación y los datos
+relacionados con el funcionamiento de un sistema informático.
+
+</Explica>
+
+Un programa existe en dos formas. Quien lo escribe trabaja con el **código fuente**, en un lenguaje
+que las personas pueden leer, como C o Java. El procesador, en cambio, solo ejecuta instrucciones muy
+sencillas, en código máquina. La [[fundamentos-programacion/compilacion|compilación]] traduce de una
+forma a otra. Cuando en esta asignatura se habla de cambiar el software, se habla del código fuente.
+
+## En qué se diferencia de un producto físico
+
+<Explica concepto="caracteristicas-del-software">
+
+Mucho de lo que se sabe sobre fabricar coches o construir puentes no sirve para el software, porque el
+software tiene rasgos propios:
+
+- **No se puede tocar.** No hay materia prima: todo el trabajo es pensar y escribir. Por eso es difícil
+  ver cuánto falta para terminarlo; en una obra, en cambio, se ve qué plantas están levantadas.
+- **Copiarlo no cuesta casi nada.** Instalar la aplicación de reservas en diez polideportivos cuesta
+  lo mismo que en uno. Casi todo el coste está en desarrollarla y mantenerla, no en fabricar copias.
+- **No se desgasta, pero se deteriora.** Una pista de tenis se gasta con el uso; el programa no. Pero
+  cada vez que se cambia para añadir algo o corregir un fallo, se puede introducir un error nuevo, y
+  tras muchos cambios hechos con prisa el programa queda peor que al principio.
+- **Un fallo está en todas las copias.** Si una pieza de un coche sale defectuosa, se cambia esa pieza.
+  Si la aplicación cobra mal las reservas de los sábados, cobra mal en los diez polideportivos a la
+  vez, y no hay pieza de repuesto: hay que encontrar el error en el código y corregirlo.
+- **Tiene que cambiar a menudo.** Cambian el sistema operativo, los navegadores, las leyes de
+  protección de datos y lo que piden los usuarios. Un programa que no se adapta deja de servir mucho
+  antes que un puente.
+
+</Explica>
+
+## Muchos tipos de software
+
+<Explica concepto="tipos-de-software">
+
+Hay software en casi todo, y cada tipo se desarrolla de una manera distinta. Una forma habitual de
+clasificarlo es según para qué sirve:
+
+| Tipo | Para qué sirve | Ejemplo |
+|---|---|---|
+| De sistemas | Da servicio a otros programas, no a quien usa el ordenador | Un sistema operativo, un compilador |
+| De aplicación | Resuelve una necesidad de quien lo usa | La aplicación de reservas, un programa de nóminas |
+| Científico y de ingeniería | Calcula y simula con modelos matemáticos | La predicción del tiempo |
+| Empotrado | Va dentro de un aparato y lo controla | El programa de una lavadora o de los frenos de un coche |
+| Web y móvil | Se usa a través de un navegador o un teléfono | Una tienda en internet |
+| De inteligencia artificial | Aprende de datos o razona con conocimiento | El reconocimiento de voz del móvil |
+
+Los tipos se solapan: la aplicación de reservas es de aplicación y, a la vez, web. Lo importante es
+que cada tipo trae sus propios problemas. Corregir un fallo de una web es subir una versión nueva al
+servidor; corregir el programa de los frenos de miles de coches ya vendidos puede obligar a llamarlos
+todos al taller. El segundo exige muchas más pruebas antes de entregar.
+
+</Explica>
+
+<Explica concepto="a-medida-o-generico">
+
+Dentro del software de aplicación hay otra diferencia que importa mucho en esta asignatura:
+
+- **A medida:** se hace para un cliente concreto, que paga por él y dice qué necesita. La aplicación
+  que el ayuntamiento encarga para sus polideportivos es a medida.
+- **Genérico**, o producto: se hace para venderlo a muchos clientes. Una hoja de cálculo o un programa
+  de facturación para cualquier pequeña empresa son genéricos. Nadie lo encarga: quien lo desarrolla
+  decide qué incluye, y cada cliente usa solo una parte.
+
+En el software a medida, lo que hay que construir se averigua hablando con el cliente. En el genérico
+no hay un cliente que lo diga, pero hay que averiguarlo igual, preguntando a posibles usuarios.
+
+</Explica>
+
+## Sistemas de información
+
+<Explica concepto="sistema-de-informacion">
+
+Esta asignatura se centra en el software de aplicación a medida que da soporte a un **sistema de
+información**: las personas, los procedimientos, los datos y la tecnología con que una organización
+recoge, guarda y usa la información que necesita para funcionar y para decidir.
+
+Un sistema de información no es lo mismo que un **sistema informático** (los ordenadores y sus
+programas). El sistema de reservas del polideportivo incluye:
+
+- a la recepcionista que atiende a quien llega sin reserva;
+- la regla de que nadie reserva más de dos horas seguidas;
+- la hoja de papel en la que se apuntan las clases de grupo;
+- y la aplicación de reservas, que es la parte informática.
+
+Antes de la aplicación, ese sistema de información ya existía, todo en papel y en la cabeza de la
+gente. Desarrollar la aplicación es decidir qué parte de ese sistema pasa al ordenador y cómo encaja
+con el resto. Si se olvida a la recepcionista, la aplicación puede ser perfecta y no servir.
+
+</Explica>
+
+## Desarrollar software
+
+<Explica concepto="desarrollo-de-software">
+
+El **desarrollo de software** es todo lo que se hace para pasar de una idea ("queremos que los vecinos
+reserven pistas desde el móvil") a un programa que funciona. Programar es solo una parte. También hay
+que:
+
+- averiguar qué necesita el polideportivo: cuánto dura una reserva, quién puede anularla, qué pasa si
+  alguien no se presenta;
+- decidir cómo se organiza el programa por dentro;
+- probar que hace lo que debe;
+- escribir los manuales y la ayuda;
+- coordinar a las personas que trabajan en él para que no se pisen.
+
+</Explica>
+
+En [Fundamentos de la Programación](https://computer-science-practice.github.io/fundamentos-programacion/)
+ya aparecían las [[fundamentos-programacion/fases-de-la-programacion|fases de la programación]]:
+especificar, diseñar, escribir y probar. Con un programa pequeño las hace una sola persona en una
+tarde. Con un sistema como el del polideportivo, cada una de esas fases se convierte en un trabajo
+para varias personas, y el tema 2 las estudia una a una.
+
+## La crisis del software
+
+<Explica concepto="crisis-del-software">
+
+En los años sesenta los ordenadores se volvieron mucho más potentes y los programas que se pedían,
+mucho más grandes. Se seguían escribiendo como antes, sin un método, y los resultados eran malos con
+demasiada frecuencia:
+
+- proyectos que acababan mucho más tarde de lo previsto, o que se cancelaban;
+- costes muy por encima del presupuesto;
+- programas con tantos errores que no se podían usar;
+- programas que funcionaban, pero no hacían lo que el cliente necesitaba.
+
+En octubre de 1968, la OTAN reunió en Garmisch (Alemania) a expertos de muchos países para hablar del
+problema. La conferencia se tituló, a propósito, *Software Engineering*: la idea era que hacer software
+tenía que parecerse más a una ingeniería y menos a un trabajo artesanal. Allí se habló abiertamente de
+una **crisis del software**, y tanto ese nombre como el de ingeniería del software se extendieron a
+partir de entonces.
+
+</Explica>
+
+La crisis no se resolvió de golpe. Desde entonces han ido apareciendo lenguajes, herramientas y
+métodos que mejoran las cosas poco a poco, y los proyectos que acaban tarde o fuera de presupuesto
+siguen existiendo hoy.
+
+## Qué es la ingeniería del software
+
+<Explica concepto="ingenieria-del-software">
+
+La misma norma IEEE 610.12 define la **ingeniería del software** como la aplicación de un enfoque
+sistemático, disciplinado y cuantificable al desarrollo, la operación y el mantenimiento del software;
+es decir, aplicar la ingeniería al software. Y añade un segundo sentido: el estudio de esos enfoques.
+
+Cada palabra de la definición dice algo:
+
+- **Sistemático:** se sigue un método conocido, con pasos definidos, en vez de improvisar cada vez.
+- **Disciplinado:** el método se sigue de verdad, también cuando hay prisa.
+- **Cuantificable:** se mide lo que se hace, para poder prever lo siguiente.
+
+Y abarca toda la vida del software, no solo su construcción:
+
+- **Desarrollo:** de la idea al programa funcionando.
+- **Operación:** el programa en uso, cada día, en su entorno real: los servidores del ayuntamiento, las
+  copias de seguridad, la atención a quien no consigue reservar.
+- **Mantenimiento:** los cambios después de entregarlo, para corregir errores o adaptarlo a lo que
+  cambia. En un programa que dura años, el mantenimiento suele costar más que el desarrollo.
+
+</Explica>
+
+Un ejemplo de por qué importa medir. El equipo que hace la aplicación de reservas apunta las horas que
+le cuesta cada pantalla. Las seis primeras han costado 48 horas en total:
+
+1. Cada pantalla ha costado, de media, $48 / 6 = 8$ horas.
+2. El ayuntamiento pide cuatro pantallas más, parecidas a las anteriores.
+3. Una estimación razonable es $4 \cdot 8 = 32$ horas, y con ese número se puede dar un plazo y un
+   precio.
+
+Sin esos datos, el plazo sería una corazonada. Estimar bien es mucho más que dividir, y el tema 8 lo
+trata con más cuidado, pero la idea es esta: lo que no se mide no se puede prever.
+
+## No hay soluciones mágicas
+
+<Explica concepto="complejidad-esencial-y-accidental">
+
+En 1986 Fred Brooks presentó un artículo que se hizo famoso, "No Silver Bullet" ("No hay balas de
+plata", la única arma que, según la leyenda, mata al hombre lobo). Su tesis: ningún avance aislado, ni
+de tecnología ni de organización, iba a hacer el desarrollo de software diez veces mejor en una década.
+
+Para explicarlo distinguía dos clases de complejidad:
+
+- La **complejidad esencial** es la del propio problema. Que dos reservas no se puedan solapar salvo en
+  las clases de grupo, que los socios paguen menos los días laborables o que una anulación tardía se
+  cobre a medias son reglas del polideportivo: ninguna herramienta las hace desaparecer.
+- La **complejidad accidental** viene de cómo se trabaja: escribir en código máquina, esperar horas a
+  que compile el programa, programar a mano lo que ya hace una biblioteca. Esa sí se puede reducir, y
+  los lenguajes de alto nivel y las buenas herramientas la han reducido mucho.
+
+</Explica>
+
+El argumento de Brooks se puede comprobar con una cuenta. Supón que una parte $a$ del esfuerzo es
+accidental y que una herramienta perfecta la elimina por completo. Lo que queda es $1 - a$, así que el
+trabajo se acelera $\dfrac{1}{1 - a}$ veces.
+
+1. Si un 30 % del esfuerzo es accidental, $a = 0{,}3$ y el trabajo se acelera
+   $\dfrac{1}{0{,}7} \approx 1{,}43$ veces. Es una mejora, pero lejos de diez veces.
+2. Para que se acelere diez veces hace falta que $\dfrac{1}{1 - a} = 10$, es decir, $1 - a = 0{,}1$ y
+   $a = 0{,}9$: que el 90 % de todo el esfuerzo sea accidental.
+
+Brooks pensaba que ya entonces la mayor parte del esfuerzo era esencial, así que la herramienta
+perfecta tampoco bastaría. Por eso la ingeniería del software no busca una solución mágica, sino
+muchas mejoras pequeñas: entender bien el problema antes de programar (temas 6 a 10), dibujar modelos
+que se puedan revisar (temas 11 a 17) y organizar el trabajo con método (temas 2 a 5).
+
+## Para practicar
+
+1. Una pulsera que cuenta pasos tiene una pantalla, un sensor, un programa que cuenta los pasos y una
+   aplicación del móvil que guarda el historial. ¿Qué es hardware y qué es software? ¿De qué tipo es
+   cada programa?
+2. La aplicación de una biblioteca municipal empieza a cobrar multas a quien devuelve los libros a
+   tiempo, y solo desde que se cambió para añadir los préstamos de películas. ¿Qué característica del
+   software explica lo que ha pasado?
+3. Un club de montaña lleva las inscripciones a sus salidas con una hoja en el tablón, un correo de la
+   secretaria y una hoja de cálculo. Describe su sistema de información. ¿Cuál es su sistema
+   informático?
+4. Clasifica cada uno como a medida o genérico: un programa de contabilidad que se vende en tiendas, la
+   aplicación que un hospital encarga para sus quirófanos, un navegador web.
+5. Si en un proyecto el 60 % del esfuerzo fuera accidental, ¿cuántas veces se aceleraría el trabajo con
+   una herramienta que lo eliminara por completo? ¿Basta para que mejore diez veces?

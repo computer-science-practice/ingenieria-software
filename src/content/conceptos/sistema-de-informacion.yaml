@@ -1,0 +1,13 @@
+nombre: { es: "Sistema de información", en: "Information system" }
+tipo: definicion
+definicion:
+  es: "Las personas, los procedimientos, los datos y la tecnología con que una organización recoge, guarda y usa la información que necesita para funcionar y decidir. El sistema informático, los ordenadores y sus programas, es solo una parte."
+  en: "The people, procedures, data and technology an organisation uses to collect, store and use the information it needs to operate and decide. The computer system, the computers and their programs, is only one part of it."
+ejemplo:
+  es: "Las reservas de un polideportivo son un sistema de información: la recepcionista, la regla de no reservar más de dos horas, la hoja de papel para las clases de grupo y la aplicación de reservas, que es el sistema informático."
+  en: "A sports centre's bookings are an information system: the receptionist, the rule of booking no more than two hours, the paper sheet for group classes and the booking app, which is the computer system."
+alias: { es: ["sistema informático", "SI"], en: ["computer system", "IS"] }
+relacionados: [a-medida-o-generico, tipos-de-software, { id: organizaciones/sistemas-de-informacion-para-la-direccion, nombre: { es: "Sistemas de información para la dirección", en: "Management information systems" } }]
+errores:
+  - es: "Confundir el sistema de información con el sistema informático: una organización sin ordenadores también tiene un sistema de información, en papel y en la cabeza de su gente."
+    en: "Confusing the information system with the computer system: an organisation with no computers also has an information system, on paper and in its people's heads."

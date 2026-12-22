@@ -1,0 +1,13 @@
+nombre: { es: "Software", en: "Software" }
+tipo: definicion
+definicion:
+  es: "La parte de un sistema informático que no se puede tocar: los programas, los datos que usan y la documentación que explica cómo instalarlos, usarlos y cambiarlos. Lo opuesto es el hardware, las piezas físicas."
+  en: "The part of a computer system that cannot be touched: the programs, the data they use and the documentation that explains how to install, use and change them. Its opposite is hardware, the physical parts."
+ejemplo:
+  es: "La aplicación de reservas de un polideportivo es software: su código, la lista de pistas y horarios que carga y el manual de quien atiende la recepción. El ordenador de la recepción es hardware."
+  en: "A sports centre's booking app is software: its code, the list of courts and times it loads and the manual for the reception staff. The reception computer is hardware."
+alias: { es: ["hardware", "programa informático", "aplicación"], en: ["hardware", "computer program", "application"] }
+relacionados: [caracteristicas-del-software, desarrollo-de-software, { id: fundamentos-programacion/compilacion, nombre: { es: "Compilación", en: "Compilation" } }]
+errores:
+  - es: "Pensar que el software es solo el código: sin los datos y la documentación, nadie puede ponerlo en marcha ni cambiarlo."
+    en: "Thinking software is only the code: without the data and the documentation, nobody can run it or change it."

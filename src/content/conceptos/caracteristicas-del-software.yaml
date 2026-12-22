@@ -1,0 +1,15 @@
+nombre: { es: "Características del software", en: "Characteristics of software" }
+tipo: definicion
+definicion:
+  es: "Lo que distingue al software de un producto físico: no se puede tocar, copiarlo no cuesta casi nada, no se desgasta pero se deteriora con cada cambio mal hecho, un fallo está en todas las copias a la vez y tiene que cambiar a menudo porque cambia lo que lo rodea."
+  en: "What sets software apart from a physical product: it cannot be touched, copying it costs almost nothing, it does not wear out but it deteriorates with each badly made change, a fault is in every copy at once and it has to change often because what surrounds it changes."
+ejemplo:
+  es: "Un fallo en la aplicación de reservas está en todas sus copias a la vez, y no se arregla cambiando una pieza: hay que corregir el código."
+  en: "A fault in the booking app is in all its copies at once, and it is not fixed by replacing a part: the code has to be corrected."
+alias: { es: ["software intangible", "deterioro del software", "el software no se desgasta"], en: ["intangible software", "software deterioration", "software does not wear out"] }
+relacionados: [software, complejidad-esencial-y-accidental]
+errores:
+  - es: "Creer que un programa que no se toca dura siempre igual de bien: cambian el sistema operativo, las leyes y lo que piden los usuarios, y cada cambio puede meter errores nuevos."
+    en: "Believing a program that is left alone stays good for ever: the operating system, the laws and what users ask for all change, and each change can bring new errors."
+  - es: "Gastar el presupuesto en fabricar copias, como en un producto físico: en el software casi todo el coste está en desarrollarlo y mantenerlo."
+    en: "Spending the budget on making copies, as with a physical product: almost all the cost of software is in developing and maintaining it."

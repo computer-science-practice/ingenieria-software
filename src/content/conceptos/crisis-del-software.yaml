@@ -1,0 +1,13 @@
+nombre: { es: "Crisis del software", en: "Software crisis" }
+tipo: definicion
+definicion:
+  es: "El nombre que se dio, a finales de los años sesenta, a que los proyectos de software acabaran tarde, costaran más de lo previsto, tuvieran muchos errores o no hicieran lo que se pedía. Se popularizó en la conferencia de la OTAN de 1968, la que dio a conocer el nombre de ingeniería del software."
+  en: "The name given, at the end of the 1960s, to software projects finishing late, costing more than planned, having many errors or not doing what was asked. It spread at the 1968 NATO conference, the one that made the name software engineering known."
+ejemplo:
+  es: "Un sistema que se presupuesta para un año, se entrega a los tres y obliga a seguir usando el papel porque falla es un caso de los que describía la crisis."
+  en: "A system budgeted for one year, delivered after three and forcing people to keep using paper because it fails is one of the cases the crisis described."
+alias: { es: ["conferencia de la OTAN", "Garmisch"], en: ["NATO conference", "Garmisch"] }
+relacionados: [ingenieria-del-software, complejidad-esencial-y-accidental]
+errores:
+  - es: "Pensar que la crisis se resolvió con un invento concreto: se fue mejorando poco a poco, y los proyectos que acaban tarde o fuera de presupuesto siguen existiendo."
+    en: "Thinking the crisis was solved by one particular invention: things improved little by little, and projects that finish late or over budget still exist."

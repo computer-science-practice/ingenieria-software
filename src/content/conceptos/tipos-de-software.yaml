@@ -1,0 +1,13 @@
+nombre: { es: "Tipos de software", en: "Kinds of software" }
+tipo: definicion
+definicion:
+  es: "Según para qué sirve: de sistemas (da servicio a otros programas), de aplicación (resuelve una necesidad de quien lo usa), científico y de ingeniería (cálculo y simulación), empotrado (dentro de un aparato), aplicaciones web y móviles, y de inteligencia artificial. Un mismo programa puede ser de varios tipos."
+  en: "By what it is for: system software (serves other programs), application software (meets a need of whoever uses it), scientific and engineering software (calculation and simulation), embedded software (inside a device), web and mobile apps, and artificial intelligence software. One program can be of several kinds."
+ejemplo:
+  es: "El sistema operativo de un portátil es de sistemas; el programa de una lavadora, empotrado; la aplicación de reservas de un polideportivo, de aplicación y web a la vez."
+  en: "A laptop's operating system is system software; a washing machine's program is embedded; a sports centre's booking app is both application software and a web app."
+alias: { es: ["software de sistemas", "software de aplicación", "software empotrado", "software embebido", "firmware", "software científico", "aplicación web", "ámbito del software"], en: ["system software", "application software", "embedded software", "firmware", "scientific software", "web application", "software domain"] }
+relacionados: [a-medida-o-generico, sistema-de-informacion]
+errores:
+  - es: "Pensar que todos los tipos se desarrollan igual: corregir una web se hace en una tarde, y corregir el programa de miles de coches ya vendidos puede obligar a llamarlos al taller."
+    en: "Thinking every kind is developed the same way: fixing a website takes an afternoon, while fixing the program of thousands of cars already sold may mean calling them into the garage."

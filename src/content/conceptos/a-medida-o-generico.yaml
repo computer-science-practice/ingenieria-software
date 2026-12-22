@@ -1,0 +1,13 @@
+nombre: { es: "Software a medida o genérico", en: "Bespoke or generic software" }
+tipo: definicion
+definicion:
+  es: "El software a medida se hace para un cliente concreto, que dice lo que necesita. El genérico, o producto, se hace para venderlo a muchos clientes, y quien lo desarrolla decide qué incluye."
+  en: "Bespoke software is made for one specific client, who says what they need. Generic software, or a product, is made to be sold to many clients, and whoever develops it decides what it includes."
+ejemplo:
+  es: "La aplicación de reservas que un ayuntamiento encarga para sus polideportivos es a medida; una hoja de cálculo que compra cualquiera es genérica."
+  en: "The booking app a town council orders for its sports centres is bespoke; a spreadsheet that anyone can buy is generic."
+alias: { es: ["software a medida", "software genérico", "producto de software", "software empaquetado", "software comercial"], en: ["bespoke software", "custom software", "generic software", "software product", "packaged software", "off-the-shelf software"] }
+relacionados: [tipos-de-software, sistema-de-informacion]
+errores:
+  - es: "Pensar que en el software genérico no hay que averiguar qué necesitan los usuarios: no hay un cliente que lo diga, así que hay que averiguarlo igual, y con más gente."
+    en: "Thinking generic software needs no finding out what users need: there is no client to say it, so it still has to be found out, and from more people."

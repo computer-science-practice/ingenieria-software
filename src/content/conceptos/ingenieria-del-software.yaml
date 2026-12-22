@@ -1,0 +1,15 @@
+nombre: { es: "Ingeniería del software", en: "Software engineering" }
+tipo: definicion
+definicion:
+  es: "Aplicar al software un enfoque sistemático, disciplinado y cuantificable durante toda su vida: el desarrollo, la operación y el mantenimiento. También es el estudio de cómo hacerlo."
+  en: "Applying a systematic, disciplined and quantifiable approach to software throughout its life: development, operation and maintenance. It is also the study of how to do so."
+ejemplo:
+  es: "Medir cuántas horas costó cada pantalla de la aplicación de reservas permite estimar cuánto costará la siguiente, en vez de adivinarlo."
+  en: "Measuring how many hours each screen of the booking app took makes it possible to estimate how long the next one will take, instead of guessing."
+alias: { es: ["operación del software", "mantenimiento del software", "enfoque sistemático", "IEEE 610.12"], en: ["software operation", "software maintenance", "systematic approach", "IEEE 610.12"] }
+relacionados: [desarrollo-de-software, crisis-del-software, software]
+errores:
+  - es: "Pensar que acaba al entregar el programa: la operación y el mantenimiento suelen durar mucho más que el desarrollo."
+    en: "Thinking it ends when the program is delivered: operation and maintenance usually last much longer than development."
+  - es: "Confundir disciplinado con lento o burocrático: es trabajar con un método conocido y medir lo que se hace para poder prever."
+    en: "Confusing disciplined with slow or bureaucratic: it means working with a known method and measuring what is done so as to be able to predict."
