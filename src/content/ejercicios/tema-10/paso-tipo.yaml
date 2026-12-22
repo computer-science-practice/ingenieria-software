@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- escenario
+enunciado:
+  es: '"El sistema comprueba que la franja sigue libre." ¿Qué tipo de paso es?'
+  en: '"The system checks the slot is still free." What kind of step is it?'
+opciones:
+- texto:
+    es: Un cambio
+    en: A change
+  porque:
+    es: No cambia lo que guarda.
+    en: It does not change what it stores.
+- texto:
+    es: Una comprobación
+    en: A validation
+  correcta: true
+  porque:
+    es: El sistema comprueba algo.
+    en: The system checks something.
+- texto:
+    es: Una interacción
+    en: An interaction
+  porque:
+    es: No hay intercambio con un actor.
+    en: There is no exchange with an actor.
+pistas:
+- es: ¿Habla con alguien, comprueba o guarda?
+  en: Does it talk to someone, check or store?
+explicacion:
+  es: Cada paso de un [[escenario|escenario]] es una interacción, una comprobación o un cambio.
+  en: Each step of a [[escenario|scenario]] is an interaction, a validation or a change.

@@ -1,0 +1,32 @@
+tipo: test
+dificultad: media
+conceptos:
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: ¿Inclusión o extensión? Con el sistema terminado, se quiere añadir valorar una pista al consultar
+    una reserva pasada, sin tocar los casos de uso existentes.
+  en: Inclusion or extension? With the system finished, rating a court when consulting a past booking
+    is to be added, without touching the existing use cases.
+opciones:
+- texto:
+    es: Inclusión
+    en: Inclusion
+  porque:
+    es: Con inclusión habría que tocar el original para nombrarlo.
+    en: With inclusion the original would have to be touched to name it.
+- texto:
+    es: Extensión
+    en: Extension
+  correcta: true
+  porque:
+    es: El original no se quiere tocar.
+    en: The original is not to be touched.
+pistas:
+- es: ¿Quién nombra a quién? ¿Se puede tocar el caso de uso original?
+  en: Who names whom? Can the original use case be touched?
+explicacion:
+  es: Si un caso de uso nombra a otro, lo [[inclusion-de-casos-de-uso|incluye]]; la [[extension-de-casos-de-uso|extensión]]
+    se deja para cuando el original no se puede o no se quiere tocar.
+  en: If a use case names another, it [[inclusion-de-casos-de-uso|includes]] it; [[extension-de-casos-de-uso|extension]]
+    is kept for when the original cannot or should not be touched.

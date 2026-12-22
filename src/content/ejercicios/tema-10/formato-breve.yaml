@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- formatos-de-caso-de-uso
+enunciado:
+  es: '"El socio busca una franja libre, la elige y la paga; el sistema guarda la reserva y le envía la
+    confirmación." ¿En qué formato está?'
+  en: '"The member looks for a free slot, chooses it and pays; the system saves the booking and sends
+    the confirmation." What format is it in?'
+opciones:
+- texto:
+    es: Breve
+    en: Brief
+  correcta: true
+  porque:
+    es: Un párrafo con lo esencial.
+    en: One paragraph with the essentials.
+- texto:
+    es: Completo
+    en: Fully dressed
+  porque:
+    es: Ese tiene todos los apartados y pasos numerados.
+    en: That one has all sections and numbered steps.
+- texto:
+    es: Informal
+    en: Casual
+  porque:
+    es: Ese cuenta también las variantes.
+    en: That one also tells the variants.
+pistas:
+- es: ¿Cuenta las variantes?
+  en: Does it tell the variants?
+explicacion:
+  es: 'Hay tres [[formatos-de-caso-de-uso|formatos]]: breve, informal y completo.'
+  en: 'There are three [[formatos-de-caso-de-uso|formats]]: brief, casual and fully dressed.'

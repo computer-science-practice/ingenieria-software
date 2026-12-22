@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-objetivo
+enunciado:
+  es: ¿De qué nivel es el objetivo "Apuntarse a la lista de espera"?
+  en: What level is the goal "Join the waiting list"?
+opciones:
+- texto:
+    es: General
+    en: Summary
+  porque:
+    es: Un objetivo general agrupa a otros.
+    en: A summary goal groups others.
+- texto:
+    es: Usuario
+    en: User
+  correcta: true
+  porque:
+    es: Es un objetivo completo de una sesión.
+    en: It is a complete one-session goal.
+- texto:
+    es: Tarea
+    en: Subfunction
+  porque:
+    es: Una tarea es un trozo que no aporta nada solo.
+    en: A subfunction is a piece that gives nothing alone.
+pistas:
+- es: ¿Se consigue en una sesión y el actor se va satisfecho? ¿Agrupa a otros? ¿Es solo un trozo?
+  en: Is it achieved in one session, leaving the actor satisfied? Does it group others? Is it just a piece?
+explicacion:
+  es: 'Hay tres [[nivel-de-objetivo|niveles de objetivo]]: general, usuario y tarea. Subir responde a
+    "¿para qué?" y bajar, a "¿cómo?".'
+  en: 'There are three [[nivel-de-objetivo|goal levels]]: summary, user and subfunction. Going up answers
+    "what for?" and going down, "how?".'

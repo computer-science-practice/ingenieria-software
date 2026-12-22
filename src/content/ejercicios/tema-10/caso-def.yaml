@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caso-de-uso
+enunciado:
+  es: ¿Qué describe un caso de uso?
+  en: What does a use case describe?
+opciones:
+- texto:
+    es: Las tablas de la base de datos
+    en: The database tables
+  porque:
+    es: No habla de tablas.
+    en: It does not mention tables.
+- texto:
+    es: El calendario del proyecto
+    en: The project schedule
+  porque:
+    es: No es un plan.
+    en: It is not a plan.
+- texto:
+    es: Cómo alguien usa el sistema para un objetivo
+    en: How someone uses the system for a goal
+  correcta: true
+  porque:
+    es: La secuencia, con variantes, hasta un resultado útil.
+    en: The sequence, with variants, to a useful result.
+- texto:
+    es: Cómo está hecho el sistema por dentro
+    en: How the system is built inside
+  porque:
+    es: Solo cuenta lo que se ve desde fuera.
+    en: It only tells what is seen from outside.
+pistas:
+- es: Desde fuera, hacia un objetivo.
+  en: From outside, towards a goal.
+explicacion:
+  es: Un [[caso-de-uso|caso de uso]] cuenta, desde fuera, cómo alguien usa el sistema para conseguir un
+    objetivo.
+  en: A [[caso-de-uso|use case]] tells, from outside, how someone uses the system to achieve a goal.

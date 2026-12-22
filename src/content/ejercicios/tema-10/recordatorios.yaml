@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- actor-principal-y-de-apoyo
+enunciado:
+  es: '"Enviar recordatorios" se ejecuta cada mañana a las 8:00 y avisa a los socios con reserva ese día.
+    ¿Quién es el actor principal?'
+  en: '"Send reminders" runs every morning at 8:00 and notifies members with a booking that day. Who is
+    the primary actor?'
+opciones:
+- texto:
+    es: Los socios
+    en: The members
+  porque:
+    es: Reciben el aviso, pero no lo piden.
+    en: They get the notice, but do not ask for it.
+- texto:
+    es: La aplicación de reservas
+    en: The booking app
+  porque:
+    es: Es el sistema, no un actor.
+    en: It is the system, not an actor.
+- texto:
+    es: La coordinadora
+    en: The coordinator
+  correcta: true
+  porque:
+    es: Quiere que no queden pistas vacías.
+    en: She wants no courts left empty.
+- texto:
+    es: El reloj
+    en: The clock
+  porque:
+    es: Lo inicia, pero no quiere nada.
+    en: It starts it, but wants nothing.
+pistas:
+- es: ¿A quién le interesa que ocurra?
+  en: Who is interested in it happening?
+explicacion:
+  es: El [[actor-principal-y-de-apoyo|actor principal]] es a quien le interesa que el caso de uso ocurra;
+    el reloj solo es el iniciador.
+  en: The [[actor-principal-y-de-apoyo|primary actor]] is whoever is interested in the use case happening;
+    the clock is only the initiator.

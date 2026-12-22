@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caso-de-uso-parametrizado
+enunciado:
+  es: En "Gestionar las tarifas", que usa la plantilla "Gestionar [elemento]", ¿cuál de estos es un valor
+    de parámetro?
+  en: In "Manage prices", which uses the "Manage [element]" template, which of these is a parameter value?
+opciones:
+- texto:
+    es: El socio reserva una pista
+    en: The member books a court
+  porque:
+    es: Es otro caso de uso.
+    en: It is another use case.
+- texto:
+    es: El nombre de la plantilla
+    en: The template's name
+  porque:
+    es: La plantilla no es un parámetro.
+    en: The template is not a parameter.
+- texto:
+    es: No borrar tarifas en uso
+    en: Do not delete prices in use
+  correcta: true
+  porque:
+    es: Es la comprobación antes de borrar.
+    en: It is the check before deleting.
+- texto:
+    es: La pasarela autoriza el cobro
+    en: The gateway authorises the charge
+  porque:
+    es: No es de este mantenimiento.
+    en: It is not part of this maintenance.
+pistas:
+- es: ¿Qué cambia de un mantenimiento a otro?
+  en: What changes from one maintenance to another?
+explicacion:
+  es: Un [[caso-de-uso-parametrizado|caso de uso parametrizado]] tiene un parámetro por cada cosa que
+    cambia; cada caso concreto da su valor.
+  en: A [[caso-de-uso-parametrizado|parameterised use case]] has a parameter for each thing that changes;
+    each concrete case gives its value.

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precondiciones-y-garantias
+enunciado:
+  es: ¿A quién suelen proteger las garantías mínimas?
+  en: Whom do minimal guarantees usually protect?
+opciones:
+- texto:
+    es: 'A nadie: son opcionales'
+    en: 'Nobody: they are optional'
+  porque:
+    es: Se cumplen siempre.
+    en: They always hold.
+- texto:
+    es: Solo al actor principal
+    en: Only the primary actor
+  porque:
+    es: Se cumplen acabe como acabe, aunque él abandone.
+    en: They hold however it ends, even if they give up.
+- texto:
+    es: A las partes interesadas ausentes
+    en: Absent stakeholders
+  correcta: true
+  porque:
+    es: Como la coordinadora.
+    en: Like the coordinator.
+- texto:
+    es: Solo a los actores de apoyo
+    en: Only supporting actors
+  porque:
+    es: No es su fin principal.
+    en: That is not their main purpose.
+pistas:
+- es: Nunca queda un cobro sin reserva.
+  en: There is never a charge without a booking.
+explicacion:
+  es: Las [[precondiciones-y-garantias|garantías mínimas]] se cumplen acabe como acabe y protegen a quien
+    no está presente.
+  en: '[[precondiciones-y-garantias|Minimal guarantees]] hold however it ends and protect those not present.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- autenticacion-en-casos-de-uso
+enunciado:
+  es: ¿Por qué "Darse de alta" es distinto de "Identificarse"?
+  en: Why is "Sign up" different from "Log in"?
+opciones:
+- texto:
+    es: Porque siempre es una precondición
+    en: Because it is always a precondition
+  porque:
+    es: No lo es.
+    en: It is not.
+- texto:
+    es: Puede ser un objetivo por sí mismo
+    en: It can be a goal in itself
+  correcta: true
+  porque:
+    es: Alguien entra solo a hacerse socio y se va.
+    en: Someone comes in only to become a member and leaves.
+- texto:
+    es: Porque es de nivel general
+    en: Because it is summary level
+  porque:
+    es: No agrupa otros.
+    en: It groups no others.
+- texto:
+    es: Porque no se puede escribir como caso de uso
+    en: Because it cannot be written as a use case
+  porque:
+    es: Sí se puede.
+    en: It can.
+pistas:
+- es: ¿Entra alguien solo para eso?
+  en: Does anyone come in just for that?
+explicacion:
+  es: Darse de alta puede ser objetivo de usuario; queda a medio camino entre usuario y tarea. Ver [[autenticacion-en-casos-de-uso|autenticación
+    en casos de uso]].
+  en: Signing up can be a user goal; it sits halfway between user and subfunction. See [[autenticacion-en-casos-de-uso|authentication
+    in use cases]].

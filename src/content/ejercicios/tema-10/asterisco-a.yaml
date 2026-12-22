@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escenario
+enunciado:
+  es: En "Reservar una pista", la extensión "*a" dice que el socio abandona antes del paso 7. ¿Qué significa
+    el asterisco?
+  en: In "Book a court", extension "*a" says the member gives up before step 7. What does the asterisk
+    mean?
+opciones:
+- texto:
+    es: Que es opcional escribirla
+    en: That writing it is optional
+  porque:
+    es: No indica eso.
+    en: It does not mean that.
+- texto:
+    es: Que es la extensión más importante
+    en: That it is the most important extension
+  porque:
+    es: No indica importancia.
+    en: It does not indicate importance.
+- texto:
+    es: Que se repite en todos los casos de uso
+    en: That it repeats in every use case
+  porque:
+    es: Es de este caso de uso.
+    en: It belongs to this use case.
+- texto:
+    es: Que puede pasar en cualquier paso
+    en: That it can happen at any step
+  correcta: true
+  porque:
+    es: No depende de un paso concreto.
+    en: It does not depend on a specific step.
+pistas:
+- es: ¿De qué paso parte?
+  en: Which step does it branch from?
+explicacion:
+  es: Las extensiones de un [[escenario|escenario]] se numeran con su paso y una letra; "*a" vale para
+    cualquier paso.
+  en: Extensions of a [[escenario|scenario]] are numbered with their step and a letter; "*a" applies to
+    any step.

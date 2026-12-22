@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- precondiciones-y-garantias
+enunciado:
+  es: En "Reservar una pista", ¿por qué "el pago se rechaza" no es una precondición?
+  en: In "Book a court", why is "the payment is rejected" not a precondition?
+opciones:
+- texto:
+    es: Porque es una garantía mínima
+    en: Because it is a minimal guarantee
+  porque:
+    es: Una garantía se asegura al terminar.
+    en: A guarantee is assured at the end.
+- texto:
+    es: Porque pasa durante el caso de uso
+    en: Because it happens during the use case
+  correcta: true
+  porque:
+    es: Es la extensión 9a.
+    en: It is extension 9a.
+- texto:
+    es: Porque lo decide el socio
+    en: Because the member decides it
+  porque:
+    es: Lo decide la pasarela.
+    en: The gateway decides it.
+- texto:
+    es: Porque nunca pasa
+    en: Because it never happens
+  porque:
+    es: Puede pasar.
+    en: It can happen.
+pistas:
+- es: ¿Se sabe antes de empezar?
+  en: Is it known before starting?
+explicacion:
+  es: Una [[precondiciones-y-garantias|precondición]] se comprueba antes; lo que puede pasar durante el
+    caso de uso es una extensión.
+  en: A [[precondiciones-y-garantias|precondition]] is checked before; what can happen during the use
+    case is an extension.

@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: ¿Inclusión o extensión? Una extensión de "Reservar una pista" es tan larga como el escenario principal,
+    y se saca a un caso de uso al que la reserva remite.
+  en: Inclusion or extension? An extension of "Book a court" is as long as the main scenario, and is moved
+    to a use case the booking refers to.
+opciones:
+- texto:
+    es: Extensión
+    en: Extension
+  porque:
+    es: La extensión se usa cuando el original no se puede o no se quiere tocar.
+    en: Extension is used when the original cannot or should not be touched.
+- texto:
+    es: Inclusión
+    en: Inclusion
+  correcta: true
+  porque:
+    es: Se usa para aligerar, y el base lo nombra.
+    en: It is used to lighten, and the base names it.
+pistas:
+- es: ¿Quién nombra a quién? ¿Se puede tocar el caso de uso original?
+  en: Who names whom? Can the original use case be touched?
+explicacion:
+  es: Si un caso de uso nombra a otro, lo [[inclusion-de-casos-de-uso|incluye]]; la [[extension-de-casos-de-uso|extensión]]
+    se deja para cuando el original no se puede o no se quiere tocar.
+  en: If a use case names another, it [[inclusion-de-casos-de-uso|includes]] it; [[extension-de-casos-de-uso|extension]]
+    is kept for when the original cannot or should not be touched.

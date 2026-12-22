@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- autenticacion-en-casos-de-uso
+enunciado:
+  es: Si "Identificarse" se escribe como caso de uso, ¿de qué nivel es?
+  en: If "Log in" is written as a use case, what level is it?
+opciones:
+- texto:
+    es: Tarea
+    en: Subfunction
+  correcta: true
+  porque:
+    es: Nadie entra solo para identificarse.
+    en: Nobody comes in just to log in.
+- texto:
+    es: Usuario
+    en: User
+  porque:
+    es: No es un objetivo por sí mismo.
+    en: It is not a goal in itself.
+- texto:
+    es: General
+    en: Summary
+  porque:
+    es: No agrupa otros objetivos.
+    en: It groups no other goals.
+pistas:
+- es: ¿Se va alguien satisfecho solo por identificarse?
+  en: Does anyone leave satisfied just by logging in?
+explicacion:
+  es: '[[autenticacion-en-casos-de-uso|Identificarse]] no es un objetivo de usuario: si se escribe como
+    caso de uso, es de tarea.'
+  en: '[[autenticacion-en-casos-de-uso|Logging in]] is not a user goal: if written as a use case, it is
+    a subfunction.'

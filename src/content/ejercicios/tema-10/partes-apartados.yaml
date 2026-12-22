@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partes-de-un-caso-de-uso
+enunciado:
+  es: ¿Cuál de estos apartados tiene un caso de uso en formato completo?
+  en: Which of these sections does a fully dressed use case have?
+opciones:
+- texto:
+    es: El escenario principal
+    en: The main scenario
+  correcta: true
+  porque:
+    es: Es el corazón del caso de uso.
+    en: It is the heart of the use case.
+- texto:
+    es: El presupuesto del proyecto
+    en: The project budget
+  porque:
+    es: No es un apartado del caso de uso.
+    en: It is not a use case section.
+- texto:
+    es: El código del programa
+    en: The program code
+  porque:
+    es: Un caso de uso no habla de código.
+    en: A use case does not mention code.
+- texto:
+    es: El diagrama de clases
+    en: The class diagram
+  porque:
+    es: No forma parte del caso de uso.
+    en: It is not part of the use case.
+pistas:
+- es: Nombre, actor, ámbito, nivel, partes, precondiciones, garantías, escenarios…
+  en: Name, actor, scope, level, stakeholders, preconditions, guarantees, scenarios…
+explicacion:
+  es: Las [[partes-de-un-caso-de-uso|partes de un caso de uso]] completo incluyen el escenario principal
+    y sus extensiones.
+  en: The [[partes-de-un-caso-de-uso|parts of a use case]] fully dressed include the main scenario and
+    its extensions.

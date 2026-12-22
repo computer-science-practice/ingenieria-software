@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- partes-de-un-caso-de-uso
+- caso-de-uso
+enunciado:
+  es: En "Reservar una pista", ¿por qué aparece la coordinadora en "partes interesadas e intereses", si
+    no toca la aplicación?
+  en: In "Book a court", why does the coordinator appear under "stakeholders and interests", if she does
+    not touch the app?
+opciones:
+- texto:
+    es: 'Por error: solo deberían estar los actores'
+    en: 'By mistake: only actors should be there'
+  porque:
+    es: Ese apartado incluye a todas las partes.
+    en: That section includes all stakeholders.
+- texto:
+    es: El caso de uso tiene que proteger sus intereses
+    en: The use case must protect her interests
+  correcta: true
+  porque:
+    es: Un caso de uso es un acuerdo.
+    en: A use case is an agreement.
+- texto:
+    es: Porque es actor de apoyo
+    en: Because she is a supporting actor
+  porque:
+    es: No presta un servicio durante el caso.
+    en: She provides no service during the case.
+- texto:
+    es: Porque es el actor principal
+    en: Because she is the primary actor
+  porque:
+    es: El principal es el socio.
+    en: The primary is the member.
+pistas:
+- es: Que nunca haya dos reservas a la misma hora.
+  en: That there are never two bookings at the same time.
+explicacion:
+  es: Un [[caso-de-uso|caso de uso]] es un acuerdo que respeta a todas las partes interesadas; por eso
+    las [[partes-de-un-caso-de-uso|partes]] las nombran.
+  en: A [[caso-de-uso|use case]] is an agreement respecting all stakeholders; that is why its [[partes-de-un-caso-de-uso|parts]]
+    name them.

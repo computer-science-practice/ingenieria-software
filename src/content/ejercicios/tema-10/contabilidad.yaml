@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- actor-principal-y-de-apoyo
+enunciado:
+  es: Cada noche, la aplicación envía los cobros del día al sistema de contabilidad del ayuntamiento,
+    porque el departamento económico quiere tener las cuentas al día. ¿Qué es cierto?
+  en: Every night, the app sends the day's charges to the council's accounting system, because the finance
+    department wants up-to-date accounts. What is true?
+opciones:
+- texto:
+    es: El reloj es iniciador y principal; la contabilidad, de apoyo
+    en: The clock is initiator and primary; accounting supports
+  porque:
+    es: El reloj no quiere nada.
+    en: The clock wants nothing.
+- texto:
+    es: La contabilidad es principal; el departamento económico, de apoyo
+    en: Accounting is primary; finance supports
+  porque:
+    es: Quien quiere el objetivo es el departamento.
+    en: The department wants the goal.
+- texto:
+    es: 'No hay actor principal: lo hace el sistema solo'
+    en: 'There is no primary actor: the system does it alone'
+  porque:
+    es: Siempre hay alguien a quien le interesa.
+    en: There is always someone interested.
+- texto:
+    es: Inicia el reloj, principal es el departamento económico y de apoyo, la contabilidad
+    en: The clock initiates, finance is primary and accounting supports
+  correcta: true
+  porque:
+    es: Cada uno tiene su papel.
+    en: Each has its role.
+pistas:
+- es: ¿Quién lo pone en marcha, quién lo quiere y quién presta un servicio?
+  en: Who starts it, who wants it and who provides a service?
+explicacion:
+  es: 'El [[actor-principal-y-de-apoyo|actor iniciador]] no siempre es el principal: en los casos que
+    se lanzan a una hora, lo inicia el reloj.'
+  en: 'The [[actor-principal-y-de-apoyo|initiating actor]] is not always the primary one: in timed cases,
+    the clock initiates.'

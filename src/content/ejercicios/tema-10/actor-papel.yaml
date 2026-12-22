@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- actor
+enunciado:
+  es: Una recepcionista, desde casa, reserva una pista para jugar ella. ¿Qué actor es en ese momento?
+  en: A receptionist, from home, books a court to play herself. Which actor is she at that moment?
+opciones:
+- texto:
+    es: 'Ninguno: los empleados no pueden ser socios'
+    en: 'Neither: staff cannot be members'
+  porque:
+    es: Puede tener otro papel.
+    en: She can have another role.
+- texto:
+    es: Los dos a la vez
+    en: Both at once
+  porque:
+    es: Actúa en un solo papel.
+    en: She acts in one role.
+- texto:
+    es: Socio
+    en: Member
+  correcta: true
+  porque:
+    es: Un actor es un papel, no una persona.
+    en: An actor is a role, not a person.
+- texto:
+    es: Recepción
+    en: Front desk
+  porque:
+    es: No actúa como recepcionista.
+    en: She is not acting as receptionist.
+pistas:
+- es: ¿Qué papel tiene al reservar para jugar?
+  en: What role does she have when booking to play?
+explicacion:
+  es: 'Un [[actor|actor]] es un papel: la misma persona puede ser actores distintos.'
+  en: 'An [[actor|actor]] is a role: the same person may be different actors.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extension-de-casos-de-uso
+enunciado:
+  es: ¿Por qué es raro que un caso de uso extienda a dos casos de uso distintos?
+  en: Why is it rare for a use case to extend two different use cases?
+opciones:
+- texto:
+    es: Porque una extensión no puede tener pasos
+    en: Because an extension cannot have steps
+  porque:
+    es: Sí los tiene.
+    en: It does have them.
+- texto:
+    es: Porque UML lo prohíbe
+    en: Because UML forbids it
+  porque:
+    es: No es una prohibición.
+    en: It is not a prohibition.
+- texto:
+    es: Porque los dos tendrían que nombrarlo
+    en: Because both would have to name it
+  porque:
+    es: El original no nombra la extensión.
+    en: The original does not name the extension.
+- texto:
+    es: Los dos tendrían que tener la misma variación
+    en: Both would need exactly the same variation
+  correcta: true
+  porque:
+    es: Depende de ellos en un punto concreto.
+    en: It depends on them at a specific point.
+pistas:
+- es: ¿Quién depende de quién en una extensión?
+  en: Who depends on whom in an extension?
+explicacion:
+  es: En la [[extension-de-casos-de-uso|extensión]], el que extiende depende del original y lo nombra;
+    por eso extender a dos es raro.
+  en: In [[extension-de-casos-de-uso|extension]], the extending case depends on the original and names
+    it; that is why extending two is rare.

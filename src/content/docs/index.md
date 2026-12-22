@@ -49,7 +49,7 @@ orden.
 7. [Cómo se obtienen los requisitos](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 8. [Valorar, priorizar y elegir](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
 9. [Escribir requisitos e historias de usuario](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
-10. [Casos de uso escritos](temario/tema-10/) · [resumen](resumen/tema-10/)
+10. [Casos de uso escritos](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 
 ### Modelar el comportamiento
 

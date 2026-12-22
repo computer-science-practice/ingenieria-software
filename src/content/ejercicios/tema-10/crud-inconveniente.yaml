@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mantenimiento-crud
+enunciado:
+  es: ¿Qué inconveniente tiene agrupar un mantenimiento en "Gestionar las pistas"?
+  en: What drawback does grouping a maintenance in "Manage courts" have?
+opciones:
+- texto:
+    es: Que no se pueden sacar operaciones a otro caso
+    en: That operations cannot be moved to another case
+  porque:
+    es: Sí se puede, y se incluyen.
+    en: They can, and are included.
+- texto:
+    es: Que deja de ser un objetivo de usuario
+    en: That it stops being a user goal
+  porque:
+    es: Es un caso de nivel general.
+    en: It is a summary-level case.
+- texto:
+    es: No puede decir qué actor puede hacer cada operación
+    en: It cannot say which actor may do each operation
+  correcta: true
+  porque:
+    es: Si hace falta, se documenta aparte.
+    en: If needed, it is documented separately.
+- texto:
+    es: Que hay que escribir cuatro casos de uso
+    en: That four use cases must be written
+  porque:
+    es: Es justo lo que evita.
+    en: It is exactly what it avoids.
+pistas:
+- es: ¿Puede la recepción borrar pistas?
+  en: Can the front desk delete courts?
+explicacion:
+  es: Agrupar un [[mantenimiento-crud|mantenimiento]] ahorra trabajo, pero el caso agrupado no dice qué
+    actor puede hacer qué.
+  en: Grouping a [[mantenimiento-crud|maintenance]] saves work, but the grouped case does not say which
+    actor may do what.

@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-objetivo
+enunciado:
+  es: ¿De qué nivel es el objetivo "Pasar un buen verano en el polideportivo"?
+  en: What level is the goal "Have a good summer at the sports centre"?
+opciones:
+- texto:
+    es: General
+    en: Summary
+  correcta: true
+  porque:
+    es: Agrupa muchos objetivos de usuario.
+    en: It groups many user goals.
+- texto:
+    es: Tarea
+    en: Subfunction
+  porque:
+    es: Una tarea es un trozo que no aporta nada solo.
+    en: A subfunction is a piece that gives nothing alone.
+- texto:
+    es: Usuario
+    en: User
+  porque:
+    es: Un objetivo de usuario se consigue en una sesión y deja satisfecho.
+    en: A user goal is achieved in one session and satisfies.
+pistas:
+- es: ¿Se consigue en una sesión y el actor se va satisfecho? ¿Agrupa a otros? ¿Es solo un trozo?
+  en: Is it achieved in one session, leaving the actor satisfied? Does it group others? Is it just a piece?
+explicacion:
+  es: 'Hay tres [[nivel-de-objetivo|niveles de objetivo]]: general, usuario y tarea. Subir responde a
+    "¿para qué?" y bajar, a "¿cómo?".'
+  en: 'There are three [[nivel-de-objetivo|goal levels]]: summary, user and subfunction. Going up answers
+    "what for?" and going down, "how?".'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- autenticacion-en-casos-de-uso
+enunciado:
+  es: En "Reservar una pista", cualquiera puede mirar las franjas libres, pero hay que identificarse para
+    pagar. ¿Cómo se refleja la identificación?
+  en: In "Book a court", anyone can look at free slots, but one must log in to pay. How is logging in
+    reflected?
+opciones:
+- texto:
+    es: Como precondición
+    en: As a precondition
+  porque:
+    es: Así nadie podría mirar sin identificarse.
+    en: Then nobody could look without logging in.
+- texto:
+    es: Como un paso, justo antes de pagar
+    en: As a step, just before paying
+  correcta: true
+  porque:
+    es: Solo una parte lo exige.
+    en: Only part requires it.
+- texto:
+    es: Como caso de uso de nivel general
+    en: As a summary use case
+  porque:
+    es: No es un objetivo general.
+    en: It is not a summary goal.
+- texto:
+    es: 'No se refleja: es un requisito de seguridad'
+    en: 'It is not shown: it is a security requirement'
+  porque:
+    es: Algunos lo hacen, pero aquí se pide en un paso.
+    en: Some do, but here it is asked in a step.
+pistas:
+- es: ¿Lo exige todo el caso de uso o solo una parte?
+  en: Does the whole use case need it or only part?
+explicacion:
+  es: La [[autenticacion-en-casos-de-uso|identificación]] va como precondición si todo el caso la exige,
+    y como paso si solo una parte.
+  en: '[[autenticacion-en-casos-de-uso|Logging in]] goes as a precondition if the whole case needs it,
+    and as a step if only part does.'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mantenimiento-crud
+enunciado:
+  es: ¿Qué se suele hacer con "Crear una pista", "Consultar una pista", "Modificar una pista" y "Borrar
+    una pista"?
+  en: What is usually done with "Create a court", "Read a court", "Update a court" and "Delete a court"?
+opciones:
+- texto:
+    es: Agruparlos en "Gestionar las pistas"
+    en: Group them in "Manage courts"
+  correcta: true
+  porque:
+    es: Un caso general con un paso por operación.
+    en: A summary case with a step per operation.
+- texto:
+    es: 'Quitarlos: no son casos de uso'
+    en: 'Remove them: they are not use cases'
+  porque:
+    es: Cada uno es un objetivo de usuario.
+    en: Each is a user goal.
+- texto:
+    es: Escribir los cuatro en formato completo
+    en: Write all four fully dressed
+  porque:
+    es: Es tedioso y propicia errores.
+    en: It is tedious and error-prone.
+- texto:
+    es: Convertirlos en extensiones de "Reservar"
+    en: Turn them into extensions of "Book"
+  porque:
+    es: No tienen que ver con reservar.
+    en: They have nothing to do with booking.
+pistas:
+- es: Cuatro casi iguales.
+  en: Four almost identical.
+explicacion:
+  es: Los [[mantenimiento-crud|mantenimientos]] se agrupan en un caso general; si alguna operación necesita
+    más, se saca aparte y se incluye.
+  en: '[[mantenimiento-crud|Maintenances]] are grouped in a summary case; if an operation needs more,
+    it is moved out and included.'

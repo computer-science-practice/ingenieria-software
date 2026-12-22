@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- ambito-de-un-caso-de-uso
+enunciado:
+  es: ¿Qué ámbito tiene este caso de uso? "Inscribirse en la escuela de verano", descrito como algo que
+    el vecino hace con el ayuntamiento, con la recepción y la aplicación dentro, sin distinguirlas.
+  en: What scope does this use case have? "Enrol in the summer school", described as something the resident
+    does with the council, with front desk and app inside, undistinguished.
+opciones:
+- texto:
+    es: Subsistema
+    en: Subsystem
+  porque:
+    es: Con ámbito de subsistema, solo una parte del programa está dentro.
+    en: With subsystem scope, only part of the program is inside.
+- texto:
+    es: Sistema
+    en: System
+  porque:
+    es: Con ámbito de sistema, solo el programa está dentro.
+    en: With system scope, only the program is inside.
+- texto:
+    es: Organización
+    en: Organisation
+  correcta: true
+  porque:
+    es: Es un proceso de negocio.
+    en: It is a business process.
+pistas:
+- es: ¿Qué queda dentro y qué es actor?
+  en: What is inside and what is an actor?
+explicacion:
+  es: 'El [[ambito-de-un-caso-de-uso|ámbito]] dice qué queda dentro: la organización entera, el programa
+    o una parte de él.'
+  en: 'The [[ambito-de-un-caso-de-uso|scope]] says what is inside: the whole organisation, the program
+    or part of it.'

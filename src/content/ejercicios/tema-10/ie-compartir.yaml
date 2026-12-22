@@ -1,0 +1,32 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: ¿Inclusión o extensión? "Consultar mis reservas" ya está cerrado, y se escribe "Compartir una reserva",
+    que se engancha en su paso 3 sin tocarlo.
+  en: Inclusion or extension? "Consult my bookings" is already closed, and "Share a booking" is written,
+    hooking into its step 3 without touching it.
+opciones:
+- texto:
+    es: Inclusión
+    en: Inclusion
+  porque:
+    es: Con inclusión habría que tocar el original para nombrarlo.
+    en: With inclusion the original would have to be touched to name it.
+- texto:
+    es: Extensión
+    en: Extension
+  correcta: true
+  porque:
+    es: El original no se toca ni menciona la extensión.
+    en: The original is not touched and does not mention it.
+pistas:
+- es: ¿Quién nombra a quién? ¿Se puede tocar el caso de uso original?
+  en: Who names whom? Can the original use case be touched?
+explicacion:
+  es: Si un caso de uso nombra a otro, lo [[inclusion-de-casos-de-uso|incluye]]; la [[extension-de-casos-de-uso|extensión]]
+    se deja para cuando el original no se puede o no se quiere tocar.
+  en: If a use case names another, it [[inclusion-de-casos-de-uso|includes]] it; [[extension-de-casos-de-uso|extension]]
+    is kept for when the original cannot or should not be touched.

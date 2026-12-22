@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- actor
+enunciado:
+  es: ¿Cuáles de estos son actores de la aplicación de reservas?
+  en: Which of these are actors of the booking app?
+opciones:
+- texto:
+    es: La pasarela de pago del banco
+    en: The bank's payment gateway
+  correcta: true
+  porque:
+    es: Otro sistema que interactúa.
+    en: Another system that interacts.
+- texto:
+    es: La recepción
+    en: The front desk
+  correcta: true
+  porque:
+    es: Usa la aplicación.
+    en: It uses the app.
+- texto:
+    es: La base de datos de reservas
+    en: The bookings database
+  porque:
+    es: Está dentro del sistema.
+    en: It is inside the system.
+- texto:
+    es: El departamento de deportes, que nunca la toca
+    en: The sports department, which never touches it
+  porque:
+    es: Es parte interesada, no actor.
+    en: It is a stakeholder, not an actor.
+pistas:
+- es: Quien interactúa desde fuera.
+  en: Whoever interacts from outside.
+explicacion:
+  es: 'Un [[actor|actor]] interactúa con el sistema desde fuera: personas, organizaciones u otros sistemas.'
+  en: 'An [[actor|actor]] interacts with the system from outside: people, organisations or other systems.'

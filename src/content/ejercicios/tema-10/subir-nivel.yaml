@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- nivel-de-objetivo
+enunciado:
+  es: Para subir de nivel desde "Reservar una pista", ¿qué pregunta hay que hacerse?
+  en: To go up a level from "Book a court", which question should be asked?
+opciones:
+- texto:
+    es: ¿Quién?
+    en: Who?
+  porque:
+    es: Da el actor, no el nivel.
+    en: It gives the actor, not the level.
+- texto:
+    es: ¿Cuándo?
+    en: When?
+  porque:
+    es: No cambia de nivel.
+    en: It does not change level.
+- texto:
+    es: ¿Cómo?
+    en: How?
+  porque:
+    es: Esa baja de nivel.
+    en: That goes down a level.
+- texto:
+    es: ¿Para qué?
+    en: What for?
+  correcta: true
+  porque:
+    es: Para jugar un partido de la liga.
+    en: To play a league match.
+pistas:
+- es: Subir es buscar el motivo.
+  en: Going up is finding the reason.
+explicacion:
+  es: 'Para moverse entre [[nivel-de-objetivo|niveles]]: subir responde a "¿para qué?" y bajar, a "¿cómo?".'
+  en: 'To move between [[nivel-de-objetivo|levels]]: going up answers "what for?" and going down, "how?".'

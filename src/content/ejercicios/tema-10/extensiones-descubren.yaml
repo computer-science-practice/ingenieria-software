@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escenario
+enunciado:
+  es: ¿Por qué conviene pensar con cuidado las extensiones de un caso de uso?
+  en: Why should a use case's extensions be thought through carefully?
+opciones:
+- texto:
+    es: Es donde más requisitos nuevos se descubren
+    en: It is where most new requirements are found
+  correcta: true
+  porque:
+    es: Como la comprobación del paso 6.
+    en: Like the step 6 check.
+- texto:
+    es: Porque sustituyen al escenario principal
+    en: Because they replace the main scenario
+  porque:
+    es: Lo complementan.
+    en: They complement it.
+- texto:
+    es: Porque son lo primero que se programa
+    en: Because they are programmed first
+  porque:
+    es: No es la razón.
+    en: That is not the reason.
+- texto:
+    es: Porque así el caso de uso es más corto
+    en: Because that makes the use case shorter
+  porque:
+    es: Lo alarga.
+    en: It lengthens it.
+pistas:
+- es: ¿Y si otro socio reserva la misma franja a la vez?
+  en: What if another member books the same slot at once?
+explicacion:
+  es: Al preguntarse por las extensiones de un [[escenario|escenario]] aparecen requisitos que nadie había
+    pedido.
+  en: Asking about a [[escenario|scenario's]] extensions brings out requirements nobody had asked for.

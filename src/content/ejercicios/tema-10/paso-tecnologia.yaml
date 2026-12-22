@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- escenario
+enunciado:
+  es: ¿Cuál de estos pasos está bien escrito?
+  en: Which of these steps is well written?
+opciones:
+- texto:
+    es: El socio pulsa el botón Aceptar
+    en: The member presses the OK button
+  porque:
+    es: Es un movimiento, no una intención.
+    en: It is a movement, not an intention.
+- texto:
+    es: El socio escribe el número en el campo de texto
+    en: The member types the number into the text field
+  porque:
+    es: Presupone la interfaz.
+    en: It presupposes the interface.
+- texto:
+    es: El sistema hace un INSERT en la tabla PAGOS
+    en: The system does an INSERT into the PAGOS table
+  porque:
+    es: Habla de cómo está hecho por dentro.
+    en: It mentions how it is built inside.
+- texto:
+    es: El socio da los datos de pago
+    en: The member gives the payment details
+  correcta: true
+  porque:
+    es: Es una intención, sin tecnología.
+    en: It is an intention, with no technology.
+pistas:
+- es: Intenciones, no movimientos ni tecnología.
+  en: Intentions, not movements or technology.
+explicacion:
+  es: Los pasos de un [[escenario|escenario]] dicen quién hace qué, como intenciones y sin tecnología.
+  en: The steps of a [[escenario|scenario]] say who does what, as intentions and without technology.

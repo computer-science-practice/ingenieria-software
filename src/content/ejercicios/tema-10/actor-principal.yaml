@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- actor-principal-y-de-apoyo
+enunciado:
+  es: En "Reservar una pista", ¿qué es la pasarela de pago?
+  en: In "Book a court", what is the payment gateway?
+opciones:
+- texto:
+    es: Actor iniciador
+    en: Initiating actor
+  porque:
+    es: Lo pone en marcha el socio.
+    en: The member starts it.
+- texto:
+    es: Actor principal
+    en: Primary actor
+  porque:
+    es: El principal es el socio.
+    en: The primary is the member.
+- texto:
+    es: Parte del sistema
+    en: Part of the system
+  porque:
+    es: 'Está fuera: es del banco.'
+    en: 'It is outside: it is the bank''s.'
+- texto:
+    es: Actor de apoyo
+    en: Supporting actor
+  correcta: true
+  porque:
+    es: 'Presta un servicio: autoriza el cobro.'
+    en: 'It provides a service: authorising the charge.'
+pistas:
+- es: ¿Quién quiere el objetivo y quién ayuda?
+  en: Who wants the goal and who helps?
+explicacion:
+  es: El [[actor-principal-y-de-apoyo|actor principal]] quiere el objetivo; los de apoyo le prestan un
+    servicio al sistema.
+  en: The [[actor-principal-y-de-apoyo|primary actor]] wants the goal; supporting ones serve the system.

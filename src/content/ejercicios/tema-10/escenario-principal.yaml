@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escenario
+enunciado:
+  es: ¿Qué es el escenario principal de un caso de uso?
+  en: What is a use case's main scenario?
+opciones:
+- texto:
+    es: Todas las variantes posibles juntas
+    en: All possible variants together
+  porque:
+    es: Las variantes van en las extensiones.
+    en: Variants go in the extensions.
+- texto:
+    es: Lo que hace el sistema por dentro
+    en: What the system does inside
+  porque:
+    es: Es lo que se ve desde fuera.
+    en: It is what is seen from outside.
+- texto:
+    es: La secuencia sin "si…" que acaba con éxito
+    en: The sequence with no "if…" ending in success
+  correcta: true
+  porque:
+    es: Es lo que espera el actor principal.
+    en: It is what the primary actor expects.
+- texto:
+    es: El primer paso del caso de uso
+    en: The use case's first step
+  porque:
+    es: Es la secuencia entera.
+    en: It is the whole sequence.
+pistas:
+- es: Lo que espera el actor principal.
+  en: What the primary actor expects.
+explicacion:
+  es: El [[escenario|escenario]] principal es una sola secuencia que acaba con éxito; las extensiones
+    parten de sus pasos.
+  en: The main [[escenario|scenario]] is a single sequence ending in success; extensions branch from its
+    steps.

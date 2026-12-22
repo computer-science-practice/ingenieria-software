@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- formatos-de-caso-de-uso
+enunciado:
+  es: ¿Para qué casos de uso se reserva el formato completo?
+  en: Which use cases is the fully dressed format kept for?
+opciones:
+- texto:
+    es: Los complicados o arriesgados
+    en: Complicated or risky ones
+  correcta: true
+  porque:
+    es: Cuesta tiempo, así que solo donde compensa.
+    en: It takes time, so only where it pays off.
+- texto:
+    es: Todos, siempre
+    en: All of them, always
+  porque:
+    es: Es el detalle justo, no el máximo.
+    en: It is the right detail, not the most.
+- texto:
+    es: Los más cortos de escribir
+    en: The shortest to write
+  porque:
+    es: Los cortos no lo necesitan.
+    en: Short ones do not need it.
+- texto:
+    es: Los de nivel de tarea, que son los más pequeños
+    en: Subfunction-level ones, the smallest
+  porque:
+    es: Casi nunca se documentan aparte.
+    en: They are rarely documented separately.
+pistas:
+- es: El detalle justo.
+  en: The right detail.
+explicacion:
+  es: 'Lo normal es combinar [[formatos-de-caso-de-uso|formatos]]: completo para lo complicado o arriesgado,
+    breve o informal para el resto.'
+  en: 'The norm is to combine [[formatos-de-caso-de-uso|formats]]: fully dressed for complicated or risky,
+    brief or casual for the rest.'

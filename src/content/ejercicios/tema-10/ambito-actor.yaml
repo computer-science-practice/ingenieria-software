@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ambito-de-un-caso-de-uso
+- actor
+enunciado:
+  es: Con ámbito de organización, ¿qué le pasa a la recepción del polideportivo?
+  en: With organisation scope, what happens to the sports centre's front desk?
+opciones:
+- texto:
+    es: Queda dentro, no es un actor
+    en: It is inside, not an actor
+  correcta: true
+  porque:
+    es: Es parte de la organización.
+    en: It is part of the organisation.
+- texto:
+    es: Desaparece del caso de uso
+    en: It disappears from the use case
+  porque:
+    es: Sigue haciendo pasos, pero dentro.
+    en: It still does steps, but inside.
+- texto:
+    es: Es el actor principal
+    en: It is the primary actor
+  porque:
+    es: El principal es quien quiere algo de la organización.
+    en: The primary is whoever wants something from the organisation.
+- texto:
+    es: Es un actor de apoyo
+    en: It is a supporting actor
+  porque:
+    es: Ya no está fuera.
+    en: It is no longer outside.
+pistas:
+- es: ¿Qué hay dentro con ese ámbito?
+  en: What is inside with that scope?
+explicacion:
+  es: 'El [[ambito-de-un-caso-de-uso|ámbito]] decide quién es [[actor|actor]]: con ámbito de organización,
+    la recepción está dentro.'
+  en: 'The [[ambito-de-un-caso-de-uso|scope]] decides who is an [[actor|actor]]: with organisation scope,
+    the front desk is inside.'

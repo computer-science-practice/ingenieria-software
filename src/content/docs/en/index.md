@@ -48,7 +48,7 @@ order.
 7. [Eliciting requirements](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
 8. [Estimating, prioritising and selecting](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. [Writing requirements and user stories](temario/tema-9/) · [summary](resumen/tema-9/) · [exercises](ejercicios/tema-9/) · [exam](ejercicios/tema-9/examen/)
-10. [Written use cases](temario/tema-10/) · [summary](resumen/tema-10/)
+10. [Written use cases](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 
 ### Modelling behaviour
 

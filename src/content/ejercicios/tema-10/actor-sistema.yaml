@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- actor
+enunciado:
+  es: ¿Verdadero o falso? Un actor puede ser otro sistema, como la pasarela de pago de un banco.
+  en: True or false? An actor can be another system, such as a bank's payment gateway.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Tiene que ser una persona?
+  en: Must it be a person?
+explicacion:
+  es: 'Un [[actor|actor]] es cualquiera que interactúa con el sistema desde fuera: personas, organizaciones
+    u otros sistemas.'
+  en: 'An [[actor|actor]] is anyone interacting with the system from outside: people, organisations or
+    other systems.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- precondiciones-y-garantias
+enunciado:
+  es: '¿Qué es esto en el caso de uso? En "Reservar una pista": la pista queda reservada a nombre del
+    socio y recibe la confirmación.'
+  en: 'What is this in the use case? In "Book a court": the court is booked in the member''s name and
+    they get the confirmation.'
+opciones:
+- texto:
+    es: Una precondición
+    en: A precondition
+  porque:
+    es: Una precondición se comprueba antes de empezar.
+    en: A precondition is checked before starting.
+- texto:
+    es: Una extensión
+    en: An extension
+  porque:
+    es: Una extensión pasa durante el caso de uso.
+    en: An extension happens during the use case.
+- texto:
+    es: Una garantía mínima
+    en: A minimal guarantee
+  porque:
+    es: Una garantía mínima se cumple acabe como acabe.
+    en: A minimal guarantee holds however it ends.
+- texto:
+    es: Una garantía de éxito
+    en: A success guarantee
+  correcta: true
+  porque:
+    es: Solo se cumple si el socio lo consigue.
+    en: It only holds if the member succeeds.
+pistas:
+- es: ¿Se comprueba antes, pasa durante o se asegura al terminar?
+  en: Is it checked before, does it happen during, or is it assured at the end?
+explicacion:
+  es: Las [[precondiciones-y-garantias|precondiciones]] se cumplen antes de empezar; las garantías mínimas,
+    acabe como acabe; las de éxito, si sale bien. Lo que puede pasar durante el caso de uso es una extensión.
+  en: '[[precondiciones-y-garantias|Preconditions]] hold before starting; minimal guarantees, however
+    it ends; success ones, if it goes well. What may happen during the use case is an extension.'

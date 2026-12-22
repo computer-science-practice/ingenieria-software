@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: '"Reservar una pista" dice en su paso 7a: "el socio elige pagar con su bono: Pagar con el bono".
+    ¿Qué relación hay?'
+  en: '"Book a court" says in step 7a: "the member chooses to pay with their pass: Pay with the pass".
+    What relationship is there?'
+opciones:
+- texto:
+    es: 'Ninguna: está en una extensión, no en el escenario principal'
+    en: 'None: it is in an extension, not the main scenario'
+  porque:
+    es: Las extensiones también pueden incluir.
+    en: Extensions can include too.
+- texto:
+    es: '"Pagar con el bono" extiende "Reservar una pista"'
+    en: '"Pay with the pass" extends "Book a court"'
+  porque:
+    es: En una extensión, el original no la nombra.
+    en: In an extension, the original does not name it.
+- texto:
+    es: '"Pagar con el bono" incluye "Reservar una pista"'
+    en: '"Pay with the pass" includes "Book a court"'
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: '"Reservar una pista" incluye "Pagar con el bono"'
+    en: '"Book a court" includes "Pay with the pass"'
+  correcta: true
+  porque:
+    es: Si A nombra a B, A incluye a B.
+    en: If A names B, A includes B.
+pistas:
+- es: ¿Quién nombra a quién?
+  en: Who names whom?
+explicacion:
+  es: Si un caso de uso A nombra a otro B, A [[inclusion-de-casos-de-uso|incluye]] a B; en la [[extension-de-casos-de-uso|extensión]],
+    el original no nombra a quien lo extiende.
+  en: If a use case A names another B, A [[inclusion-de-casos-de-uso|includes]] B; in [[extension-de-casos-de-uso|extension]],
+    the original does not name the extender.

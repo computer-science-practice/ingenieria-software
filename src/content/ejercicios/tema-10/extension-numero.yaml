@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- escenario
+enunciado:
+  es: En un caso de uso, ¿qué indica la extensión "9a"?
+  en: In a use case, what does extension "9a" indicate?
+opciones:
+- texto:
+    es: El noveno escenario alternativo
+    en: The ninth alternative scenario
+  porque:
+    es: El número es el del paso.
+    en: The number is the step's.
+- texto:
+    es: Que se repite el paso 9
+    en: That step 9 is repeated
+  porque:
+    es: No es una repetición.
+    en: It is not a repetition.
+- texto:
+    es: El paso 9 del caso de uso a
+    en: Step 9 of use case a
+  porque:
+    es: No hay caso de uso a.
+    en: There is no use case a.
+- texto:
+    es: La primera variante del paso 9
+    en: The first variant of step 9
+  correcta: true
+  porque:
+    es: Paso y letra.
+    en: Step and letter.
+pistas:
+- es: El número es un paso.
+  en: The number is a step.
+explicacion:
+  es: Las extensiones de un [[escenario|escenario]] se numeran con el paso del que parten y una letra;
+    "*a" vale para cualquier paso.
+  en: Extensions of a [[escenario|scenario]] are numbered with their step and a letter; "*a" applies to
+    any step.

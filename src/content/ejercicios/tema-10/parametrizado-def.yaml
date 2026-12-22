@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caso-de-uso-parametrizado
+enunciado:
+  es: ¿Qué es un caso de uso parametrizado?
+  en: What is a parameterised use case?
+opciones:
+- texto:
+    es: Un caso de uso con muchos pasos
+    en: A use case with many steps
+  porque:
+    es: No es cuestión de longitud.
+    en: It is not about length.
+- texto:
+    es: Una plantilla con parámetros
+    en: A template with parameters
+  correcta: true
+  porque:
+    es: Cada caso concreto da sus valores.
+    en: Each concrete case gives its values.
+- texto:
+    es: Un caso de uso que pide datos al actor al empezar
+    en: A use case that asks the actor for data at the start
+  porque:
+    es: Todos lo hacen.
+    en: They all do.
+- texto:
+    es: Un caso de uso de nivel general
+    en: A summary-level use case
+  porque:
+    es: No tiene que ver con el nivel.
+    en: It has nothing to do with level.
+pistas:
+- es: Muchos mantenimientos iguales con detalles distintos.
+  en: Many identical maintenances with different details.
+explicacion:
+  es: Un [[caso-de-uso-parametrizado|caso de uso parametrizado]] es una plantilla; cada caso dice qué
+    vale cada parámetro.
+  en: A [[caso-de-uso-parametrizado|parameterised use case]] is a template; each case states each parameter's
+    value.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- escenario
+enunciado:
+  es: ¿Cómo se reescriben bien estos pasos? "1. El sistema pide el nombre. 2. El socio escribe el nombre.
+    3. El sistema pide el correo. 4. El socio escribe el correo. 5. El socio pulsa Aceptar. 6. El sistema
+    hace un INSERT en la tabla SOCIOS."
+  en: How are these steps best rewritten? "1. The system asks for the name. 2. The member types the name.
+    3. The system asks for the email. 4. The member types the email. 5. The member presses OK. 6. The
+    system does an INSERT into SOCIOS."
+opciones:
+- texto:
+    es: 1. El sistema guarda al socio en la tabla SOCIOS.
+    en: 1. The system saves the member in the SOCIOS table.
+  porque:
+    es: Falta el actor y habla de tablas.
+    en: The actor is missing and it mentions tables.
+- texto:
+    es: 1. El socio escribe su nombre y su correo y pulsa Aceptar. 2. El sistema hace un INSERT.
+    en: 1. The member types their name and email and presses OK. 2. The system does an INSERT.
+  porque:
+    es: Sigue con botones y tablas.
+    en: It still has buttons and tables.
+- texto:
+    es: 1. El socio da su nombre y su correo. 2. El sistema registra al socio.
+    en: 1. The member gives their name and email. 2. The system registers the member.
+  correcta: true
+  porque:
+    es: Intenciones, sin botones ni tablas.
+    en: Intentions, no buttons or tables.
+- texto:
+    es: 1. El sistema pide los datos. 2. El socio los escribe. 3. El socio pulsa Aceptar.
+    en: 1. The system asks for data. 2. The member types it. 3. The member presses OK.
+  porque:
+    es: Siguen siendo movimientos, y falta guardar.
+    en: They are still movements, and saving is missing.
+pistas:
+- es: Junta lo que es una sola intención.
+  en: Merge what is a single intention.
+explicacion:
+  es: En un [[escenario|escenario]] se escriben intenciones, no movimientos, y sin tecnología.
+  en: In a [[escenario|scenario]] intentions are written, not movements, and without technology.

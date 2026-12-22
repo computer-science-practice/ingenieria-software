@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mantenimiento-crud
+enunciado:
+  es: ¿Qué significa CRUD?
+  en: What does CRUD stand for?
+opciones:
+- texto:
+    es: Comprobar, revisar, usar y desplegar
+    en: Check, review, use and deploy
+  porque:
+    es: No son sus iniciales.
+    en: They are not its initials.
+- texto:
+    es: Cliente, reserva, usuario y datos
+    en: Client, booking, user and data
+  porque:
+    es: No son sus iniciales.
+    en: They are not its initials.
+- texto:
+    es: Caso, rol, uso y diagrama
+    en: Case, role, use and diagram
+  porque:
+    es: No son sus iniciales.
+    en: They are not its initials.
+- texto:
+    es: Crear, leer, actualizar y borrar
+    en: Create, read, update and delete
+  correcta: true
+  porque:
+    es: En inglés, create, read, update, delete.
+    en: In English, create, read, update, delete.
+pistas:
+- es: Las cuatro operaciones de un mantenimiento.
+  en: The four operations of a maintenance.
+explicacion:
+  es: Un [[mantenimiento-crud|mantenimiento]] o CRUD es crear, consultar, modificar y borrar un tipo de
+    dato.
+  en: A [[mantenimiento-crud|maintenance]] or CRUD is creating, reading, updating and deleting a kind
+    of data.

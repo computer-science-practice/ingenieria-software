@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caso-de-uso-parametrizado
+enunciado:
+  es: Además de ahorrar trabajo, ¿qué gana un equipo con los casos de uso parametrizados?
+  en: Besides saving work, what does a team gain with parameterised use cases?
+opciones:
+- texto:
+    es: Se pueden saltar las pruebas
+    en: Tests can be skipped
+  porque:
+    es: No.
+    en: No.
+- texto:
+    es: Todos los mantenimientos se comportan igual
+    en: All maintenances behave the same
+  correcta: true
+  porque:
+    es: Y un cambio se hace en un solo sitio.
+    en: And a change is made in one place.
+- texto:
+    es: Los actores ya no importan
+    en: Actors no longer matter
+  porque:
+    es: Importan igual.
+    en: They matter just as much.
+- texto:
+    es: Ya no hace falta ningún caso de uso de usuario
+    en: No user use case is needed any more
+  porque:
+    es: Siguen siendo necesarios.
+    en: They are still needed.
+pistas:
+- es: Una sola plantilla para todos.
+  en: One template for all.
+explicacion:
+  es: Un [[caso-de-uso-parametrizado|caso de uso parametrizado]] asegura que todos los mantenimientos
+    se comporten igual y se cambien en un solo sitio.
+  en: A [[caso-de-uso-parametrizado|parameterised use case]] ensures all maintenances behave alike and
+    change in one place.

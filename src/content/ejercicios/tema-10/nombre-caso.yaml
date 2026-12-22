@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- partes-de-un-caso-de-uso
+enunciado:
+  es: ¿Qué nombre es mejor para un caso de uso?
+  en: Which name is better for a use case?
+opciones:
+- texto:
+    es: Reservar una pista
+    en: Book a court
+  correcta: true
+  porque:
+    es: Dice qué consigue el actor, con un verbo en activa.
+    en: It says what the actor achieves, with an active verb.
+- texto:
+    es: Pantalla de reservas
+    en: Bookings screen
+  porque:
+    es: Habla de la interfaz.
+    en: It mentions the interface.
+- texto:
+    es: Gestión de pistas
+    en: Court management
+  porque:
+    es: No es un objetivo concreto.
+    en: It is not a specific goal.
+- texto:
+    es: Reserva
+    en: Booking
+  porque:
+    es: No dice qué se consigue.
+    en: It does not say what is achieved.
+pistas:
+- es: Verbo en activa y objetivo.
+  en: Active verb and goal.
+explicacion:
+  es: 'El nombre es lo que se usará todo el proyecto: debe decir qué consigue el actor principal. Ver
+    [[partes-de-un-caso-de-uso|partes de un caso de uso]].'
+  en: 'The name is used all project long: it must say what the primary actor achieves. See [[partes-de-un-caso-de-uso|parts
+    of a use case]].'
