@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: Si el 60 % del esfuerzo fuera accidental y una herramienta lo eliminara por completo, ¿cuántas veces
+    se aceleraría el trabajo?
+  en: If 60 % of the effort were accidental and a tool removed it completely, how many times faster would
+    the work become?
+respuestas:
+  es:
+  - 2,5
+  - '2.5'
+  en:
+  - 2,5
+  - '2.5'
+pistas:
+- es: ¿Qué parte del esfuerzo queda?
+  en: What part of the effort remains?
+explicacion:
+  es: 'Queda 1 − 0,6 = 0,4, y el trabajo se acelera 1 / 0,4 = 2,5 veces: lejos de diez. Ver [[complejidad-esencial-y-accidental|complejidad
+    esencial y accidental]].'
+  en: '1 − 0,6 = 0,4 remains, and the work becomes 1 / 0,4 = 2,5 times faster: far from ten. See [[complejidad-esencial-y-accidental|essential
+    and accidental complexity]].'

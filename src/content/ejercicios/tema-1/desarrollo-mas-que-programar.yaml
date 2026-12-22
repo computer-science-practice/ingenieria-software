@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- desarrollo-de-software
+enunciado:
+  es: ¿Cuáles de estas tareas forman parte del desarrollo de software?
+  en: Which of these tasks are part of software development?
+opciones:
+- texto:
+    es: Averiguar quién puede anular una reserva
+    en: Finding out who can cancel a booking
+  correcta: true
+  porque:
+    es: Hay que saber qué se necesita.
+    en: You need to know what is needed.
+- texto:
+    es: Fabricar las copias en discos
+    en: Manufacturing copies on discs
+  porque:
+    es: Copiar no es desarrollar, y apenas cuesta.
+    en: Copying is not developing, and costs hardly anything.
+- texto:
+    es: Probar que el programa cobra bien
+    en: Testing that the program charges correctly
+  correcta: true
+  porque:
+    es: Probar forma parte del desarrollo.
+    en: Testing is part of development.
+- texto:
+    es: Escribir la ayuda para los usuarios
+    en: Writing the help for users
+  correcta: true
+  porque:
+    es: La documentación forma parte del desarrollo.
+    en: Documentation is part of development.
+pistas:
+- es: Programar es solo una parte.
+  en: Programming is only one part.
+explicacion:
+  es: El [[desarrollo-de-software|desarrollo de software]] incluye averiguar qué se necesita, decidir
+    cómo se organiza el programa, probarlo, documentarlo y coordinar al equipo.
+  en: '[[desarrollo-de-software|Software development]] includes finding out what is needed, deciding how
+    the program is organised, testing it, documenting it and coordinating the team.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristicas-del-software
+enunciado:
+  es: ¿Por qué es más difícil saber cuánto falta para terminar un programa que para terminar un edificio?
+  en: Why is it harder to know how much is left to finish a program than a building?
+opciones:
+- texto:
+    es: 'Porque el software no se puede tocar: no se ve qué parte está hecha'
+    en: 'Because software cannot be touched: you cannot see which part is done'
+  correcta: true
+  porque:
+    es: En una obra se ven las plantas levantadas.
+    en: On a building site you can see the floors already built.
+- texto:
+    es: Porque el software se desgasta mientras se construye
+    en: Because software wears out while it is being built
+  porque:
+    es: El software no se desgasta.
+    en: Software does not wear out.
+- texto:
+    es: Porque copiarlo no cuesta casi nada
+    en: Because copying it costs almost nothing
+  porque:
+    es: Eso habla de las copias, no del avance.
+    en: That is about copies, not progress.
+- texto:
+    es: Porque un fallo está en todas las copias
+    en: Because a defect is in every copy
+  porque:
+    es: Eso no explica por qué cuesta ver el avance.
+    en: That does not explain why progress is hard to see.
+pistas:
+- es: ¿Qué ves al pasar junto a una obra?
+  en: What do you see when you walk past a building site?
+explicacion:
+  es: 'El software no se puede tocar: todo el trabajo es pensar y escribir, y por eso cuesta ver el avance.
+    Ver [[caracteristicas-del-software|características del software]].'
+  en: 'Software cannot be touched: all the work is thinking and writing, which is why progress is hard
+    to see. See [[caracteristicas-del-software|characteristics of software]].'

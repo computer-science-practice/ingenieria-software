@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristicas-del-software
+enunciado:
+  es: La aplicación de una biblioteca funcionaba bien. Desde que se cambió para añadir los préstamos de
+    discos, cobra multas a quien devuelve los libros a tiempo. ¿Qué característica del software explica
+    lo que ha pasado?
+  en: A library app worked well. Since it was changed to add record loans, it fines people who return
+    books on time. Which characteristic of software explains what happened?
+opciones:
+- texto:
+    es: No se desgasta, pero se deteriora con los cambios
+    en: It does not wear out, but it deteriorates with changes
+  correcta: true
+  porque:
+    es: El cambio ha metido un error nuevo.
+    en: The change introduced a new error.
+- texto:
+    es: Se desgasta con el uso, como cualquier máquina
+    en: It wears out with use, like any machine
+  porque:
+    es: El software no se desgasta.
+    en: Software does not wear out.
+- texto:
+    es: No se puede tocar
+    en: It cannot be touched
+  porque:
+    es: No explica por qué ha empezado a fallar.
+    en: It does not explain why it started to fail.
+- texto:
+    es: Copiarlo no cuesta casi nada
+    en: Copying it costs almost nothing
+  porque:
+    es: No tiene que ver con copiarlo.
+    en: It has nothing to do with copying it.
+pistas:
+- es: ¿Qué ha ocurrido justo antes del fallo?
+  en: What happened just before the failure?
+explicacion:
+  es: 'Cada cambio puede introducir un error nuevo: el software no se desgasta, pero se deteriora. Ver
+    [[caracteristicas-del-software|características del software]].'
+  en: 'Each change can introduce a new error: software does not wear out, but it deteriorates. See [[caracteristicas-del-software|characteristics
+    of software]].'

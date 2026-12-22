@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: Un equipo ha hecho 5 informes en 30 horas. Le piden 3 informes más, parecidos. Con la media de lo
+    que lleva, ¿cuántas horas estima?
+  en: A team has built 5 reports in 30 hours. It is asked for 3 more similar reports. Using its average
+    so far, how many hours does it estimate?
+respuestas:
+  es:
+  - '18'
+  - 18 horas
+  - 18 h
+  en:
+  - '18'
+  - 18 hours
+  - 18 h
+pistas:
+- es: Primero, cuánto ha costado cada informe de media.
+  en: First, how much each report cost on average.
+explicacion:
+  es: Cada informe ha costado 30 / 5 = 6 horas; tres más, 3 · 6 = 18 horas. Medir lo hecho permite prever,
+    como pide la [[ingenieria-del-software|ingeniería del software]].
+  en: Each report cost 30 / 5 = 6 hours; three more, 3 · 6 = 18 hours. Measuring what was done makes it
+    possible to predict, as [[ingenieria-del-software|software engineering]] requires.

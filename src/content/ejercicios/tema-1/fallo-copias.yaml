@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristicas-del-software
+enunciado:
+  es: Una aplicación de reservas instalada en diez polideportivos cobra mal las reservas de los sábados.
+    ¿Qué es cierto?
+  en: A booking app installed in ten sports centres charges Saturday bookings wrongly. What is true?
+opciones:
+- texto:
+    es: Falla en los diez a la vez, y hay que corregir el código
+    en: It fails in all ten at once, and the code must be fixed
+  correcta: true
+  porque:
+    es: Un fallo está en todas las copias.
+    en: A defect is in every copy.
+- texto:
+    es: Se arregla reinstalando el programa
+    en: Reinstalling the program fixes it
+  porque:
+    es: La copia nueva tiene el mismo error.
+    en: The new copy has the same error.
+- texto:
+    es: Solo falla en los polideportivos que más lo usan
+    en: It only fails in the centres that use it most
+  porque:
+    es: 'No depende del uso: el error está en el código.'
+    en: 'It does not depend on use: the error is in the code.'
+- texto:
+    es: Basta con cambiar la copia del polideportivo donde se notó
+    en: It is enough to replace the copy in the centre where it was noticed
+  porque:
+    es: 'Todas las copias son iguales: tienen el mismo error.'
+    en: 'All copies are the same: they have the same error.'
+pistas:
+- es: Si las diez copias son idénticas, ¿tienen todas el error?
+  en: If the ten copies are identical, do they all have the error?
+explicacion:
+  es: 'Un fallo está en todas las copias, y no hay pieza de repuesto: hay que encontrar el error y corregirlo.
+    Ver [[caracteristicas-del-software|características del software]].'
+  en: 'A defect is in every copy, and there is no spare part: the error must be found and fixed. See [[caracteristicas-del-software|characteristics
+    of software]].'

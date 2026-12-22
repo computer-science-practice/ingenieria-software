@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: Un equipo tiene un método escrito con pasos claros, pero cuando hay prisa se salta las pruebas.
+    ¿Qué parte de la definición de ingeniería del software no cumple?
+  en: A team has a written method with clear steps, but skips testing when in a hurry. Which part of the
+    definition of software engineering does it fail?
+opciones:
+- texto:
+    es: Sistemático
+    en: Systematic
+  porque:
+    es: Tiene un método con pasos definidos.
+    en: It has a method with defined steps.
+- texto:
+    es: Mantenimiento
+    en: Maintenance
+  porque:
+    es: No es una de las tres cualidades del enfoque.
+    en: It is not one of the three qualities of the approach.
+- texto:
+    es: Cuantificable
+    en: Quantifiable
+  porque:
+    es: No se dice nada de medir.
+    en: Nothing is said about measuring.
+- texto:
+    es: Disciplinado
+    en: Disciplined
+  correcta: true
+  porque:
+    es: El método hay que seguirlo de verdad, también con prisa.
+    en: The method must really be followed, also in a hurry.
+pistas:
+- es: Tener un método no basta.
+  en: Having a method is not enough.
+explicacion:
+  es: Sistemático es tener un método; disciplinado, seguirlo de verdad; cuantificable, medir lo que se
+    hace. Ver [[ingenieria-del-software|ingeniería del software]].
+  en: Systematic is having a method; disciplined, really following it; quantifiable, measuring what is
+    done. See [[ingenieria-del-software|software engineering]].

@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-medida-o-generico
+enunciado:
+  es: Un hospital encarga a una empresa una aplicación para organizar sus quirófanos. ¿Qué software es?
+  en: A hospital commissions a company to build an app to organise its operating theatres. What kind of
+    software is it?
+opciones:
+- texto:
+    es: A medida
+    en: Custom
+  correcta: true
+  porque:
+    es: Se hace para un cliente concreto que paga y dice qué necesita.
+    en: It is built for a specific client who pays and says what they need.
+- texto:
+    es: Genérico
+    en: Generic
+  porque:
+    es: Nadie lo vende a muchos clientes.
+    en: Nobody sells it to many clients.
+pistas:
+- es: ¿Hay un cliente concreto que lo encarga?
+  en: Is there a specific client who commissions it?
+explicacion:
+  es: El software [[a-medida-o-generico|a medida]] se hace para un cliente concreto; el genérico se vende
+    a muchos.
+  en: '[[a-medida-o-generico|Custom]] software is built for a specific client; generic software is sold
+    to many.'

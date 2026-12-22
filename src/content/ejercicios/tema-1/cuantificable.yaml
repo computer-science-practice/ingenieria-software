@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: Un jefe de proyecto da plazos "a ojo" porque el equipo nunca ha apuntado lo que le cuesta cada tarea.
+    ¿Qué cualidad de la ingeniería del software le falta?
+  en: A project manager gives deadlines "by eye" because the team has never recorded how long each task
+    takes. Which quality of software engineering is missing?
+opciones:
+- texto:
+    es: Genérico
+    en: Generic
+  porque:
+    es: No es una cualidad del enfoque.
+    en: It is not a quality of the approach.
+- texto:
+    es: Cuantificable
+    en: Quantifiable
+  correcta: true
+  porque:
+    es: Lo que no se mide no se puede prever.
+    en: What is not measured cannot be predicted.
+- texto:
+    es: Disciplinado
+    en: Disciplined
+  porque:
+    es: No se habla de saltarse el método.
+    en: Nothing is said about skipping the method.
+- texto:
+    es: Sistemático
+    en: Systematic
+  porque:
+    es: El problema no es la falta de método, sino de medidas.
+    en: The problem is not lack of method, but of measurements.
+pistas:
+- es: ¿Con qué datos calcularía el plazo?
+  en: What data would it calculate the deadline with?
+explicacion:
+  es: Un enfoque cuantificable mide lo que se hace para poder prever lo siguiente. Ver [[ingenieria-del-software|ingeniería
+    del software]].
+  en: A quantifiable approach measures what is done in order to predict what comes next. See [[ingenieria-del-software|software
+    engineering]].

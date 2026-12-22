@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: La definición del IEEE dice que la ingeniería del software aplica un enfoque sistemático, disciplinado
+    y…
+  en: The IEEE definition says software engineering applies a systematic, disciplined and… approach
+opciones:
+- texto:
+    es: económico
+    en: economical
+  porque:
+    es: No es una de las tres palabras de la definición.
+    en: It is not one of the three words in the definition.
+- texto:
+    es: creativo
+    en: creative
+  porque:
+    es: No es una de las tres palabras de la definición.
+    en: It is not one of the three words in the definition.
+- texto:
+    es: automático
+    en: automatic
+  porque:
+    es: No es una de las tres palabras de la definición.
+    en: It is not one of the three words in the definition.
+- texto:
+    es: cuantificable
+    en: quantifiable
+  correcta: true
+  porque:
+    es: Se mide lo que se hace para poder prever lo siguiente.
+    en: What is done is measured, to be able to predict what comes next.
+pistas:
+- es: ¿Qué hace falta para poder prever?
+  en: What do you need in order to predict?
+explicacion:
+  es: La [[ingenieria-del-software|ingeniería del software]] es la aplicación de un enfoque sistemático,
+    disciplinado y cuantificable al desarrollo, la operación y el mantenimiento del software.
+  en: '[[ingenieria-del-software|Software engineering]] is the application of a systematic, disciplined
+    and quantifiable approach to the development, operation and maintenance of software.'

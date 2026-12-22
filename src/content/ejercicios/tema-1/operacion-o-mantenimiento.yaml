@@ -1,0 +1,37 @@
+tipo: test
+dificultad: media
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: Después de entregar la aplicación de reservas, se cambia para que acepte un nuevo tipo de bono.
+    ¿En qué parte de la vida del software estamos?
+  en: After delivering the booking app, it is changed to accept a new type of pass. Which part of the
+    software's life is this?
+opciones:
+- texto:
+    es: Desarrollo
+    en: Development
+  porque:
+    es: 'Ya se entregó: es un cambio posterior.'
+    en: 'It was already delivered: it is a later change.'
+- texto:
+    es: Operación
+    en: Operation
+  porque:
+    es: La operación es el uso diario, no los cambios.
+    en: Operation is daily use, not changes.
+- texto:
+    es: Mantenimiento
+    en: Maintenance
+  correcta: true
+  porque:
+    es: Son cambios después de entregarla.
+    en: These are changes after delivery.
+pistas:
+- es: ¿Ya se había entregado?
+  en: Had it already been delivered?
+explicacion:
+  es: La [[ingenieria-del-software|ingeniería del software]] abarca desarrollo, operación y mantenimiento;
+    los cambios tras la entrega son mantenimiento.
+  en: '[[ingenieria-del-software|Software engineering]] covers development, operation and maintenance;
+    changes after delivery are maintenance.'

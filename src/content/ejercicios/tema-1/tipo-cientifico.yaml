@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-software
+enunciado:
+  es: Un programa simula cómo se extiende un incendio forestal según el viento y la humedad. ¿De qué tipo
+    es?
+  en: A program simulates how a forest fire spreads depending on wind and humidity. What type of software
+    is it?
+opciones:
+- texto:
+    es: De inteligencia artificial
+    en: Artificial intelligence
+  porque:
+    es: 'No aprende de datos: calcula con un modelo dado.'
+    en: 'It does not learn from data: it computes with a given model.'
+- texto:
+    es: Empotrado
+    en: Embedded
+  porque:
+    es: No va dentro de un aparato.
+    en: It does not live inside a device.
+- texto:
+    es: Web y móvil
+    en: Web and mobile
+  porque:
+    es: Lo que lo define es lo que calcula, no cómo se usa.
+    en: What defines it is what it computes, not how it is used.
+- texto:
+    es: Científico y de ingeniería
+    en: Scientific and engineering
+  correcta: true
+  porque:
+    es: Calcula y simula con modelos matemáticos.
+    en: It computes and simulates with mathematical models.
+pistas:
+- es: '¿Qué hace por dentro: controla un aparato, sirve a otros programas o calcula con un modelo?'
+  en: 'What does it do inside: control a device, serve other programs or compute with a model?'
+explicacion:
+  es: El software científico y de ingeniería calcula y simula con modelos matemáticos, como la predicción
+    del tiempo. Ver [[tipos-de-software|tipos de software]].
+  en: Scientific and engineering software computes and simulates with mathematical models, like weather
+    forecasting. See [[tipos-de-software|types of software]].

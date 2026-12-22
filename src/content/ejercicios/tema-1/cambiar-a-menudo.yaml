@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- caracteristicas-del-software
+enunciado:
+  es: Una aplicación de citas médicas, sin cambios desde hace años, deja de funcionar en los móviles nuevos.
+    ¿Qué característica del software lo explica?
+  en: A medical appointments app, unchanged for years, stops working on new phones. Which characteristic
+    of software explains it?
+opciones:
+- texto:
+    es: Se desgasta con el uso
+    en: It wears out with use
+  porque:
+    es: 'No se ha desgastado: ha cambiado su entorno.'
+    en: 'It has not worn out: its environment changed.'
+- texto:
+    es: Se deteriora con cada uno de los cambios que se le hacen
+    en: It deteriorates with each of the changes made to it
+  porque:
+    es: No se le ha hecho ningún cambio.
+    en: No change was made to it.
+- texto:
+    es: Copiarla no cuesta casi nada
+    en: Copying it costs almost nothing
+  porque:
+    es: No tiene que ver con las copias.
+    en: It has nothing to do with copies.
+- texto:
+    es: Tiene que cambiar a menudo, porque cambia lo que la rodea
+    en: It has to change often, because its surroundings change
+  correcta: true
+  porque:
+    es: El sistema operativo ha cambiado y la aplicación no.
+    en: The operating system changed and the app did not.
+pistas:
+- es: '¿Qué ha cambiado: la aplicación o lo que hay a su alrededor?'
+  en: 'What changed: the app or what is around it?'
+explicacion:
+  es: 'Cambian los sistemas operativos, los navegadores y las leyes: un programa que no se adapta deja
+    de servir. Ver [[caracteristicas-del-software|características del software]].'
+  en: 'Operating systems, browsers and laws change: a program that does not adapt stops being useful.
+    See [[caracteristicas-del-software|characteristics of software]].'

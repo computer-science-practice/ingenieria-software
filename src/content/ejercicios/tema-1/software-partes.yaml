@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- software
+enunciado:
+  es: ¿Cuáles de estas cosas forman parte del software de una aplicación de reservas?
+  en: Which of these things are part of the software of a booking app?
+opciones:
+- texto:
+    es: Los datos con que trabaja, como las tarifas
+    en: The data it works with, such as the prices
+  correcta: true
+  porque:
+    es: Los datos también son software.
+    en: Data is software too.
+- texto:
+    es: El manual que explica cómo instalarla
+    en: The manual that explains how to install it
+  correcta: true
+  porque:
+    es: La documentación también es software.
+    en: Documentation is software too.
+- texto:
+    es: El lector de tarjetas de la recepción
+    en: The card reader at the front desk
+  porque:
+    es: 'Se puede tocar: es hardware.'
+    en: 'It can be touched: it is hardware.'
+- texto:
+    es: El código de los programas
+    en: The program code
+  correcta: true
+  porque:
+    es: Es la parte más visible del software.
+    en: It is the most visible part of the software.
+pistas:
+- es: ¿Se puede tocar? ¿Es solo código lo que no se puede tocar?
+  en: Can it be touched? Is code the only thing that cannot be touched?
+explicacion:
+  es: 'El [[software|software]] no es solo el código: incluye también los datos con que trabaja y la documentación.
+    Lo que se puede tocar es hardware.'
+  en: '[[software|Software]] is not just code: it also includes the data it works with and the documentation.
+    What can be touched is hardware.'

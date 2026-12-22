@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-software
+enunciado:
+  es: ¿De qué tipos es una tienda en internet donde un vecino compra entradas para el teatro municipal?
+  en: What types of software is an online shop where a resident buys tickets for the town theatre?
+opciones:
+- texto:
+    es: Web y móvil
+    en: Web and mobile
+  correcta: true
+  porque:
+    es: Se usa a través de un navegador.
+    en: It is used through a browser.
+- texto:
+    es: De sistemas
+    en: Systems software
+  porque:
+    es: No da servicio a otros programas.
+    en: It does not serve other programs.
+- texto:
+    es: Empotrado
+    en: Embedded
+  porque:
+    es: No va dentro de un aparato.
+    en: It does not live inside a device.
+- texto:
+    es: De aplicación
+    en: Application software
+  correcta: true
+  porque:
+    es: Resuelve una necesidad de quien la usa.
+    en: It solves a need of the person using it.
+pistas:
+- es: Los tipos se pueden solapar.
+  en: Types can overlap.
+explicacion:
+  es: 'Los [[tipos-de-software|tipos de software]] se solapan: una tienda en internet es de aplicación
+    y, a la vez, web.'
+  en: '[[tipos-de-software|Types of software]] overlap: an online shop is application software and, at
+    the same time, web software.'

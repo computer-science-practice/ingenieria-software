@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- a-medida-o-generico
+enunciado:
+  es: En un programa de facturación para pequeñas empresas que se vende a quien lo quiera, ¿quién decide
+    qué incluye?
+  en: In an invoicing program for small businesses sold to anyone, who decides what it includes?
+opciones:
+- texto:
+    es: El primer cliente que lo compra
+    en: The first client to buy it
+  porque:
+    es: Ningún cliente concreto lo encarga.
+    en: No specific client commissions it.
+- texto:
+    es: 'Nadie: no hace falta averiguar qué se necesita'
+    en: 'Nobody: there is no need to find out what is needed'
+  porque:
+    es: Hay que averiguarlo igual, aunque no haya cliente.
+    en: It still has to be found out, even with no client.
+- texto:
+    es: Quien lo desarrolla, después de preguntar a posibles usuarios
+    en: The developer, after asking potential users
+  correcta: true
+  porque:
+    es: No hay un cliente que lo encargue.
+    en: There is no client commissioning it.
+- texto:
+    es: Cada cliente que lo compra, que paga por tener su versión propia
+    en: Each client who buys it, paying to have their own version
+  porque:
+    es: Eso sería software a medida.
+    en: That would be custom software.
+pistas:
+- es: 'Es software genérico: ¿hay un cliente que diga qué quiere?'
+  en: 'It is generic software: is there a client saying what they want?'
+explicacion:
+  es: 'En el software [[a-medida-o-generico|genérico]] nadie lo encarga: quien lo desarrolla decide qué
+    incluye, y lo averigua preguntando a posibles usuarios.'
+  en: 'In [[a-medida-o-generico|generic]] software nobody commissions it: the developer decides what it
+    includes and finds out by asking potential users.'

@@ -25,6 +25,9 @@ docente de tu asignatura.
 - **Conceptos**: una ficha por definición, técnica o método. Los términos enlazados del texto abren una
   ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento: de tipo test y de
+  respuesta corta, muchos sobre un caso corto, un requisito o un diagrama UML. Cada tema tiene además un
+  examen, sorteado del banco de ejercicios.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
 Los temas se publican uno a uno. Cada uno se apoya en los anteriores, así que lo mejor es seguir el
@@ -34,7 +37,7 @@ orden.
 
 ### La ingeniería del software
 
-1. [Qué es la ingeniería del software](temario/tema-1/) · [resumen](resumen/tema-1/)
+1. [Qué es la ingeniería del software](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
 2. [Actividades y roles de un proyecto](temario/tema-2/) · [resumen](resumen/tema-2/)
 3. [Ciclos de vida: cascada, iterativo e incremental, ágil](temario/tema-3/) · [resumen](resumen/tema-3/)
 4. [Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3](temario/tema-4/) · [resumen](resumen/tema-4/)

@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- crisis-del-software
+- ingenieria-del-software
+enunciado:
+  es: ¿Verdadero o falso? La conferencia de 1968 resolvió la crisis del software, y hoy los proyectos
+    ya no acaban tarde ni fuera de presupuesto.
+  en: True or false? The 1968 conference solved the software crisis, and projects today no longer finish
+    late or over budget.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Se resolvió de golpe?
+  en: Was it solved all at once?
+explicacion:
+  es: 'La [[crisis-del-software|crisis del software]] no se resolvió de golpe: desde entonces se han ido
+    mejorando lenguajes, herramientas y métodos, y siguen existiendo proyectos que acaban tarde.'
+  en: 'The [[crisis-del-software|software crisis]] was not solved at once: since then languages, tools
+    and methods have improved little by little, and late projects still exist.'

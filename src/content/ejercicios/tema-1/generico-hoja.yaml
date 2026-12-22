@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- a-medida-o-generico
+enunciado:
+  es: Una hoja de cálculo que se vende a cualquiera que la quiera comprar es software…
+  en: A spreadsheet sold to anyone who wants to buy it is…
+opciones:
+- texto:
+    es: genérico
+    en: generic software
+  correcta: true
+  porque:
+    es: Se hace para venderlo a muchos clientes.
+    en: It is built to be sold to many clients.
+- texto:
+    es: a medida
+    en: custom software
+  porque:
+    es: No la encarga ningún cliente concreto.
+    en: No specific client commissions it.
+pistas:
+- es: ¿Quién decide qué incluye?
+  en: Who decides what it includes?
+explicacion:
+  es: El software [[a-medida-o-generico|genérico]] se hace para muchos clientes, y quien lo desarrolla
+    decide qué incluye.
+  en: '[[a-medida-o-generico|Generic]] software is built for many clients, and the developer decides what
+    it includes.'

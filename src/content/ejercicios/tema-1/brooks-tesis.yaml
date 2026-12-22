@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: Una empresa vende una herramienta que, según su anuncio, "hace el desarrollo diez veces más rápido".
+    Según el argumento de Brooks, ¿qué es lo más razonable pensar?
+  en: A company sells a tool that, its advert says, "makes development ten times faster". According to
+    Brooks's argument, what is most reasonable to think?
+opciones:
+- texto:
+    es: Que se aceleraría diez veces si la mitad del esfuerzo fuera accidental
+    en: That it would be ten times faster if half the effort were accidental
+  porque:
+    es: Con la mitad accidental, se acelera solo dos veces.
+    en: With half accidental, it only becomes twice as fast.
+- texto:
+    es: Que no puede ser, salvo que casi todo el esfuerzo fuera accidental, y no lo es
+    en: That it cannot be, unless nearly all the effort were accidental, and it is not
+  correcta: true
+  porque:
+    es: Solo quita complejidad accidental, y la esencial queda.
+    en: It only removes accidental complexity, and the essential part remains.
+- texto:
+    es: Que es posible si además se contrata más gente
+    en: That it is possible if more people are also hired
+  porque:
+    es: Brooks hablaba de cualquier avance aislado, también de organización.
+    en: Brooks was talking about any single advance, including organisational ones.
+- texto:
+    es: Que es posible si la herramienta elimina las reglas del problema
+    en: That it is possible if the tool removes the rules of the problem
+  porque:
+    es: 'Las reglas del problema son esenciales: ninguna herramienta las quita.'
+    en: 'The rules of the problem are essential: no tool removes them.'
+pistas:
+- es: Para acelerar diez veces, ¿qué parte tendría que ser accidental?
+  en: To be ten times faster, what part would have to be accidental?
+explicacion:
+  es: Diez veces exige que el 90 % del esfuerzo sea accidental. Brooks pensaba que la mayor parte es [[complejidad-esencial-y-accidental|esencial]],
+    así que no hay balas de plata.
+  en: Ten times requires 90 % of the effort to be accidental. Brooks believed most of it is [[complejidad-esencial-y-accidental|essential]],
+    so there is no silver bullet.

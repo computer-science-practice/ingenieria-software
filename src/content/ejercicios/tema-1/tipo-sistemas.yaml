@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-software
+enunciado:
+  es: ¿De qué tipo es un compilador, que traduce programas a código máquina?
+  en: What type of software is a compiler, which translates programs into machine code?
+opciones:
+- texto:
+    es: Empotrado
+    en: Embedded
+  porque:
+    es: No va dentro de un aparato para controlarlo.
+    en: It does not live inside a device to control it.
+- texto:
+    es: Científico y de ingeniería
+    en: Scientific and engineering
+  porque:
+    es: No calcula con modelos matemáticos del mundo.
+    en: It does not compute with mathematical models of the world.
+- texto:
+    es: De aplicación
+    en: Application software
+  porque:
+    es: No resuelve una necesidad directa de quien usa el ordenador.
+    en: It does not solve a direct need of the person using the computer.
+- texto:
+    es: De sistemas
+    en: Systems software
+  correcta: true
+  porque:
+    es: Da servicio a otros programas, no a quien usa el ordenador.
+    en: It serves other programs, not the person using the computer.
+pistas:
+- es: '¿A quién da servicio: a una persona o a otros programas?'
+  en: 'Whom does it serve: a person or other programs?'
+explicacion:
+  es: El software de sistemas, como un sistema operativo o un compilador, da servicio a otros programas.
+    Ver [[tipos-de-software|tipos de software]].
+  en: Systems software, such as an operating system or a compiler, serves other programs. See [[tipos-de-software|types
+    of software]].

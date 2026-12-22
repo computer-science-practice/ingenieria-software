@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-software
+enunciado:
+  es: ¿Por qué el programa de los frenos de un coche exige muchas más pruebas antes de entregarse que
+    una web?
+  en: Why does a car's braking program need far more testing before delivery than a website?
+opciones:
+- texto:
+    es: Corregirlo después puede obligar a llamar a todos los coches al taller
+    en: Fixing it later may mean recalling every car to the workshop
+  correcta: true
+  porque:
+    es: Una web se corrige subiendo una versión nueva.
+    en: A website is fixed by uploading a new version.
+- texto:
+    es: Porque copiar el programa en cada coche fabricado es muy caro
+    en: Because copying the program into every car built is very expensive
+  porque:
+    es: Copiar software apenas cuesta.
+    en: Copying software costs hardly anything.
+- texto:
+    es: Porque el software empotrado se desgasta antes que el de una web
+    en: Because embedded software wears out sooner than web software
+  porque:
+    es: El software no se desgasta.
+    en: Software does not wear out.
+- texto:
+    es: Porque es software de sistemas
+    en: Because it is systems software
+  porque:
+    es: Es empotrado, y eso no explica las pruebas.
+    en: It is embedded, and that does not explain the testing.
+pistas:
+- es: ¿Qué cuesta corregir un fallo en cada caso?
+  en: What does fixing a defect cost in each case?
+explicacion:
+  es: 'Cada [[tipos-de-software|tipo de software]] trae sus problemas: corregir el de los frenos de coches
+    ya vendidos es mucho más caro que subir una versión nueva de una web.'
+  en: 'Each [[tipos-de-software|type of software]] has its own problems: fixing the brakes of cars already
+    sold is far more costly than uploading a new version of a website.'

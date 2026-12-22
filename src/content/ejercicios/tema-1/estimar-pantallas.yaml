@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: Un equipo ha hecho 4 pantallas en 36 horas y otras 2 parecidas en 12 horas. Le piden 5 pantallas
+    más como estas. Con la media de las 6, ¿cuántas horas estima?
+  en: A team built 4 screens in 36 hours and 2 more similar ones in 12 hours. It is asked for 5 more like
+    these. Using the average of all 6, how many hours does it estimate?
+respuestas:
+  es:
+  - '40'
+  - 40 horas
+  - 40 h
+  en:
+  - '40'
+  - 40 hours
+  - 40 h
+pistas:
+- es: Suma primero todas las horas y todas las pantallas.
+  en: First add up all the hours and all the screens.
+explicacion:
+  es: 'En total, 48 horas para 6 pantallas: 8 horas cada una. Cinco más, 5 · 8 = 40 horas. Medir permite
+    prever, como pide la [[ingenieria-del-software|ingeniería del software]].'
+  en: 'In total, 48 hours for 6 screens: 8 hours each. Five more, 5 · 8 = 40 hours. Measuring makes it
+    possible to predict, as [[ingenieria-del-software|software engineering]] requires.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-de-informacion
+enunciado:
+  es: Una empresa entrega una aplicación de reservas impecable, pero nadie pensó en la recepcionista,
+    que sigue apuntando en papel a quien llega sin reserva. Las pistas se reservan dos veces. ¿Qué falló?
+  en: A company delivers a flawless booking app, but nobody thought about the receptionist, who still
+    writes down walk-ins on paper. Courts get booked twice. What went wrong?
+opciones:
+- texto:
+    es: La aplicación tenía un error de programación que duplicaba las reservas
+    en: The app had a programming error that duplicated bookings
+  porque:
+    es: 'Se dice que era impecable: el problema es de encaje.'
+    en: 'It is said to be flawless: the problem is how it fits in.'
+- texto:
+    es: El software se deterioró al instalarlo
+    en: The software deteriorated when it was installed
+  porque:
+    es: Instalarlo no lo cambia.
+    en: Installing it does not change it.
+- texto:
+    es: Faltaba hardware en la recepción para que la recepcionista usara la aplicación
+    en: Hardware was missing at the front desk for the receptionist to use the app
+  porque:
+    es: Más aparatos no arreglan un procedimiento olvidado.
+    en: More devices do not fix a forgotten procedure.
+- texto:
+    es: No se decidió cómo encajaba la aplicación con el resto del sistema de información
+    en: Nobody decided how the app fitted with the rest of the information system
+  correcta: true
+  porque:
+    es: El sistema de información incluye a las personas y sus procedimientos.
+    en: The information system includes people and their procedures.
+pistas:
+- es: ¿Qué parte del sistema no estaba en el ordenador?
+  en: Which part of the system was not on the computer?
+explicacion:
+  es: Desarrollar la aplicación es decidir qué parte del [[sistema-de-informacion|sistema de información]]
+    pasa al ordenador y cómo encaja con el resto.
+  en: Developing the app means deciding which part of the [[sistema-de-informacion|information system]]
+    moves to the computer and how it fits with the rest.

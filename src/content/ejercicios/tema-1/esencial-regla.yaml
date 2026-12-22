@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: En una aplicación de reservas, que una anulación tardía se cobre a medias es complejidad…
+  en: In a booking app, the fact that a late cancellation is half charged is…
+opciones:
+- texto:
+    es: esencial
+    en: essential complexity
+  correcta: true
+  porque:
+    es: Es una regla del propio problema.
+    en: It is a rule of the problem itself.
+- texto:
+    es: accidental
+    en: accidental complexity
+  porque:
+    es: 'No viene de cómo se trabaja: ninguna herramienta la quita.'
+    en: 'It does not come from how the work is done: no tool removes it.'
+pistas:
+- es: ¿Desaparecería con una herramienta mejor?
+  en: Would it disappear with a better tool?
+explicacion:
+  es: 'La [[complejidad-esencial-y-accidental|complejidad esencial]] es la del problema: sus reglas no
+    desaparecen con ninguna herramienta.'
+  en: '[[complejidad-esencial-y-accidental|Essential complexity]] is that of the problem: its rules do
+    not disappear with any tool.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- crisis-del-software
+enunciado:
+  es: ¿Cuáles de estos problemas se citaban como síntomas de la crisis del software?
+  en: Which of these problems were cited as symptoms of the software crisis?
+opciones:
+- texto:
+    es: Programas que funcionaban pero no hacían lo que el cliente necesitaba
+    en: Programs that worked but did not do what the client needed
+  correcta: true
+  porque:
+    es: Era uno de los síntomas.
+    en: It was one of the symptoms.
+- texto:
+    es: Proyectos que acababan mucho más tarde de lo previsto
+    en: Projects that finished much later than planned
+  correcta: true
+  porque:
+    es: Era uno de los síntomas.
+    en: It was one of the symptoms.
+- texto:
+    es: Ordenadores demasiado lentos para los programas
+    en: Computers too slow for the programs
+  porque:
+    es: 'Al revés: los ordenadores se habían vuelto mucho más potentes.'
+    en: 'The opposite: computers had become much more powerful.'
+- texto:
+    es: Costes muy por encima del presupuesto
+    en: Costs far above budget
+  correcta: true
+  porque:
+    es: Era uno de los síntomas.
+    en: It was one of the symptoms.
+pistas:
+- es: '¿Qué cambió en los años sesenta: los ordenadores o la forma de programar?'
+  en: 'What changed in the sixties: computers or the way of programming?'
+explicacion:
+  es: Los ordenadores crecieron y los programas también, pero se seguían escribiendo sin método. Ver [[crisis-del-software|crisis
+    del software]].
+  en: Computers grew and so did programs, but they were still written without a method. See [[crisis-del-software|software
+    crisis]].

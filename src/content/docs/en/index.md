@@ -24,6 +24,9 @@ the syllabus of your own course.
 - **Concepts**: one card per definition, technique or method. Linked terms in the text open a small
   window with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **Exercises**: easy, medium and hard, with hints and instant feedback: multiple-choice and short-answer,
+  many about a short case, a requirement or a UML diagram. Each topic also has an exam, drawn from the
+  exercise bank.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
 Topics are published one at a time. Each one builds on the previous ones, so it is best to follow the
@@ -33,7 +36,7 @@ order.
 
 ### Software engineering
 
-1. [What software engineering is](temario/tema-1/) · [summary](resumen/tema-1/)
+1. [What software engineering is](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
 2. [Activities and roles in a project](temario/tema-2/) · [summary](resumen/tema-2/)
 3. [Life cycles: waterfall, iterative and incremental, agile](temario/tema-3/) · [summary](resumen/tema-3/)
 4. [Development methods: the Unified Process, Scrum and Métrica 3](temario/tema-4/) · [summary](resumen/tema-4/)

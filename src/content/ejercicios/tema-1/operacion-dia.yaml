@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ingenieria-del-software
+enunciado:
+  es: ¿Cuáles de estas tareas pertenecen a la operación del software, y no a su desarrollo ni a su mantenimiento?
+  en: Which of these tasks belong to the operation of software, not to its development or maintenance?
+opciones:
+- texto:
+    es: Hacer cada noche la copia de seguridad de las reservas
+    en: Backing up the bookings every night
+  correcta: true
+  porque:
+    es: Es el programa en uso, cada día.
+    en: It is the program in use, every day.
+- texto:
+    es: Cambiar el programa para aceptar un bono nuevo
+    en: Changing the program to accept a new pass
+  porque:
+    es: 'Es un cambio: mantenimiento.'
+    en: 'It is a change: maintenance.'
+- texto:
+    es: Decidir cómo se organiza el programa por dentro
+    en: Deciding how the program is organised inside
+  porque:
+    es: Es desarrollo.
+    en: It is development.
+- texto:
+    es: Atender a un vecino que no consigue reservar
+    en: Helping a resident who cannot make a booking
+  correcta: true
+  porque:
+    es: Es parte del uso diario.
+    en: It is part of daily use.
+pistas:
+- es: La operación es el programa funcionando en su entorno real.
+  en: Operation is the program running in its real environment.
+explicacion:
+  es: La [[ingenieria-del-software|ingeniería del software]] abarca el desarrollo, la operación (el uso
+    diario) y el mantenimiento (los cambios tras la entrega).
+  en: '[[ingenieria-del-software|Software engineering]] covers development, operation (daily use) and
+    maintenance (changes after delivery).'

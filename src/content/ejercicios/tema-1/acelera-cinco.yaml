@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: ¿Qué porcentaje del esfuerzo tendría que ser accidental para que una herramienta perfecta, que lo
+    elimina todo, acelerara el trabajo cinco veces?
+  en: What percentage of the effort would have to be accidental for a perfect tool, which removes all
+    of it, to make the work five times faster?
+respuestas:
+  es:
+  - '80'
+  - 80 %
+  - 80%
+  - 80 por ciento
+  en:
+  - '80'
+  - 80 %
+  - 80%
+  - 80 per cent
+pistas:
+- es: Si se acelera cinco veces, ¿qué parte del esfuerzo queda?
+  en: If it becomes five times faster, what part of the effort remains?
+explicacion:
+  es: 'Para acelerar cinco veces, lo que queda tiene que ser 1 / 5 = 0,2; así que la parte accidental
+    es 1 − 0,2 = 0,8: un 80 %. Ver [[complejidad-esencial-y-accidental|complejidad esencial y accidental]].'
+  en: 'To be five times faster, what remains must be 1 / 5 = 0,2; so the accidental part is 1 − 0,2 =
+    0,8: 80 %. See [[complejidad-esencial-y-accidental|essential and accidental complexity]].'

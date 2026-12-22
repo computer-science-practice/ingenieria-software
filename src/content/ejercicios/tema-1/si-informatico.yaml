@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-de-informacion
+enunciado:
+  es: En el sistema de reservas de un polideportivo, ¿qué es la parte informática?
+  en: In a sports centre's booking system, which is the computer part?
+opciones:
+- texto:
+    es: La recepcionista que atiende a quien llega sin reserva
+    en: The receptionist who serves people arriving without a booking
+  porque:
+    es: Es una persona del sistema de información.
+    en: She is a person in the information system.
+- texto:
+    es: La hoja de papel de las clases de grupo
+    en: The paper sheet for group classes
+  porque:
+    es: Son datos en papel.
+    en: It is data on paper.
+- texto:
+    es: La aplicación de reservas
+    en: The booking app
+  correcta: true
+  porque:
+    es: 'Es el sistema informático: ordenadores y programas.'
+    en: 'It is the computer system: computers and programs.'
+- texto:
+    es: La regla de no reservar más de dos horas seguidas
+    en: The rule of not booking more than two hours in a row
+  porque:
+    es: Es un procedimiento del sistema de información.
+    en: It is a procedure of the information system.
+pistas:
+- es: ¿Qué funciona con ordenadores y programas?
+  en: What runs on computers and programs?
+explicacion:
+  es: El [[sistema-de-informacion|sistema de información]] incluye personas, procedimientos, datos y tecnología;
+    el sistema informático es solo la parte de ordenadores y programas.
+  en: The [[sistema-de-informacion|information system]] includes people, procedures, data and technology;
+    the computer system is just the computers and programs.

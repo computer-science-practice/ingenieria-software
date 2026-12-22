@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-software
+enunciado:
+  es: ¿De qué tipo es el programa que controla la temperatura de un horno?
+  en: What type of software is the program that controls an oven's temperature?
+opciones:
+- texto:
+    es: Empotrado
+    en: Embedded
+  correcta: true
+  porque:
+    es: Va dentro del aparato y lo controla.
+    en: It lives inside the device and controls it.
+- texto:
+    es: De sistemas
+    en: Systems software
+  porque:
+    es: No da servicio a otros programas.
+    en: It does not serve other programs.
+- texto:
+    es: Web y móvil
+    en: Web and mobile
+  porque:
+    es: No se usa desde un navegador ni un teléfono.
+    en: It is not used through a browser or a phone.
+- texto:
+    es: De inteligencia artificial
+    en: Artificial intelligence
+  porque:
+    es: No aprende de datos ni razona con conocimiento.
+    en: It does not learn from data or reason with knowledge.
+pistas:
+- es: ¿Dónde está el programa?
+  en: Where does the program live?
+explicacion:
+  es: El software empotrado va dentro de un aparato y lo controla. Ver [[tipos-de-software|tipos de software]].
+  en: Embedded software lives inside a device and controls it. See [[tipos-de-software|types of software]].

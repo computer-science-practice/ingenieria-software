@@ -1,0 +1,20 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- crisis-del-software
+enunciado:
+  es: ¿En qué año se celebró la conferencia de la OTAN que se tituló Software Engineering?
+  en: In what year was the NATO conference titled Software Engineering held?
+respuestas:
+  es:
+  - '1968'
+  en:
+  - '1968'
+pistas:
+- es: Fue en Garmisch, a finales de los años sesenta.
+  en: It was in Garmisch, at the end of the sixties.
+explicacion:
+  es: En octubre de 1968, la OTAN reunió a expertos en Garmisch para hablar de la [[crisis-del-software|crisis
+    del software]].
+  en: In October 1968, NATO gathered experts in Garmisch to discuss the [[crisis-del-software|software
+    crisis]].

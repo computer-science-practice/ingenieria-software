@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: El equipo de la aplicación de reservas pasa días escribiendo a mano el código que envía correos,
+    y también días discutiendo qué pasa si alguien no se presenta a su reserva. ¿Qué es cierto?
+  en: The booking app team spends days hand-coding the email-sending code, and also days discussing what
+    happens if someone does not show up to their booking. What is true?
+opciones:
+- texto:
+    es: Lo primero es accidental y lo segundo, esencial
+    en: The first is accidental and the second essential
+  correcta: true
+  porque:
+    es: Una biblioteca de correo quita lo primero; la regla de quien no se presenta es del problema.
+    en: A mail library removes the first; the no-show rule belongs to the problem.
+- texto:
+    es: 'Las dos son esenciales: son parte del trabajo'
+    en: 'Both are essential: they are part of the work'
+  porque:
+    es: Escribir a mano lo que ya hace una biblioteca es accidental.
+    en: Hand-coding what a library already does is accidental.
+- texto:
+    es: 'Las dos son accidentales: con un lenguaje mejor se acabarían'
+    en: 'Both are accidental: a better language would end them'
+  porque:
+    es: Ningún lenguaje decide qué pasa con quien no se presenta.
+    en: No language decides what happens to a no-show.
+- texto:
+    es: Lo primero es esencial y lo segundo, accidental
+    en: The first is essential and the second accidental
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Cuál de las dos desaparecería con una buena herramienta?
+  en: Which of the two would disappear with a good tool?
+explicacion:
+  es: La [[complejidad-esencial-y-accidental|complejidad esencial]] son las reglas del problema; la accidental,
+    la que viene de cómo se trabaja.
+  en: '[[complejidad-esencial-y-accidental|Essential complexity]] is the rules of the problem; accidental
+    complexity comes from how the work is done.'

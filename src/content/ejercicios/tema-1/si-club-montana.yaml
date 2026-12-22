@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-de-informacion
+enunciado:
+  es: Un club de montaña lleva las inscripciones a sus salidas con una hoja en el tablón, un correo de
+    la secretaria y una hoja de cálculo. ¿Qué forma parte de su sistema informático?
+  en: A hiking club manages sign-ups for its outings with a sheet on the noticeboard, an email from the
+    secretary and a spreadsheet. What is part of its computer system?
+opciones:
+- texto:
+    es: La secretaria que manda el correo
+    en: The secretary who sends the email
+  porque:
+    es: Es una persona del sistema de información.
+    en: She is a person in the information system.
+- texto:
+    es: La hoja del tablón
+    en: The noticeboard sheet
+  porque:
+    es: 'Es papel: está en el sistema de información, pero no en el informático.'
+    en: 'It is paper: it is in the information system, but not in the computer system.'
+- texto:
+    es: La costumbre de apuntarse antes del jueves
+    en: The habit of signing up before Thursday
+  porque:
+    es: Es un procedimiento.
+    en: It is a procedure.
+- texto:
+    es: La hoja de cálculo y el ordenador donde está
+    en: The spreadsheet and the computer it is on
+  correcta: true
+  porque:
+    es: Son ordenadores y programas.
+    en: They are computers and programs.
+pistas:
+- es: Un sistema informático son ordenadores y programas.
+  en: A computer system is computers and programs.
+explicacion:
+  es: 'El [[sistema-de-informacion|sistema de información]] es mucho más que el sistema informático: personas,
+    procedimientos, datos en papel y tecnología.'
+  en: 'The [[sistema-de-informacion|information system]] is much more than the computer system: people,
+    procedures, data on paper and technology.'

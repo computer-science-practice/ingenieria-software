@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: ¿Cuáles de estas dificultades son complejidad accidental?
+  en: Which of these difficulties are accidental complexity?
+opciones:
+- texto:
+    es: Que los socios paguen menos los días laborables
+    en: Members paying less on weekdays
+  porque:
+    es: 'Es una regla del problema: esencial.'
+    en: 'It is a rule of the problem: essential.'
+- texto:
+    es: Programar a mano lo que ya hace una biblioteca
+    en: Hand-coding what a library already does
+  correcta: true
+  porque:
+    es: Viene de cómo se trabaja.
+    en: It comes from how the work is done.
+- texto:
+    es: Que dos reservas no se puedan solapar
+    en: Two bookings not being allowed to overlap
+  porque:
+    es: 'Es una regla del problema: esencial.'
+    en: 'It is a rule of the problem: essential.'
+- texto:
+    es: Esperar horas a que compile el programa
+    en: Waiting hours for the program to compile
+  correcta: true
+  porque:
+    es: Una herramienta mejor la reduce.
+    en: A better tool reduces it.
+pistas:
+- es: ¿Cuáles desaparecerían con mejores herramientas?
+  en: Which would disappear with better tools?
+explicacion:
+  es: La [[complejidad-esencial-y-accidental|complejidad accidental]] viene de cómo se trabaja y se puede
+    reducir; la esencial es la del propio problema.
+  en: '[[complejidad-esencial-y-accidental|Accidental complexity]] comes from how the work is done and
+    can be reduced; essential complexity is that of the problem itself.'

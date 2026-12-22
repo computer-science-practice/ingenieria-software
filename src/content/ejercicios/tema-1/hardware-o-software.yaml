@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- software
+enunciado:
+  es: En un cajero automático, ¿qué es hardware?
+  en: In a cash machine, which of these is hardware?
+opciones:
+- texto:
+    es: El teclado y la ranura de las tarjetas
+    en: The keypad and the card slot
+  correcta: true
+  porque:
+    es: Se pueden tocar.
+    en: They can be touched.
+- texto:
+    es: La lista de billetes que quedan
+    en: The record of the notes left
+  porque:
+    es: 'Son datos: software.'
+    en: 'It is data: software.'
+- texto:
+    es: El programa que pide el número secreto
+    en: The program that asks for the PIN
+  porque:
+    es: 'Es código: software.'
+    en: 'It is code: software.'
+- texto:
+    es: Las instrucciones para el técnico que lo repara
+    en: The instructions for the technician who repairs it
+  porque:
+    es: 'Es documentación: software.'
+    en: 'It is documentation: software.'
+pistas:
+- es: ¿Qué partes podrías tocar con la mano?
+  en: Which parts could you touch with your hand?
+explicacion:
+  es: El hardware es lo que se puede tocar. El programa, los datos y la documentación son [[software|software]].
+  en: Hardware is what can be touched. The program, the data and the documentation are [[software|software]].

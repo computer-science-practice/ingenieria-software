@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-software
+enunciado:
+  es: Un programa aprende a separar el correo basura a partir de miles de mensajes ya clasificados. ¿De
+    qué tipo es?
+  en: A program learns to filter spam from thousands of already labelled messages. What type of software
+    is it?
+opciones:
+- texto:
+    es: De inteligencia artificial
+    en: Artificial intelligence
+  correcta: true
+  porque:
+    es: Aprende de datos.
+    en: It learns from data.
+- texto:
+    es: Científico y de ingeniería
+    en: Scientific and engineering
+  porque:
+    es: No simula con un modelo matemático del mundo.
+    en: It does not simulate with a mathematical model of the world.
+- texto:
+    es: Empotrado
+    en: Embedded
+  porque:
+    es: No controla un aparato.
+    en: It does not control a device.
+- texto:
+    es: De sistemas
+    en: Systems software
+  porque:
+    es: No da servicio a otros programas.
+    en: It does not serve other programs.
+pistas:
+- es: ¿De dónde saca lo que sabe?
+  en: Where does it get what it knows from?
+explicacion:
+  es: El software de inteligencia artificial aprende de datos o razona con conocimiento. Ver [[tipos-de-software|tipos
+    de software]].
+  en: Artificial intelligence software learns from data or reasons with knowledge. See [[tipos-de-software|types
+    of software]].

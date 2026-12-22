@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sistema-de-informacion
+enunciado:
+  es: En el sistema de reservas de un polideportivo, la regla "nadie reserva más de dos horas seguidas"
+    es…
+  en: In a sports centre's booking system, the rule "nobody books more than two hours in a row" is…
+opciones:
+- texto:
+    es: parte del sistema informático, aunque nadie lo programe
+    en: part of the computer system, even if nobody programs it
+  porque:
+    es: Si no se programa, no está en el ordenador.
+    en: If it is not programmed, it is not on the computer.
+- texto:
+    es: un procedimiento del sistema de información, se programe o no
+    en: a procedure of the information system, whether it is programmed or not
+  correcta: true
+  porque:
+    es: Existía antes de la aplicación.
+    en: It existed before the app.
+- texto:
+    es: documentación del software
+    en: software documentation
+  porque:
+    es: Es una regla del negocio, no un manual.
+    en: It is a business rule, not a manual.
+- texto:
+    es: complejidad accidental de la aplicación
+    en: accidental complexity of the app
+  porque:
+    es: Es una regla del problema, no de cómo se trabaja.
+    en: It is a rule of the problem, not of how the work is done.
+pistas:
+- es: ¿Existía esa regla cuando todo era en papel?
+  en: Did that rule exist when everything was on paper?
+explicacion:
+  es: El [[sistema-de-informacion|sistema de información]] incluye procedimientos como este; la aplicación
+    puede hacerlo cumplir, pero la regla es del sistema, no del ordenador.
+  en: The [[sistema-de-informacion|information system]] includes procedures like this one; the app may
+    enforce it, but the rule belongs to the system, not the computer.

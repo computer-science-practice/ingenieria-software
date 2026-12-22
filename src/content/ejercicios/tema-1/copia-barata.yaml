@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caracteristicas-del-software
+enunciado:
+  es: Una empresa ha tardado un año en hacer un programa de gestión de gimnasios. ¿Cuánto le cuesta instalarlo
+    en un gimnasio más?
+  en: A company spent a year building a gym management program. How much does it cost to install it in
+    one more gym?
+opciones:
+- texto:
+    es: Algo más, porque el programa se desgasta con cada copia
+    en: A bit more, because the program wears out with each copy
+  porque:
+    es: El software no se desgasta.
+    en: Software does not wear out.
+- texto:
+    es: Lo mismo que el primero, porque hay que fabricarlo otra vez
+    en: The same as the first one, because it has to be made again
+  porque:
+    es: 'El software no se fabrica: se copia.'
+    en: 'Software is not manufactured: it is copied.'
+- texto:
+    es: La mitad, porque ya está diseñado
+    en: Half, because it is already designed
+  porque:
+    es: No hay fabricación que pagar por cada copia.
+    en: There is no manufacturing to pay for each copy.
+- texto:
+    es: 'Casi nada: copiarlo apenas cuesta'
+    en: 'Almost nothing: copying it costs hardly anything'
+  correcta: true
+  porque:
+    es: Casi todo el coste está en desarrollarlo y mantenerlo.
+    en: Nearly all the cost is in developing and maintaining it.
+pistas:
+- es: ¿Hace falta materia prima para hacer una copia de un programa?
+  en: Do you need raw material to copy a program?
+explicacion:
+  es: 'Una de las [[caracteristicas-del-software|características del software]] es que copiarlo no cuesta
+    casi nada: el coste está en desarrollarlo y mantenerlo.'
+  en: 'One of the [[caracteristicas-del-software|characteristics of software]] is that copying it costs
+    almost nothing: the cost lies in developing and maintaining it.'

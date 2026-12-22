@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- a-medida-o-generico
+- desarrollo-de-software
+enunciado:
+  es: Una empresa quiere hacer un programa genérico de reservas para cualquier club deportivo. ¿Cómo averigua
+    qué tiene que hacer?
+  en: A company wants to build a generic booking program for any sports club. How does it find out what
+    it must do?
+opciones:
+- texto:
+    es: Preguntando a posibles usuarios, aunque nadie lo haya encargado
+    en: By asking potential users, even though nobody commissioned it
+  correcta: true
+  porque:
+    es: En el genérico hay que averiguarlo igual.
+    en: In generic software it still has to be found out.
+- texto:
+    es: 'No hace falta: decide su equipo de programación sin preguntar'
+    en: 'No need: its programming team decides without asking'
+  porque:
+    es: Decide quien lo desarrolla, pero tras averiguar qué se necesita.
+    en: The developer decides, but after finding out what is needed.
+- texto:
+    es: Copiando el programa de otro club a medida
+    en: By copying another club's custom program
+  porque:
+    es: Sería otro club con otras reglas.
+    en: It would be another club with other rules.
+- texto:
+    es: Preguntando al cliente que lo ha encargado
+    en: By asking the client who commissioned it
+  porque:
+    es: Si es genérico, nadie lo encarga.
+    en: If it is generic, nobody commissions it.
+pistas:
+- es: En el genérico no hay un cliente que diga lo que quiere.
+  en: In generic software there is no client saying what they want.
+explicacion:
+  es: En el software [[a-medida-o-generico|a medida]] se pregunta al cliente; en el genérico, a posibles
+    usuarios. Averiguar qué se necesita es parte del [[desarrollo-de-software|desarrollo]].
+  en: In [[a-medida-o-generico|custom]] software you ask the client; in generic software, potential users.
+    Finding out what is needed is part of [[desarrollo-de-software|development]].

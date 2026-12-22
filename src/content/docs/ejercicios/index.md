@@ -1,0 +1,14 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Ingeniería del Software, de tipo test y de respuesta corta.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Preguntas interactivas, cada una ligada a los conceptos que practica: de tipo test y de respuesta
+corta, con corrección al momento. Muchas tratan de un caso corto, de un requisito o de un diagrama UML.
+
+## La ingeniería del software
+
+1. [Qué es la ingeniería del software](tema-1/) · [examen](tema-1/examen/)

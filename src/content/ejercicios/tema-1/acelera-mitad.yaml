@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- complejidad-esencial-y-accidental
+enunciado:
+  es: Si la mitad del esfuerzo de un proyecto es accidental y una herramienta perfecta la elimina por
+    completo, ¿cuántas veces se acelera el trabajo?
+  en: If half of a project's effort is accidental and a perfect tool removes it completely, how many times
+    faster does the work become?
+respuestas:
+  es:
+  - '2'
+  - dos
+  en:
+  - '2'
+  - two
+pistas:
+- es: Queda la otra mitad del esfuerzo.
+  en: The other half of the effort remains.
+explicacion:
+  es: Queda 1 − 0,5 = 0,5 del esfuerzo, así que se acelera 1 / 0,5 = 2 veces. Ver [[complejidad-esencial-y-accidental|complejidad
+    esencial y accidental]].
+  en: 1 − 0,5 = 0,5 of the effort remains, so it becomes 1 / 0,5 = 2 times faster. See [[complejidad-esencial-y-accidental|essential
+    and accidental complexity]].
