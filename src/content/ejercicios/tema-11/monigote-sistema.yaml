@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: ¿Verdadero o falso? En un diagrama de casos de uso, la pasarela de pago se dibuja como un monigote,
+    aunque sea otro sistema.
+  en: True or false? In a use case diagram, the payment gateway is drawn as a stick figure, even though
+    it is another system.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cómo se dibujan los actores?
+  en: How are actors drawn?
+explicacion:
+  es: En el [[diagrama-de-casos-de-uso|diagrama de casos de uso]] todos los actores son monigotes, sean
+    personas u otros sistemas.
+  en: In the [[diagrama-de-casos-de-uso|use case diagram]] all actors are stick figures, whether people
+    or other systems.

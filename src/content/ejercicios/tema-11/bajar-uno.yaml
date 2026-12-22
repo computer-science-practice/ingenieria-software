@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descomposicion-funcional-en-casos-de-uso
+enunciado:
+  es: ¿Cuándo tiene sentido mostrar en un diagrama un caso con los que incluye?
+  en: When does it make sense to show a case with those it includes in a diagram?
+opciones:
+- texto:
+    es: Un caso de tarea con sus pulsaciones
+    en: A subfunction case with its clicks
+  porque:
+    es: Son movimientos.
+    en: Those are movements.
+- texto:
+    es: Nunca tiene sentido
+    en: It never makes sense
+  porque:
+    es: Bajar uno sí lo tiene.
+    en: Going down one does.
+- texto:
+    es: Un caso de usuario con sus pasos
+    en: A user case with its steps
+  porque:
+    es: Es descomposición funcional.
+    en: It is functional decomposition.
+- texto:
+    es: Un caso general con los de usuario, aparte
+    en: A summary case with its user ones, apart
+  correcta: true
+  porque:
+    es: Bajar un nivel da contexto.
+    en: Going down one level gives context.
+pistas:
+- es: ¿Cuántos niveles se baja?
+  en: How many levels down?
+explicacion:
+  es: Bajar un nivel sí tiene sentido para dar contexto, mejor en un diagrama aparte; partir en pasos
+    es [[descomposicion-funcional-en-casos-de-uso|descomposición funcional]].
+  en: Going down one level does make sense for context, better in a separate diagram; splitting into steps
+    is [[descomposicion-funcional-en-casos-de-uso|functional decomposition]].

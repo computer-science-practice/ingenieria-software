@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- usos-de-uml
+enunciado:
+  es: ¿Desde qué perspectiva está un diagrama con las clases Pista, Socio y Reserva, que habla del polideportivo?
+  en: What perspective is a diagram with classes Court, Member and Booking, about the sports centre, from?
+opciones:
+- texto:
+    es: De software
+    en: Software
+  porque:
+    es: La de software habla de piezas del programa.
+    en: The software one talks about program pieces.
+- texto:
+    es: Conceptual
+    en: Conceptual
+  correcta: true
+  porque:
+    es: Habla del problema, no del programa.
+    en: It is about the problem, not the program.
+pistas:
+- es: ¿Habla del polideportivo o del programa?
+  en: Is it about the sports centre or the program?
+explicacion:
+  es: 'Un modelo se mira desde dos perspectivas: conceptual (el problema) o de software (la solución).
+    En el análisis se usa la conceptual. Ver [[usos-de-uml|usos de UML]].'
+  en: 'A model is seen from two perspectives: conceptual (the problem) or software (the solution). Analysis
+    uses the conceptual one. See [[usos-de-uml|uses of UML]].'

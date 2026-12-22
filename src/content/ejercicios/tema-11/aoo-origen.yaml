@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-orientado-a-objetos
+enunciado:
+  es: ¿Verdadero o falso? La orientación a objetos nació para analizar problemas, y luego se aplicó a
+    la programación.
+  en: True or false? Object orientation was born for analysing problems, and was later applied to programming.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué vino primero?
+  en: What came first?
+explicacion:
+  es: La orientación a objetos nació para programar; pronto se vio que la misma idea servía para el [[analisis-orientado-a-objetos|análisis]].
+  en: Object orientation was born for programming; soon the same idea proved useful for [[analisis-orientado-a-objetos|analysis]].

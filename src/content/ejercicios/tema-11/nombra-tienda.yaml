@@ -1,0 +1,72 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: Según el diagrama, ¿qué es cierto de las descripciones escritas de los casos de uso?
+  en: According to the diagram, what is true of the use cases' written descriptions?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Tienda en línea|Online shop
+    actores:
+      cliente:
+        nombre: Cliente|Customer
+    casos:
+      regalo:
+        nombre: Envolver para regalo|Gift-wrap
+      pedido:
+        nombre: Hacer un pedido|Place an order
+      mis:
+        nombre: Ver mis pedidos|See my orders
+      valorar:
+        nombre: Valorar un pedido|Rate an order
+    relaciones:
+    - actor: cliente
+      caso: pedido
+    - actor: cliente
+      caso: mis
+    - de: regalo
+      a: pedido
+      tipo: extend
+      condicion: es un regalo|it is a gift
+    - de: valorar
+      a: mis
+      tipo: extend
+opciones:
+- texto:
+    es: '"Envolver para regalo" nombra a "Hacer un pedido"'
+    en: '"Gift-wrap" names "Place an order"'
+  correcta: true
+  porque:
+    es: 'Lo extiende: dice dónde se engancha.'
+    en: 'It extends it: it says where it hooks in.'
+- texto:
+    es: '"Valorar un pedido" nombra a "Ver mis pedidos"'
+    en: '"Rate an order" names "See my orders"'
+  correcta: true
+  porque:
+    es: 'Lo extiende: dice dónde se engancha.'
+    en: 'It extends it: it says where it hooks in.'
+- texto:
+    es: '"Hacer un pedido" nombra a "Envolver para regalo"'
+    en: '"Place an order" names "Gift-wrap"'
+  porque:
+    es: El original no nombra a quien lo extiende.
+    en: The original does not name its extender.
+- texto:
+    es: '"Ver mis pedidos" nombra a "Valorar un pedido"'
+    en: '"See my orders" names "Rate an order"'
+  porque:
+    es: El original no nombra a quien lo extiende.
+    en: The original does not name its extender.
+pistas:
+- es: Las flechas van del caso que depende al que no.
+  en: The arrows go from the dependent case to the other one.
+explicacion:
+  es: 'En la [[inclusion-de-casos-de-uso|inclusión]] y en la [[extension-de-casos-de-uso|extensión]],
+    la flecha sale del caso que nombra al otro: el que incluye o el que extiende.'
+  en: 'In [[inclusion-de-casos-de-uso|inclusion]] and [[extension-de-casos-de-uso|extension]], the arrow
+    leaves the case that names the other: the includer or the extender.'

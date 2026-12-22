@@ -1,0 +1,96 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+- generalizacion-de-actores
+enunciado:
+  es: Según el diagrama, ¿en qué casos de uso participa "Socio"?
+  en: According to the diagram, which use cases does "Member" take part in?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Escuela de verano|Summer school
+    actores:
+      vecino:
+        nombre: Vecino|Resident
+      socio:
+        nombre: Socio|Member
+      monitor:
+        nombre: Monitor|Instructor
+        lado: derecha
+      coord:
+        nombre: Coordinadora|Coordinator
+        lado: derecha
+      pasarela:
+        nombre: Pasarela de pago|Payment gateway
+        lado: derecha
+    casos:
+      consultar:
+        nombre: Consultar los cursos|View the courses
+      inscribirse:
+        nombre: Inscribirse en un curso|Enrol in a course
+      baja:
+        nombre: Darse de baja de un curso|Drop a course
+      lista:
+        nombre: Pasar lista|Take attendance
+      gestionar:
+        nombre: Gestionar los cursos|Manage the courses
+    relaciones:
+    - actor: vecino
+      caso: consultar
+    - actor: socio
+      caso: inscribirse
+    - actor: socio
+      caso: baja
+    - actor: pasarela
+      caso: inscribirse
+    - actor: monitor
+      caso: lista
+    - actor: coord
+      caso: gestionar
+    jerarquias:
+    - general: vecino
+      especificas:
+      - socio
+opciones:
+- texto:
+    es: Gestionar los cursos
+    en: Manage the courses
+  porque:
+    es: No lo une ninguna línea con "Socio" ni con "Vecino".
+    en: No line joins it to "Member" or "Resident".
+- texto:
+    es: Consultar los cursos
+    en: View the courses
+  correcta: true
+  porque:
+    es: 'Lo hereda: es un tipo de "Vecino", unido a este caso.'
+    en: 'Inherited: it is a kind of "Resident", linked to this case.'
+- texto:
+    es: Inscribirse en un curso
+    en: Enrol in a course
+  correcta: true
+  porque:
+    es: Una línea lo une con él.
+    en: A line joins it to it.
+- texto:
+    es: Darse de baja de un curso
+    en: Drop a course
+  correcta: true
+  porque:
+    es: Una línea lo une con él.
+    en: A line joins it to it.
+- texto:
+    es: Pasar lista
+    en: Take attendance
+  porque:
+    es: No lo une ninguna línea con "Socio" ni con "Vecino".
+    en: No line joins it to "Member" or "Resident".
+pistas:
+- es: ¿Qué líneas salen de él? ¿Y del actor del que es un tipo?
+  en: Which lines leave it? And the actor it is a kind of?
+explicacion:
+  es: Un actor participa en los casos de uso con los que lo une una línea y, por la [[generalizacion-de-actores|generalización]],
+    en los del actor general del que es un tipo.
+  en: An actor takes part in the use cases a line joins it to and, through [[generalizacion-de-actores|generalisation]],
+    in those of the general actor it is a kind of.

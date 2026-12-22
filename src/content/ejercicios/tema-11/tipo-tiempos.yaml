@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-diagramas-uml
+enunciado:
+  es: ¿De qué grupo es el diagrama de tiempos?
+  en: Which group does the timing diagram belong to?
+opciones:
+- texto:
+    es: Comportamiento
+    en: Behaviour
+  correcta: true
+  porque:
+    es: Es uno de los de interacción.
+    en: It is one of the interaction ones.
+- texto:
+    es: Estructura
+    en: Structure
+  porque:
+    es: Uno de estructura dice qué hay.
+    en: A structure one says what there is.
+pistas:
+- es: ¿Dice qué hay o qué pasa?
+  en: Does it say what there is or what happens?
+explicacion:
+  es: 'UML 2.5 tiene catorce [[tipos-de-diagramas-uml|tipos de diagrama]]: siete de estructura (qué hay)
+    y siete de comportamiento (qué pasa).'
+  en: 'UML 2.5 has fourteen [[tipos-de-diagramas-uml|diagram types]]: seven of structure (what there is)
+    and seven of behaviour (what happens).'

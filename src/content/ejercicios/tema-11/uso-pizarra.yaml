@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- usos-de-uml
+enunciado:
+  es: ¿Cómo se está usando UML? En una reunión, alguien dibuja en la pizarra tres clases para explicar
+    una idea, y luego se borra.
+  en: How is UML being used? In a meeting, someone draws three classes on the whiteboard to explain an
+    idea, then it is erased.
+opciones:
+- texto:
+    es: Como lenguaje
+    en: As a language
+  porque:
+    es: Como lenguaje, el código se genera solo.
+    en: As a language, the code is generated automatically.
+- texto:
+    es: Como boceto
+    en: As a sketch
+  correcta: true
+  porque:
+    es: Rápido y solo con lo que importa.
+    en: Quick and only with what matters.
+- texto:
+    es: Como plano
+    en: As a blueprint
+  porque:
+    es: Un plano es detallado y completo.
+    en: A blueprint is detailed and complete.
+pistas:
+- es: ¿Cuánto detalle tiene? ¿Se genera el código solo?
+  en: How much detail? Is the code generated?
+explicacion:
+  es: 'Hay tres [[usos-de-uml|usos de UML]] según el detalle: boceto, plano y lenguaje de programación.'
+  en: 'There are three [[usos-de-uml|uses of UML]] by detail: sketch, blueprint and programming language.'

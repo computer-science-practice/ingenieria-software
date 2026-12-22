@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-de-actores
+enunciado:
+  es: ¿Cómo se dibuja que un socio es un tipo de vecino?
+  en: How is it drawn that a member is a kind of resident?
+opciones:
+- texto:
+    es: Una línea normal entre los dos
+    en: A plain line between them
+  porque:
+    es: Eso une actor y caso.
+    en: That joins actor and case.
+- texto:
+    es: Flecha de punta hueca de Vecino a Socio
+    en: Hollow-headed arrow from Resident to Member
+  porque:
+    es: Va al revés.
+    en: It is reversed.
+- texto:
+    es: Flecha de punta hueca de Socio a Vecino
+    en: Hollow-headed arrow from Member to Resident
+  correcta: true
+  porque:
+    es: Del específico al general.
+    en: From specific to general.
+- texto:
+    es: Una línea discontinua con <<include>>
+    en: A dashed line with <<include>>
+  porque:
+    es: Eso une casos de uso.
+    en: That joins use cases.
+pistas:
+- es: Como la herencia entre clases.
+  en: Like inheritance between classes.
+explicacion:
+  es: La [[generalizacion-de-actores|generalización]] es una flecha con punta triangular hueca que va
+    del actor específico al general.
+  en: '[[generalizacion-de-actores|Generalisation]] is a hollow triangle-headed arrow from the specific
+    actor to the general one.'

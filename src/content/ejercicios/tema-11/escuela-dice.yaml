@@ -1,0 +1,87 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: ¿Qué se puede saber con este diagrama?
+  en: What can be known from this diagram?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Escuela de verano|Summer school
+    actores:
+      vecino:
+        nombre: Vecino|Resident
+      socio:
+        nombre: Socio|Member
+      monitor:
+        nombre: Monitor|Instructor
+        lado: derecha
+      coord:
+        nombre: Coordinadora|Coordinator
+        lado: derecha
+      pasarela:
+        nombre: Pasarela de pago|Payment gateway
+        lado: derecha
+    casos:
+      consultar:
+        nombre: Consultar los cursos|View the courses
+      inscribirse:
+        nombre: Inscribirse en un curso|Enrol in a course
+      baja:
+        nombre: Darse de baja de un curso|Drop a course
+      lista:
+        nombre: Pasar lista|Take attendance
+      gestionar:
+        nombre: Gestionar los cursos|Manage the courses
+    relaciones:
+    - actor: vecino
+      caso: consultar
+    - actor: socio
+      caso: inscribirse
+    - actor: socio
+      caso: baja
+    - actor: pasarela
+      caso: inscribirse
+    - actor: monitor
+      caso: lista
+    - actor: coord
+      caso: gestionar
+    jerarquias:
+    - general: vecino
+      especificas:
+      - socio
+opciones:
+- texto:
+    es: El monitor puede consultar los cursos
+    en: The instructor can view the courses
+  porque:
+    es: No es un tipo de vecino ni está unido al caso.
+    en: It is not a kind of resident nor linked to the case.
+- texto:
+    es: La pasarela de pago interviene en las inscripciones
+    en: The payment gateway takes part in enrolments
+  correcta: true
+  porque:
+    es: Una línea la une con ese caso.
+    en: A line joins it to that case.
+- texto:
+    es: Qué pasa si el curso está lleno
+    en: What happens if the course is full
+  porque:
+    es: El diagrama no cuenta el comportamiento.
+    en: The diagram does not tell the behaviour.
+- texto:
+    es: Antes de inscribirse hay que consultar los cursos
+    en: Before enrolling, courses must be viewed
+  porque:
+    es: La posición no indica el orden.
+    en: Position does not show order.
+pistas:
+- es: El diagrama es un mapa, no una historia.
+  en: The diagram is a map, not a story.
+explicacion:
+  es: El [[diagrama-de-casos-de-uso|diagrama de casos de uso]] dice qué casos ofrece el sistema y quién
+    participa en cada uno, pero nada del comportamiento ni del orden.
+  en: The [[diagrama-de-casos-de-uso|use case diagram]] says which cases the system offers and who takes
+    part in each, but nothing of behaviour or order.

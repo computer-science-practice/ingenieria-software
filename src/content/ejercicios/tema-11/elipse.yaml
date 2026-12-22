@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: En un diagrama de casos de uso, ¿cómo se dibuja un caso de uso?
+  en: In a use case diagram, how is a use case drawn?
+opciones:
+- texto:
+    es: Como una elipse con su nombre
+    en: As an ellipse with its name
+  correcta: true
+  porque:
+    es: El mismo nombre que en el texto.
+    en: The same name as in the text.
+- texto:
+    es: Como un rectángulo
+    en: As a rectangle
+  porque:
+    es: El rectángulo es la frontera.
+    en: The rectangle is the boundary.
+- texto:
+    es: Como un monigote
+    en: As a stick figure
+  porque:
+    es: Así se dibujan los actores.
+    en: That is how actors are drawn.
+- texto:
+    es: Como una flecha discontinua
+    en: As a dashed arrow
+  porque:
+    es: Así van inclusión y extensión.
+    en: That is how inclusion and extension go.
+pistas:
+- es: Una forma redondeada.
+  en: A rounded shape.
+explicacion:
+  es: En el [[diagrama-de-casos-de-uso|diagrama de casos de uso]], los actores son monigotes, los casos,
+    elipses, y una línea une un actor con los casos en que participa.
+  en: In the [[diagrama-de-casos-de-uso|use case diagram]], actors are stick figures, cases ellipses,
+    and a line joins an actor to the cases it takes part in.

@@ -1,0 +1,88 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-casos-de-uso
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: Según el diagrama, ¿qué es cierto de las descripciones escritas de los casos de uso?
+  en: According to the diagram, what is true of the use cases' written descriptions?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Gimnasio|Gym
+    actores:
+      socio:
+        nombre: Socio|Member
+    casos:
+      espera:
+        nombre: Esperar una plaza|Wait for a place
+      clase:
+        nombre: Reservar una clase|Book a class
+      cuota:
+        nombre: Pagar con tarjeta|Pay by card
+      bono:
+        nombre: Comprar un bono|Buy a pass
+    relaciones:
+    - actor: socio
+      caso: clase
+    - actor: socio
+      caso: bono
+    - de: clase
+      a: cuota
+      tipo: include
+    - de: bono
+      a: cuota
+      tipo: include
+    - de: espera
+      a: clase
+      tipo: extend
+      condicion: clase llena|class full
+opciones:
+- texto:
+    es: '"Reservar una clase" nombra a "Pagar con tarjeta"'
+    en: '"Book a class" names "Pay by card"'
+  correcta: true
+  porque:
+    es: 'Lo incluye: lo nombra como un paso.'
+    en: 'It includes it: it names it as a step.'
+- texto:
+    es: '"Pagar con tarjeta" nombra a "Reservar una clase"'
+    en: '"Pay by card" names "Book a class"'
+  porque:
+    es: El incluido no nombra a quien lo incluye.
+    en: The included case does not name its includer.
+- texto:
+    es: '"Reservar una clase" nombra a "Esperar una plaza"'
+    en: '"Book a class" names "Wait for a place"'
+  porque:
+    es: El original no nombra a quien lo extiende.
+    en: The original does not name its extender.
+- texto:
+    es: '"Comprar un bono" nombra a "Pagar con tarjeta"'
+    en: '"Buy a pass" names "Pay by card"'
+  correcta: true
+  porque:
+    es: 'Lo incluye: lo nombra como un paso.'
+    en: 'It includes it: it names it as a step.'
+- texto:
+    es: '"Esperar una plaza" nombra a "Reservar una clase"'
+    en: '"Wait for a place" names "Book a class"'
+  correcta: true
+  porque:
+    es: 'Lo extiende: dice dónde se engancha.'
+    en: 'It extends it: it says where it hooks in.'
+- texto:
+    es: '"Pagar con tarjeta" nombra a "Comprar un bono"'
+    en: '"Pay by card" names "Buy a pass"'
+  porque:
+    es: El incluido no nombra a quien lo incluye.
+    en: The included case does not name its includer.
+pistas:
+- es: Las flechas van del caso que depende al que no.
+  en: The arrows go from the dependent case to the other one.
+explicacion:
+  es: 'En la [[inclusion-de-casos-de-uso|inclusión]] y en la [[extension-de-casos-de-uso|extensión]],
+    la flecha sale del caso que nombra al otro: el que incluye o el que extiende.'
+  en: 'In [[inclusion-de-casos-de-uso|inclusion]] and [[extension-de-casos-de-uso|extension]], the arrow
+    leaves the case that names the other: the includer or the extender.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: ¿Qué no puede decir un diagrama de casos de uso?
+  en: What can a use case diagram not say?
+opciones:
+- texto:
+    es: Qué casos ofrece el sistema
+    en: Which cases the system offers
+  porque:
+    es: Es justo lo que muestra.
+    en: It is just what it shows.
+- texto:
+    es: Qué caso incluye a otro
+    en: Which case includes another
+  porque:
+    es: Lo dicen las flechas.
+    en: The arrows say it.
+- texto:
+    es: Qué actores participan en cada caso
+    en: Which actors take part in each case
+  porque:
+    es: Lo dicen las líneas.
+    en: The lines say it.
+- texto:
+    es: Qué pasa si falla el pago
+    en: What happens if payment fails
+  correcta: true
+  porque:
+    es: No cuenta el comportamiento.
+    en: It does not tell behaviour.
+pistas:
+- es: Mapa, no historia.
+  en: Map, not story.
+explicacion:
+  es: El [[diagrama-de-casos-de-uso|diagrama de casos de uso]] da el mapa de lo que el sistema ofrece,
+    pero no dice nada del comportamiento.
+  en: The [[diagrama-de-casos-de-uso|use case diagram]] gives the map of what the system offers, but nothing
+    of behaviour.

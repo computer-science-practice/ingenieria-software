@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-de-casos-de-uso
+enunciado:
+  es: Un sistema tiene sesenta casos de uso y cinco actores. ¿Qué se recomienda?
+  en: A system has sixty use cases and five actors. What is recommended?
+opciones:
+- texto:
+    es: Un único diagrama con todos
+    en: A single diagram with all
+  porque:
+    es: Sería enorme.
+    en: It would be huge.
+- texto:
+    es: Un diagrama por caso de uso
+    en: One diagram per use case
+  porque:
+    es: Serían demasiados y no darían el mapa.
+    en: Too many, and no map.
+- texto:
+    es: Varios, cada uno con un criterio
+    en: Several, each with a criterion
+  correcta: true
+  porque:
+    es: Uno por actor, por caso general…
+    en: One per actor, per summary case…
+- texto:
+    es: No dibujar ninguno
+    en: Draw none
+  porque:
+    es: El mapa ayuda.
+    en: The map helps.
+pistas:
+- es: Un diagrama enorme no se lee.
+  en: A huge diagram cannot be read.
+explicacion:
+  es: 'El [[modelo-de-casos-de-uso|modelo de casos de uso]] no necesita un único diagrama enorme: es mejor
+    varios, cada uno con un criterio.'
+  en: 'The [[modelo-de-casos-de-uso|use case model]] does not need a single huge diagram: several, each
+    with a criterion, are better.'

@@ -1,0 +1,74 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+- generalizacion-de-actores
+enunciado:
+  es: Según el diagrama, ¿qué actores participan en "Consultar el menú"?
+  en: According to the diagram, which actors take part in "View the menu"?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Comedor escolar|School canteen
+    actores:
+      familia:
+        nombre: Familia|Family
+      cocina:
+        nombre: Cocina|Kitchen
+        lado: derecha
+      direccion:
+        nombre: Dirección|Head office
+        lado: derecha
+    casos:
+      menu:
+        nombre: Consultar el menú|View the menu
+      apuntar:
+        nombre: Apuntar a un día suelto|Book a single day
+      alergia:
+        nombre: Avisar de una alergia|Report an allergy
+      comensales:
+        nombre: Ver los comensales|See the diners
+      publicar:
+        nombre: Publicar el menú|Publish the menu
+    relaciones:
+    - actor: familia
+      caso: menu
+    - actor: familia
+      caso: apuntar
+    - actor: familia
+      caso: alergia
+    - actor: cocina
+      caso: comensales
+    - actor: cocina
+      caso: menu
+    - actor: direccion
+      caso: publicar
+opciones:
+- texto:
+    es: Dirección
+    en: Head office
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+- texto:
+    es: Cocina
+    en: Kitchen
+  correcta: true
+  porque:
+    es: Una línea lo une con el caso.
+    en: A line joins it to the case.
+- texto:
+    es: Familia
+    en: Family
+  correcta: true
+  porque:
+    es: Una línea lo une con el caso.
+    en: A line joins it to the case.
+pistas:
+- es: Mira las líneas y las flechas de generalización.
+  en: Look at the lines and the generalisation arrows.
+explicacion:
+  es: Un actor participa en los casos de uso con los que lo une una línea y, por la [[generalizacion-de-actores|generalización]],
+    en los del actor general del que es un tipo.
+  en: An actor takes part in the use cases a line joins it to and, through [[generalizacion-de-actores|generalisation]],
+    in those of the general actor it is a kind of.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: ¿Qué significa una línea entre un actor y un caso de uso?
+  en: What does a line between an actor and a use case mean?
+opciones:
+- texto:
+    es: Que el actor participa en el caso
+    en: That the actor takes part in the case
+  correcta: true
+  porque:
+    es: Como principal o de apoyo.
+    en: As primary or supporting.
+- texto:
+    es: Que el actor es parte del sistema
+    en: That the actor is part of the system
+  porque:
+    es: Los actores están fuera.
+    en: Actors are outside.
+- texto:
+    es: Que el actor lo hace el primero
+    en: That the actor does it first
+  porque:
+    es: No dice orden.
+    en: It shows no order.
+- texto:
+    es: Que el actor es el actor principal
+    en: That the actor is the primary actor
+  porque:
+    es: También puede ser de apoyo.
+    en: It can also be supporting.
+pistas:
+- es: Principal o de apoyo.
+  en: Primary or supporting.
+explicacion:
+  es: En el [[diagrama-de-casos-de-uso|diagrama de casos de uso]], la línea une a un actor con los casos
+    en que participa, como principal o de apoyo.
+  en: In the [[diagrama-de-casos-de-uso|use case diagram]], the line joins an actor to the cases it takes
+    part in, as primary or supporting.

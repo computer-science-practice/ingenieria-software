@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-casos-de-uso
+- nivel-de-objetivo
+enunciado:
+  es: Un diagrama tiene "Reservar una pista", "Anular una reserva" y "Elegir la franja en el calendario".
+    ¿Qué se le puede reprochar?
+  en: A diagram has "Book a court", "Cancel a booking" and "Choose the slot on the calendar". What can
+    be criticised?
+opciones:
+- texto:
+    es: Los tres deberían ser de nivel general
+    en: All three should be summary level
+  porque:
+    es: El normal es el de usuario.
+    en: The usual one is user level.
+- texto:
+    es: Mezcla niveles de objetivo
+    en: It mixes goal levels
+  correcta: true
+  porque:
+    es: Hay uno de tarea entre los de usuario.
+    en: There is a subfunction among user ones.
+- texto:
+    es: 'Nada: se pueden mezclar sin más'
+    en: 'Nothing: they can be mixed freely'
+  porque:
+    es: Se entiende peor.
+    en: It is harder to understand.
+- texto:
+    es: Faltan los actores de apoyo
+    en: Supporting actors are missing
+  porque:
+    es: No es lo que falla.
+    en: That is not the flaw.
+pistas:
+- es: ¿De qué nivel es "Elegir la franja"?
+  en: What level is "Choose the slot"?
+explicacion:
+  es: Conviene que todos los casos de un [[diagrama-de-casos-de-uso|diagrama]] sean del mismo [[nivel-de-objetivo|nivel]],
+    normalmente el de usuario.
+  en: All cases in a [[diagrama-de-casos-de-uso|diagram]] should be of the same [[nivel-de-objetivo|level]],
+    usually user level.

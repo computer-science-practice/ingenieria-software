@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-de-casos-de-uso
+enunciado:
+  es: ¿Qué forma el modelo de casos de uso?
+  en: What makes up the use case model?
+opciones:
+- texto:
+    es: Actores, descripciones y diagramas
+    en: Actors, descriptions and diagrams
+  correcta: true
+  porque:
+    es: Todo junto.
+    en: All together.
+- texto:
+    es: Solo el diagrama de casos de uso
+    en: Only the use case diagram
+  porque:
+    es: Es una parte.
+    en: It is one part.
+- texto:
+    es: Solo las descripciones escritas
+    en: Only the written descriptions
+  porque:
+    es: Faltan los diagramas y los actores.
+    en: Diagrams and actors are missing.
+- texto:
+    es: El diagrama de clases del dominio
+    en: The domain class diagram
+  porque:
+    es: Es otro modelo.
+    en: It is another model.
+pistas:
+- es: Todo junto.
+  en: All together.
+explicacion:
+  es: El [[modelo-de-casos-de-uso|modelo de casos de uso]] es la lista de actores, las descripciones escritas
+    y los diagramas.
+  en: The [[modelo-de-casos-de-uso|use case model]] is the list of actors, the written descriptions and
+    the diagrams.

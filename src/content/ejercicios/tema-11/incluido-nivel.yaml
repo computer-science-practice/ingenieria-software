@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descomposicion-funcional-en-casos-de-uso
+enunciado:
+  es: '"Pagar con tarjeta" es de nivel más bajo que los casos que lo incluyen. ¿Cuándo se acepta dibujarlo
+    en el diagrama principal?'
+  en: '"Pay by card" is lower level than the cases that include it. When is drawing it in the main diagram
+    acceptable?'
+opciones:
+- texto:
+    es: Cuando aporta algo
+    en: When it adds something
+  correcta: true
+  porque:
+    es: Por ejemplo, que la pasarela solo participa en el pago.
+    en: E.g. that the gateway only takes part in payment.
+- texto:
+    es: 'Nunca: está prohibido'
+    en: 'Never: it is forbidden'
+  porque:
+    es: Se acepta si aporta.
+    en: It is accepted if it adds.
+- texto:
+    es: Solo si tiene extensiones
+    en: Only if it has extensions
+  porque:
+    es: No depende de eso.
+    en: It does not depend on that.
+- texto:
+    es: 'Siempre: los incluidos van siempre'
+    en: 'Always: included cases always go'
+  porque:
+    es: Si no aporta, mejor fuera.
+    en: If it adds nothing, better out.
+pistas:
+- es: ¿Qué gana el diagrama al mostrarlo?
+  en: What does the diagram gain by showing it?
+explicacion:
+  es: Mezclar niveles va contra la idea del diagrama; se acepta cuando aporta algo, y si no, el incluido
+    se deja fuera. Ver [[descomposicion-funcional-en-casos-de-uso|descomposición funcional]].
+  en: Mixing levels goes against the diagram's idea; it is accepted when it adds something, otherwise
+    the included case is left out. See [[descomposicion-funcional-en-casos-de-uso|functional decomposition]].

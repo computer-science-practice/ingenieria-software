@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-de-casos-de-uso
+enunciado:
+  es: ¿Verdadero o falso? Si "Reservar una pista" aparece en cuatro diagramas, su descripción está repetida
+    cuatro veces en el modelo.
+  en: True or false? If "Book a court" appears in four diagrams, its description is repeated four times
+    in the model.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dónde está la descripción?
+  en: Where is the description?
+explicacion:
+  es: En el [[modelo-de-casos-de-uso|modelo de casos de uso]], un caso puede salir en varios diagramas,
+    pero su descripción está en un solo sitio.
+  en: In the [[modelo-de-casos-de-uso|use case model]], a case can appear in several diagrams, but its
+    description is in one place.

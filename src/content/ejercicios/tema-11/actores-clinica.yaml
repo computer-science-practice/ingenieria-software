@@ -1,0 +1,84 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-casos-de-uso
+- generalizacion-de-actores
+enunciado:
+  es: Según el diagrama, ¿qué actores participan en "Ver la agenda"?
+  en: According to the diagram, which actors take part in "See the schedule"?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Citas de la clínica|Clinic appointments
+    actores:
+      cliente:
+        nombre: Cliente|Client
+      recepcion:
+        nombre: Recepción|Reception
+      empleado:
+        nombre: Empleado|Employee
+        lado: derecha
+      vete:
+        nombre: Veterinaria|Vet
+        lado: derecha
+    casos:
+      pedir:
+        nombre: Pedir una cita|Book an appointment
+      anular:
+        nombre: Anular una cita|Cancel an appointment
+      cobrar:
+        nombre: Cobrar la visita|Charge for a visit
+      agenda:
+        nombre: Ver la agenda|See the schedule
+      consulta:
+        nombre: Anotar la visita|Record a visit
+    relaciones:
+    - actor: cliente
+      caso: pedir
+    - actor: cliente
+      caso: anular
+    - actor: empleado
+      caso: agenda
+    - actor: vete
+      caso: consulta
+    - actor: recepcion
+      caso: cobrar
+    jerarquias:
+    - general: empleado
+      especificas:
+      - vete
+opciones:
+- texto:
+    es: Veterinaria
+    en: Vet
+  correcta: true
+  porque:
+    es: Es un tipo de "Empleado", que está unido al caso.
+    en: It is a kind of "Employee", which is linked to the case.
+- texto:
+    es: Recepción
+    en: Reception
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+- texto:
+    es: Empleado
+    en: Employee
+  correcta: true
+  porque:
+    es: Una línea lo une con el caso.
+    en: A line joins it to the case.
+- texto:
+    es: Cliente
+    en: Client
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+pistas:
+- es: Mira las líneas y las flechas de generalización.
+  en: Look at the lines and the generalisation arrows.
+explicacion:
+  es: Un actor participa en los casos de uso con los que lo une una línea y, por la [[generalizacion-de-actores|generalización]],
+    en los del actor general del que es un tipo.
+  en: An actor takes part in the use cases a line joins it to and, through [[generalizacion-de-actores|generalisation]],
+    in those of the general actor it is a kind of.

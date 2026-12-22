@@ -1,0 +1,86 @@
+tipo: test
+dificultad: alta
+conceptos:
+- frontera-del-sistema
+enunciado:
+  es: Si este diagrama se dibujara con ámbito de organización, con la clínica entera dentro del rectángulo,
+    ¿qué actores dejarían de serlo?
+  en: If this diagram were drawn with organisation scope, with the whole clinic inside the rectangle,
+    which actors would no longer be actors?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Citas de la clínica|Clinic appointments
+    actores:
+      cliente:
+        nombre: Cliente|Client
+      recepcion:
+        nombre: Recepción|Reception
+      empleado:
+        nombre: Empleado|Employee
+        lado: derecha
+      vete:
+        nombre: Veterinaria|Vet
+        lado: derecha
+    casos:
+      pedir:
+        nombre: Pedir una cita|Book an appointment
+      anular:
+        nombre: Anular una cita|Cancel an appointment
+      cobrar:
+        nombre: Cobrar la visita|Charge for a visit
+      agenda:
+        nombre: Ver la agenda|See the schedule
+      consulta:
+        nombre: Anotar la visita|Record a visit
+    relaciones:
+    - actor: cliente
+      caso: pedir
+    - actor: cliente
+      caso: anular
+    - actor: empleado
+      caso: agenda
+    - actor: vete
+      caso: consulta
+    - actor: recepcion
+      caso: cobrar
+    jerarquias:
+    - general: empleado
+      especificas:
+      - vete
+opciones:
+- texto:
+    es: Recepción
+    en: Reception
+  correcta: true
+  porque:
+    es: Es parte de la clínica.
+    en: It is part of the clinic.
+- texto:
+    es: Empleado
+    en: Employee
+  correcta: true
+  porque:
+    es: Es parte de la clínica.
+    en: It is part of the clinic.
+- texto:
+    es: Veterinaria
+    en: Vet
+  correcta: true
+  porque:
+    es: Es parte de la clínica.
+    en: It is part of the clinic.
+- texto:
+    es: Cliente
+    en: Client
+  porque:
+    es: 'Sigue fuera: no es de la clínica.'
+    en: 'It stays outside: it is not the clinic''s.'
+pistas:
+- es: ¿Quién trabaja en la clínica?
+  en: Who works at the clinic?
+explicacion:
+  es: La [[frontera-del-sistema|frontera del sistema]] dice qué queda dentro; con ámbito de organización,
+    quien trabaja en ella está dentro y no es actor.
+  en: The [[frontera-del-sistema|system boundary]] says what is inside; with organisation scope, those
+    who work there are inside and are not actors.

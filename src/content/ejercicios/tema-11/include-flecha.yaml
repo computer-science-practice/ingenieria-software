@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+- inclusion-de-casos-de-uso
+enunciado:
+  es: '"Reservar una pista" incluye "Pagar con tarjeta". ¿Cómo se dibuja?'
+  en: '"Book a court" includes "Pay by card". How is it drawn?'
+opciones:
+- texto:
+    es: Discontinua de Reservar a Pagar, con <<extend>>
+    en: Dashed from Book to Pay, with <<extend>>
+  porque:
+    es: No es una extensión.
+    en: It is not an extension.
+- texto:
+    es: Discontinua de Pagar a Reservar, con <<include>>
+    en: Dashed from Pay to Book, with <<include>>
+  porque:
+    es: Va al revés.
+    en: It is reversed.
+- texto:
+    es: Discontinua de Reservar a Pagar, con <<include>>
+    en: Dashed from Book to Pay, with <<include>>
+  correcta: true
+  porque:
+    es: Del que incluye al incluido.
+    en: From includer to included.
+- texto:
+    es: Una línea normal entre los dos
+    en: A plain line between them
+  porque:
+    es: Eso une actor y caso.
+    en: That joins actor and case.
+pistas:
+- es: La flecha va del que depende.
+  en: The arrow leaves the dependent one.
+explicacion:
+  es: La [[inclusion-de-casos-de-uso|inclusión]] se dibuja con una flecha discontinua y <<include>>, del
+    caso que incluye al incluido. Ver [[diagrama-de-casos-de-uso|diagrama de casos de uso]].
+  en: '[[inclusion-de-casos-de-uso|Inclusion]] is drawn with a dashed arrow and <<include>>, from includer
+    to included. See [[diagrama-de-casos-de-uso|use case diagram]].'

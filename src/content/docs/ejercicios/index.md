@@ -24,3 +24,7 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 8. [Valorar, priorizar y elegir](tema-8/) · [examen](tema-8/examen/)
 9. [Escribir requisitos e historias de usuario](tema-9/) · [examen](tema-9/examen/)
 10. [Casos de uso](tema-10/) · [examen](tema-10/examen/)
+
+## Modelar el comportamiento
+
+11. [Diagramas de casos de uso](tema-11/) · [examen](tema-11/examen/)

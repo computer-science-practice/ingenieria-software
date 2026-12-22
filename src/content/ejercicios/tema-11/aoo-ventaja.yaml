@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-orientado-a-objetos
+enunciado:
+  es: ¿Qué ventaja tiene analizar con objetos?
+  en: What is the advantage of analysing with objects?
+opciones:
+- texto:
+    es: Que el programa sale solo del análisis
+    en: That the program comes straight from analysis
+  porque:
+    es: Eso no lo da el análisis.
+    en: Analysis does not give that.
+- texto:
+    es: La continuidad del análisis al programa
+    en: Continuity from analysis to program
+  correcta: true
+  porque:
+    es: Los mismos nombres en los dos.
+    en: The same names in both.
+- texto:
+    es: Que no hace falta escribir requisitos
+    en: That no requirements need writing
+  porque:
+    es: Se siguen escribiendo.
+    en: They are still written.
+- texto:
+    es: Que no hace falta hablar con los usuarios
+    en: That users need not be consulted
+  porque:
+    es: Sí hace falta.
+    en: They must be.
+pistas:
+- es: Pista en el análisis, Pista en el código.
+  en: Court in the analysis, Court in the code.
+explicacion:
+  es: 'La ventaja del [[analisis-orientado-a-objetos|análisis orientado a objetos]] es la continuidad:
+    pasar del análisis al programa, y luego cambiarlo, es más directo.'
+  en: 'The advantage of [[analisis-orientado-a-objetos|object-oriented analysis]] is continuity: going
+    from analysis to program, and later changing it, is more direct.'

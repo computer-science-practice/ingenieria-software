@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- generalizacion-de-actores
+enunciado:
+  es: Socio es un tipo de Vecino. ¿Qué es cierto?
+  en: Member is a kind of Resident. What is true?
+opciones:
+- texto:
+    es: Socio y vecino hacen lo mismo
+    en: Member and resident do the same
+  porque:
+    es: El socio hace más.
+    en: The member does more.
+- texto:
+    es: No comparten nada
+    en: They share nothing
+  porque:
+    es: Comparten lo del vecino.
+    en: They share the resident's.
+- texto:
+    es: El vecino puede hacer todo lo del socio
+    en: The resident can do everything the member can
+  porque:
+    es: La herencia no sube.
+    en: Inheritance does not go up.
+- texto:
+    es: El socio puede hacer todo lo del vecino
+    en: The member can do everything the resident can
+  correcta: true
+  porque:
+    es: Y además lo suyo.
+    en: And also its own.
+pistas:
+- es: ¿Quién hereda de quién?
+  en: Who inherits from whom?
+explicacion:
+  es: Con la [[generalizacion-de-actores|generalización]], todo lo que puede hacer el actor general lo
+    puede hacer el específico, y además lo suyo.
+  en: With [[generalizacion-de-actores|generalisation]], all the general actor can do the specific one
+    can, plus its own.

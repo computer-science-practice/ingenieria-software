@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: ¿Qué relación hay entre el diagrama de casos de uso y las descripciones escritas?
+  en: What is the relationship between the use case diagram and the written descriptions?
+opciones:
+- texto:
+    es: El diagrama las complementa
+    en: The diagram complements them
+  correcta: true
+  porque:
+    es: Da el mapa; el texto, el comportamiento.
+    en: It gives the map; the text, the behaviour.
+- texto:
+    es: El diagrama las sustituye
+    en: The diagram replaces them
+  porque:
+    es: No dice nada del comportamiento.
+    en: It says nothing of behaviour.
+- texto:
+    es: No tienen relación
+    en: They are unrelated
+  porque:
+    es: Usan los mismos nombres.
+    en: They use the same names.
+- texto:
+    es: Las descripciones salen del diagrama
+    en: The descriptions come from the diagram
+  porque:
+    es: El diagrama no tiene esa información.
+    en: The diagram lacks that information.
+pistas:
+- es: ¿Dice el diagrama qué pasa si no hay franjas libres?
+  en: Does the diagram say what happens if there are no free slots?
+explicacion:
+  es: El [[diagrama-de-casos-de-uso|diagrama de casos de uso]] complementa la descripción escrita, pero
+    nunca la sustituye.
+  en: The [[diagrama-de-casos-de-uso|use case diagram]] complements the written description, but never
+    replaces it.

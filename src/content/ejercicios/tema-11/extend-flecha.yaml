@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: '"Compartir una reserva" extiende "Consultar mis reservas". ¿Cómo va la flecha?'
+  en: '"Share a booking" extends "Consult my bookings". How does the arrow go?'
+opciones:
+- texto:
+    es: 'Sin flecha: una línea normal'
+    en: 'No arrow: a plain line'
+  porque:
+    es: Eso une actor y caso.
+    en: That joins actor and case.
+- texto:
+    es: De Consultar a Compartir, con <<include>>
+    en: From Consult to Share, with <<include>>
+  porque:
+    es: Así Consultar nombraría a Compartir.
+    en: Then Consult would name Share.
+- texto:
+    es: De Consultar a Compartir, con <<extend>>
+    en: From Consult to Share, with <<extend>>
+  porque:
+    es: Va al revés.
+    en: It is reversed.
+- texto:
+    es: De Compartir a Consultar, con <<extend>>
+    en: From Share to Consult, with <<extend>>
+  correcta: true
+  porque:
+    es: Del que extiende al original.
+    en: From extender to original.
+pistas:
+- es: La flecha sale del que depende.
+  en: The arrow leaves the dependent one.
+explicacion:
+  es: La [[extension-de-casos-de-uso|extensión]] se dibuja con <<extend>> del caso que extiende al original,
+    con la condición entre corchetes si se quiere. Ver [[diagrama-de-casos-de-uso|diagrama de casos de
+    uso]].
+  en: '[[extension-de-casos-de-uso|Extension]] is drawn with <<extend>> from extender to original, with
+    the condition in brackets if wanted. See [[diagrama-de-casos-de-uso|use case diagram]].'

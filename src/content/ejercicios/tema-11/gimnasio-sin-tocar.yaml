@@ -1,0 +1,75 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: Con el sistema del gimnasio ya escrito, ¿qué caso de uso del diagrama se podría haber añadido después
+    sin cambiar la descripción de ningún otro?
+  en: With the gym system already written, which use case in the diagram could have been added later without
+    changing any other's description?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Gimnasio|Gym
+    actores:
+      socio:
+        nombre: Socio|Member
+    casos:
+      espera:
+        nombre: Esperar una plaza|Wait for a place
+      clase:
+        nombre: Reservar una clase|Book a class
+      cuota:
+        nombre: Pagar con tarjeta|Pay by card
+      bono:
+        nombre: Comprar un bono|Buy a pass
+    relaciones:
+    - actor: socio
+      caso: clase
+    - actor: socio
+      caso: bono
+    - de: clase
+      a: cuota
+      tipo: include
+    - de: bono
+      a: cuota
+      tipo: include
+    - de: espera
+      a: clase
+      tipo: extend
+      condicion: clase llena|class full
+opciones:
+- texto:
+    es: Reservar una clase
+    en: Book a class
+  porque:
+    es: Nombra a "Pagar con tarjeta".
+    en: It names "Pay by card".
+- texto:
+    es: Pagar con tarjeta
+    en: Pay by card
+  porque:
+    es: Lo nombran los que lo incluyen.
+    en: Its includers name it.
+- texto:
+    es: Comprar un bono
+    en: Buy a pass
+  porque:
+    es: Nombra a "Pagar con tarjeta".
+    en: It names "Pay by card".
+- texto:
+    es: Esperar una plaza
+    en: Wait for a place
+  correcta: true
+  porque:
+    es: 'Extiende: el original no lo nombra.'
+    en: 'It extends: the original does not name it.'
+pistas:
+- es: ¿Qué relación deja intacto el caso original?
+  en: Which relationship leaves the original case untouched?
+explicacion:
+  es: La [[extension-de-casos-de-uso|extensión]] permite añadir comportamiento sin tocar el caso original,
+    que no la nombra.
+  en: '[[extension-de-casos-de-uso|Extension]] lets behaviour be added without touching the original case,
+    which does not name it.'

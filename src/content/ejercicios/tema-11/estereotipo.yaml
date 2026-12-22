@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-casos-de-uso
+- inclusion-de-casos-de-uso
+enunciado:
+  es: ¿Qué es <<include>> en un diagrama de casos de uso?
+  en: What is <<include>> in a use case diagram?
+opciones:
+- texto:
+    es: Un estereotipo
+    en: A stereotype
+  correcta: true
+  porque:
+    es: Una palabra entre << y >>.
+    en: A word between << and >>.
+- texto:
+    es: Un actor
+    en: An actor
+  porque:
+    es: Los actores son monigotes.
+    en: Actors are stick figures.
+- texto:
+    es: Una condición
+    en: A condition
+  porque:
+    es: Las condiciones van entre corchetes.
+    en: Conditions go in brackets.
+- texto:
+    es: Un caso de uso
+    en: A use case
+  porque:
+    es: Los casos son elipses.
+    en: Cases are ellipses.
+pistas:
+- es: Una palabra entre << y >>.
+  en: A word between << and >>.
+explicacion:
+  es: 'Las relaciones entre casos de uso son flechas discontinuas con un estereotipo: <<include>> o <<extend>>.
+    Ver [[diagrama-de-casos-de-uso|diagrama de casos de uso]] e [[inclusion-de-casos-de-uso|inclusión]].'
+  en: 'Relationships between use cases are dashed arrows with a stereotype: <<include>> or <<extend>>.
+    See [[diagrama-de-casos-de-uso|use case diagram]] and [[inclusion-de-casos-de-uso|inclusion]].'

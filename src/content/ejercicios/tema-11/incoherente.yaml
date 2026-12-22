@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-diagramas-uml
+enunciado:
+  es: ¿Por qué UML parece a veces poco coherente?
+  en: Why does UML sometimes seem inconsistent?
+opciones:
+- texto:
+    es: Nació de juntar varias notaciones
+    en: It came from merging several notations
+  correcta: true
+  porque:
+    es: Cada una con sus detalles.
+    en: Each with its details.
+- texto:
+    es: Lo hizo una sola persona con prisa
+    en: One person made it in a hurry
+  porque:
+    es: Lo hicieron varios.
+    en: Several made it.
+- texto:
+    es: Solo sirve para dibujar código
+    en: It only serves to draw code
+  porque:
+    es: Se usa también en el análisis.
+    en: It is also used in analysis.
+- texto:
+    es: No tiene ninguna norma escrita
+    en: It has no written standard
+  porque:
+    es: Es un estándar del OMG.
+    en: It is an OMG standard.
+pistas:
+- es: Booch, Rumbaugh, Jacobson.
+  en: Booch, Rumbaugh, Jacobson.
+explicacion:
+  es: UML junta notaciones de varios métodos; esa mezcla de orígenes explica que a veces parezca poco
+    coherente. Ver [[tipos-de-diagramas-uml|tipos de diagramas UML]].
+  en: UML merges notations from several methods; that mix of origins explains why it sometimes seems inconsistent.
+    See [[tipos-de-diagramas-uml|UML diagram types]].

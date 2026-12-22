@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- descomposicion-funcional-en-casos-de-uso
+enunciado:
+  es: En un diagrama, "Anular una reserva" incluye "Buscar la reserva", "Pulsar Anular" y "Devolver el
+    dinero". ¿Qué tiene de malo?
+  en: In a diagram, "Cancel a booking" includes "Find the booking", "Press Cancel" and "Refund the money".
+    What is wrong?
+opciones:
+- texto:
+    es: Que falta una extensión
+    en: That an extension is missing
+  porque:
+    es: El problema es otro.
+    en: The problem is another.
+- texto:
+    es: 'Nada: así el diagrama es más completo'
+    en: 'Nothing: the diagram is more complete'
+  porque:
+    es: Dice menos que el texto.
+    en: It says less than the text.
+- texto:
+    es: Parte el caso de uso en sus pasos
+    en: It splits the use case into its steps
+  correcta: true
+  porque:
+    es: Esos pasos van en el escenario.
+    en: Those steps go in the scenario.
+- texto:
+    es: Que las flechas deberían ser <<extend>>
+    en: That the arrows should be <<extend>>
+  porque:
+    es: Seguiría partiendo en pasos.
+    en: It would still split into steps.
+pistas:
+- es: ¿Qué nivel tiene "Pulsar Anular"?
+  en: What level is "Press Cancel"?
+explicacion:
+  es: Usar la inclusión para partir un caso en sus pasos es [[descomposicion-funcional-en-casos-de-uso|descomposición
+    funcional]], el error más habitual con estos diagramas.
+  en: Using inclusion to split a case into steps is [[descomposicion-funcional-en-casos-de-uso|functional
+    decomposition]], the most common mistake with these diagrams.

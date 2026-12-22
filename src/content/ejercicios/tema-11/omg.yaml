@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-diagramas-uml
+- analisis-orientado-a-objetos
+enunciado:
+  es: ¿Cómo se convirtió UML en un estándar abierto?
+  en: How did UML become an open standard?
+opciones:
+- texto:
+    es: Lo publicó un gobierno como ley
+    en: A government made it law
+  porque:
+    es: No fue así.
+    en: That is not how.
+- texto:
+    es: Nació como estándar desde el primer día
+    en: It was a standard from day one
+  porque:
+    es: Nació en una empresa.
+    en: It was born in a company.
+- texto:
+    es: Lo impuso un lenguaje de programación
+    en: A programming language imposed it
+  porque:
+    es: No fue así.
+    en: That is not how.
+- texto:
+    es: Lo adoptó el OMG en 1997
+    en: The OMG adopted it in 1997
+  correcta: true
+  porque:
+    es: Así cualquier empresa podía usarlo.
+    en: So any company could use it.
+pistas:
+- es: Un consorcio, a finales de los noventa.
+  en: A consortium, in the late nineties.
+explicacion:
+  es: UML juntó las notaciones de Booch, Rumbaugh y Jacobson en Rational, y en 1997 el OMG lo adoptó como
+    estándar abierto. Ver [[tipos-de-diagramas-uml|tipos de diagramas UML]].
+  en: UML merged Booch's, Rumbaugh's and Jacobson's notations at Rational, and in 1997 the OMG adopted
+    it as an open standard. See [[tipos-de-diagramas-uml|UML diagram types]].

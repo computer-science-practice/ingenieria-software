@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+enunciado:
+  es: ¿Verdadero o falso? En un diagrama de casos de uso, un caso dibujado más arriba se hace antes que
+    los de debajo.
+  en: True or false? In a use case diagram, a case drawn higher up is done before those below.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Tiene orden el diagrama?
+  en: Does the diagram have an order?
+explicacion:
+  es: En el [[diagrama-de-casos-de-uso|diagrama de casos de uso]], la posición de las elipses no significa
+    nada.
+  en: In the [[diagrama-de-casos-de-uso|use case diagram]], the position of the ellipses means nothing.

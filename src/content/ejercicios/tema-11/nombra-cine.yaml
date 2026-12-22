@@ -1,0 +1,88 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-casos-de-uso
+- inclusion-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: Según el diagrama, ¿qué es cierto de las descripciones escritas de los casos de uso?
+  en: According to the diagram, what is true of the use cases' written descriptions?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Cine|Cinema
+    actores:
+      cliente:
+        nombre: Cliente|Customer
+    casos:
+      cupon:
+        nombre: Usar un cupón|Use a coupon
+      comprar:
+        nombre: Comprar entradas|Buy tickets
+      pagar:
+        nombre: Pagar|Pay
+      abono:
+        nombre: Renovar el abono|Renew a pass
+    relaciones:
+    - actor: cliente
+      caso: comprar
+    - actor: cliente
+      caso: abono
+    - de: comprar
+      a: pagar
+      tipo: include
+    - de: abono
+      a: pagar
+      tipo: include
+    - de: cupon
+      a: comprar
+      tipo: extend
+      condicion: tiene un cupón|has a coupon
+opciones:
+- texto:
+    es: '"Pagar" nombra a "Comprar entradas"'
+    en: '"Pay" names "Buy tickets"'
+  porque:
+    es: El incluido no nombra a quien lo incluye.
+    en: The included case does not name its includer.
+- texto:
+    es: '"Usar un cupón" nombra a "Comprar entradas"'
+    en: '"Use a coupon" names "Buy tickets"'
+  correcta: true
+  porque:
+    es: 'Lo extiende: dice dónde se engancha.'
+    en: 'It extends it: it says where it hooks in.'
+- texto:
+    es: '"Renovar el abono" nombra a "Pagar"'
+    en: '"Renew a pass" names "Pay"'
+  correcta: true
+  porque:
+    es: 'Lo incluye: lo nombra como un paso.'
+    en: 'It includes it: it names it as a step.'
+- texto:
+    es: '"Pagar" nombra a "Renovar el abono"'
+    en: '"Pay" names "Renew a pass"'
+  porque:
+    es: El incluido no nombra a quien lo incluye.
+    en: The included case does not name its includer.
+- texto:
+    es: '"Comprar entradas" nombra a "Usar un cupón"'
+    en: '"Buy tickets" names "Use a coupon"'
+  porque:
+    es: El original no nombra a quien lo extiende.
+    en: The original does not name its extender.
+- texto:
+    es: '"Comprar entradas" nombra a "Pagar"'
+    en: '"Buy tickets" names "Pay"'
+  correcta: true
+  porque:
+    es: 'Lo incluye: lo nombra como un paso.'
+    en: 'It includes it: it names it as a step.'
+pistas:
+- es: Las flechas van del caso que depende al que no.
+  en: The arrows go from the dependent case to the other one.
+explicacion:
+  es: 'En la [[inclusion-de-casos-de-uso|inclusión]] y en la [[extension-de-casos-de-uso|extensión]],
+    la flecha sale del caso que nombra al otro: el que incluye o el que extiende.'
+  en: 'In [[inclusion-de-casos-de-uso|inclusion]] and [[extension-de-casos-de-uso|extension]], the arrow
+    leaves the case that names the other: the includer or the extender.'

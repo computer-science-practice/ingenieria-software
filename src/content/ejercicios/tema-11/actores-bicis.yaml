@@ -1,0 +1,86 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+- generalizacion-de-actores
+enunciado:
+  es: Según el diagrama, ¿qué actores participan en "Alquilar una bici"?
+  en: According to the diagram, which actors take part in "Rent a bike"?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Bicis municipales|City bikes
+    actores:
+      visitante:
+        nombre: Visitante|Visitor
+      abonado:
+        nombre: Abonado|Subscriber
+      tecnico:
+        nombre: Técnico|Technician
+        lado: derecha
+      banco:
+        nombre: Banco|Bank
+        lado: derecha
+    casos:
+      ver:
+        nombre: Ver las bicis libres|See the free bikes
+      alquilar:
+        nombre: Alquilar una bici|Rent a bike
+      devolver:
+        nombre: Devolver una bici|Return a bike
+      averia:
+        nombre: Avisar de una avería|Report a fault
+      reparar:
+        nombre: Reparar una bici|Repair a bike
+    relaciones:
+    - actor: visitante
+      caso: ver
+    - actor: abonado
+      caso: alquilar
+    - actor: abonado
+      caso: devolver
+    - actor: abonado
+      caso: averia
+    - actor: banco
+      caso: alquilar
+    - actor: tecnico
+      caso: reparar
+    jerarquias:
+    - general: visitante
+      especificas:
+      - abonado
+opciones:
+- texto:
+    es: Visitante
+    en: Visitor
+  porque:
+    es: 'La generalización no baja: no hereda lo de "Abonado".'
+    en: 'Generalisation does not go down: it does not inherit from "Subscriber".'
+- texto:
+    es: Banco
+    en: Bank
+  correcta: true
+  porque:
+    es: Una línea lo une con el caso.
+    en: A line joins it to the case.
+- texto:
+    es: Abonado
+    en: Subscriber
+  correcta: true
+  porque:
+    es: Una línea lo une con el caso.
+    en: A line joins it to the case.
+- texto:
+    es: Técnico
+    en: Technician
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+pistas:
+- es: Mira las líneas y las flechas de generalización.
+  en: Look at the lines and the generalisation arrows.
+explicacion:
+  es: Un actor participa en los casos de uso con los que lo une una línea y, por la [[generalizacion-de-actores|generalización]],
+    en los del actor general del que es un tipo.
+  en: An actor takes part in the use cases a line joins it to and, through [[generalizacion-de-actores|generalisation]],
+    in those of the general actor it is a kind of.

@@ -1,0 +1,95 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-casos-de-uso
+- generalizacion-de-actores
+enunciado:
+  es: Según el diagrama, ¿qué actores participan en "Consultar los cursos"?
+  en: According to the diagram, which actors take part in "View the courses"?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Escuela de verano|Summer school
+    actores:
+      vecino:
+        nombre: Vecino|Resident
+      socio:
+        nombre: Socio|Member
+      monitor:
+        nombre: Monitor|Instructor
+        lado: derecha
+      coord:
+        nombre: Coordinadora|Coordinator
+        lado: derecha
+      pasarela:
+        nombre: Pasarela de pago|Payment gateway
+        lado: derecha
+    casos:
+      consultar:
+        nombre: Consultar los cursos|View the courses
+      inscribirse:
+        nombre: Inscribirse en un curso|Enrol in a course
+      baja:
+        nombre: Darse de baja de un curso|Drop a course
+      lista:
+        nombre: Pasar lista|Take attendance
+      gestionar:
+        nombre: Gestionar los cursos|Manage the courses
+    relaciones:
+    - actor: vecino
+      caso: consultar
+    - actor: socio
+      caso: inscribirse
+    - actor: socio
+      caso: baja
+    - actor: pasarela
+      caso: inscribirse
+    - actor: monitor
+      caso: lista
+    - actor: coord
+      caso: gestionar
+    jerarquias:
+    - general: vecino
+      especificas:
+      - socio
+opciones:
+- texto:
+    es: Vecino
+    en: Resident
+  correcta: true
+  porque:
+    es: Una línea lo une con el caso.
+    en: A line joins it to the case.
+- texto:
+    es: Pasarela de pago
+    en: Payment gateway
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+- texto:
+    es: Socio
+    en: Member
+  correcta: true
+  porque:
+    es: Es un tipo de "Vecino", que está unido al caso.
+    en: It is a kind of "Resident", which is linked to the case.
+- texto:
+    es: Coordinadora
+    en: Coordinator
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+- texto:
+    es: Monitor
+    en: Instructor
+  porque:
+    es: No lo une ninguna línea con el caso.
+    en: No line joins it to the case.
+pistas:
+- es: Mira las líneas y las flechas de generalización.
+  en: Look at the lines and the generalisation arrows.
+explicacion:
+  es: Un actor participa en los casos de uso con los que lo une una línea y, por la [[generalizacion-de-actores|generalización]],
+    en los del actor general del que es un tipo.
+  en: An actor takes part in the use cases a line joins it to and, through [[generalizacion-de-actores|generalisation]],
+    in those of the general actor it is a kind of.

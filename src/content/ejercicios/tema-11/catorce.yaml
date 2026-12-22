@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-diagramas-uml
+enunciado:
+  es: ¿Cuántos tipos de diagrama define UML 2.5?
+  en: How many diagram types does UML 2.5 define?
+opciones:
+- texto:
+    es: Catorce
+    en: Fourteen
+  correcta: true
+  porque:
+    es: Siete de estructura y siete de comportamiento.
+    en: Seven structure and seven behaviour.
+- texto:
+    es: Cuatro
+    en: Four
+  porque:
+    es: Son los que usa esta asignatura.
+    en: Those are the ones this subject uses.
+- texto:
+    es: Veinte
+    en: Twenty
+  porque:
+    es: Son menos.
+    en: There are fewer.
+- texto:
+    es: Siete
+    en: Seven
+  porque:
+    es: Son los de un solo grupo.
+    en: That is one group.
+pistas:
+- es: Dos grupos de siete.
+  en: Two groups of seven.
+explicacion:
+  es: UML 2.5 define catorce [[tipos-de-diagramas-uml|tipos de diagrama]], aunque nadie los usa todos.
+  en: UML 2.5 defines fourteen [[tipos-de-diagramas-uml|diagram types]], though nobody uses them all.

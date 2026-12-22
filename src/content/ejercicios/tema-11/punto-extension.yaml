@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-casos-de-uso
+- extension-de-casos-de-uso
+enunciado:
+  es: ¿Por qué apenas se usan hoy los puntos de extensión?
+  en: Why are extension points barely used today?
+opciones:
+- texto:
+    es: UML 2.5 los prohíbe
+    en: UML 2.5 forbids them
+  porque:
+    es: No los prohíbe.
+    en: It does not forbid them.
+- texto:
+    es: Solo valen para la inclusión
+    en: They only apply to inclusion
+  porque:
+    es: Son de la extensión.
+    en: They belong to extension.
+- texto:
+    es: No se pueden dibujar
+    en: They cannot be drawn
+  porque:
+    es: Van dentro de la elipse.
+    en: They go inside the ellipse.
+- texto:
+    es: Obligan a preverlos todos antes
+    en: They must all be foreseen
+  correcta: true
+  porque:
+    es: Hay que prever todos de antemano.
+    en: All must be foreseen in advance.
+pistas:
+- es: ¿Cuándo hay que decidirlos?
+  en: When must they be decided?
+explicacion:
+  es: Un punto de extensión nombra, dentro de la elipse del original, el sitio donde se engancha una [[extension-de-casos-de-uso|extensión]];
+    obliga a prever todos y hoy apenas se usa. Ver [[diagrama-de-casos-de-uso|diagrama de casos de uso]].
+  en: An extension point names, inside the original's ellipse, where an [[extension-de-casos-de-uso|extension]]
+    hooks in; it forces foreseeing them all and is rarely used today. See [[diagrama-de-casos-de-uso|use
+    case diagram]].

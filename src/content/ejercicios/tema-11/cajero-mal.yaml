@@ -1,0 +1,81 @@
+tipo: test
+dificultad: alta
+conceptos:
+- descomposicion-funcional-en-casos-de-uso
+enunciado:
+  es: ¿Qué tiene de malo este diagrama?
+  en: What is wrong with this diagram?
+figura:
+  diagrama:
+    tipo: casos-de-uso
+    sistema: Cajero|Cash machine
+    actores:
+      cliente:
+        nombre: Cliente|Customer
+    casos:
+      sacar:
+        nombre: Sacar dinero|Get cash
+        en:
+        - 0
+        - 1
+      tarjeta:
+        nombre: Dar tarjeta|Insert card
+        en:
+        - 1
+        - 0
+      pin:
+        nombre: Teclear PIN|Enter PIN
+        en:
+        - 1
+        - 1
+      cantidad:
+        nombre: Elegir suma|Pick amount
+        en:
+        - 1
+        - 2
+    relaciones:
+    - actor: cliente
+      caso: sacar
+    - de: sacar
+      a: tarjeta
+      tipo: include
+    - de: sacar
+      a: pin
+      tipo: include
+    - de: sacar
+      a: cantidad
+      tipo: include
+opciones:
+- texto:
+    es: Descompone un caso de uso en sus pasos
+    en: It breaks a use case into its steps
+  correcta: true
+  porque:
+    es: Esos pasos van en el escenario escrito.
+    en: Those steps belong in the written scenario.
+- texto:
+    es: Las flechas de inclusión van al revés
+    en: The inclusion arrows are reversed
+  porque:
+    es: 'Van bien: del que incluye al incluido.'
+    en: 'They are right: from includer to included.'
+- texto:
+    es: Debería usar extensión en vez de inclusión
+    en: It should use extension instead of inclusion
+  porque:
+    es: Seguiría descomponiendo en pasos.
+    en: It would still break it into steps.
+- texto:
+    es: Falta el banco como actor de apoyo
+    en: The bank is missing as a supporting actor
+  porque:
+    es: Puede faltar; no es el error de fondo.
+    en: It may be missing; that is not the real flaw.
+pistas:
+- es: ¿De qué nivel son "Dar tarjeta" o "Teclear PIN"?
+  en: What level are "Insert card" or "Enter PIN"?
+explicacion:
+  es: 'Usar la inclusión para partir un caso de uso en pasos es [[descomposicion-funcional-en-casos-de-uso|descomposición
+    funcional]]: el diagrama no tiene orden ni extensiones y mezcla niveles.'
+  en: 'Using inclusion to split a use case into steps is [[descomposicion-funcional-en-casos-de-uso|functional
+    decomposition]]: the diagram has no order or extensions and mixes levels.'

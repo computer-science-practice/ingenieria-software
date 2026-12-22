@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- frontera-del-sistema
+- ambito-de-un-caso-de-uso
+enunciado:
+  es: En un diagrama con ámbito de organización, el rectángulo se llama "Ayuntamiento". ¿Qué pasa con
+    la recepción del polideportivo?
+  en: In a diagram with organisation scope, the rectangle is called "Council". What happens to the sports
+    centre's front desk?
+opciones:
+- texto:
+    es: Es el actor principal
+    en: It is the primary actor
+  porque:
+    es: Está dentro.
+    en: It is inside.
+- texto:
+    es: Pasa a ser un caso de uso
+    en: It becomes a use case
+  porque:
+    es: Es una parte de la organización.
+    en: It is part of the organisation.
+- texto:
+    es: No aparece como actor
+    en: It does not appear as an actor
+  correcta: true
+  porque:
+    es: Está dentro del rectángulo.
+    en: It is inside the rectangle.
+- texto:
+    es: Se dibuja dentro como monigote
+    en: It is drawn inside as a stick figure
+  porque:
+    es: Dentro solo van casos de uso.
+    en: Only use cases go inside.
+pistas:
+- es: ¿Qué queda dentro con ese ámbito?
+  en: What is inside with that scope?
+explicacion:
+  es: 'La [[frontera-del-sistema|frontera del sistema]] hace visible el [[ambito-de-un-caso-de-uso|ámbito]]:
+    lo de dentro es parte del sistema y no es actor.'
+  en: 'The [[frontera-del-sistema|system boundary]] makes the [[ambito-de-un-caso-de-uso|scope]] visible:
+    what is inside is part of the system and not an actor.'

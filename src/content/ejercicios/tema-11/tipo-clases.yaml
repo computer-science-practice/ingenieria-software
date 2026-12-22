@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-diagramas-uml
+enunciado:
+  es: ¿De qué grupo es el diagrama de clases?
+  en: Which group does the class diagram belong to?
+opciones:
+- texto:
+    es: Estructura
+    en: Structure
+  correcta: true
+  porque:
+    es: Dice qué clases hay y cómo se relacionan.
+    en: It says which classes exist and how they relate.
+- texto:
+    es: Comportamiento
+    en: Behaviour
+  porque:
+    es: Uno de comportamiento dice qué pasa.
+    en: A behaviour one says what happens.
+pistas:
+- es: ¿Dice qué hay o qué pasa?
+  en: Does it say what there is or what happens?
+explicacion:
+  es: 'UML 2.5 tiene catorce [[tipos-de-diagramas-uml|tipos de diagrama]]: siete de estructura (qué hay)
+    y siete de comportamiento (qué pasa).'
+  en: 'UML 2.5 has fourteen [[tipos-de-diagramas-uml|diagram types]]: seven of structure (what there is)
+    and seven of behaviour (what happens).'

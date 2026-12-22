@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- analisis-orientado-a-objetos
+enunciado:
+  es: ¿Qué hace un análisis orientado a objetos?
+  en: What does object-oriented analysis do?
+opciones:
+- texto:
+    es: Escribe el programa en un lenguaje de objetos
+    en: Writes the program in an object language
+  porque:
+    es: Eso es programar, no analizar.
+    en: That is programming, not analysing.
+- texto:
+    es: Ordena las tareas del proyecto
+    en: Orders the project tasks
+  porque:
+    es: Eso es planificar.
+    en: That is planning.
+- texto:
+    es: Describe el problema con sus conceptos
+    en: Describes the problem with its concepts
+  correcta: true
+  porque:
+    es: Con sus datos y relaciones.
+    en: With their data and relationships.
+- texto:
+    es: Prueba el programa objeto a objeto
+    en: Tests the program object by object
+  porque:
+    es: Eso es probar.
+    en: That is testing.
+pistas:
+- es: Pista, socio, reserva…
+  en: Court, member, booking…
+explicacion:
+  es: El [[analisis-orientado-a-objetos|análisis orientado a objetos]] describe el problema con los conceptos
+    del mundo real que importan, sus datos y sus relaciones.
+  en: '[[analisis-orientado-a-objetos|Object-oriented analysis]] describes the problem with the real-world
+    concepts that matter, their data and relationships.'

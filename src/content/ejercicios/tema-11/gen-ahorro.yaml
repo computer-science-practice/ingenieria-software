@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- generalizacion-de-actores
+enunciado:
+  es: Recepción, Monitor y Coordinadora pueden ver el horario del día, consultar las pistas y ver los
+    cursos. ¿Qué ahorra el diagrama?
+  en: Reception, Instructor and Coordinator can all see the day's timetable, check the courts and view
+    the courses. What simplifies the diagram?
+opciones:
+- texto:
+    es: Quitar dos de los tres actores
+    en: Remove two of the three actors
+  porque:
+    es: Cada uno tiene lo suyo.
+    en: Each has its own.
+- texto:
+    es: Un <<include>> entre los tres casos
+    en: An <<include>> between the three cases
+  porque:
+    es: No se nombran entre sí.
+    en: They do not name each other.
+- texto:
+    es: Juntar los tres en un solo caso de uso
+    en: Merge the three into one use case
+  porque:
+    es: Son objetivos distintos.
+    en: They are different goals.
+- texto:
+    es: Un actor general, Empleado, unido a esos tres
+    en: A general actor, Employee, linked to those three
+  correcta: true
+  porque:
+    es: Una línea por caso, no tres.
+    en: One line per case, not three.
+pistas:
+- es: Una flecha de punta hueca.
+  en: A hollow-headed arrow.
+explicacion:
+  es: 'Cuando varios actores comparten muchos casos, la [[generalizacion-de-actores|generalización]] ahorra
+    líneas: un actor general con lo común.'
+  en: 'When several actors share many cases, [[generalizacion-de-actores|generalisation]] saves lines:
+    a general actor with what is common.'

@@ -53,7 +53,7 @@ orden.
 
 ### Modelar el comportamiento
 
-11. [Diagramas de casos de uso](temario/tema-11/) · [resumen](resumen/tema-11/)
+11. [Diagramas de casos de uso](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. [Diagramas de actividades](temario/tema-12/) · [resumen](resumen/tema-12/)
 13. [Modelar la interfaz: pantallas, navegación y contratos](temario/tema-13/) · [resumen](resumen/tema-13/)
 

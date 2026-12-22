@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-diagramas-uml
+enunciado:
+  es: ¿Cuál de estos es un diagrama de interacción?
+  en: Which of these is an interaction diagram?
+opciones:
+- texto:
+    es: El de casos de uso
+    en: The use case diagram
+  porque:
+    es: Es de comportamiento, pero no de interacción.
+    en: It is behaviour, but not interaction.
+- texto:
+    es: El de secuencia
+    en: The sequence diagram
+  correcta: true
+  porque:
+    es: Muestra mensajes entre objetos.
+    en: It shows messages between objects.
+- texto:
+    es: El de clases
+    en: The class diagram
+  porque:
+    es: Es de estructura.
+    en: It is structure.
+- texto:
+    es: El de actividades
+    en: The activity diagram
+  porque:
+    es: Es de comportamiento, pero no de interacción.
+    en: It is behaviour, but not interaction.
+pistas:
+- es: Mensajes entre objetos.
+  en: Messages between objects.
+explicacion:
+  es: Los [[tipos-de-diagramas-uml|diagramas]] de interacción (secuencia, comunicación, visión general
+    de la interacción y tiempos) muestran mensajes entre objetos.
+  en: The interaction [[tipos-de-diagramas-uml|diagrams]] (sequence, communication, interaction overview
+    and timing) show messages between objects.

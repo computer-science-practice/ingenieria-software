@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- usos-de-uml
+enunciado:
+  es: ¿Desde qué perspectiva está un diagrama con las clases ControladorDeReservas y RepositorioDeSocios?
+  en: What perspective is a diagram with classes BookingController and MemberRepository from?
+opciones:
+- texto:
+    es: Conceptual
+    en: Conceptual
+  porque:
+    es: La conceptual habla de conceptos del problema.
+    en: The conceptual one talks about problem concepts.
+- texto:
+    es: De software
+    en: Software
+  correcta: true
+  porque:
+    es: Son piezas del programa, no conceptos del polideportivo.
+    en: They are program pieces, not sports centre concepts.
+pistas:
+- es: ¿Existe un "controlador" en el polideportivo?
+  en: Is there a "controller" at the sports centre?
+explicacion:
+  es: 'Un modelo se mira desde dos perspectivas: conceptual (el problema) o de software (la solución).
+    En el análisis se usa la conceptual. Ver [[usos-de-uml|usos de UML]].'
+  en: 'A model is seen from two perspectives: conceptual (the problem) or software (the solution). Analysis
+    uses the conceptual one. See [[usos-de-uml|uses of UML]].'

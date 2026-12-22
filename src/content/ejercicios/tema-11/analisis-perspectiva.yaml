@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- usos-de-uml
+enunciado:
+  es: En esta asignatura, ¿cómo se usan los diagramas del análisis?
+  en: In this subject, how are analysis diagrams used?
+opciones:
+- texto:
+    es: Bocetos desde la perspectiva de software
+    en: Sketches from the software perspective
+  porque:
+    es: El análisis habla del problema.
+    en: Analysis is about the problem.
+- texto:
+    es: Bocetos desde la perspectiva conceptual
+    en: Sketches from the conceptual perspective
+  correcta: true
+  porque:
+    es: Lo justo, del problema.
+    en: Just enough, of the problem.
+- texto:
+    es: Lenguaje de programación conceptual
+    en: A conceptual programming language
+  porque:
+    es: No se genera código.
+    en: No code is generated.
+- texto:
+    es: Planos desde la perspectiva de software
+    en: Blueprints from the software perspective
+  porque:
+    es: Eso es diseño detallado.
+    en: That is detailed design.
+pistas:
+- es: ¿Del problema o de la solución? ¿Cuánto detalle?
+  en: Problem or solution? How much detail?
+explicacion:
+  es: En el análisis se usa la perspectiva conceptual, y en esta asignatura los diagramas son bocetos.
+    Ver [[usos-de-uml|usos de UML]].
+  en: Analysis uses the conceptual perspective, and in this subject diagrams are sketches. See [[usos-de-uml|uses
+    of UML]].
