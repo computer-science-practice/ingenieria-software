@@ -1,0 +1,10 @@
+nombre: { es: "Artefacto", en: "Artefact" }
+tipo: definicion
+definicion:
+  es: "Cualquier cosa que se produce o se usa al desarrollar software: un documento, un modelo, el código, un caso de prueba, un manual."
+  en: "Anything produced or used while developing software: a document, a model, the code, a test case, a manual."
+ejemplo:
+  es: "Las notas de una entrevista son el artefacto de salida de una tarea y el de entrada de la siguiente, que escribe los requisitos."
+  en: "The notes from an interview are the output artefact of one task and the input of the next, which writes the requirements."
+alias: { es: ["entregable", "producto de trabajo"], en: ["deliverable", "work product", "artifact"] }
+relacionados: [metodo-de-desarrollo]

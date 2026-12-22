@@ -1,0 +1,7 @@
+nombre: { es: "Probador", en: "Tester" }
+tipo: definicion
+definicion:
+  es: "El rol que comprueba que el software funciona y hace lo que se pidió: prepara las pruebas, las ejecuta y comunica los errores. Suele ser alguien distinto de quien programó."
+  en: "The role that checks the software works and does what was asked: it prepares the tests, runs them and reports the errors. It is usually someone other than whoever programmed it."
+alias: { es: ["probadora", "experto de calidad", "tester", "pruebas"], en: ["quality expert", "QA", "testing"] }
+relacionados: [rol, gestion-de-la-calidad, programador]

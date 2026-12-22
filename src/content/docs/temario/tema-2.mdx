@@ -1,0 +1,357 @@
+---
+title: 'Tema 2. Actividades y roles de un proyecto'
+description: Cómo se organiza el trabajo de desarrollar software, qué actividades tiene cualquier proyecto, cómo se gestiona y qué papeles hacen las personas que participan en él.
+sidebar:
+  label: '2. Actividades y roles de un proyecto'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+El ayuntamiento ya ha decidido que quiere la aplicación de reservas. ¿Y ahora qué? Alguien tiene que
+averiguar cómo funcionan de verdad las reservas, alguien tiene que decidir con qué tecnología se hace,
+alguien tiene que programarla y probarla, y alguien tiene que vigilar que todo esto acabe a tiempo y
+sin pasarse del presupuesto.
+
+Este tema cuenta cómo se organiza ese trabajo: qué actividades tiene cualquier proyecto de software,
+cómo se gestiona y qué papel hace cada persona. En el tema 1 la ingeniería del software se definió
+como un enfoque **sistemático**: aquí empieza a verse qué quiere decir eso en la práctica.
+
+## Proyectos y servicios
+
+<Explica concepto="proyecto-y-servicio">
+
+La [[ingenieria-del-software|ingeniería del software]] abarca el desarrollo, la operación y el
+mantenimiento, pero no se organizan igual:
+
+- **El desarrollo es un proyecto.** Tiene un principio claro (cuando se decide hacer la aplicación) y un
+  final claro: se entrega, se cancela o deja de hacer falta. Y da un resultado único: dos proyectos de
+  aplicaciones de reservas dan dos aplicaciones distintas.
+- **La operación es un servicio.** No tiene final: mientras la aplicación se use, alguien vigila los
+  servidores, hace las copias de seguridad y atiende las incidencias. Y repite las mismas tareas una y
+  otra vez.
+
+</Explica>
+
+<Explica concepto="tipos-de-mantenimiento">
+
+El mantenimiento está a medio camino, según de qué tipo sea:
+
+- **Correctivo:** corregir errores del software ya entregado. Llegan en cualquier momento, así que se
+  organiza como un servicio continuo: alguien está siempre disponible para arreglarlos.
+- **Evolutivo:** cambiar el software para atender necesidades que aparecen después de entregarlo, como
+  pagar con el móvil. Se parece a un desarrollo pequeño, y se suele organizar como un proyecto.
+
+La norma ISO/IEC 14764, dedicada al mantenimiento, lo divide en cuatro: **correctivo** (corregir
+errores encontrados), **preventivo** (corregir errores antes de que causen un fallo), **adaptativo**
+(adaptarlo a un entorno que cambia, como una versión nueva del sistema operativo) y **perfectivo**
+(mejorarlo o ampliarlo). Lo que aquí se llama evolutivo cubre el adaptativo y el perfectivo.
+
+</Explica>
+
+A partir de aquí el tema habla sobre todo de proyectos de desarrollo, que es donde se centra la
+asignatura.
+
+## Qué describe un método
+
+<Explica concepto="metodo-de-desarrollo">
+
+Para ser sistemático hace falta un **método de desarrollo**: la descripción del proceso que se sigue.
+Un método dice tres cosas:
+
+- **Qué tareas** se hacen y en qué orden.
+- **Qué roles** hay, de qué se encarga cada uno y qué tareas le tocan.
+- **Qué artefactos** necesita cada tarea para empezar y cuáles produce al terminar, que a menudo son
+  los que necesita la siguiente.
+
+</Explica>
+
+<Explica concepto="artefacto">
+
+Un **artefacto** es cualquier cosa que se produce o se usa al desarrollar: las notas de una entrevista,
+la lista de requisitos, un diagrama, el código, las pruebas, el manual. La palabra es amplia a
+propósito: el software no es solo el código, y casi todo lo que se produce por el camino se guarda y se
+usa después.
+
+</Explica>
+
+Los métodos son muy distintos entre sí, porque se piensan para cosas distintas: unos solo cubren el
+desarrollo y otros también la decisión de si hacer o no el proyecto; unos se piensan para la
+Administración pública, otros para empresas pequeñas; unos para sistemas enormes, otros para
+aplicaciones que cambian cada semana. Los temas 3 y 4 estudian los más conocidos.
+
+## Las actividades de cualquier proyecto
+
+<Explica concepto="actividad-y-tarea">
+
+Aunque cada método reparta el trabajo a su manera, todos hacen las mismas cosas de fondo. Para
+distinguir las dos ideas se usan dos palabras:
+
+- Una **tarea** es un trabajo concreto que define un método: "dibujar el diagrama de casos de uso",
+  "hacer el calendario del proyecto".
+- Una **actividad** es un grupo de tareas relacionadas: el modelado, la planificación. Existe en todos
+  los métodos, aunque cada uno la reparta en tareas distintas.
+
+</Explica>
+
+<Explica concepto="actividades-del-desarrollo">
+
+Las actividades que tiene cualquier proyecto de software son estas:
+
+| Actividad | Qué se hace |
+|---|---|
+| Gestión del proyecto | Decidir si se hace, planificarlo, formar el equipo y vigilar que cumple sus objetivos |
+| Requisitos | Averiguar qué tiene que hacer el sistema, hablando con quienes lo van a usar o les afecta |
+| Modelado | Representar el sistema con modelos para entenderlo, comunicarlo y diseñarlo |
+| Construcción y pruebas | Programar, probar que funciona y entregarlo a los usuarios |
+| Calidad | Fijar qué tiene que cumplir el producto, medirlo y comprobar que se sigue el proceso |
+
+Al acabar el proyecto empiezan la operación y el mantenimiento, que ya quedan fuera de él.
+
+Un método puede dar más peso a unas que a otras, o repartirlas de forma muy distinta en el tiempo,
+pero no puede saltarse ninguna. Un método que no probara el software no sería un método completo.
+
+</Explica>
+
+Los requisitos ocupan los temas 6 a 10, y el modelado los temas 11 a 17. Aquí se ven las demás.
+
+## Gestionar el proyecto
+
+<Explica concepto="gestion-del-proyecto">
+
+La **gestión del proyecto** es la parte del trabajo que no construye nada, pero sin la cual nada llega
+a buen puerto. No es propia del software: la tienen igual una obra o una campaña de vacunación. Sus
+tareas principales son:
+
+- **Estudiar la viabilidad:** antes de empezar, ver si el proyecto es la mejor forma de cubrir la
+  necesidad. El ayuntamiento podría comprar una aplicación de reservas ya hecha en vez de encargar una.
+- **Estimar:** prever cuánto costará y cuánto tiempo hará falta.
+- **Fijar los objetivos**, que dirán si el proyecto ha salido bien.
+- **Formar el equipo**, según lo estimado.
+- **Poner hitos:** puntos en el calendario en los que se comprueba cómo va todo ("el 1 de marzo, las
+  reservas de pistas funcionan").
+- **Identificar los riesgos**, técnicos o no: una tecnología que nadie del equipo conoce, unas
+  elecciones municipales que cambien las prioridades.
+
+Y no acaba al empezar: durante todo el proyecto hay que comparar lo que pasa con lo previsto y
+corregir lo que haga falta.
+
+</Explica>
+
+<Explica concepto="alcance-tiempo-y-coste">
+
+Al final, gestionar un proyecto es equilibrar tres variables:
+
+- **Alcance:** qué se hace y qué no.
+- **Tiempo:** cuándo se termina.
+- **Coste:** cuánto cuesta, en personas y en medios.
+
+Si una cambia, al menos otra tiene que cambiar para compensar. Si a mitad del proyecto el ayuntamiento
+pide también el pago con el móvil, hay más alcance, y solo caben tres respuestas: retrasar la entrega,
+poner más medios (más coste) o quitar otra cosa. Si nadie toca nada, lo que se resiente es la calidad,
+que algunos autores añaden como cuarta variable.
+
+</Explica>
+
+<Explica concepto="ley-de-brooks">
+
+"Poner más medios" no es tan sencillo como parece. En 1975, el mismo Fred Brooks del tema 1 escribió
+en *The Mythical Man-Month* una frase que se conoce como **ley de Brooks**: añadir personas a un
+proyecto de software que va con retraso lo retrasa todavía más. Por dos motivos:
+
+- Las personas nuevas no rinden el primer día: alguien del equipo tiene que dedicar tiempo a
+  explicarles el proyecto.
+- Cuantas más personas, más conversaciones hacen falta para coordinarse.
+
+La segunda razón se puede contar. Si cada persona puede tener que hablar con cada una de las demás,
+con $n$ personas hay $\dfrac{n(n-1)}{2}$ parejas:
+
+1. Con 4 personas: $\dfrac{4 \cdot 3}{2} = 6$ parejas.
+2. Con 8 personas: $\dfrac{8 \cdot 7}{2} = 28$ parejas.
+
+Al doblar el equipo, las parejas no se doblan: se multiplican por más de cuatro. Por eso un trabajo de
+8 meses de una persona no se hace en 1 mes con 8 personas.
+
+</Explica>
+
+<Explica concepto="fases-de-un-proyecto">
+
+Otra forma de ordenar las tareas de gestión es por el momento del proyecto en que se hacen. La usa la
+guía PMBOK, del Project Management Institute (PMI), una asociación de gestores de proyectos:
+
+1. **Iniciación:** decidir si se hace el proyecto (o una nueva fase) y con qué alcance, plazo y coste.
+2. **Planificación:** decidir qué tareas hay y en qué orden. Se puede empezar por lo más arriesgado,
+   por las funciones más importantes o por un tipo de tarea cada vez.
+3. **Ejecución:** hacer el trabajo, como programar.
+4. **Seguimiento y control:** comparar el avance con lo planificado y corregir.
+5. **Cierre:** comprobar que el producto cumple los objetivos (la aceptación), cerrar los contratos y
+   entregarlo a quien lo va a operar.
+
+No siempre van una detrás de otra. Un método puede pedir planificarlo casi todo antes de ejecutar nada;
+otro, planificar poco, ejecutar un trozo, ver qué ha pasado y volver a planificar. Esa diferencia es,
+precisamente, la del tema 3.
+
+</Explica>
+
+## Modelar, construir y asegurar la calidad
+
+<Explica concepto="modelo">
+
+Un **modelo** es una representación simplificada del sistema, que muestra solo lo que importa para un
+propósito. En otras ingenierías se hacen maquetas; en el software, que no se puede tocar, los modelos
+son diagramas y texto. Sirven para:
+
+- entender el problema, por ejemplo, qué relación hay entre socios, pistas y reservas;
+- comunicarlo, para que el cliente diga si eso es lo que quería;
+- decidir el diseño antes de programar.
+
+Un buen modelo deja fuera mucho a propósito. El modelo de las reservas no dice de qué color son los
+botones, porque no le hace falta.
+
+</Explica>
+
+<Explica concepto="uml">
+
+Hoy el lenguaje más usado para los modelos de software es **UML** (*Unified Modeling Language*,
+lenguaje unificado de modelado), una notación estándar que publica el OMG (*Object Management Group*).
+Define varios tipos de diagramas, y la asignatura usa tres: de casos de uso, de actividades y de clases.
+
+Parte de su éxito viene de que solo dice cómo se dibuja: no impone un método ni dice qué diagramas hay
+que hacer. Por eso lo usan métodos muy distintos, y el mismo diagrama de clases sirve para el modelo
+del dominio, como en el [[diseno-bases-datos/diseno-conceptual|diseño conceptual]] de una base de
+datos, o para el diseño del programa.
+
+</Explica>
+
+La **construcción** incluye programar, probar que el programa funciona y hace lo que se pidió, y
+ponerlo en manos de los usuarios, lo que se llama **desplegarlo**.
+
+<Explica concepto="gestion-de-la-configuracion">
+
+Con varias personas cambiando el código a la vez y versiones que se entregan cada poco, hay que saber
+en todo momento qué hay en cada versión. Eso es la **gestión de la configuración**:
+
+- qué versión de cada archivo forma cada versión del sistema, para poder reconstruir cualquiera;
+- cómo se aplican los cambios (quién los pide, quién los aprueba, en qué versión entran), para saber
+  qué cambió y por qué.
+
+Si un vecino dice que el fallo apareció "desde el martes", se recupera la versión del martes, se busca
+el error y se publica una versión corregida. Por eso el mantenimiento correctivo depende tanto de ella.
+
+</Explica>
+
+<Explica concepto="gestion-de-la-calidad">
+
+La **gestión de la calidad** no es una fase del final, sino una actividad de todo el proyecto. Como
+mínimo, fija los **criterios de aceptación**: qué tiene que cumplir el software para darlo por bueno,
+como "una reserva se confirma en menos de dos segundos con 500 vecinos conectados". Además suele:
+
+- recoger medidas (métricas) para ver si se cumplen esos criterios;
+- documentar el proceso que se sigue y comprobar que de verdad se sigue.
+
+</Explica>
+
+## Los roles
+
+<Explica concepto="rol">
+
+Cada método dice qué **roles** hay y de qué se encarga cada uno. Un rol es un papel, no una persona: en
+un equipo pequeño, una misma persona puede ser arquitecta y programadora; en uno grande, un mismo rol
+lo tienen veinte personas. Los nombres cambian de un método a otro, pero estos aparecen casi siempre.
+
+</Explica>
+
+<Explica concepto="jefe-de-proyecto">
+
+**Jefe de proyecto.** Es responsable de que el proyecto cumpla sus objetivos: hace las tareas de
+gestión del apartado anterior, coordina al equipo con el resto de la organización y vigila el alcance,
+el plazo y el coste. No es un rol técnico.
+
+</Explica>
+
+<Explica concepto="experto-del-dominio">
+
+**Experto del dominio.** El dominio es el área de la que trata el software: aquí, la gestión de
+instalaciones deportivas. Quien la conoce bien, como la coordinadora de los polideportivos, sabe mejor
+que nadie lo que tiene que hacer la aplicación: qué pasa cuando llueve, qué descuentos hay, qué hace
+recepción cuando alguien no se presenta. No suele ser técnico. Unos métodos solo lo consultan al
+principio; otros, como los ágiles, lo quieren dentro del equipo todo el proyecto. En las empresas
+también se le llama analista de negocio.
+
+</Explica>
+
+<Explica concepto="analista-funcional">
+
+**Analista funcional.** Reúne lo que cuentan los expertos del dominio, que a menudo no coincide, y lo
+convierte en un único modelo del sistema, claro y sin contradicciones, en una notación que entiendan
+los técnicos. Si recepción dice que una reserva dura una hora y la coordinadora dice que hora y media,
+es quien descubre la contradicción y la resuelve con ellas. No necesita saber programar, pero sí qué
+puede hacer la tecnología y qué no.
+
+</Explica>
+
+<Explica concepto="arquitecto">
+
+**Arquitecto.** Decide las líneas maestras del diseño: en qué partes se divide el sistema y con qué
+tecnología se construye, según el tipo de producto, lo que sabe el equipo y lo que pide la
+organización. Que haya una web y una aplicación móvil hablando con el mismo servidor es una decisión
+suya. Es un rol técnico, y en algunos métodos también construye él mismo esa base para comprobar que
+funciona.
+
+</Explica>
+
+<Explica concepto="analista-organico">
+
+**Analista orgánico** o técnico. Diseña en detalle cada parte del sistema, dentro de la arquitectura
+decidida, hasta que se pueda programar. El analista funcional dice **qué** tiene que hacer el sistema;
+el orgánico, **cómo** se construye cada parte. En muchos métodos no es un rol aparte: lo hacen los
+programadores.
+
+</Explica>
+
+<Explica concepto="programador">
+
+**Programador.** Escribe el código fuente a partir del diseño y hace sus primeras pruebas.
+
+</Explica>
+
+<Explica concepto="probador">
+
+**Probador** o experto de calidad. Comprueba que el software funciona y hace lo que se pidió: prepara
+las pruebas, las ejecuta e informa de los errores que encuentra. Suele ser una persona distinta de
+quien programó, porque es más fácil ver los errores ajenos que los propios.
+
+</Explica>
+
+<Explica concepto="responsable-del-despliegue">
+
+**Responsable del despliegue.** Pone cada versión en manos de los usuarios: la instala en los
+servidores reales, pasa los datos de la versión anterior y comprueba que allí también funciona.
+
+</Explica>
+
+<Explica concepto="responsable-de-producto">
+
+**Responsable de producto.** Representa a clientes y usuarios ante el equipo y decide qué se construye
+y en qué orden, para que el producto dé el mayor valor posible. Si hay que elegir entre el aviso de
+lluvia y el pago con el móvil, decide cuál va antes. Es un rol central en los métodos ágiles (tema 4).
+
+</Explica>
+
+Hay más roles según el método: el usuario que prueba las versiones, quien escribe los manuales, quien
+administra los servidores, quien forma a los usuarios.
+
+## Para practicar
+
+1. Clasifica como correctivo o evolutivo: la aplicación deja reservar dos veces la misma pista a la
+   misma hora; el ayuntamiento abre un polideportivo nuevo y hay que añadirlo; la ley obliga a guardar
+   el consentimiento de cada socio para usar sus datos.
+2. ¿Es un proyecto o un servicio? Atender las llamadas de quienes no pueden reservar; pasar la
+   aplicación a un servidor nuevo; hacer cada noche la copia de seguridad.
+3. Un proyecto de 6 personas va con un mes de retraso y la jefa de proyecto propone añadir 6 más.
+   ¿Cuántas parejas que coordinar hay antes y después? ¿Qué otras dos variables podría tocar en lugar
+   del coste?
+4. ¿Qué rol hace cada una? Decide que la aplicación se programará en Java; explica cómo se reparten
+   las pistas los fines de semana; decide que el aviso de lluvia va antes que el pago con el móvil;
+   descubre que la aplicación deja reservar con fecha del año pasado.
+5. Pon un ejemplo de artefacto que salga de una tarea de requisitos y entre en una de modelado.

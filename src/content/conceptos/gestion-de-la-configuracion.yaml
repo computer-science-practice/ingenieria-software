@@ -1,0 +1,10 @@
+nombre: { es: "Gestión de la configuración", en: "Configuration management" }
+tipo: definicion
+definicion:
+  es: "Saber qué versión de cada archivo forma cada versión del sistema y controlar cómo se aplican los cambios, para poder reconstruir cualquier versión y saber qué cambió y por qué."
+  en: "Knowing which version of each file makes up each version of the system and controlling how changes are applied, so any version can be rebuilt and it is known what changed and why."
+ejemplo:
+  es: "Si un vecino dice que el fallo apareció en la versión del martes, se recupera exactamente esa versión para buscarlo."
+  en: "If a resident says the fault appeared in Tuesday's version, exactly that version is recovered to look for it."
+alias: { es: ["control de versiones", "gestión del cambio", "despliegue", "versión"], en: ["version control", "change management", "deployment", "release"] }
+relacionados: [actividades-del-desarrollo, tipos-de-mantenimiento]

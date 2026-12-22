@@ -1,0 +1,10 @@
+nombre: { es: "Analista orgánico", en: "Technical analyst" }
+tipo: definicion
+definicion:
+  es: "El rol que diseña en detalle cada parte del sistema, dentro de la arquitectura decidida, hasta que se pueda programar. Su trabajo lo usan los programadores; en muchos métodos lo hacen ellos mismos."
+  en: "The role that designs each part of the system in detail, within the chosen architecture, until it can be programmed. Programmers use their work; in many methods they do it themselves."
+alias: { es: ["analista técnico", "diseñador", "analista programador"], en: ["designer", "analyst programmer"] }
+relacionados: [rol, arquitecto, programador]
+errores:
+  - es: "Confundirlo con el analista funcional: el funcional dice qué tiene que hacer el sistema; el orgánico, cómo se construye cada parte."
+    en: "Confusing them with the functional analyst: the functional analyst says what the system has to do; the technical analyst, how each part is built."

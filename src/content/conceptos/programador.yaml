@@ -1,0 +1,7 @@
+nombre: { es: "Programador", en: "Programmer" }
+tipo: definicion
+definicion:
+  es: "El rol que escribe el código fuente a partir del diseño y hace sus primeras pruebas."
+  en: "The role that writes the source code from the design and does its first tests."
+alias: { es: ["programadora", "desarrollador", "desarrolladora"], en: ["developer", "coder"] }
+relacionados: [rol, analista-organico, probador]

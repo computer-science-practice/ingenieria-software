@@ -1,0 +1,13 @@
+nombre: { es: "Iniciación, planificación, ejecución, control y cierre", en: "Initiating, planning, executing, controlling and closing" }
+tipo: definicion
+definicion:
+  es: "Una forma de clasificar las tareas de un proyecto según el momento: iniciación (decidir si se hace y con qué alcance), planificación, ejecución, seguimiento y control, y cierre (aceptar el producto y entregarlo)."
+  en: "A way of classifying a project's tasks by when they happen: initiating (deciding whether to do it and with what scope), planning, executing, monitoring and controlling, and closing (accepting the product and handing it over)."
+ejemplo:
+  es: "Comparar cada viernes las horas gastadas con las previstas es seguimiento y control; firmar que la aplicación cumple lo pactado es cierre."
+  en: "Comparing hours spent with hours planned every Friday is monitoring and controlling; signing that the app meets what was agreed is closing."
+alias: { es: ["grupos de procesos", "PMBOK", "PMI", "iniciación", "cierre", "seguimiento y control"], en: ["process groups", "PMBOK", "PMI", "initiating", "closing", "monitoring and controlling"] }
+relacionados: [gestion-del-proyecto]
+errores:
+  - es: "Pensar que van siempre una detrás de otra: se solapan, y en muchos métodos se planifica, se ejecuta y se controla una y otra vez."
+    en: "Thinking they always come one after another: they overlap, and in many methods planning, executing and controlling happen again and again."

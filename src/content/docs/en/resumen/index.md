@@ -11,7 +11,7 @@ A condensed version of each topic, for revision.
 ## Software engineering
 
 1. [What software engineering is](tema-1/)
-2. Activities and roles in a project
+2. [Activities and roles in a project](tema-2/)
 3. Life cycles: waterfall, iterative and incremental, agile
 4. Development methods: the Unified Process, Scrum and Métrica 3
 5. Reuse and abstraction: patterns, components, services, models, tools and standards

@@ -1,0 +1,13 @@
+nombre: { es: "Experto del dominio", en: "Domain expert" }
+tipo: definicion
+definicion:
+  es: "Quien conoce bien el área de la organización para la que se hace el software (ventas, deporte, sanidad…) y, por eso, sabe mejor que nadie lo que tiene que hacer. No suele ser técnico."
+  en: "Someone who knows well the area of the organisation the software is for (sales, sport, healthcare…) and therefore knows better than anyone what it has to do. They are usually not technical."
+ejemplo:
+  es: "La coordinadora de los polideportivos sabe qué pasa cuando llueve y se suspenden las pistas exteriores."
+  en: "The sports centres' coordinator knows what happens when it rains and the outdoor courts are closed."
+alias: { es: ["experta del dominio", "analista de negocio", "usuario experto", "dominio"], en: ["business analyst", "subject matter expert", "domain"] }
+relacionados: [rol, analista-funcional]
+errores:
+  - es: "Pensar que basta con consultarlo al principio: muchos métodos, sobre todo los ágiles, lo quieren dentro del equipo todo el proyecto."
+    en: "Thinking it is enough to consult them at the start: many methods, agile ones especially, want them in the team for the whole project."

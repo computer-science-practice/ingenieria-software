@@ -1,0 +1,7 @@
+nombre: { es: "Jefe de proyecto", en: "Project manager" }
+tipo: definicion
+definicion:
+  es: "El rol responsable de que el proyecto cumpla sus objetivos de alcance, plazo y coste. No es técnico: organiza el trabajo, coordina al equipo con el resto de la organización y vigila el avance."
+  en: "The role responsible for the project meeting its scope, time and cost objectives. It is not technical: it organises the work, coordinates the team with the rest of the organisation and watches progress."
+alias: { es: ["jefa de proyecto", "director de proyecto", "gestor de proyecto", "jefe de proyectos"], en: ["project lead", "project director"] }
+relacionados: [rol, gestion-del-proyecto]

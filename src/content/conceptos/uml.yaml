@@ -1,0 +1,13 @@
+nombre: { es: "UML", en: "UML" }
+tipo: definicion
+definicion:
+  es: "El lenguaje unificado de modelado: una notación gráfica estándar, publicada por el OMG, con varios tipos de diagramas para modelar software. Dice cómo se dibuja, no qué método seguir ni qué diagramas hacer."
+  en: "The Unified Modeling Language: a standard graphical notation, published by the OMG, with several kinds of diagrams for modelling software. It says how to draw, not which method to follow or which diagrams to make."
+ejemplo:
+  es: "Un diagrama de clases UML sirve igual para el modelo del dominio que para el diseño del programa."
+  en: "A UML class diagram serves equally for the domain model and for the program design."
+alias: { es: ["lenguaje unificado de modelado", "OMG"], en: ["Unified Modeling Language", "OMG"] }
+relacionados: [modelo, { id: diseno-bases-datos/diseno-conceptual, nombre: { es: "Diseño conceptual", en: "Conceptual design" } }]
+errores:
+  - es: "Pensar que UML es un método de desarrollo: es solo una notación, y la usan métodos muy distintos."
+    en: "Thinking UML is a development method: it is only a notation, and very different methods use it."

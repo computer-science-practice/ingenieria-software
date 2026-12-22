@@ -1,0 +1,13 @@
+nombre: { es: "Ley de Brooks", en: "Brooks's law" }
+tipo: ley
+definicion:
+  es: "Añadir personas a un proyecto de software que va con retraso lo retrasa todavía más: hay que formarlas, y cada persona más multiplica las conversaciones necesarias para coordinarse."
+  en: "Adding people to a late software project makes it later: they have to be trained, and each extra person multiplies the conversations needed to coordinate."
+ejemplo:
+  es: "Con 4 personas hay 6 parejas que pueden tener que hablar entre sí; con 8 personas hay 28."
+  en: "With 4 people there are 6 pairs who may need to talk to each other; with 8 people there are 28."
+alias: { es: ["El mítico hombre-mes", "hombre-mes", "canales de comunicación"], en: ["The Mythical Man-Month", "man-month", "communication channels"] }
+relacionados: [alcance-tiempo-y-coste, gestion-del-proyecto]
+errores:
+  - es: "Calcular el plazo dividiendo el esfuerzo entre las personas: el trabajo que hay que coordinar no se reparte así."
+    en: "Working out the schedule by dividing the effort by the number of people: work that needs coordinating does not split that way."

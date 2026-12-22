@@ -1,0 +1,10 @@
+nombre: { es: "Rol", en: "Role" }
+tipo: definicion
+definicion:
+  es: "Un papel en el proyecto, con sus responsabilidades. No es una persona: una persona puede tener varios roles, y un rol lo pueden tener varias personas."
+  en: "A part in the project, with its responsibilities. It is not a person: one person can hold several roles, and several people can hold one role."
+ejemplo:
+  es: "En un equipo pequeño, la misma persona puede ser arquitecta y programadora."
+  en: "In a small team, the same person can be the architect and a programmer."
+alias: { es: ["roles", "papel", "perfil"], en: ["roles", "profile"] }
+relacionados: [metodo-de-desarrollo, jefe-de-proyecto, analista-funcional, arquitecto, probador]

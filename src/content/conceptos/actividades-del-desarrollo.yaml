@@ -1,0 +1,13 @@
+nombre: { es: "Actividades de un proyecto de software", en: "Activities of a software project" }
+tipo: definicion
+definicion:
+  es: "Las que tiene cualquier proyecto de software, sea cual sea el método: gestión del proyecto, requisitos, modelado, construcción y pruebas, y calidad. Al acabar siguen la operación y el mantenimiento."
+  en: "Those any software project has, whatever the method: project management, requirements, modelling, construction and testing, and quality. After it ends come operation and maintenance."
+ejemplo:
+  es: "Ningún método se salta las pruebas; uno las hace al final y otro cada semana, pero las dos las hacen."
+  en: "No method skips testing; one does it at the end and another every week, but both do it."
+alias: { es: ["actividades de la ingeniería del software", "disciplinas"], en: ["software engineering activities", "disciplines"] }
+relacionados: [actividad-y-tarea, gestion-del-proyecto, modelo, gestion-de-la-configuracion, gestion-de-la-calidad]
+errores:
+  - es: "Pensar que un método ágil no tiene gestión del proyecto ni requisitos: los tiene, repartidos de otra forma."
+    en: "Thinking an agile method has no project management or requirements: it has them, spread out differently."

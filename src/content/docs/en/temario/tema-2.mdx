@@ -1,0 +1,353 @@
+---
+title: 'Topic 2. Activities and roles in a project'
+description: How the work of developing software is organised, which activities every project has, how it is managed and which parts the people involved play.
+sidebar:
+  label: '2. Activities and roles in a project'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The council has decided it wants the booking app. Now what? Someone has to find out how bookings really
+work, someone has to decide which technology to use, someone has to program and test it, and someone
+has to make sure all this finishes on time and within budget.
+
+This topic explains how that work is organised: which activities every software project has, how it
+is managed and what part each person plays. In topic 1 software engineering was defined as a
+**systematic** approach: here you start to see what that means in practice.
+
+## Projects and services
+
+<Explica concepto="proyecto-y-servicio">
+
+[[ingenieria-del-software|Software engineering]] covers development, operation and maintenance, but
+they are not organised the same way:
+
+- **Development is a project.** It has a clear beginning (when it is decided to build the app) and a
+  clear end: it is delivered, cancelled or no longer needed. And it gives a unique result: two booking
+  app projects give two different apps.
+- **Operation is a service.** It has no end: as long as the app is used, someone watches the servers,
+  makes the backups and handles incidents. And it repeats the same tasks over and over.
+
+</Explica>
+
+<Explica concepto="tipos-de-mantenimiento">
+
+Maintenance sits halfway, depending on its kind:
+
+- **Corrective:** fixing errors in software already delivered. They turn up at any time, so it is
+  organised as a continuous service: someone is always available to fix them.
+- **Evolutionary:** changing the software to meet needs that appear after delivery, such as paying by
+  phone. It resembles a small development, and is usually organised as a project.
+
+The ISO/IEC 14764 standard, devoted to maintenance, divides it into four: **corrective** (fixing errors
+found), **preventive** (fixing errors before they cause a failure), **adaptive** (adapting it to a
+changing environment, such as a new version of the operating system) and **perfective** (improving or
+extending it). What is called evolutionary here covers adaptive and perfective.
+
+</Explica>
+
+From here on the topic is mostly about development projects, which is where the subject focuses.
+
+## What a method describes
+
+<Explica concepto="metodo-de-desarrollo">
+
+Being systematic needs a **development method**: the description of the process followed. A method
+says three things:
+
+- **Which tasks** are done and in what order.
+- **Which roles** there are, what each is responsible for and which tasks fall to it.
+- **Which artefacts** each task needs to start and which it produces when it ends, which are often the
+  ones the next task needs.
+
+</Explica>
+
+<Explica concepto="artefacto">
+
+An **artefact** is anything produced or used during development: the notes from an interview, the
+list of requirements, a diagram, the code, the tests, the manual. The word is broad on purpose:
+software is not only code, and almost everything produced along the way is kept and used later.
+
+</Explica>
+
+Methods are very different from each other, because they are designed for different things: some
+cover only development and others also the decision whether to do the project at all; some are meant
+for public administration, others for small companies; some for huge systems, others for apps that
+change every week. Topics 3 and 4 study the best known.
+
+## The activities of every project
+
+<Explica concepto="actividad-y-tarea">
+
+Although each method divides the work its own way, they all do the same things underneath. Two words
+keep the two ideas apart:
+
+- A **task** is a specific piece of work defined by a method: "draw the use case diagram", "make the
+  project schedule".
+- An **activity** is a group of related tasks: modelling, planning. It exists in every method, though
+  each one divides it into different tasks.
+
+</Explica>
+
+<Explica concepto="actividades-del-desarrollo">
+
+The activities every software project has are these:
+
+| Activity | What is done |
+|---|---|
+| Project management | Deciding whether to do it, planning it, building the team and checking it meets its objectives |
+| Requirements | Finding out what the system has to do, by talking to those who will use it or are affected by it |
+| Modelling | Representing the system with models to understand it, communicate it and design it |
+| Construction and testing | Programming, testing that it works and delivering it to users |
+| Quality | Setting what the product must meet, measuring it and checking the process is followed |
+
+When the project ends, operation and maintenance begin, which are outside it.
+
+A method may give more weight to some than to others, or spread them over time very differently, but
+it cannot skip any. A method that did not test the software would not be a complete method.
+
+</Explica>
+
+Requirements take up topics 6 to 10, and modelling topics 11 to 17. The rest are covered here.
+
+## Managing the project
+
+<Explica concepto="gestion-del-proyecto">
+
+**Project management** is the part of the work that builds nothing, yet without which nothing gets
+anywhere. It is not specific to software: a building site or a vaccination campaign has it too. Its
+main tasks are:
+
+- **Studying feasibility:** before starting, seeing whether the project is the best way to meet the
+  need. The council could buy a ready-made booking app instead of ordering one.
+- **Estimating:** foreseeing how much it will cost and how much time it will need.
+- **Setting the objectives**, which will say whether the project has gone well.
+- **Building the team**, according to the estimate.
+- **Setting milestones:** points in the calendar where everything is checked ("by 1 March, court
+  bookings work").
+- **Identifying risks**, technical or not: a technology nobody on the team knows, local elections that
+  change the priorities.
+
+And it does not stop once the project starts: throughout, what happens has to be compared with what
+was planned, and whatever is needed corrected.
+
+</Explica>
+
+<Explica concepto="alcance-tiempo-y-coste">
+
+In the end, managing a project means balancing three variables:
+
+- **Scope:** what is done and what is not.
+- **Time:** when it finishes.
+- **Cost:** how much it costs, in people and resources.
+
+If one changes, at least one other has to change to compensate. If halfway through the council also
+asks for payment by phone, there is more scope, and only three answers fit: delay delivery, add
+resources (more cost) or drop something else. If nobody touches anything, what suffers is quality,
+which some authors add as a fourth variable.
+
+</Explica>
+
+<Explica concepto="ley-de-brooks">
+
+"Adding resources" is not as simple as it sounds. In 1975, the same Fred Brooks from topic 1 wrote in
+*The Mythical Man-Month* a sentence known as **Brooks's law**: adding people to a late software
+project makes it later. For two reasons:
+
+- New people are not productive on day one: someone on the team has to spend time explaining the
+  project to them.
+- The more people, the more conversations are needed to coordinate.
+
+The second reason can be counted. If each person may need to talk to each of the others, with $n$
+people there are $\dfrac{n(n-1)}{2}$ pairs:
+
+1. With 4 people: $\dfrac{4 \cdot 3}{2} = 6$ pairs.
+2. With 8 people: $\dfrac{8 \cdot 7}{2} = 28$ pairs.
+
+Doubling the team does not double the pairs: it multiplies them by more than four. That is why eight
+months of one person's work is not done in one month by eight people.
+
+</Explica>
+
+<Explica concepto="fases-de-un-proyecto">
+
+Another way to order the management tasks is by the moment in the project when they happen. The PMBOK
+guide uses it; it comes from the Project Management Institute (PMI), an association of project
+managers:
+
+1. **Initiating:** deciding whether to do the project (or a new phase) and with what scope, time and
+   cost.
+2. **Planning:** deciding which tasks there are and in what order. You can start with the riskiest
+   part, with the most important features or with one kind of task at a time.
+3. **Executing:** doing the work, such as programming.
+4. **Monitoring and controlling:** comparing progress with the plan and correcting.
+5. **Closing:** checking the product meets the objectives (acceptance), closing the contracts and
+   handing it to whoever will operate it.
+
+They do not always come one after another. One method may ask to plan almost everything before
+executing anything; another, to plan a little, execute a piece, see what happened and plan again.
+That difference is precisely the subject of topic 3.
+
+</Explica>
+
+## Modelling, building and assuring quality
+
+<Explica concepto="modelo">
+
+A **model** is a simplified representation of the system that shows only what matters for one
+purpose. Other engineering disciplines build mock-ups; in software, which cannot be touched, models
+are diagrams and text. They are used to:
+
+- understand the problem, for example, how members, courts and bookings relate;
+- communicate it, so the client can say whether that is what they wanted;
+- decide the design before programming.
+
+A good model leaves a lot out on purpose. The bookings model does not say what colour the buttons are,
+because it does not need to.
+
+</Explica>
+
+<Explica concepto="uml">
+
+Today the most widely used language for software models is **UML** (*Unified Modeling Language*), a
+standard notation published by the OMG (*Object Management Group*). It defines several kinds of
+diagrams, and the subject uses three: use case, activity and class diagrams.
+
+Part of its success comes from saying only how to draw: it does not impose a method or say which
+diagrams to make. That is why very different methods use it, and the same class diagram serves for the
+domain model, as in the [[diseno-bases-datos/diseno-conceptual|conceptual design]] of a database, or
+for the program design.
+
+</Explica>
+
+**Construction** includes programming, testing that the program works and does what was asked, and
+putting it in users' hands, which is called **deploying** it.
+
+<Explica concepto="gestion-de-la-configuracion">
+
+With several people changing the code at once and versions delivered every so often, you need to know
+at all times what is in each version. That is **configuration management**:
+
+- which version of each file makes up each version of the system, so any of them can be rebuilt;
+- how changes are applied (who asks for them, who approves them, which version they go into), so it is
+  known what changed and why.
+
+If a resident says the fault appeared "since Tuesday", Tuesday's version is recovered, the error is
+found and a corrected version is released. That is why corrective maintenance depends so much on it.
+
+</Explica>
+
+<Explica concepto="gestion-de-la-calidad">
+
+**Quality management** is not a final stage but an activity of the whole project. At the very least,
+it sets the **acceptance criteria**: what the software must meet to be accepted, such as "a booking is
+confirmed in under two seconds with 500 residents connected". It also usually:
+
+- collects measurements (metrics) to see whether those criteria are met;
+- documents the process followed and checks that it really is followed.
+
+</Explica>
+
+## The roles
+
+<Explica concepto="rol">
+
+Each method says which **roles** there are and what each is responsible for. A role is a part, not a
+person: in a small team, one person can be both architect and programmer; in a large one, twenty
+people hold the same role. Names change from one method to another, but these appear almost always.
+
+</Explica>
+
+<Explica concepto="jefe-de-proyecto">
+
+**Project manager.** Responsible for the project meeting its objectives: does the management tasks of
+the previous section, coordinates the team with the rest of the organisation and watches scope, time
+and cost. It is not a technical role.
+
+</Explica>
+
+<Explica concepto="experto-del-dominio">
+
+**Domain expert.** The domain is the area the software deals with: here, running sports facilities.
+Whoever knows it well, like the sports centres' coordinator, knows better than anyone what the app has
+to do: what happens when it rains, what discounts there are, what reception does when someone does not
+turn up. They are usually not technical. Some methods only consult them at the start; others, like the
+agile ones, want them in the team for the whole project. In companies they are also called business
+analysts.
+
+</Explica>
+
+<Explica concepto="analista-funcional">
+
+**Functional analyst.** Gathers what the domain experts say, which often does not agree, and turns it
+into a single model of the system, clear and free of contradictions, in a notation the technical staff
+understand. If reception says a booking lasts an hour and the coordinator says an hour and a half,
+the functional analyst is the one who spots the contradiction and resolves it with them. They do not
+need to know how to program, but they do need to know what technology can and cannot do.
+
+</Explica>
+
+<Explica concepto="arquitecto">
+
+**Architect.** Decides the main lines of the design: which parts the system is divided into and with
+what technology it is built, according to the kind of product, what the team knows and what the
+organisation asks for. Having a website and a mobile app talking to the same server is their decision.
+It is a technical role, and in some methods the architect also builds that foundation to check it
+works.
+
+</Explica>
+
+<Explica concepto="analista-organico">
+
+**Technical analyst.** Designs each part of the system in detail, within the chosen architecture,
+until it can be programmed. The functional analyst says **what** the system has to do; the technical
+analyst, **how** each part is built. In many methods it is not a separate role: programmers do it.
+
+</Explica>
+
+<Explica concepto="programador">
+
+**Programmer.** Writes the source code from the design and does its first tests.
+
+</Explica>
+
+<Explica concepto="probador">
+
+**Tester**, or quality expert. Checks that the software works and does what was asked: prepares the
+tests, runs them and reports the errors found. Usually a different person from whoever programmed it,
+because other people's mistakes are easier to see than your own.
+
+</Explica>
+
+<Explica concepto="responsable-del-despliegue">
+
+**Deployment manager.** Puts each version in users' hands: installs it on the real servers, moves the
+data over from the previous version and checks it works there too.
+
+</Explica>
+
+<Explica concepto="responsable-de-producto">
+
+**Product owner.** Represents clients and users to the team and decides what is built and in what
+order, so the product gives the greatest possible value. If the choice is between the rain warning and
+paying by phone, they decide which goes first. It is a central role in agile methods (topic 4).
+
+</Explica>
+
+There are more roles depending on the method: the user who tries out the versions, whoever writes the
+manuals, whoever runs the servers, whoever trains the users.
+
+## Practice
+
+1. Classify as corrective or evolutionary: the app lets the same court be booked twice at the same
+   time; the council opens a new sports centre and it has to be added; the law requires keeping each
+   member's consent to use their data.
+2. Is it a project or a service? Answering calls from people who cannot book; moving the app to a new
+   server; making the backup every night.
+3. A 6-person project is a month late and the project manager proposes adding 6 more. How many pairs
+   to coordinate are there before and after? Which other two variables could she touch instead of cost?
+4. Which role does each one play? Decides the app will be programmed in Java; explains how courts are
+   shared out at weekends; decides the rain warning goes before payment by phone; discovers the app
+   lets you book with last year's date.
+5. Give an example of an artefact that comes out of a requirements task and goes into a modelling task.

@@ -1,0 +1,10 @@
+nombre: { es: "Responsable de producto", en: "Product owner" }
+tipo: definicion
+definicion:
+  es: "El rol que representa a los clientes y usuarios ante el equipo: decide qué se construye y en qué orden, para que el producto dé el mayor valor posible."
+  en: "The role that represents clients and users to the team: it decides what is built and in what order, so the product gives the greatest possible value."
+ejemplo:
+  es: "Ante dos peticiones, la persona responsable de producto decide que el aviso de lluvia va antes que el pago con el móvil."
+  en: "Faced with two requests, the product owner decides that the rain warning goes before mobile payment."
+alias: { es: ["propietario del producto", "dueño del producto", "product owner"], en: ["product manager"] }
+relacionados: [rol, jefe-de-proyecto]

@@ -1,0 +1,13 @@
+nombre: { es: "Proyecto y servicio", en: "Project and service" }
+tipo: definicion
+definicion:
+  es: "El desarrollo se organiza en proyectos: tienen un principio y un final claros y dan un resultado único. La operación se organiza como un servicio: es continua y repite las mismas tareas."
+  en: "Development is organised as projects: they have a clear beginning and end and produce a unique result. Operation is organised as a service: it is continuous and repeats the same tasks."
+ejemplo:
+  es: "Hacer la aplicación de reservas es un proyecto; mantener los servidores encendidos y atender las incidencias de cada día es un servicio."
+  en: "Building the booking app is a project; keeping the servers running and handling each day's incidents is a service."
+alias: { es: ["proyecto", "servicio", "proyecto de desarrollo"], en: ["project", "service", "development project"] }
+relacionados: [tipos-de-mantenimiento, ingenieria-del-software]
+errores:
+  - es: "Pensar que un proyecto solo termina si sale bien: también termina si se cancela o si desaparece la necesidad que lo motivó."
+    en: "Thinking a project only ends if it succeeds: it also ends if it is cancelled or if the need behind it disappears."

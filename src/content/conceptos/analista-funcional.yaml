@@ -1,0 +1,10 @@
+nombre: { es: "Analista funcional", en: "Functional analyst" }
+tipo: definicion
+definicion:
+  es: "El rol que reúne lo que cuentan los expertos del dominio y lo convierte en un único modelo del sistema, claro y sin contradicciones, en una notación que entiendan los técnicos. Conoce lo que la tecnología puede hacer, aunque no programe."
+  en: "The role that gathers what the domain experts say and turns it into a single model of the system, clear and free of contradictions, in a notation the technical staff understand. They know what technology can do, even if they do not program."
+ejemplo:
+  es: "Si recepción dice que una reserva dura una hora y la coordinadora dice que hora y media, el analista funcional descubre la contradicción y la resuelve con ellas."
+  en: "If reception says a booking lasts one hour and the coordinator says an hour and a half, the functional analyst spots the contradiction and resolves it with them."
+alias: { es: ["analista", "analista de requisitos", "analista de sistemas"], en: ["analyst", "requirements analyst", "systems analyst"] }
+relacionados: [rol, experto-del-dominio, arquitecto]

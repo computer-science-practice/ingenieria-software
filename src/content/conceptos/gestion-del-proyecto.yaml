@@ -1,0 +1,10 @@
+nombre: { es: "Gestión del proyecto", en: "Project management" }
+tipo: definicion
+definicion:
+  es: "Dirigir el proyecto para que cumpla sus objetivos: estudiar si merece la pena, estimar su coste y su plazo, formar el equipo, fijar hitos, prever los riesgos y comparar lo que pasa con lo previsto para corregir el rumbo."
+  en: "Directing the project so it meets its objectives: studying whether it is worth it, estimating its cost and time, building the team, setting milestones, anticipating risks and comparing what happens with what was planned to correct course."
+ejemplo:
+  es: "Antes de empezar, el ayuntamiento compara hacer la aplicación con comprar una ya hecha: es el estudio de viabilidad."
+  en: "Before starting, the council compares building the app with buying a ready-made one: that is the feasibility study."
+alias: { es: ["estudio de viabilidad", "viabilidad", "hito", "riesgo", "planificación", "seguimiento y control"], en: ["feasibility study", "feasibility", "milestone", "risk", "planning", "monitoring and control"] }
+relacionados: [alcance-tiempo-y-coste, ley-de-brooks, fases-de-un-proyecto, jefe-de-proyecto]

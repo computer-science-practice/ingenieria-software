@@ -1,0 +1,10 @@
+nombre: { es: "Arquitecto", en: "Architect" }
+tipo: definicion
+definicion:
+  es: "El rol técnico que decide las líneas maestras del diseño: cómo se divide el sistema en partes y con qué tecnología se construye, según el producto, el equipo y la organización."
+  en: "The technical role that decides the main lines of the design: how the system is divided into parts and with what technology it is built, according to the product, the team and the organisation."
+ejemplo:
+  es: "Decidir que la aplicación tendrá una web y una aplicación móvil que hablan con el mismo servidor es trabajo del arquitecto."
+  en: "Deciding the system will have a website and a mobile app talking to the same server is the architect's job."
+alias: { es: ["arquitecta", "arquitecto de software", "arquitectura"], en: ["software architect", "architecture"] }
+relacionados: [rol, analista-funcional, analista-organico]

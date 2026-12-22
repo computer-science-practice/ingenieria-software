@@ -1,0 +1,13 @@
+nombre: { es: "Método de desarrollo", en: "Development method" }
+tipo: definicion
+definicion:
+  es: "La descripción de un proceso para desarrollar software: qué tareas se hacen y en qué orden, qué roles hay y de qué se encarga cada uno, y qué artefactos usa y produce cada tarea."
+  en: "The description of a process for developing software: which tasks are done and in what order, which roles there are and what each is responsible for, and which artefacts each task uses and produces."
+ejemplo:
+  es: "Un método puede decir: \"el analista funcional escribe los casos de uso a partir de las entrevistas, y el arquitecto parte de ellos para elegir la tecnología\"."
+  en: "A method may say: \"the functional analyst writes the use cases from the interviews, and the architect starts from them to choose the technology\"."
+alias: { es: ["metodología", "proceso de desarrollo", "proceso software"], en: ["methodology", "development process", "software process"] }
+relacionados: [artefacto, actividad-y-tarea, rol]
+errores:
+  - es: "Pensar que un método solo dice qué hacer: también dice quién lo hace y qué se entrega en cada paso."
+    en: "Thinking a method only says what to do: it also says who does it and what is handed over at each step."

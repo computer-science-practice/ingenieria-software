@@ -1,0 +1,13 @@
+nombre: { es: "Tipos de mantenimiento", en: "Kinds of maintenance" }
+tipo: definicion
+definicion:
+  es: "El mantenimiento correctivo corrige errores del software ya entregado; el evolutivo lo cambia para atender necesidades nuevas. La norma ISO/IEC 14764 lo divide más: correctivo, preventivo, adaptativo y perfectivo."
+  en: "Corrective maintenance fixes errors in software already delivered; evolutionary maintenance changes it to meet new needs. The ISO/IEC 14764 standard splits it further: corrective, preventive, adaptive and perfective."
+ejemplo:
+  es: "Arreglar que la aplicación cobre mal los sábados es correctivo; añadir el pago con el móvil es evolutivo."
+  en: "Fixing the app charging Saturdays wrongly is corrective; adding mobile payment is evolutionary."
+alias: { es: ["mantenimiento correctivo", "mantenimiento evolutivo", "mantenimiento adaptativo", "mantenimiento perfectivo", "mantenimiento preventivo", "reingeniería"], en: ["corrective maintenance", "evolutionary maintenance", "adaptive maintenance", "perfective maintenance", "preventive maintenance", "reengineering"] }
+relacionados: [proyecto-y-servicio, ingenieria-del-software]
+errores:
+  - es: "Llamar mantenimiento correctivo a añadir una función que el cliente no pidió al principio: si no había un error, es evolutivo."
+    en: "Calling the addition of a feature the client did not ask for at first corrective maintenance: if there was no error, it is evolutionary."

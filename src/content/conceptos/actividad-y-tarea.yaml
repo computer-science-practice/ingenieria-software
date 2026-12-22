@@ -1,0 +1,10 @@
+nombre: { es: "Actividad y tarea", en: "Activity and task" }
+tipo: definicion
+definicion:
+  es: "Una tarea es un trabajo concreto que define un método. Una actividad es un grupo de tareas relacionadas, que existe en cualquier método aunque cada uno la reparta en tareas distintas."
+  en: "A task is a specific piece of work defined by a method. An activity is a group of related tasks, which exists in any method even though each one divides it into different tasks."
+ejemplo:
+  es: "El modelado es una actividad; \"dibujar el diagrama de casos de uso\" es una tarea de un método concreto."
+  en: "Modelling is an activity; \"draw the use case diagram\" is a task of one particular method."
+alias: { es: ["actividad", "tarea"], en: ["activity", "task"] }
+relacionados: [actividades-del-desarrollo, metodo-de-desarrollo]

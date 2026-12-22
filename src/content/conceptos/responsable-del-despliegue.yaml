@@ -1,0 +1,7 @@
+nombre: { es: "Responsable del despliegue", en: "Deployment manager" }
+tipo: definicion
+definicion:
+  es: "El rol que pone cada versión del software en manos de los usuarios: la instala en su entorno real, migra los datos y se asegura de que funciona allí."
+  en: "The role that puts each version of the software in users' hands: it installs it in its real environment, migrates the data and makes sure it works there."
+alias: { es: ["despliegue", "encargado del despliegue", "puesta en producción"], en: ["deployment", "release manager", "go-live"] }
+relacionados: [rol, gestion-de-la-configuracion]

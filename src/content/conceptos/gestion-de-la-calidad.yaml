@@ -1,0 +1,13 @@
+nombre: { es: "Gestión de la calidad", en: "Quality management" }
+tipo: definicion
+definicion:
+  es: "La actividad que, durante todo el proyecto, fija qué tiene que cumplir el software para aceptarlo, lo mide y comprueba que se sigue el proceso acordado."
+  en: "The activity that, throughout the project, sets what the software must meet to be accepted, measures it and checks that the agreed process is followed."
+ejemplo:
+  es: "Un criterio de aceptación: \"una reserva se confirma en menos de dos segundos con 500 vecinos conectados\"."
+  en: "An acceptance criterion: \"a booking is confirmed in under two seconds with 500 residents connected\"."
+alias: { es: ["calidad", "criterio de aceptación", "criterios de aceptación", "métrica", "aseguramiento de la calidad"], en: ["quality", "acceptance criterion", "acceptance criteria", "metric", "quality assurance"] }
+relacionados: [actividades-del-desarrollo, probador]
+errores:
+  - es: "Dejar la calidad para el final: se gestiona en todas las etapas, y un error encontrado tarde cuesta mucho más."
+    en: "Leaving quality until the end: it is managed in every stage, and an error found late costs much more."

@@ -1,0 +1,13 @@
+nombre: { es: "Modelo", en: "Model" }
+tipo: definicion
+definicion:
+  es: "Una representación simplificada del sistema, que muestra solo lo que importa para un propósito: entender el problema, comunicarlo o decidir el diseño. En software no es una maqueta física, sino diagramas y texto."
+  en: "A simplified representation of the system that shows only what matters for one purpose: understanding the problem, communicating it or deciding the design. In software it is not a physical mock-up but diagrams and text."
+ejemplo:
+  es: "Un diagrama con las pistas, los socios y las reservas, y cómo se relacionan, es un modelo del polideportivo: no dice nada del color de las pantallas."
+  en: "A diagram with the courts, the members and the bookings, and how they relate, is a model of the sports centre: it says nothing about the colour of the screens."
+alias: { es: ["modelado", "modelización", "modelar"], en: ["modelling", "modeling"] }
+relacionados: [uml, actividades-del-desarrollo]
+errores:
+  - es: "Querer que un modelo lo diga todo: un modelo sirve precisamente porque deja fuera lo que no importa para su propósito."
+    en: "Wanting a model to say everything: a model is useful precisely because it leaves out what does not matter for its purpose."

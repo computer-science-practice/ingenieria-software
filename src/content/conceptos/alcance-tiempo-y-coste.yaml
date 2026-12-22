@@ -1,0 +1,13 @@
+nombre: { es: "Alcance, tiempo y coste", en: "Scope, time and cost" }
+tipo: regla
+definicion:
+  es: "Las tres variables que equilibra la gestión de un proyecto: qué se hace, cuándo se termina y cuánto cuesta. Si una cambia, al menos otra tiene que cambiar para compensar."
+  en: "The three variables project management balances: what is done, when it finishes and how much it costs. If one changes, at least one other has to change to compensate."
+ejemplo:
+  es: "Si el ayuntamiento quiere además el pago con el móvil (más alcance), o se retrasa la entrega, o se pone más gente y sube el coste, o se quita otra cosa."
+  en: "If the council also wants mobile payment (more scope), either delivery is delayed, or more people are added and the cost rises, or something else is dropped."
+alias: { es: ["triple restricción", "triángulo de hierro", "triángulo de la gestión de proyectos", "alcance"], en: ["triple constraint", "iron triangle", "project management triangle", "scope"] }
+relacionados: [gestion-del-proyecto, ley-de-brooks]
+errores:
+  - es: "Pensar que se puede añadir alcance sin tocar el plazo ni el coste: lo que se resiente entonces es la calidad."
+    en: "Thinking scope can be added without touching time or cost: what suffers then is quality."
