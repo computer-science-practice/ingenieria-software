@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- pruebas-de-aceptacion
+enunciado:
+  es: En la lista de espera, el primero tiene la reserva guardada y pasan 15 minutos sin que confirme.
+    Según las pruebas de aceptación, ¿qué pasa?
+  en: On the waiting list, the first member has the booking held and 15 minutes pass without confirmation.
+    According to the acceptance tests, what happens?
+opciones:
+- texto:
+    es: La pista queda libre para cualquiera
+    en: The court becomes free for anyone
+  porque:
+    es: Pasa antes al siguiente de la lista.
+    en: It goes to the next on the list first.
+- texto:
+    es: La reserva se queda a su nombre igualmente
+    en: The booking stays in their name anyway
+  porque:
+    es: Solo se guarda 15 minutos.
+    en: It is only held 15 minutes.
+- texto:
+    es: La reserva pasa al segundo de la lista
+    en: The booking passes to the second on the list
+  correcta: true
+  porque:
+    es: Es la cuarta prueba.
+    en: It is the fourth test.
+- texto:
+    es: Se le cobra la reserva
+    en: They are charged for the booking
+  porque:
+    es: No se habla de cobrar.
+    en: Nothing is said about charging.
+pistas:
+- es: Quince minutos, y después…
+  en: Fifteen minutes, and then…
+explicacion:
+  es: Las [[pruebas-de-aceptacion|pruebas de aceptación]] son la parte escrita de la historia, y se pueden
+    comprobar.
+  en: '[[pruebas-de-aceptacion|Acceptance tests]] are the written part of the story, and can be checked.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué cualidad de una buena especificación falla aquí? Ningún requisito dice si es imprescindible
+    o si puede cambiar pronto.
+  en: Which quality of a good specification fails here? No requirement says whether it is essential or
+    likely to change soon.
+opciones:
+- texto:
+    es: Etiquetada
+    en: Ranked
+  correcta: true
+  porque:
+    es: Les faltan la importancia y la estabilidad.
+    en: They lack importance and stability.
+- texto:
+    es: Completa
+    en: Complete
+  porque:
+    es: Completa es que estén todos los requisitos y casos.
+    en: Complete means all requirements and cases are there.
+- texto:
+    es: Modificable
+    en: Modifiable
+  porque:
+    es: Modificable es que se cambie fácil y sin incoherencias.
+    en: Modifiable means it changes easily and coherently.
+- texto:
+    es: Trazable
+    en: Traceable
+  porque:
+    es: Trazable es que cada requisito se pueda seguir.
+    en: Traceable means each requirement can be followed.
+pistas:
+- es: ¿Se entiende de varias formas? ¿Falta algo? ¿Se contradice? ¿Se puede comprobar?
+  en: Can it be read several ways? Is something missing? Does it contradict? Can it be checked?
+explicacion:
+  es: 'La norma IEEE 830 resume en ocho las [[cualidades-de-una-especificacion|cualidades de una especificación]]:
+    correcta, no ambigua, completa, consistente, etiquetada, verificable, modificable y trazable.'
+  en: 'IEEE 830 sums up the [[cualidades-de-una-especificacion|qualities of a specification]] in eight:
+    correct, unambiguous, complete, consistent, ranked, verifiable, modifiable and traceable.'

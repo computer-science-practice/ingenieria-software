@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- especificacion-de-requisitos
+enunciado:
+  es: El ayuntamiento escribe los requisitos y encarga la programación a una empresa de otro país, con
+    otro horario. ¿Qué especificación hace falta?
+  en: The council writes the requirements and outsources programming to a company in another country,
+    in another time zone. What specification is needed?
+opciones:
+- texto:
+    es: 'Ninguna: se mira el sistema viejo'
+    en: 'None: the old system is checked'
+  porque:
+    es: No se dice que haya sistema viejo.
+    en: There is no old system mentioned.
+- texto:
+    es: Muy detallada y sin ambigüedades
+    en: Very detailed and unambiguous
+  correcta: true
+  porque:
+    es: Preguntar es lento.
+    en: Asking is slow.
+- texto:
+    es: Una lista corta con lo justo para recordar
+    en: A short list, just enough to remember
+  porque:
+    es: Eso vale si se trabaja en la misma sala.
+    en: That works if they work in the same room.
+- texto:
+    es: La misma que en cualquier proyecto
+    en: The same as in any project
+  porque:
+    es: Depende de lo fácil que sea hablar.
+    en: It depends on how easy it is to talk.
+pistas:
+- es: ¿Es fácil preguntar una duda?
+  en: Is it easy to ask a question?
+explicacion:
+  es: El detalle de la [[especificacion-de-requisitos|especificación]] depende de lo fácil que sea hablar
+    y de lo que cueste cambiar después.
+  en: The detail of the [[especificacion-de-requisitos|specification]] depends on how easy talking is
+    and how costly later change is.

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: ¿Verdadero o falso? La tarjeta de una historia de usuario contiene todos los detalles del requisito.
+  en: True or false? A user story card contains all the requirement's details.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dónde se aclaran los detalles?
+  en: Where are the details cleared up?
+explicacion:
+  es: 'La tarjeta solo es un recordatorio: los detalles salen en la conversación y quedan escritos en
+    la confirmación. Ver [[historia-de-usuario|historia de usuario]].'
+  en: 'The card is only a reminder: details come out in conversation and are written in the confirmation.
+    See [[historia-de-usuario|user story]].'

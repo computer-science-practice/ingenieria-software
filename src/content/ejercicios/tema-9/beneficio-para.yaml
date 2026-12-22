@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: ¿Para qué sirve la parte "para [beneficio]" de una historia de usuario?
+  en: What is the "so that [benefit]" part of a user story for?
+opciones:
+- texto:
+    es: Para priorizar y buscar otras soluciones
+    en: To prioritise and look for other solutions
+  correcta: true
+  porque:
+    es: Explica por qué se quiere.
+    en: It explains why it is wanted.
+- texto:
+    es: Para escribir las pruebas automáticas
+    en: To write automated tests
+  porque:
+    es: Las pruebas son la confirmación.
+    en: Tests are the confirmation.
+- texto:
+    es: Para decir qué rol lo pide
+    en: To say which role asks for it
+  porque:
+    es: Eso es el rol.
+    en: That is the role.
+- texto:
+    es: Para estimar el coste en horas
+    en: To estimate the cost in hours
+  porque:
+    es: No es su fin.
+    en: That is not its purpose.
+pistas:
+- es: Dice por qué.
+  en: It says why.
+explicacion:
+  es: El beneficio de una [[historia-de-usuario|historia de usuario]] explica por qué se quiere, y ayuda
+    a priorizar y a buscar alternativas.
+  en: The benefit in a [[historia-de-usuario|user story]] explains why it is wanted, helping prioritise
+    and seek alternatives.

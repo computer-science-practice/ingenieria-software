@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pruebas-de-aceptacion
+enunciado:
+  es: Para la historia "Como socio, quiero anular una reserva para que otro pueda usar la pista", ¿cuál
+    es una prueba de aceptación bien escrita?
+  en: For the story "As a member, I want to cancel a booking so someone else can use the court", which
+    is a well-written acceptance test?
+opciones:
+- texto:
+    es: La anulación tiene que funcionar bien
+    en: Cancellation must work well
+  porque:
+    es: No se puede comprobar.
+    en: It cannot be checked.
+- texto:
+    es: Dado que reservé mañana, cuando anulo, la pista queda libre
+    en: Given I booked tomorrow, when I cancel, the court is free
+  correcta: true
+  porque:
+    es: Situación, acción y resultado comprobables.
+    en: Checkable situation, action and result.
+- texto:
+    es: Dado que tengo una reserva, entonces la anulo
+    en: Given I have a booking, then I cancel it
+  porque:
+    es: Falta el cuando y el resultado.
+    en: The when and the result are missing.
+- texto:
+    es: Cuando anulo, la base de datos borra la fila
+    en: When I cancel, the database deletes the row
+  porque:
+    es: Es una tarea interna, no un resultado para el socio.
+    en: It is an internal task, not a result for the member.
+pistas:
+- es: Dado…, cuando…, entonces…
+  en: Given…, when…, then…
+explicacion:
+  es: Las [[pruebas-de-aceptacion|pruebas de aceptación]] tienen situación, acción y resultado, en el
+    lenguaje de las partes interesadas.
+  en: '[[pruebas-de-aceptacion|Acceptance tests]] have situation, action and result, in the stakeholders''
+    language.'

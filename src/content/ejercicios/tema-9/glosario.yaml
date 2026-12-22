@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué ayuda a que una especificación no sea ambigua?
+  en: What helps a specification not be ambiguous?
+opciones:
+- texto:
+    es: Un glosario de los términos dudosos
+    en: A glossary of doubtful terms
+  correcta: true
+  porque:
+    es: Define lo que podría entenderse de varias formas.
+    en: It defines what could be read several ways.
+- texto:
+    es: Escribir menos requisitos
+    en: Writing fewer requirements
+  porque:
+    es: No quita la ambigüedad de los que hay.
+    en: It does not remove ambiguity from those left.
+- texto:
+    es: Repetir cada dato en varios apartados
+    en: Repeating each data item in several sections
+  porque:
+    es: Eso amenaza la modificabilidad.
+    en: That threatens modifiability.
+- texto:
+    es: Quitar los identificadores
+    en: Removing identifiers
+  porque:
+    es: Eso perjudica la trazabilidad.
+    en: That harms traceability.
+pistas:
+- es: ¿Qué es un "socio" exactamente?
+  en: What exactly is a "member"?
+explicacion:
+  es: Para evitar la ambigüedad ayuda un glosario, y en casos extremos un lenguaje formal. Ver [[cualidades-de-una-especificacion|cualidades
+    de una especificación]].
+  en: A glossary helps avoid ambiguity, and in extreme cases a formal language. See [[cualidades-de-una-especificacion|qualities
+    of a specification]].

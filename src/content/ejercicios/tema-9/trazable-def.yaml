@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trazabilidad
+enunciado:
+  es: ¿Verdadero o falso? Una especificación es trazable si cada requisito tiene un identificador claro
+    y se puede seguir hasta los diseños, el código y las pruebas que salen de él.
+  en: True or false? A specification is traceable if each requirement has a clear identifier and can be
+    followed to the designs, code and tests derived from it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Para qué sirve seguirlo?
+  en: What is following it for?
+explicacion:
+  es: La [[trazabilidad|trazabilidad]] dice qué hay que tocar cuando cambia un requisito.
+  en: '[[trazabilidad|Traceability]] says what must be touched when a requirement changes.'

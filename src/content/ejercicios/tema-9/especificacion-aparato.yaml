@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- especificacion-de-requisitos
+enunciado:
+  es: ¿Qué programa necesita unos requisitos más cuidados?
+  en: Which program needs more carefully written requirements?
+opciones:
+- texto:
+    es: El de un aparato que no se puede actualizar
+    en: One in a device that cannot be updated
+  correcta: true
+  porque:
+    es: Cambiar después es carísimo.
+    en: Changing later is very expensive.
+- texto:
+    es: Una web que se actualiza cada semana
+    en: A website updated every week
+  porque:
+    es: Cambiarla cuesta poco.
+    en: Changing it costs little.
+- texto:
+    es: Un sustituto de un sistema que ya existe
+    en: A replacement for an existing system
+  porque:
+    es: Ante una duda, se mira el viejo.
+    en: When in doubt, look at the old one.
+- texto:
+    es: Una aplicación interna con el cliente al lado
+    en: An internal app with the client nearby
+  porque:
+    es: Preguntar es fácil.
+    en: Asking is easy.
+pistas:
+- es: ¿Cuánto cuesta cambiar después?
+  en: How much does changing later cost?
+explicacion:
+  es: El detalle de la [[especificacion-de-requisitos|especificación]] depende también de lo que cueste
+    cambiar después.
+  en: The detail of the [[especificacion-de-requisitos|specification]] also depends on how costly later
+    change is.

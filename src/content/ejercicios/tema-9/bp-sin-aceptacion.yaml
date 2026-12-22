@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+enunciado:
+  es: ¿Qué buena práctica al escribir requisitos incumple esto? Un requisito no dice cómo se comprobará
+    que se cumple.
+  en: Which good practice for writing requirements does this break? A requirement does not say how it
+    will be checked.
+opciones:
+- texto:
+    es: Identificadores con significado
+    en: Meaningful identifiers
+  porque:
+    es: No es un problema del identificador.
+    en: It is not an identifier problem.
+- texto:
+    es: El detalle justo
+    en: Just the right detail
+  porque:
+    es: El tamaño no es el problema.
+    en: Size is not the problem.
+- texto:
+    es: El punto de vista del usuario
+    en: The user's point of view
+  porque:
+    es: Sí habla desde quien usa el sistema.
+    en: It does speak from the user's view.
+- texto:
+    es: Condiciones de aceptación
+    en: Acceptance conditions
+  correcta: true
+  porque:
+    es: Le faltan las condiciones de aceptación.
+    en: It lacks acceptance conditions.
+pistas:
+- es: ¿Qué está decidiendo o qué le falta?
+  en: What is it deciding or what does it lack?
+explicacion:
+  es: Las [[buenas-practicas-al-escribir-requisitos|buenas prácticas]] piden identificadores con significado,
+    el punto de vista del usuario, el detalle justo, no presuponer la interfaz, condiciones de aceptación
+    y una plantilla.
+  en: '[[buenas-practicas-al-escribir-requisitos|Good practice]] asks for meaningful identifiers, the
+    user''s viewpoint, the right detail, not presupposing the interface, acceptance conditions and a template.'

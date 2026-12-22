@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Cuándo se sabe de verdad si una especificación es correcta?
+  en: When is it really known whether a specification is correct?
+opciones:
+- texto:
+    es: Cuando el sistema ya funciona y cubre las necesidades
+    en: When the system works and meets the needs
+  correcta: true
+  porque:
+    es: Antes no hay forma segura de saberlo.
+    en: Before that there is no sure way to know.
+- texto:
+    es: Cuando la firma el cliente
+    en: When the client signs it
+  porque:
+    es: Firmar no la hace correcta.
+    en: Signing does not make it correct.
+- texto:
+    es: Cuando no tiene requisitos repetidos
+    en: When it has no repeated requirements
+  porque:
+    es: Eso es otra cualidad.
+    en: That is another quality.
+- texto:
+    es: Al terminar de escribirla
+    en: When it is finished being written
+  porque:
+    es: Aún no se ha visto si cubre las necesidades.
+    en: It is not yet seen whether it meets the needs.
+pistas:
+- es: 'Correcta: cada requisito es una necesidad real.'
+  en: 'Correct: each requirement is a real need.'
+explicacion:
+  es: 'Algunas [[cualidades-de-una-especificacion|cualidades]] son difíciles de conseguir: la corrección
+    no se sabe hasta ver el sistema funcionando.'
+  en: 'Some [[cualidades-de-una-especificacion|qualities]] are hard to achieve: correctness is not known
+    until the system is seen working.'

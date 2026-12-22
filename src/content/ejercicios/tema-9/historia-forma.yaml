@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: ¿Cuál es la forma más habitual de una historia de usuario?
+  en: What is the most common form of a user story?
+opciones:
+- texto:
+    es: Como [rol], quiero [algo] para [beneficio]
+    en: As a [role], I want [something] so that [benefit]
+  correcta: true
+  porque:
+    es: Desde el punto de vista de quien lo necesita.
+    en: From the viewpoint of whoever needs it.
+- texto:
+    es: Si [condición], entonces [acción]
+    en: If [condition], then [action]
+  porque:
+    es: No es la forma de una historia.
+    en: That is not a story form.
+- texto:
+    es: Dado [situación], cuando [acción], entonces [resultado]
+    en: Given [situation], when [action], then [result]
+  porque:
+    es: Es la forma de las pruebas de aceptación.
+    en: That is the acceptance test form.
+- texto:
+    es: El sistema deberá [algo]
+    en: The system shall [something]
+  porque:
+    es: Es la forma clásica de un requisito.
+    en: That is the classic requirement form.
+pistas:
+- es: Empieza por el rol.
+  en: It starts with the role.
+explicacion:
+  es: Una [[historia-de-usuario|historia de usuario]] se escribe "Como [rol], quiero [algo] para [beneficio]".
+  en: A [[historia-de-usuario|user story]] is written "As a [role], I want [something] so that [benefit]".

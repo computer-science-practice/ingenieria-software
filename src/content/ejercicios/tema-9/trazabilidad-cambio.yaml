@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- trazabilidad
+enunciado:
+  es: Cambia el plazo para anular sin penalización. ¿Qué dice la trazabilidad?
+  en: The deadline for penalty-free cancellation changes. What does traceability tell you?
+opciones:
+- texto:
+    es: Cuánto costará el cambio
+    en: How much the change will cost
+  porque:
+    es: Eso se estima aparte.
+    en: That is estimated separately.
+- texto:
+    es: Si el cambio es correcto
+    en: Whether the change is correct
+  porque:
+    es: No juzga el cambio.
+    en: It does not judge the change.
+- texto:
+    es: Qué hay que tocar
+    en: What must be touched
+  correcta: true
+  porque:
+    es: Sin ella, algo se olvida.
+    en: Without it, something is forgotten.
+- texto:
+    es: Quién pidió el requisito
+    en: Who requested the requirement
+  porque:
+    es: No es lo que se busca aquí.
+    en: That is not what is sought here.
+pistas:
+- es: ¿Qué sale de ese requisito?
+  en: What derives from that requirement?
+explicacion:
+  es: La [[trazabilidad|trazabilidad]] sigue cada requisito hasta lo que sale de él, y dice qué tocar
+    cuando cambia.
+  en: '[[trazabilidad|Traceability]] follows each requirement to what derives from it, and says what to
+    touch when it changes.'

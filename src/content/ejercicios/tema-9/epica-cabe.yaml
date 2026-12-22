@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- epica
+enunciado:
+  es: ¿Verdadero o falso? Una épica cabe en una iteración si el equipo se esfuerza.
+  en: True or false? An epic fits in an iteration if the team tries hard.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué la hace épica?
+  en: What makes it an epic?
+explicacion:
+  es: 'Una [[epica|épica]] es demasiado grande para una iteración: hay que dividirla antes de hacerla.'
+  en: 'An [[epica|epic]] is too big for an iteration: it must be split before doing it.'

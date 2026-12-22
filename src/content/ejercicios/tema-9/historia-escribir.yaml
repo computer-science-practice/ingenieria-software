@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: La recepción necesita ver todas las reservas del día para saber quién va a llegar. ¿Cuál es la mejor
+    historia de usuario?
+  en: The front desk needs to see all of the day's bookings to know who will arrive. Which is the best
+    user story?
+opciones:
+- texto:
+    es: Como sistema, quiero listar las reservas para la recepción
+    en: As the system, I want to list bookings for the front desk
+  porque:
+    es: El rol es el de quien lo necesita, no el sistema.
+    en: The role is whoever needs it, not the system.
+- texto:
+    es: El sistema mostrará las reservas del día en una tabla ordenada por hora
+    en: The system will show the day's bookings in a table sorted by time
+  porque:
+    es: Es un requisito clásico que además presupone la interfaz.
+    en: It is a classic requirement that also presupposes the interface.
+- texto:
+    es: Como recepcionista, quiero ver las reservas del día para saber quién va a llegar
+    en: As a receptionist, I want to see the day's bookings so I know who will arrive
+  correcta: true
+  porque:
+    es: Rol, algo y beneficio.
+    en: Role, something and benefit.
+- texto:
+    es: Como recepcionista, quiero una tabla de reservas
+    en: As a receptionist, I want a bookings table
+  porque:
+    es: Falta el beneficio.
+    en: The benefit is missing.
+pistas:
+- es: Quién, qué y para qué.
+  en: Who, what and why.
+explicacion:
+  es: Una [[historia-de-usuario|historia de usuario]] dice quién lo necesita, qué quiere y para qué.
+  en: A [[historia-de-usuario|user story]] says who needs it, what they want and why.

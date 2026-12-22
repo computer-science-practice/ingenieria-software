@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- plantilla-de-especificacion
+enunciado:
+  es: En la plantilla Volere, ¿en qué bloque va el glosario?
+  en: In the Volere template, which block does the glossary go in?
+opciones:
+- texto:
+    es: Otras cuestiones
+    en: Other issues
+  porque:
+    es: Ahí van riesgos, costes y temas abiertos.
+    en: Risks, costs and open issues go there.
+- texto:
+    es: Lo que mueve el proyecto
+    en: Project drivers
+  porque:
+    es: Ahí van el propósito, los clientes y los usuarios.
+    en: Purpose, clients and users go there.
+- texto:
+    es: Las restricciones
+    en: Constraints
+  correcta: true
+  porque:
+    es: Junto a nombres, definiciones, hechos y suposiciones.
+    en: With names, definitions, facts and assumptions.
+- texto:
+    es: Los requisitos funcionales
+    en: Functional requirements
+  porque:
+    es: Ahí va el alcance y los requisitos de datos.
+    en: Scope and data requirements go there.
+pistas:
+- es: Nombres y definiciones.
+  en: Names and definitions.
+explicacion:
+  es: Una [[plantilla-de-especificacion|plantilla]] como Volere da un índice ya hecho, en cinco bloques.
+  en: A [[plantilla-de-especificacion|template]] like Volere gives a ready-made index, in five blocks.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué cualidad de una buena especificación falla aquí? "Las reservas se guardarán un tiempo razonable."
+  en: Which quality of a good specification fails here? "Bookings will be kept for a reasonable time."
+opciones:
+- texto:
+    es: Modificable
+    en: Modifiable
+  porque:
+    es: Modificable es que se cambie fácil y sin incoherencias.
+    en: Modifiable means it changes easily and coherently.
+- texto:
+    es: No ambigua
+    en: Unambiguous
+  correcta: true
+  porque:
+    es: '"Razonable" es cuestión de opinión.'
+    en: '"Reasonable" is a matter of opinion.'
+- texto:
+    es: Correcta
+    en: Correct
+  porque:
+    es: Correcta es que cada requisito sea una necesidad real.
+    en: Correct means each requirement is a real need.
+- texto:
+    es: Trazable
+    en: Traceable
+  porque:
+    es: Trazable es que cada requisito se pueda seguir.
+    en: Traceable means each requirement can be followed.
+pistas:
+- es: ¿Se entiende de varias formas? ¿Falta algo? ¿Se contradice? ¿Se puede comprobar?
+  en: Can it be read several ways? Is something missing? Does it contradict? Can it be checked?
+explicacion:
+  es: 'La norma IEEE 830 resume en ocho las [[cualidades-de-una-especificacion|cualidades de una especificación]]:
+    correcta, no ambigua, completa, consistente, etiquetada, verificable, modificable y trazable.'
+  en: 'IEEE 830 sums up the [[cualidades-de-una-especificacion|qualities of a specification]] in eight:
+    correct, unambiguous, complete, consistent, ranked, verifiable, modifiable and traceable.'

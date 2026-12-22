@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Verdadero o falso? La redundancia no es un error en sí, pero amenaza que la especificación sea
+    modificable.
+  en: True or false? Redundancy is not an error in itself, but it threatens the specification being modifiable.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué pasa si el dato está en cinco sitios y se cambia en cuatro?
+  en: What happens if the data is in five places and changed in four?
+explicacion:
+  es: Si un dato repetido se cambia solo en parte, la especificación deja de ser consistente. Ver [[cualidades-de-una-especificacion|cualidades
+    de una especificación]].
+  en: If repeated data is changed only partly, the specification stops being consistent. See [[cualidades-de-una-especificacion|qualities
+    of a specification]].

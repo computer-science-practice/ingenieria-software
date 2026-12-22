@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- pruebas-de-aceptacion
+enunciado:
+  es: ¿Quién conviene que escriba, o al menos revise, las pruebas de aceptación?
+  en: Who should write, or at least review, the acceptance tests?
+opciones:
+- texto:
+    es: Las propias partes interesadas
+    en: The stakeholders themselves
+  correcta: true
+  porque:
+    es: Están en su lenguaje.
+    en: They are in their language.
+- texto:
+    es: Solo el probador, al final
+    en: Only the tester, at the end
+  porque:
+    es: Se escriben con la historia, no al final.
+    en: They are written with the story, not at the end.
+- texto:
+    es: Solo los programadores
+    en: Only the programmers
+  porque:
+    es: No son quienes saben qué se necesita.
+    en: They are not the ones who know what is needed.
+- texto:
+    es: 'Nadie: las genera una herramienta'
+    en: 'Nobody: a tool generates them'
+  porque:
+    es: Las herramientas las ejecutan, no las escriben.
+    en: Tools run them, they do not write them.
+pistas:
+- es: ¿En el lenguaje de quién están?
+  en: Whose language are they in?
+explicacion:
+  es: Lo ideal es que las [[pruebas-de-aceptacion|pruebas de aceptación]] las escriban o revisen las partes
+    interesadas.
+  en: Ideally [[pruebas-de-aceptacion|acceptance tests]] are written or reviewed by the stakeholders.

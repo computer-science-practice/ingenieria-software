@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+enunciado:
+  es: ¿Qué buena práctica al escribir requisitos incumple esto? Un requisito se llama "R-23.4".
+  en: Which good practice for writing requirements does this break? A requirement is named "R-23.4".
+opciones:
+- texto:
+    es: Identificadores con significado
+    en: Meaningful identifiers
+  correcta: true
+  porque:
+    es: No dice de qué trata.
+    en: It does not say what it is about.
+- texto:
+    es: El detalle justo
+    en: Just the right detail
+  porque:
+    es: El tamaño no es el problema.
+    en: Size is not the problem.
+- texto:
+    es: No presuponer la interfaz
+    en: Not presupposing the interface
+  porque:
+    es: No decide cómo será la pantalla.
+    en: It does not decide what the screen looks like.
+- texto:
+    es: Condiciones de aceptación
+    en: Acceptance conditions
+  porque:
+    es: No es lo que falla aquí.
+    en: It is not what fails here.
+pistas:
+- es: ¿Qué está decidiendo o qué le falta?
+  en: What is it deciding or what does it lack?
+explicacion:
+  es: Las [[buenas-practicas-al-escribir-requisitos|buenas prácticas]] piden identificadores con significado,
+    el punto de vista del usuario, el detalle justo, no presuponer la interfaz, condiciones de aceptación
+    y una plantilla.
+  en: '[[buenas-practicas-al-escribir-requisitos|Good practice]] asks for meaningful identifiers, the
+    user''s viewpoint, the right detail, not presupposing the interface, acceptance conditions and a template.'

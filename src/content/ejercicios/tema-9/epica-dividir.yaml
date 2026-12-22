@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- epica
+enunciado:
+  es: ¿Cuál es la mejor forma de dividir la épica "como socio, quiero pagar mis reservas"?
+  en: What is the best way to split the epic "as a member, I want to pay for my bookings"?
+opciones:
+- texto:
+    es: Pagar la primera mitad; pagar la segunda mitad
+    en: Pay the first half; pay the second half
+  porque:
+    es: No tiene sentido para el socio.
+    en: It makes no sense to the member.
+- texto:
+    es: Pagar con tarjeta; pagar con el bono; ver lo pagado este mes
+    en: Pay by card; pay with the pass; see what was paid this month
+  correcta: true
+  porque:
+    es: Cada una cumple INVEST por separado.
+    en: Each meets INVEST separately.
+- texto:
+    es: Crear la tabla de pagos; conectar con el banco
+    en: Create the payments table; connect to the bank
+  porque:
+    es: No son valiosas para el socio.
+    en: They are not valuable to the member.
+- texto:
+    es: Diseñar la pantalla; programar el pago; probar el pago
+    en: Design the screen; program payment; test payment
+  porque:
+    es: Son tareas del equipo, no historias valiosas.
+    en: They are team tasks, not valuable stories.
+pistas:
+- es: Cada parte tiene que aportar algo al socio.
+  en: Each part must give something to the member.
+explicacion:
+  es: Una [[epica|épica]] se divide en historias que cumplen INVEST, cada una valiosa por sí misma.
+  en: An [[epica|epic]] is split into stories that meet INVEST, each valuable on its own.

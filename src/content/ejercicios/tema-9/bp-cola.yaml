@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+enunciado:
+  es: ¿Qué buena práctica al escribir requisitos incumple esto? "El servidor envía un mensaje a la cola
+    de avisos."
+  en: Which good practice for writing requirements does this break? "The server sends a message to the
+    notification queue."
+opciones:
+- texto:
+    es: Condiciones de aceptación
+    en: Acceptance conditions
+  porque:
+    es: No es lo que falla aquí.
+    en: It is not what fails here.
+- texto:
+    es: El punto de vista del usuario
+    en: The user's point of view
+  correcta: true
+  porque:
+    es: 'Es una tarea interna: ¿qué gana alguien?'
+    en: 'It is an internal task: what does anyone gain?'
+- texto:
+    es: Identificadores con significado
+    en: Meaningful identifiers
+  porque:
+    es: No es un problema del identificador.
+    en: It is not an identifier problem.
+- texto:
+    es: No presuponer la interfaz
+    en: Not presupposing the interface
+  porque:
+    es: No decide cómo será la pantalla.
+    en: It does not decide what the screen looks like.
+pistas:
+- es: ¿Qué está decidiendo o qué le falta?
+  en: What is it deciding or what does it lack?
+explicacion:
+  es: Las [[buenas-practicas-al-escribir-requisitos|buenas prácticas]] piden identificadores con significado,
+    el punto de vista del usuario, el detalle justo, no presuponer la interfaz, condiciones de aceptación
+    y una plantilla.
+  en: '[[buenas-practicas-al-escribir-requisitos|Good practice]] asks for meaningful identifiers, the
+    user''s viewpoint, the right detail, not presupposing the interface, acceptance conditions and a template.'

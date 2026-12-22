@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- invest
+enunciado:
+  es: ¿Qué cualidad de INVEST incumple esta historia? "Como programador, quiero usar la última versión
+    de Java."
+  en: Which INVEST quality does this story fail? "As a programmer, I want to use the latest version of
+    Java."
+opciones:
+- texto:
+    es: Comprobable
+    en: Testable
+  porque:
+    es: Comprobable es que tenga pruebas de aceptación.
+    en: Testable means it has acceptance tests.
+- texto:
+    es: Estimable
+    en: Estimable
+  porque:
+    es: Estimable es que se entienda para estimarla.
+    en: Estimable means it is understood enough to estimate.
+- texto:
+    es: Valiosa
+    en: Valuable
+  correcta: true
+  porque:
+    es: No aporta nada a usuarios ni partes interesadas.
+    en: It gives nothing to users or stakeholders.
+- texto:
+    es: Negociable
+    en: Negotiable
+  porque:
+    es: Negociable es que sea punto de partida, no un contrato.
+    en: Negotiable means a starting point, not a contract.
+pistas:
+- es: 'Repasa las seis letras: Independiente, Negociable, Valiosa, Estimable, pequeña (Small), comprobable
+    (Testable).'
+  en: 'Go through the six letters: Independent, Negotiable, Valuable, Estimable, Small, Testable.'
+explicacion:
+  es: La regla [[invest|INVEST]] pide historias independientes, negociables, valiosas, estimables, pequeñas
+    y comprobables.
+  en: The [[invest|INVEST]] rule asks for stories that are independent, negotiable, valuable, estimable,
+    small and testable.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- epica
+enunciado:
+  es: ¿Qué es una épica?
+  en: What is an epic?
+opciones:
+- texto:
+    es: Una historia sin pruebas de aceptación
+    en: A story without acceptance tests
+  porque:
+    es: Eso incumple INVEST, pero no es una épica.
+    en: That breaks INVEST, but it is not an epic.
+- texto:
+    es: Una historia muy importante para el cliente
+    en: A story very important to the client
+  porque:
+    es: La importancia no la hace épica.
+    en: Importance does not make it epic.
+- texto:
+    es: La última historia del proyecto
+    en: The project's last story
+  porque:
+    es: No tiene que ver con el orden.
+    en: It has nothing to do with order.
+- texto:
+    es: Una historia demasiado grande para una iteración
+    en: A story too big for one iteration
+  correcta: true
+  porque:
+    es: Hay que dividirla antes de hacerla.
+    en: It must be split before doing it.
+pistas:
+- es: ¿Cabe en una iteración?
+  en: Does it fit in an iteration?
+explicacion:
+  es: Una [[epica|épica]] es una historia demasiado grande, que se divide cuando le llega el turno.
+  en: An [[epica|epic]] is a story too big, split when its turn comes.

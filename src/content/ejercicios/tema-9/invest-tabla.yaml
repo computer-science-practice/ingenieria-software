@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- invest
+enunciado:
+  es: ¿Qué cualidad de INVEST incumple esta historia? "Como desarrollador, quiero crear la tabla de reservas."
+  en: Which INVEST quality does this story fail? "As a developer, I want to create the bookings table."
+opciones:
+- texto:
+    es: Pequeña
+    en: Small
+  porque:
+    es: Pequeña es que quepa en una iteración.
+    en: Small means it fits in an iteration.
+- texto:
+    es: Estimable
+    en: Estimable
+  porque:
+    es: Estimable es que se entienda para estimarla.
+    en: Estimable means it is understood enough to estimate.
+- texto:
+    es: Negociable
+    en: Negotiable
+  porque:
+    es: Negociable es que sea punto de partida, no un contrato.
+    en: Negotiable means a starting point, not a contract.
+- texto:
+    es: Valiosa
+    en: Valuable
+  correcta: true
+  porque:
+    es: No aporta nada a nadie fuera del equipo.
+    en: It gives nothing to anyone outside the team.
+pistas:
+- es: 'Repasa las seis letras: Independiente, Negociable, Valiosa, Estimable, pequeña (Small), comprobable
+    (Testable).'
+  en: 'Go through the six letters: Independent, Negotiable, Valuable, Estimable, Small, Testable.'
+explicacion:
+  es: La regla [[invest|INVEST]] pide historias independientes, negociables, valiosas, estimables, pequeñas
+    y comprobables.
+  en: The [[invest|INVEST]] rule asks for stories that are independent, negotiable, valuable, estimable,
+    small and testable.

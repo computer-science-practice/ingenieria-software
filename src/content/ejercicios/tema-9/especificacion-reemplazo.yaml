@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- especificacion-de-requisitos
+enunciado:
+  es: El proyecto sustituye un programa de reservas que ya existe y funciona. ¿Qué es cierto sobre la
+    especificación?
+  en: The project replaces a booking program that already exists and works. What is true about the specification?
+opciones:
+- texto:
+    es: 'Hace falta menos: ante una duda, se mira el viejo'
+    en: 'Less is needed: when in doubt, look at the old one'
+  correcta: true
+  porque:
+    es: El sistema viejo responde muchas dudas.
+    en: The old system answers many questions.
+- texto:
+    es: Hace falta más, porque hay dos sistemas
+    en: More is needed, because there are two systems
+  porque:
+    es: No es lo que pasa.
+    en: That is not what happens.
+- texto:
+    es: No hace falta ninguna
+    en: None is needed
+  porque:
+    es: Hace falta, aunque menos.
+    en: One is needed, though less.
+- texto:
+    es: Basta copiar el manual del sistema viejo
+    en: Copying the old system's manual is enough
+  porque:
+    es: Lo nuevo hay que escribirlo.
+    en: What is new must be written.
+pistas:
+- es: ¿Dónde se puede ver cómo se hacía?
+  en: Where can you see how it was done?
+explicacion:
+  es: 'El detalle de la [[especificacion-de-requisitos|especificación]] depende de cada proyecto: sustituir
+    un sistema que existe pide menos.'
+  en: 'The detail of the [[especificacion-de-requisitos|specification]] depends on each project: replacing
+    an existing system needs less.'

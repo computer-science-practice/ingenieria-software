@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+- trazabilidad
+enunciado:
+  es: ¿Qué identificador es mejor para "un socio puede anular sin penalización hasta dos horas antes"?
+  en: Which identifier is better for "a member can cancel without penalty up to two hours before"?
+opciones:
+- texto:
+    es: ANULAR-DOS-HORAS
+    en: ANULAR-DOS-HORAS
+  correcta: true
+  porque:
+    es: Dice de qué trata.
+    en: It says what it is about.
+- texto:
+    es: 'Ninguno: no hace falta'
+    en: 'None: it is not needed'
+  porque:
+    es: Sin identificador no hay trazabilidad.
+    en: Without an identifier there is no traceability.
+- texto:
+    es: R-23.4
+    en: R-23.4
+  porque:
+    es: Obliga a buscarlo cada vez.
+    en: It forces looking it up each time.
+- texto:
+    es: REQ-0042
+    en: REQ-0042
+  porque:
+    es: No dice de qué trata.
+    en: It does not say what it is about.
+pistas:
+- es: ¿Cuál se entiende sin buscarlo?
+  en: Which can be understood without looking it up?
+explicacion:
+  es: Las [[buenas-practicas-al-escribir-requisitos|buenas prácticas]] piden identificadores con significado,
+    que además sostienen la [[trazabilidad|trazabilidad]].
+  en: '[[buenas-practicas-al-escribir-requisitos|Good practice]] asks for meaningful identifiers, which
+    also support [[trazabilidad|traceability]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- especificacion-de-requisitos
+enunciado:
+  es: ¿Qué es la especificación de requisitos?
+  en: What is the requirements specification?
+opciones:
+- texto:
+    es: La lista de todos los requisitos candidatos
+    en: The list of all candidate requirements
+  porque:
+    es: Recoge los elegidos.
+    en: It holds the chosen ones.
+- texto:
+    es: El diseño de la base de datos
+    en: The database design
+  porque:
+    es: No es un documento de diseño.
+    en: It is not a design document.
+- texto:
+    es: El artefacto que recoge los requisitos elegidos
+    en: The artefact that holds the chosen requirements
+  correcta: true
+  porque:
+    es: Sirve de acuerdo y para entenderse.
+    en: It serves as agreement and for understanding.
+- texto:
+    es: El contrato económico con el cliente
+    en: The financial contract with the client
+  porque:
+    es: Es un acuerdo sobre qué hace el sistema.
+    en: It is an agreement on what the system does.
+pistas:
+- es: ¿Elegidos o candidatos?
+  en: Chosen or candidates?
+explicacion:
+  es: La [[especificacion-de-requisitos|especificación de requisitos]] recoge los requisitos elegidos
+    y sirve de acuerdo entre quien encarga y quien desarrolla.
+  en: The [[especificacion-de-requisitos|requirements specification]] holds the chosen requirements and
+    serves as agreement between client and developer.

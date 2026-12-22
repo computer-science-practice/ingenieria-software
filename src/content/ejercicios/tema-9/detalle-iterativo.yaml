@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+enunciado:
+  es: En un proceso iterativo, ¿cuánto detalle llevan los requisitos?
+  en: In an iterative process, how much detail do requirements carry?
+opciones:
+- texto:
+    es: 'Ninguno: se detallan al programar'
+    en: 'None: they are detailed while programming'
+  porque:
+    es: Los próximos sí se detallan.
+    en: The next ones are detailed.
+- texto:
+    es: Poco los próximos; mucho los lejanos
+    en: Little for the next; much for distant ones
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Mucho los de la próxima iteración; poco los lejanos
+    en: Much for the next iteration; little for distant ones
+  correcta: true
+  porque:
+    es: Es el detalle justo.
+    en: That is the right detail.
+- texto:
+    es: Todos, el mismo detalle desde el principio
+    en: All, the same detail from the start
+  porque:
+    es: Eso es lo de la cascada.
+    en: That is the waterfall way.
+pistas:
+- es: Los lejanos cambiarán.
+  en: Distant ones will change.
+explicacion:
+  es: 'Una [[buenas-practicas-al-escribir-requisitos|buena práctica]] es el detalle justo: en un proceso
+    iterativo, más cuanto más cerca.'
+  en: 'A [[buenas-practicas-al-escribir-requisitos|good practice]] is the right detail: in an iterative
+    process, more the closer it is.'

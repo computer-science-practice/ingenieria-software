@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- historia-de-usuario
+- pruebas-de-aceptacion
+enunciado:
+  es: En una historia de usuario, ¿dónde quedan escritos los detalles que se acuerdan hablando?
+  en: In a user story, where are the details agreed by talking written down?
+opciones:
+- texto:
+    es: En un documento de requisitos aparte
+    en: In a separate requirements document
+  porque:
+    es: Las historias no lo piden.
+    en: Stories do not require it.
+- texto:
+    es: En las pruebas de aceptación
+    en: In the acceptance tests
+  correcta: true
+  porque:
+    es: Son la confirmación.
+    en: They are the confirmation.
+- texto:
+    es: 'En ningún sitio: solo se hablan'
+    en: 'Nowhere: they are only spoken'
+  porque:
+    es: Quedan en las pruebas.
+    en: They remain in the tests.
+- texto:
+    es: En la tarjeta
+    en: On the card
+  porque:
+    es: Es solo un recordatorio.
+    en: It is only a reminder.
+pistas:
+- es: ¿Cuál de las tres C es escrita y comprobable?
+  en: Which of the three Cs is written and checkable?
+explicacion:
+  es: Los detalles de una [[historia-de-usuario|historia]] no quedan escritos, salvo en las [[pruebas-de-aceptacion|pruebas
+    de aceptación]].
+  en: A [[historia-de-usuario|story's]] details are not written down, except in the [[pruebas-de-aceptacion|acceptance
+    tests]].

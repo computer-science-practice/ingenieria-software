@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- especificacion-de-requisitos
+enunciado:
+  es: La coordinadora trabaja en la misma sala que el equipo, como piden algunos métodos ágiles. ¿Qué
+    especificación basta?
+  en: The coordinator works in the same room as the team, as some agile methods require. What specification
+    is enough?
+opciones:
+- texto:
+    es: Una lista con lo justo para recordar
+    en: A list with just enough to remember
+  correcta: true
+  porque:
+    es: Las dudas se preguntan al momento.
+    en: Questions are asked on the spot.
+- texto:
+    es: Ninguna, ni siquiera una lista
+    en: None, not even a list
+  porque:
+    es: Algo hace falta para recordar.
+    en: Something is needed to remember.
+- texto:
+    es: Una especificación en un lenguaje formal
+    en: A specification in a formal language
+  porque:
+    es: Solo para casos extremos.
+    en: Only for extreme cases.
+- texto:
+    es: Un documento muy detallado y formal
+    en: A very detailed, formal document
+  porque:
+    es: Sería gastar en algo que nadie lee.
+    en: It would be spending on something nobody reads.
+pistas:
+- es: ¿Cuánto cuesta preguntar?
+  en: How much does asking cost?
+explicacion:
+  es: Tan peligroso es documentar de menos como gastar en un documento que nadie va a leer. Ver [[especificacion-de-requisitos|especificación
+    de requisitos]].
+  en: Documenting too little is as dangerous as spending on a document nobody will read. See [[especificacion-de-requisitos|requirements
+    specification]].

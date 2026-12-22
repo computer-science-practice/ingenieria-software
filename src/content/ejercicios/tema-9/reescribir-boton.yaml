@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+enunciado:
+  es: ¿Cuál es la mejor forma de reescribir "Al pulsar el botón verde de la esquina, el sistema inserta
+    la reserva en la tabla RESERVAS"?
+  en: What is the best way to rewrite "On pressing the green button in the corner, the system inserts
+    the booking into the RESERVAS table"?
+opciones:
+- texto:
+    es: Al pulsar el botón verde, el socio reserva
+    en: On pressing the green button, the member books
+  porque:
+    es: Sigue decidiendo la pantalla.
+    en: It still decides the screen.
+- texto:
+    es: Al pulsar el botón, el sistema guarda la reserva
+    en: On pressing the button, the system saves the booking
+  porque:
+    es: Sigue presuponiendo un botón.
+    en: It still presupposes a button.
+- texto:
+    es: El socio reserva una pista libre y la reserva queda a su nombre
+    en: The member books a free court and the booking is in their name
+  correcta: true
+  porque:
+    es: Punto de vista del usuario, sin interfaz ni tablas.
+    en: User's viewpoint, without interface or tables.
+- texto:
+    es: El sistema inserta la reserva en la tabla RESERVAS
+    en: The system inserts the booking into the RESERVAS table
+  porque:
+    es: Es una tarea interna.
+    en: It is an internal task.
+pistas:
+- es: Quita la pantalla y la tabla.
+  en: Remove the screen and the table.
+explicacion:
+  es: Las [[buenas-practicas-al-escribir-requisitos|buenas prácticas]] piden el punto de vista del usuario
+    y no presuponer la interfaz.
+  en: '[[buenas-practicas-al-escribir-requisitos|Good practice]] asks for the user''s viewpoint and not
+    presupposing the interface.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- pruebas-de-aceptacion
+enunciado:
+  es: 'Para la lista de espera: dado que el socio ya está en la lista, cuando vuelve a pedir apuntarse,
+    ¿qué dice la prueba de aceptación que pasa?'
+  en: 'For the waiting list: given the member is already on the list, when they ask to join again, what
+    does the acceptance test say happens?'
+opciones:
+- texto:
+    es: Se le avisa y no se le apunta otra vez
+    en: They are told and not added again
+  correcta: true
+  porque:
+    es: Es la segunda prueba.
+    en: It is the second test.
+- texto:
+    es: Queda el último de la lista otra vez
+    en: They become last on the list again
+  porque:
+    es: Se le apuntaría dos veces.
+    en: They would be added twice.
+- texto:
+    es: Se le borra de la lista
+    en: They are removed from the list
+  porque:
+    es: No es lo acordado.
+    en: That is not what was agreed.
+- texto:
+    es: Pasa a ser el primero
+    en: They become first
+  porque:
+    es: No es lo acordado.
+    en: That is not what was agreed.
+pistas:
+- es: No se apunta a nadie dos veces.
+  en: Nobody is added twice.
+explicacion:
+  es: Las [[pruebas-de-aceptacion|pruebas de aceptación]] escriben lo que se acordó en las conversaciones.
+  en: '[[pruebas-de-aceptacion|Acceptance tests]] write down what was agreed in conversations.'

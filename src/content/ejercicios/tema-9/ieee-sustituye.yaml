@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué norma sustituye hoy a la IEEE 830 para la especificación de requisitos?
+  en: Which standard replaces IEEE 830 today for requirements specification?
+opciones:
+- texto:
+    es: IEEE 610.12
+    en: IEEE 610.12
+  porque:
+    es: Es el glosario de la ingeniería del software.
+    en: It is the software engineering glossary.
+- texto:
+    es: CMMI
+    en: CMMI
+  porque:
+    es: Evalúa la madurez del proceso.
+    en: It assesses process maturity.
+- texto:
+    es: ISO/IEC/IEEE 29148
+    en: ISO/IEC/IEEE 29148
+  correcta: true
+  porque:
+    es: Mantiene la misma idea.
+    en: It keeps the same idea.
+- texto:
+    es: ISO/IEC 14764
+    en: ISO/IEC 14764
+  porque:
+    es: Esa es de mantenimiento.
+    en: That one is about maintenance.
+pistas:
+- es: Una norma conjunta de ISO, IEC e IEEE.
+  en: A joint ISO, IEC and IEEE standard.
+explicacion:
+  es: Las ocho [[cualidades-de-una-especificacion|cualidades]] de la IEEE 830 siguen vigentes en la ISO/IEC/IEEE
+    29148.
+  en: The eight IEEE 830 [[cualidades-de-una-especificacion|qualities]] remain in ISO/IEC/IEEE 29148.

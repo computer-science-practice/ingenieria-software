@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- historia-de-usuario
+enunciado:
+  es: ¿Cuáles son las tres C de una historia de usuario?
+  en: What are the three Cs of a user story?
+opciones:
+- texto:
+    es: Cliente, coste y calendario
+    en: Client, cost and calendar
+  porque:
+    es: No son sus partes.
+    en: They are not its parts.
+- texto:
+    es: Tarjeta, conversación y confirmación
+    en: Card, conversation and confirmation
+  correcta: true
+  porque:
+    es: Son sus tres partes.
+    en: They are its three parts.
+- texto:
+    es: Contrato, código y comprobación
+    en: Contract, code and check
+  porque:
+    es: No son sus partes.
+    en: They are not its parts.
+- texto:
+    es: Caso, contexto y criterio
+    en: Case, context and criterion
+  porque:
+    es: No son sus partes.
+    en: They are not its parts.
+pistas:
+- es: 'En inglés: card, conversation, confirmation.'
+  en: 'In English: card, conversation, confirmation.'
+explicacion:
+  es: Una [[historia-de-usuario|historia de usuario]] tiene tarjeta, conversación y confirmación.
+  en: A [[historia-de-usuario|user story]] has card, conversation and confirmation.

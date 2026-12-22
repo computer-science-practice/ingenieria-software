@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué cualidad de una buena especificación falla aquí? El precio de la hora de pádel aparece en cinco
+    apartados distintos de la especificación.
+  en: Which quality of a good specification fails here? The padel hourly price appears in five different
+    sections of the specification.
+opciones:
+- texto:
+    es: Trazable
+    en: Traceable
+  porque:
+    es: Trazable es que cada requisito se pueda seguir.
+    en: Traceable means each requirement can be followed.
+- texto:
+    es: Modificable
+    en: Modifiable
+  correcta: true
+  porque:
+    es: Cambiarlo obliga a tocar cinco sitios.
+    en: Changing it means touching five places.
+- texto:
+    es: Completa
+    en: Complete
+  porque:
+    es: Completa es que estén todos los requisitos y casos.
+    en: Complete means all requirements and cases are there.
+- texto:
+    es: Consistente
+    en: Consistent
+  porque:
+    es: Consistente es que ninguno contradiga a otro.
+    en: Consistent means none contradicts another.
+pistas:
+- es: ¿Se entiende de varias formas? ¿Falta algo? ¿Se contradice? ¿Se puede comprobar?
+  en: Can it be read several ways? Is something missing? Does it contradict? Can it be checked?
+explicacion:
+  es: 'La norma IEEE 830 resume en ocho las [[cualidades-de-una-especificacion|cualidades de una especificación]]:
+    correcta, no ambigua, completa, consistente, etiquetada, verificable, modificable y trazable.'
+  en: 'IEEE 830 sums up the [[cualidades-de-una-especificacion|qualities of a specification]] in eight:
+    correct, unambiguous, complete, consistent, ranked, verifiable, modifiable and traceable.'

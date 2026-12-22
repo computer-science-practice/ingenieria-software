@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- invest
+- historia-de-usuario
+enunciado:
+  es: '"Como responsable de informática, quiero que la aplicación funcione en nuestros servidores actuales
+    para no tener que comprar otros." ¿Qué es cierto?'
+  en: '"As IT manager, I want the app to run on our current servers so we need not buy others." What is
+    true?'
+opciones:
+- texto:
+    es: Es una historia válida de un requisito no funcional
+    en: It is a valid story for a non-functional requirement
+  correcta: true
+  porque:
+    es: Las historias también sirven para no funcionales.
+    en: Stories also work for non-functional ones.
+- texto:
+    es: 'No es válida: las historias solo son funcionales'
+    en: 'It is not valid: stories are only functional'
+  porque:
+    es: También valen para no funcionales.
+    en: They also work for non-functional ones.
+- texto:
+    es: 'No es valiosa: no aporta nada a nadie'
+    en: 'It is not valuable: it gives nothing to anyone'
+  porque:
+    es: Aporta al departamento de informática.
+    en: It gives something to the IT department.
+- texto:
+    es: 'No es válida: el rol tiene que ser un socio'
+    en: 'It is not valid: the role must be a member'
+  porque:
+    es: El rol es quien lo necesita.
+    en: The role is whoever needs it.
+pistas:
+- es: ¿Aporta algo a alguien?
+  en: Does it give something to someone?
+explicacion:
+  es: Una [[historia-de-usuario|historia]] puede recoger un requisito no funcional, y cumple [[invest|INVEST]]
+    si aporta valor a alguien.
+  en: A [[historia-de-usuario|story]] can hold a non-functional requirement, and meets [[invest|INVEST]]
+    if it gives value to someone.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- pruebas-de-aceptacion
+enunciado:
+  es: ¿Con qué forma se suelen escribir las pruebas de aceptación?
+  en: In what form are acceptance tests usually written?
+opciones:
+- texto:
+    es: Dado…, cuando…, entonces…
+    en: Given…, when…, then…
+  correcta: true
+  porque:
+    es: Situación, acción y resultado.
+    en: Situation, action and result.
+- texto:
+    es: Si…, entonces…, si no…
+    en: If…, then…, else…
+  porque:
+    es: No es la forma habitual.
+    en: It is not the usual form.
+- texto:
+    es: Mientras…, hacer…
+    en: While…, do…
+  porque:
+    es: No es la forma habitual.
+    en: It is not the usual form.
+- texto:
+    es: Como…, quiero…, para…
+    en: As a…, I want…, so that…
+  porque:
+    es: Es la forma de la historia.
+    en: That is the story form.
+pistas:
+- es: Situación, acción y resultado.
+  en: Situation, action and result.
+explicacion:
+  es: Las [[pruebas-de-aceptacion|pruebas de aceptación]] se escriben "Dado [situación], cuando [acción],
+    entonces [resultado]".
+  en: '[[pruebas-de-aceptacion|Acceptance tests]] are written "Given [situation], when [action], then
+    [result]".'

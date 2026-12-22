@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- buenas-practicas-al-escribir-requisitos
+enunciado:
+  es: ¿Qué buena práctica al escribir requisitos incumple esto? "Los datos de la reserva se validan y
+    se guardan en la base de datos."
+  en: Which good practice for writing requirements does this break? "Booking data is validated and saved
+    in the database."
+opciones:
+- texto:
+    es: No presuponer la interfaz
+    en: Not presupposing the interface
+  porque:
+    es: No decide cómo será la pantalla.
+    en: It does not decide what the screen looks like.
+- texto:
+    es: El detalle justo
+    en: Just the right detail
+  porque:
+    es: El tamaño no es el problema.
+    en: Size is not the problem.
+- texto:
+    es: El punto de vista del usuario
+    en: The user's point of view
+  correcta: true
+  porque:
+    es: Es una tarea interna que no aporta nada a nadie por sí sola.
+    en: It is an internal task that gives nothing to anyone by itself.
+- texto:
+    es: Identificadores con significado
+    en: Meaningful identifiers
+  porque:
+    es: No es un problema del identificador.
+    en: It is not an identifier problem.
+pistas:
+- es: ¿Qué está decidiendo o qué le falta?
+  en: What is it deciding or what does it lack?
+explicacion:
+  es: Las [[buenas-practicas-al-escribir-requisitos|buenas prácticas]] piden identificadores con significado,
+    el punto de vista del usuario, el detalle justo, no presuponer la interfaz, condiciones de aceptación
+    y una plantilla.
+  en: '[[buenas-practicas-al-escribir-requisitos|Good practice]] asks for meaningful identifiers, the
+    user''s viewpoint, the right detail, not presupposing the interface, acceptance conditions and a template.'

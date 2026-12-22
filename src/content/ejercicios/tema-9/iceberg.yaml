@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- epica
+enunciado:
+  es: ¿Por qué la pila del producto tiene forma de iceberg?
+  en: Why does the product backlog have an iceberg shape?
+opciones:
+- texto:
+    es: Porque la mayoría de las historias se descartan
+    en: Because most stories are discarded
+  porque:
+    es: No es la razón.
+    en: That is not the reason.
+- texto:
+    es: Arriba, historias pequeñas y detalladas; abajo, épicas vagas
+    en: On top, small detailed stories; below, vague epics
+  correcta: true
+  porque:
+    es: Las lejanas se dividen cuando les llega el turno.
+    en: Distant ones are split when their turn comes.
+- texto:
+    es: Porque solo se ve lo que ya está hecho
+    en: Because only what is done is visible
+  porque:
+    es: No habla de lo hecho.
+    en: It is not about what is done.
+- texto:
+    es: Arriba, épicas; abajo, historias pequeñas
+    en: On top, epics; below, small stories
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+pistas:
+- es: ¿Qué se detalla primero?
+  en: What is detailed first?
+explicacion:
+  es: 'La pila tiene forma de iceberg: lo próximo, pequeño y detallado; lo lejano, [[epica|épicas]] vagas.
+    Detallar todo al principio sería tiempo perdido.'
+  en: 'The backlog is an iceberg: what is next, small and detailed; what is far, vague [[epica|epics]].
+    Detailing everything early would waste time.'

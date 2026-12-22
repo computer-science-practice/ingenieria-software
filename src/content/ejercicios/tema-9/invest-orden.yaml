@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- invest
+enunciado:
+  es: ¿Qué cualidad de INVEST incumple esta historia? "Como socio, quiero salir de la lista de espera",
+    que solo se puede hacer después de "apuntarse a la lista de espera".
+  en: Which INVEST quality does this story fail? "As a member, I want to leave the waiting list", which
+    can only be done after "join the waiting list".
+opciones:
+- texto:
+    es: Valiosa
+    en: Valuable
+  porque:
+    es: Valiosa es que aporte algo a alguien.
+    en: Valuable means it gives something to someone.
+- texto:
+    es: Estimable
+    en: Estimable
+  porque:
+    es: Estimable es que se entienda para estimarla.
+    en: Estimable means it is understood enough to estimate.
+- texto:
+    es: Independiente
+    en: Independent
+  correcta: true
+  porque:
+    es: No se puede hacer en cualquier orden.
+    en: It cannot be done in any order.
+- texto:
+    es: Comprobable
+    en: Testable
+  porque:
+    es: Comprobable es que tenga pruebas de aceptación.
+    en: Testable means it has acceptance tests.
+pistas:
+- es: 'Repasa las seis letras: Independiente, Negociable, Valiosa, Estimable, pequeña (Small), comprobable
+    (Testable).'
+  en: 'Go through the six letters: Independent, Negotiable, Valuable, Estimable, Small, Testable.'
+explicacion:
+  es: La regla [[invest|INVEST]] pide historias independientes, negociables, valiosas, estimables, pequeñas
+    y comprobables.
+  en: The [[invest|INVEST]] rule asks for stories that are independent, negotiable, valuable, estimable,
+    small and testable.

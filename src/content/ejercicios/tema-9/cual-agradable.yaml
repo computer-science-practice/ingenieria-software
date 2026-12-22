@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué cualidad de una buena especificación falla aquí? "La pantalla de reservas será agradable."
+  en: Which quality of a good specification fails here? "The booking screen will be pleasant."
+opciones:
+- texto:
+    es: Verificable
+    en: Verifiable
+  correcta: true
+  porque:
+    es: No se puede comprobar.
+    en: It cannot be checked.
+- texto:
+    es: Modificable
+    en: Modifiable
+  porque:
+    es: Modificable es que se cambie fácil y sin incoherencias.
+    en: Modifiable means it changes easily and coherently.
+- texto:
+    es: Consistente
+    en: Consistent
+  porque:
+    es: Consistente es que ninguno contradiga a otro.
+    en: Consistent means none contradicts another.
+- texto:
+    es: No ambigua
+    en: Unambiguous
+  porque:
+    es: No ambigua es que se entienda de una sola forma.
+    en: Unambiguous means it is understood one way only.
+pistas:
+- es: ¿Se entiende de varias formas? ¿Falta algo? ¿Se contradice? ¿Se puede comprobar?
+  en: Can it be read several ways? Is something missing? Does it contradict? Can it be checked?
+explicacion:
+  es: 'La norma IEEE 830 resume en ocho las [[cualidades-de-una-especificacion|cualidades de una especificación]]:
+    correcta, no ambigua, completa, consistente, etiquetada, verificable, modificable y trazable.'
+  en: 'IEEE 830 sums up the [[cualidades-de-una-especificacion|qualities of a specification]] in eight:
+    correct, unambiguous, complete, consistent, ranked, verifiable, modifiable and traceable.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cualidades-de-una-especificacion
+enunciado:
+  es: ¿Qué cualidad de una buena especificación falla aquí? "Se puede anular poco antes de la reserva."
+  en: Which quality of a good specification fails here? "A booking can be cancelled shortly before."
+opciones:
+- texto:
+    es: Completa
+    en: Complete
+  porque:
+    es: Completa es que estén todos los requisitos y casos.
+    en: Complete means all requirements and cases are there.
+- texto:
+    es: No ambigua
+    en: Unambiguous
+  correcta: true
+  porque:
+    es: '"Poco antes" se entiende de muchas formas.'
+    en: '"Shortly before" can be read in many ways.'
+- texto:
+    es: Correcta
+    en: Correct
+  porque:
+    es: Correcta es que cada requisito sea una necesidad real.
+    en: Correct means each requirement is a real need.
+- texto:
+    es: Verificable
+    en: Verifiable
+  porque:
+    es: Verificable es que se pueda comprobar.
+    en: Verifiable means it can be checked.
+pistas:
+- es: ¿Se entiende de varias formas? ¿Falta algo? ¿Se contradice? ¿Se puede comprobar?
+  en: Can it be read several ways? Is something missing? Does it contradict? Can it be checked?
+explicacion:
+  es: 'La norma IEEE 830 resume en ocho las [[cualidades-de-una-especificacion|cualidades de una especificación]]:
+    correcta, no ambigua, completa, consistente, etiquetada, verificable, modificable y trazable.'
+  en: 'IEEE 830 sums up the [[cualidades-de-una-especificacion|qualities of a specification]] in eight:
+    correct, unambiguous, complete, consistent, ranked, verifiable, modifiable and traceable.'
