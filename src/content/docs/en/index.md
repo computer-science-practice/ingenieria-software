@@ -1,0 +1,61 @@
+---
+title: Software Engineering
+description: Study material for developing software with a method (life cycles, development methods, requirements, use cases, activity diagrams and domain models with UML), for Computer Science degree students.
+tableOfContents: false
+---
+
+One person can write a small program in an afternoon; a real system is built by many people over months,
+for customers who cannot always explain what they want. This subject teaches you to work with a method:
+how a project is organised, how to find out what has to be built and how to draw the plans of the system
+before programming it, with UML use case, activity and class diagrams.
+
+You do not need to know how to program. The object orientation already explained in
+[Object-Oriented Design and Programming](https://computer-science-practice.github.io/programacion-orientada-objetos/en/)
+and the UML class notation of [Database Design](https://computer-science-practice.github.io/diseno-bases-datos/en/)
+are linked there, and this subject covers what is specific to analysis.
+
+Depending on the university, this subject has other names, such as "Ingeniería de Software", "Ingeniería
+del Software I" or "Análisis y Diseño de Software" in Spanish. The content may also vary: compare it with
+the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with original examples.
+- **Concepts**: one card per definition, technique or method. Linked terms in the text open a small
+  window with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
+Topics are published one at a time. Each one builds on the previous ones, so it is best to follow the
+order.
+
+## Topics
+
+### Software engineering
+
+1. What software engineering is
+2. Activities and roles in a project
+3. Life cycles: waterfall, iterative and incremental, agile
+4. Development methods: the Unified Process, Scrum and Métrica 3
+5. Reuse and abstraction: patterns, components, services, models, tools and standards
+
+### Requirements
+
+6. Requirements and stakeholders
+7. Eliciting requirements
+8. Estimating, prioritising and selecting
+9. Writing requirements and user stories
+10. Written use cases
+
+### Modelling behaviour
+
+11. Use case diagrams
+12. Activity diagrams
+13. Modelling the interface: screens, navigation and contracts
+
+### Domain model
+
+14. From the problem statement to the classes
+15. Associations
+16. Inheritance in the domain
+17. Constraints and derived information

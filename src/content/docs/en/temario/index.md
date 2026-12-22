@@ -1,0 +1,38 @@
+---
+title: Lessons
+description: Software Engineering lessons, topic by topic.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A full explanation of each topic in the subject. Topics are published one at a time.
+
+## Software engineering
+
+1. What software engineering is
+2. Activities and roles in a project
+3. Life cycles: waterfall, iterative and incremental, agile
+4. Development methods: the Unified Process, Scrum and Métrica 3
+5. Reuse and abstraction: patterns, components, services, models, tools and standards
+
+## Requirements
+
+6. Requirements and stakeholders
+7. Eliciting requirements
+8. Estimating, prioritising and selecting
+9. Writing requirements and user stories
+10. Written use cases
+
+## Modelling behaviour
+
+11. Use case diagrams
+12. Activity diagrams
+13. Modelling the interface: screens, navigation and contracts
+
+## Domain model
+
+14. From the problem statement to the classes
+15. Associations
+16. Inheritance in the domain
+17. Constraints and derived information

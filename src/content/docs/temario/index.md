@@ -1,0 +1,38 @@
+---
+title: Temario
+description: Temario de Ingeniería del Software, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura. Los temas se publican uno a uno.
+
+## La ingeniería del software
+
+1. Qué es la ingeniería del software
+2. Actividades y roles de un proyecto
+3. Ciclos de vida: cascada, iterativo e incremental, ágil
+4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3
+5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
+
+## Requisitos
+
+6. Requisitos y partes interesadas
+7. Cómo se obtienen los requisitos
+8. Valorar, priorizar y elegir
+9. Escribir requisitos e historias de usuario
+10. Casos de uso escritos
+
+## Modelar el comportamiento
+
+11. Diagramas de casos de uso
+12. Diagramas de actividades
+13. Modelar la interfaz: pantallas, navegación y contratos
+
+## Modelo del dominio
+
+14. Del enunciado a las clases
+15. Asociaciones
+16. Herencia en el dominio
+17. Restricciones e información derivada

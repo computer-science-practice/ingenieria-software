@@ -1,0 +1,38 @@
+---
+title: Resumen
+description: Resúmenes de Ingeniería del Software para repasar.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Versión condensada de cada tema, pensada para repasar.
+
+## La ingeniería del software
+
+1. Qué es la ingeniería del software
+2. Actividades y roles de un proyecto
+3. Ciclos de vida: cascada, iterativo e incremental, ágil
+4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3
+5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
+
+## Requisitos
+
+6. Requisitos y partes interesadas
+7. Cómo se obtienen los requisitos
+8. Valorar, priorizar y elegir
+9. Escribir requisitos e historias de usuario
+10. Casos de uso escritos
+
+## Modelar el comportamiento
+
+11. Diagramas de casos de uso
+12. Diagramas de actividades
+13. Modelar la interfaz: pantallas, navegación y contratos
+
+## Modelo del dominio
+
+14. Del enunciado a las clases
+15. Asociaciones
+16. Herencia en el dominio
+17. Restricciones e información derivada

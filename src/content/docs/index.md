@@ -1,0 +1,62 @@
+---
+title: Ingeniería del Software
+description: Material de refuerzo para desarrollar software con método (ciclos de vida, métodos de desarrollo, requisitos, casos de uso, diagramas de actividades y modelos del dominio con UML), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Un programa pequeño lo escribe una persona en una tarde; un sistema de verdad lo hacen muchas personas
+durante meses, para clientes que no siempre saben explicar lo que quieren. Esta asignatura enseña a
+trabajar con método: cómo se organiza un proyecto, cómo se averigua qué hay que construir y cómo se
+dibujan los planos del sistema antes de programarlo, con diagramas UML de casos de uso, de actividades
+y de clases.
+
+No hace falta saber programar. La orientación a objetos que ya explica
+[Diseño y Programación Orientada a Objetos](https://computer-science-practice.github.io/programacion-orientada-objetos/)
+y la notación de clases UML de [Diseño de Bases de Datos](https://computer-science-practice.github.io/diseno-bases-datos/)
+se enlazan allí, y aquí se cuenta lo que es propio del análisis.
+
+Según la universidad, esta materia tiene otros nombres, como "Ingeniería de Software", "Ingeniería del
+Software I" o "Análisis y Diseño de Software". El contenido también puede variar: compáralo con la guía
+docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos propios.
+- **Conceptos**: una ficha por definición, técnica o método. Los términos enlazados del texto abren una
+  ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
+Los temas se publican uno a uno. Cada uno se apoya en los anteriores, así que lo mejor es seguir el
+orden.
+
+## Los temas
+
+### La ingeniería del software
+
+1. Qué es la ingeniería del software
+2. Actividades y roles de un proyecto
+3. Ciclos de vida: cascada, iterativo e incremental, ágil
+4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3
+5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
+
+### Requisitos
+
+6. Requisitos y partes interesadas
+7. Cómo se obtienen los requisitos
+8. Valorar, priorizar y elegir
+9. Escribir requisitos e historias de usuario
+10. Casos de uso escritos
+
+### Modelar el comportamiento
+
+11. Diagramas de casos de uso
+12. Diagramas de actividades
+13. Modelar la interfaz: pantallas, navegación y contratos
+
+### Modelo del dominio
+
+14. Del enunciado a las clases
+15. Asociaciones
+16. Herencia en el dominio
+17. Restricciones e información derivada
