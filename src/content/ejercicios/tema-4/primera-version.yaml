@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metrica-3
+- proceso-unificado
+- scrum
+enunciado:
+  es: ¿En qué método llega antes la primera versión que funciona?
+  en: In which method does the first working version arrive earliest?
+opciones:
+- texto:
+    es: Los tres a la vez, porque son iterativos
+    en: All three at once, because they are iterative
+  porque:
+    es: Métrica 3 no es iterativo.
+    en: Métrica 3 is not iterative.
+- texto:
+    es: 'Scrum: al final del primer sprint'
+    en: 'Scrum: at the end of the first sprint'
+  correcta: true
+  porque:
+    es: Cada sprint acaba con un incremento que funciona.
+    en: Each sprint ends with a working increment.
+- texto:
+    es: 'Métrica 3: al acabar el ASI'
+    en: 'Métrica 3: at the end of the ASI'
+  porque:
+    es: En Métrica 3 llega al final.
+    en: In Métrica 3 it arrives at the end.
+- texto:
+    es: 'Proceso Unificado: al acabar la transición'
+    en: 'Unified Process: at the end of transition'
+  porque:
+    es: Funciona algo antes, en la elaboración.
+    en: Something works earlier, in elaboration.
+pistas:
+- es: ¿Con qué acaba cada sprint?
+  en: What does each sprint end with?
+explicacion:
+  es: En [[scrum|Scrum]] cada sprint deja un incremento; en el [[proceso-unificado|Proceso Unificado]]
+    la arquitectura funciona en la elaboración; en [[metrica-3|Métrica 3]], todo llega al final.
+  en: In [[scrum|Scrum]] each sprint leaves an increment; in the [[proceso-unificado|Unified Process]]
+    the architecture works in elaboration; in [[metrica-3|Métrica 3]], everything arrives at the end.

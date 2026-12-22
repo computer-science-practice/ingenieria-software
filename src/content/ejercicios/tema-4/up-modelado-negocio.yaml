@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disciplinas-del-proceso-unificado
+enunciado:
+  es: Antes de hablar de la aplicación, el equipo dibuja cómo gestiona hoy el ayuntamiento las reservas
+    en papel, para tener un lenguaje común con la coordinadora. ¿Qué disciplina del Proceso Unificado
+    es?
+  en: Before discussing the app, the team draws how the council handles bookings on paper today, to have
+    a common language with the coordinator. Which Unified Process discipline is it?
+opciones:
+- texto:
+    es: Requisitos
+    en: Requirements
+  porque:
+    es: Requisitos es qué debe hacer el sistema; aquí aún no se habla de él.
+    en: Requirements is what the system must do; it is not being discussed yet.
+- texto:
+    es: Entorno
+    en: Environment
+  porque:
+    es: Adapta el proceso y las herramientas.
+    en: It adapts the process and tools.
+- texto:
+    es: Análisis y diseño
+    en: Analysis and design
+  porque:
+    es: Es cómo se construirá el sistema.
+    en: It is how the system will be built.
+- texto:
+    es: Modelado del negocio
+    en: Business modelling
+  correcta: true
+  porque:
+    es: Entiende cómo funciona la organización.
+    en: It understands how the organisation works.
+pistas:
+- es: ¿Se habla del sistema o de la organización?
+  en: Is it about the system or the organisation?
+explicacion:
+  es: El modelado del negocio entiende cómo funciona la organización, como lenguaje común entre expertos
+    y técnicos. Ver [[disciplinas-del-proceso-unificado|disciplinas del Proceso Unificado]].
+  en: Business modelling understands how the organisation works, as a common language between experts
+    and technical staff. See [[disciplinas-del-proceso-unificado|Unified Process disciplines]].

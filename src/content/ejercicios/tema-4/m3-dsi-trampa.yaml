@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- procesos-de-metrica-3
+enunciado:
+  es: En Métrica 3, ¿qué nombra la sigla DSI?
+  en: In Métrica 3, what does the acronym DSI name?
+opciones:
+- texto:
+    es: Solo el subproceso de diseño, dentro del desarrollo
+    en: Only the design subprocess, within development
+  porque:
+    es: También nombra el desarrollo entero.
+    en: It also names the whole development.
+- texto:
+    es: Solo el proceso entero de desarrollo
+    en: Only the whole development process
+  porque:
+    es: También nombra el diseño.
+    en: It also names design.
+- texto:
+    es: El desarrollo entero y el subproceso de diseño
+    en: The whole development and the design subprocess
+  correcta: true
+  porque:
+    es: La misma sigla para dos cosas.
+    en: The same acronym for two things.
+- texto:
+    es: El plan de sistemas de información
+    en: The information systems plan
+  porque:
+    es: Ese es el PSI.
+    en: That is the PSI.
+pistas:
+- es: Ojo con las siglas.
+  en: Watch the acronyms.
+explicacion:
+  es: En [[procesos-de-metrica-3|Métrica 3]], DSI es a la vez desarrollo de sistemas de información y,
+    dentro de él, diseño del sistema de información.
+  en: In [[procesos-de-metrica-3|Métrica 3]], DSI is both information systems development and, within
+    it, information system design.

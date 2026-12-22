@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- roles-de-scrum
+enunciado:
+  es: ¿Qué hace el Scrum Master?
+  en: What does the Scrum Master do?
+opciones:
+- texto:
+    es: Vela por que se siga Scrum y quita obstáculos
+    en: Ensures Scrum is followed and removes obstacles
+  correcta: true
+  porque:
+    es: No es un jefe.
+    en: They are not a boss.
+- texto:
+    es: Decide qué se hace y en qué orden
+    en: Decides what is done and in what order
+  porque:
+    es: Eso es del Product Owner.
+    en: That is the Product Owner's job.
+- texto:
+    es: Reparte las tareas entre los Developers
+    en: Assigns tasks to the Developers
+  porque:
+    es: Los Developers se organizan solos.
+    en: Developers organise themselves.
+- texto:
+    es: Prueba lo que programan los Developers
+    en: Tests what the Developers program
+  porque:
+    es: Los Developers prueban su propio trabajo.
+    en: Developers test their own work.
+pistas:
+- es: No es un jefe.
+  en: They are not a boss.
+explicacion:
+  es: En los [[roles-de-scrum|roles de Scrum]], el Scrum Master vela por Scrum y quita obstáculos, sin
+    repartir tareas.
+  en: In the [[roles-de-scrum|Scrum roles]], the Scrum Master ensures Scrum is followed and removes obstacles,
+    without assigning tasks.

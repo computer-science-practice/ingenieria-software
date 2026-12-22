@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- artefactos-de-scrum
+enunciado:
+  es: ¿Qué artefacto de Scrum recoge lo elegido para un sprint y el plan para hacerlo?
+  en: Which Scrum artefact holds what was chosen for a sprint and the plan to do it?
+opciones:
+- texto:
+    es: Definition of Done
+    en: Definition of Done
+  porque:
+    es: Es un compromiso, no un artefacto.
+    en: It is a commitment, not an artefact.
+- texto:
+    es: Product Backlog
+    en: Product Backlog
+  porque:
+    es: Es todo lo que falta en el producto.
+    en: It is everything left to do in the product.
+- texto:
+    es: Sprint Backlog
+    en: Sprint Backlog
+  correcta: true
+  porque:
+    es: Su compromiso es el Sprint Goal.
+    en: Its commitment is the Sprint Goal.
+- texto:
+    es: Increment
+    en: Increment
+  porque:
+    es: Es lo terminado.
+    en: It is what is done.
+pistas:
+- es: Lo elegido para un sprint.
+  en: What is chosen for one sprint.
+explicacion:
+  es: Los [[artefactos-de-scrum|artefactos de Scrum]] son el Product Backlog, el Sprint Backlog y el Increment.
+  en: The [[artefactos-de-scrum|Scrum artefacts]] are the Product Backlog, the Sprint Backlog and the
+    Increment.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metrica-3
+- proceso-unificado
+- scrum
+enunciado:
+  es: Un organismo público tiene que adaptar un sistema a una ley ya publicada, con objetivo y solución
+    claros, y quiere un método de referencia de la Administración. ¿Cuál encaja mejor?
+  en: A public body must adapt a system to a published law, with a clear goal and solution, and wants
+    a reference method from the administration. Which fits best?
+opciones:
+- texto:
+    es: Scrum
+    en: Scrum
+  porque:
+    es: Encaja con soluciones por descubrir y equipos pequeños.
+    en: It fits solutions to be found and small teams.
+- texto:
+    es: 'Ninguno: hay que inventar uno'
+    en: 'None: one must be invented'
+  porque:
+    es: Hay uno pensado justo para esto.
+    en: There is one designed precisely for this.
+- texto:
+    es: El Proceso Unificado
+    en: The Unified Process
+  porque:
+    es: Encaja con proyectos grandes con solución por descubrir.
+    en: It fits large projects with a solution to be found.
+- texto:
+    es: Métrica 3
+    en: Métrica 3
+  correcta: true
+  porque:
+    es: Cascada, para objetivo y solución claros, pensada para la Administración.
+    en: Waterfall, for clear goal and solution, designed for the administration.
+pistas:
+- es: Compara la tabla del final del tema.
+  en: Compare the table at the end of the topic.
+explicacion:
+  es: '[[metrica-3|Métrica 3]] encaja con objetivo y solución claros en la Administración; el [[proceso-unificado|Proceso
+    Unificado]] y [[scrum|Scrum]], con soluciones por descubrir.'
+  en: '[[metrica-3|Métrica 3]] fits a clear goal and solution in the administration; the [[proceso-unificado|Unified
+    Process]] and [[scrum|Scrum]], solutions to be found.'

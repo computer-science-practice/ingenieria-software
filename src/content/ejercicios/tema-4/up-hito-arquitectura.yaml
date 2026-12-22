@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- fases-del-proceso-unificado
+enunciado:
+  es: '"La arquitectura funciona y los riesgos grandes están resueltos." ¿Con qué fase del Proceso Unificado
+    acaba este hito?'
+  en: '"The architecture works and the big risks are resolved." Which Unified Process phase ends with
+    this milestone?'
+opciones:
+- texto:
+    es: Inicio
+    en: Inception
+  porque:
+    es: Acaba con el acuerdo sobre el alcance.
+    en: It ends with agreement on scope.
+- texto:
+    es: Elaboración
+    en: Elaboration
+  correcta: true
+  porque:
+    es: Requisitos estables, riesgos eliminados y una arquitectura que funciona.
+    en: Stable requirements, risks removed and a working architecture.
+- texto:
+    es: Construcción
+    en: Construction
+  porque:
+    es: Acaba con todo listo para entregar.
+    en: It ends with everything ready to deliver.
+- texto:
+    es: Transición
+    en: Transition
+  porque:
+    es: Acaba con la aceptación del cliente.
+    en: It ends with client acceptance.
+pistas:
+- es: ¿Cuándo se construye la arquitectura?
+  en: When is the architecture built?
+explicacion:
+  es: Cada una de las [[fases-del-proceso-unificado|fases del Proceso Unificado]] acaba en un hito; el
+    de la elaboración pregunta si la arquitectura sirve y los riesgos están bajo control.
+  en: Each [[fases-del-proceso-unificado|Unified Process phase]] ends in a milestone; elaboration's asks
+    whether the architecture works and risks are under control.

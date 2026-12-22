@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- proceso-unificado
+enunciado:
+  es: ¿Cuáles son los tres rasgos con que sus autores resumen el Proceso Unificado?
+  en: What are the three traits its authors use to sum up the Unified Process?
+opciones:
+- texto:
+    es: Dirigido por el riesgo, sin fases y centrado en el código
+    en: Risk-driven, phaseless and code-centric
+  porque:
+    es: Tiene cuatro fases.
+    en: It has four phases.
+- texto:
+    es: Iterativo, dirigido por casos de uso y centrado en la arquitectura
+    en: Iterative, use-case driven and architecture-centric
+  correcta: true
+  porque:
+    es: Son los tres rasgos.
+    en: Those are the three traits.
+- texto:
+    es: Ágil, sin roles y centrado en las personas
+    en: Agile, roleless and people-centric
+  porque:
+    es: Tiene roles y fases.
+    en: It has roles and phases.
+- texto:
+    es: En cascada, dirigido por los documentos y centrado en el cliente
+    en: Waterfall, document-driven and customer-centric
+  porque:
+    es: No sigue la cascada.
+    en: It does not follow the waterfall.
+pistas:
+- es: Uno de ellos tiene que ver con los temas 10 y 11.
+  en: One of them relates to topics 10 and 11.
+explicacion:
+  es: El [[proceso-unificado|Proceso Unificado]] es iterativo e incremental, dirigido por los casos de
+    uso y centrado en la arquitectura.
+  en: The [[proceso-unificado|Unified Process]] is iterative and incremental, use-case driven and architecture-centric.

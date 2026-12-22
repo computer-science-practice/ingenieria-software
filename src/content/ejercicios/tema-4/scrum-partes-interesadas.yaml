@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- roles-de-scrum
+enunciado:
+  es: ¿Quiénes forman el equipo Scrum de la aplicación de reservas?
+  en: Who forms the booking app's Scrum team?
+opciones:
+- texto:
+    es: La Product Owner, el Scrum Master y los Developers
+    en: The Product Owner, the Scrum Master and the Developers
+  correcta: true
+  porque:
+    es: Son las tres responsabilidades.
+    en: Those are the three accountabilities.
+- texto:
+    es: Ellos, más la coordinadora de los polideportivos
+    en: Them, plus the sports centres' coordinator
+  porque:
+    es: Es parte interesada, no del equipo.
+    en: She is a stakeholder, not on the team.
+- texto:
+    es: Ellos, más un jefe de proyecto que reparte tareas
+    en: Them, plus a project manager who assigns tasks
+  porque:
+    es: Scrum no tiene jefe que reparta tareas.
+    en: Scrum has no boss assigning tasks.
+- texto:
+    es: Solo los Developers
+    en: Only the Developers
+  porque:
+    es: También son del equipo la Product Owner y el Scrum Master.
+    en: The Product Owner and Scrum Master are also on the team.
+pistas:
+- es: Las demás personas están implicadas, pero fuera.
+  en: Others are involved, but outside.
+explicacion:
+  es: El equipo Scrum tiene tres [[roles-de-scrum|responsabilidades]]; el ayuntamiento y los vecinos son
+    partes interesadas.
+  en: The Scrum team has three [[roles-de-scrum|accountabilities]]; the council and residents are stakeholders.

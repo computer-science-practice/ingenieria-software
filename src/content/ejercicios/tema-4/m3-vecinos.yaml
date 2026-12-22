@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- procesos-de-metrica-3
+enunciado:
+  es: Si el ayuntamiento hiciera la aplicación de reservas con Métrica 3, ¿cuándo podrían usarla los vecinos
+    por primera vez?
+  en: If the council built the booking app with Métrica 3, when could residents use it for the first time?
+opciones:
+- texto:
+    es: Al acabar el ASI, con los requisitos ya escritos
+    en: When the ASI ends, with requirements written
+  porque:
+    es: Todavía no hay nada programado.
+    en: Nothing is programmed yet.
+- texto:
+    es: Al acabar el EVS, si es viable
+    en: When the EVS ends, if it is viable
+  porque:
+    es: Solo se ha decidido seguir.
+    en: It has only been decided to carry on.
+- texto:
+    es: En el PSI, antes del proyecto
+    en: In the PSI, before the project
+  porque:
+    es: El PSI es un plan de la organización.
+    en: The PSI is an organisational plan.
+- texto:
+    es: En el IAS, al final del desarrollo
+    en: In the IAS, at the end of development
+  correcta: true
+  porque:
+    es: 'Es cascada: no hay versión antes.'
+    en: 'It is a waterfall: there is no earlier version.'
+pistas:
+- es: ¿En qué subproceso se entrega y se pone en marcha?
+  en: In which subprocess is it delivered and put into service?
+explicacion:
+  es: En [[procesos-de-metrica-3|Métrica 3]] los subprocesos van en cascada, y los vecinos no ven nada
+    hasta la implantación y aceptación (IAS).
+  en: In [[procesos-de-metrica-3|Métrica 3]] the subprocesses form a waterfall, and residents see nothing
+    until implementation and acceptance (IAS).

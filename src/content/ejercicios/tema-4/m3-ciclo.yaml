@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metrica-3
+enunciado:
+  es: ¿Qué ciclo de vida sigue Métrica 3?
+  en: Which life cycle does Métrica 3 follow?
+opciones:
+- texto:
+    es: En cascada
+    en: Waterfall
+  correcta: true
+  porque:
+    es: Sus subprocesos van uno detrás de otro.
+    en: Its subprocesses go one after another.
+- texto:
+    es: Iterativo e incremental
+    en: Iterative and incremental
+  porque:
+    es: Ese es el del Proceso Unificado.
+    en: That is the Unified Process's.
+- texto:
+    es: En espiral
+    en: Spiral
+  porque:
+    es: No se guía por el riesgo en vueltas.
+    en: It is not driven by risk in turns.
+- texto:
+    es: Ágil
+    en: Agile
+  porque:
+    es: Ese es el de Scrum.
+    en: That is Scrum's.
+pistas:
+- es: La preparó la Administración pública española como referencia.
+  en: It was prepared by the Spanish public administration as a reference.
+explicacion:
+  es: '[[metrica-3|Métrica 3]] sigue el ciclo en cascada y cubre también lo que pasa antes y después del
+    desarrollo.'
+  en: '[[metrica-3|Métrica 3]] follows the waterfall cycle and also covers what happens before and after
+    development.'

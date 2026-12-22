@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- metrica-3
+enunciado:
+  es: ¿Qué son las interfaces de Métrica 3?
+  en: What are Métrica 3's interfaces?
+opciones:
+- texto:
+    es: Las pantallas del sistema que se desarrolla
+    en: The screens of the system being developed
+  porque:
+    es: No tienen que ver con pantallas.
+    en: They have nothing to do with screens.
+- texto:
+    es: Las conexiones con otros sistemas de la Administración
+    en: Connections with other administration systems
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: Los documentos que se entregan al acabar cada subproceso
+    en: The documents delivered at the end of each subprocess
+  porque:
+    es: Son apartados transversales.
+    en: They are cross-cutting sections.
+- texto:
+    es: Apartados para lo que atraviesa todo el proyecto
+    en: Sections for what runs through the whole project
+  correcta: true
+  porque:
+    es: No son pantallas.
+    en: They are not screens.
+pistas:
+- es: Lo que no pertenece a una sola etapa.
+  en: What does not belong to just one stage.
+explicacion:
+  es: Además de sus procesos, [[metrica-3|Métrica 3]] tiene interfaces para gestión del proyecto, seguridad,
+    aseguramiento de la calidad y gestión de la configuración.
+  en: Besides its processes, [[metrica-3|Métrica 3]] has interfaces for project management, security,
+    quality assurance and configuration management.

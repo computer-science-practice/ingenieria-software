@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- eventos-de-scrum
+enunciado:
+  es: El equipo decide que, a partir del próximo sprint, probará cada tarea en cuanto la termine. ¿En
+    qué evento de Scrum se suele decidir?
+  en: The team decides that, from the next sprint, it will test each task as soon as it is finished. In
+    which Scrum event is this usually decided?
+opciones:
+- texto:
+    es: Sprint Review
+    en: Sprint Review
+  porque:
+    es: Enseña el producto a las partes interesadas.
+    en: It shows the product to stakeholders.
+- texto:
+    es: Sprint Retrospective
+    en: Sprint Retrospective
+  correcta: true
+  porque:
+    es: El equipo mira cómo ha trabajado y decide qué mejorar.
+    en: The team looks at how it worked and decides what to improve.
+- texto:
+    es: Daily Scrum
+    en: Daily Scrum
+  porque:
+    es: Ajusta el plan del día.
+    en: It adjusts the day's plan.
+- texto:
+    es: Sprint Planning
+    en: Sprint Planning
+  porque:
+    es: Decide qué se hace en el sprint.
+    en: It decides what is done in the sprint.
+pistas:
+- es: Se trata de cómo trabaja el equipo, no del producto.
+  en: It is about how the team works, not the product.
+explicacion:
+  es: La Sprint Retrospective revisa personas, herramientas y proceso, y decide qué mejorar. Ver [[eventos-de-scrum|eventos
+    de Scrum]].
+  en: The Sprint Retrospective reviews people, tools and process, and decides what to improve. See [[eventos-de-scrum|Scrum
+    events]].

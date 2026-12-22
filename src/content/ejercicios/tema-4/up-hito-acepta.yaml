@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- fases-del-proceso-unificado
+enunciado:
+  es: '"El cliente acepta el producto." ¿Con qué fase del Proceso Unificado acaba este hito?'
+  en: '"The client accepts the product." Which Unified Process phase ends with this milestone?'
+opciones:
+- texto:
+    es: Inicio
+    en: Inception
+  porque:
+    es: Acaba con el acuerdo sobre el alcance.
+    en: It ends with agreement on scope.
+- texto:
+    es: Elaboración
+    en: Elaboration
+  porque:
+    es: Acaba con la arquitectura funcionando.
+    en: It ends with the architecture working.
+- texto:
+    es: Transición
+    en: Transition
+  correcta: true
+  porque:
+    es: El producto ya está en manos de los usuarios.
+    en: The product is already in users' hands.
+- texto:
+    es: Construcción
+    en: Construction
+  porque:
+    es: Acaba con el producto listo para entregar.
+    en: It ends with the product ready to deliver.
+pistas:
+- es: Es lo último que pasa.
+  en: It is the last thing that happens.
+explicacion:
+  es: La transición pone el producto en manos de los usuarios y acaba cuando el cliente lo acepta. Ver
+    [[fases-del-proceso-unificado|fases del Proceso Unificado]].
+  en: Transition puts the product in users' hands and ends when the client accepts it. See [[fases-del-proceso-unificado|Unified
+    Process phases]].

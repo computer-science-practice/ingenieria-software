@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proceso-unificado
+enunciado:
+  es: ¿Quiénes publicaron el Proceso Unificado en 1999?
+  en: Who published the Unified Process in 1999?
+opciones:
+- texto:
+    es: Winston Royce
+    en: Winston Royce
+  porque:
+    es: Su artículo de 1970 describía la cascada.
+    en: His 1970 paper described the waterfall.
+- texto:
+    es: Jacobson, Booch y Rumbaugh
+    en: Jacobson, Booch and Rumbaugh
+  correcta: true
+  porque:
+    es: Quisieron hacer con los métodos lo que UML hizo con las notaciones.
+    en: They wanted to do with methods what UML did with notations.
+- texto:
+    es: Mary y Tom Poppendieck
+    en: Mary and Tom Poppendieck
+  porque:
+    es: Ellos adaptaron lean al software.
+    en: They adapted lean to software.
+- texto:
+    es: Schwaber y Sutherland
+    en: Schwaber and Sutherland
+  porque:
+    es: Ellos presentaron Scrum.
+    en: They presented Scrum.
+pistas:
+- es: Piensa en UML.
+  en: Think of UML.
+explicacion:
+  es: El [[proceso-unificado|Proceso Unificado]] lo publicaron Jacobson, Booch y Rumbaugh, los autores
+    de UML.
+  en: The [[proceso-unificado|Unified Process]] was published by Jacobson, Booch and Rumbaugh, the authors
+    of UML.

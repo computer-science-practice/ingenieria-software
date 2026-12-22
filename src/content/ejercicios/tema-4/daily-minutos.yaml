@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- eventos-de-scrum
+enunciado:
+  es: ¿Cuántos minutos dura como máximo el Daily Scrum?
+  en: How many minutes does the Daily Scrum last at most?
+respuestas:
+  es:
+  - '15'
+  - quince
+  - 15 minutos
+  en:
+  - '15'
+  - fifteen
+  - 15 minutes
+pistas:
+- es: Es una reunión muy corta, cada día.
+  en: It is a very short meeting, every day.
+explicacion:
+  es: El Daily Scrum dura 15 minutos como máximo. Ver [[eventos-de-scrum|eventos de Scrum]].
+  en: The Daily Scrum lasts 15 minutes at most. See [[eventos-de-scrum|Scrum events]].

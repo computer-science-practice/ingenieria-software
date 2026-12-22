@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- roles-de-scrum
+enunciado:
+  es: En Scrum, ¿quién decide que una tarea la hacen dos Developers juntos?
+  en: In Scrum, who decides that a task is done by two Developers together?
+opciones:
+- texto:
+    es: Los Developers
+    en: The Developers
+  correcta: true
+  porque:
+    es: Deciden ellos cómo se organizan.
+    en: They decide how they organise themselves.
+- texto:
+    es: El Product Owner
+    en: The Product Owner
+  porque:
+    es: Decide qué, no cómo.
+    en: They decide what, not how.
+- texto:
+    es: La parte interesada que lo pidió
+    en: The stakeholder who asked for it
+  porque:
+    es: No forma parte del equipo.
+    en: They are not part of the team.
+- texto:
+    es: El Scrum Master
+    en: The Scrum Master
+  porque:
+    es: No les dice cómo hacerlo.
+    en: They do not tell them how to work.
+pistas:
+- es: ¿Quién decide cómo se hace el trabajo?
+  en: Who decides how the work is done?
+explicacion:
+  es: En los [[roles-de-scrum|roles de Scrum]], los Developers deciden cómo se organizan; nadie les dice
+    cómo hacerlo.
+  en: In the [[roles-de-scrum|Scrum roles]], the Developers decide how to organise; nobody tells them
+    how to do it.

@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- disciplinas-del-proceso-unificado
+enunciado:
+  es: ¿Verdadero o falso? En el Proceso Unificado, la disciplina de pruebas solo trabaja en la fase de
+    transición.
+  en: True or false? In the Unified Process, the testing discipline only works in the transition phase.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Hay disciplinas que solo estén en una fase?
+  en: Are there disciplines that are only in one phase?
+explicacion:
+  es: Todas las [[disciplinas-del-proceso-unificado|disciplinas]] están en todas las fases; como se prueba
+    en todas las iteraciones, los errores se encuentran pronto.
+  en: All [[disciplinas-del-proceso-unificado|disciplines]] are in every phase; since testing happens
+    in every iteration, errors are found early.

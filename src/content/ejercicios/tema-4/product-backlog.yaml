@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- artefactos-de-scrum
+enunciado:
+  es: ¿Qué artefacto de Scrum es la lista ordenada de todo lo que falta por hacer en el producto?
+  en: Which Scrum artefact is the ordered list of everything left to do in the product?
+opciones:
+- texto:
+    es: Increment
+    en: Increment
+  porque:
+    es: Es lo ya terminado.
+    en: It is what is already done.
+- texto:
+    es: Sprint Backlog
+    en: Sprint Backlog
+  porque:
+    es: Es solo lo elegido para un sprint.
+    en: It is only what was chosen for one sprint.
+- texto:
+    es: Product Backlog
+    en: Product Backlog
+  correcta: true
+  porque:
+    es: Su compromiso es el Product Goal.
+    en: Its commitment is the Product Goal.
+- texto:
+    es: Sprint Goal
+    en: Sprint Goal
+  porque:
+    es: Es el objetivo de un sprint, no una lista.
+    en: It is a sprint's goal, not a list.
+pistas:
+- es: Todo lo que falta, no solo lo de este sprint.
+  en: Everything left, not only this sprint's.
+explicacion:
+  es: El Product Backlog ordena todo lo que falta, normalmente como historias de usuario con su valor
+    y su coste. Ver [[artefactos-de-scrum|artefactos de Scrum]].
+  en: The Product Backlog orders everything left, usually as user stories with their value and cost. See
+    [[artefactos-de-scrum|Scrum artefacts]].

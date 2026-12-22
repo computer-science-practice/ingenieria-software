@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- roles-de-scrum
+- eventos-de-scrum
+enunciado:
+  es: En el Daily Scrum del tercer día, un Developer dice que el servidor de pruebas no funciona. ¿Qué
+    es lo propio de Scrum?
+  en: In the third day's Daily Scrum, a Developer says the test server is not working. What is the Scrum
+    way?
+opciones:
+- texto:
+    es: El Scrum Master se encarga de que lo arreglen
+    en: The Scrum Master makes sure it gets fixed
+  correcta: true
+  porque:
+    es: Quita los obstáculos que frenan al equipo.
+    en: They remove obstacles slowing the team.
+- texto:
+    es: El Daily se alarga hasta resolverlo
+    en: The Daily is extended until it is solved
+  porque:
+    es: Dura 15 minutos como máximo.
+    en: It lasts 15 minutes at most.
+- texto:
+    es: El Product Owner cambia el Sprint Goal
+    en: The Product Owner changes the Sprint Goal
+  porque:
+    es: El objetivo no depende de un servidor caído.
+    en: The goal does not depend on a server being down.
+- texto:
+    es: Se cancela el sprint y se empieza otro
+    en: The sprint is cancelled and another starts
+  porque:
+    es: Es un obstáculo, no un motivo para cancelar.
+    en: It is an obstacle, not a reason to cancel.
+pistas:
+- es: ¿Quién quita los obstáculos?
+  en: Who removes obstacles?
+explicacion:
+  es: En los [[roles-de-scrum|roles de Scrum]], el Scrum Master quita los obstáculos; el Daily ([[eventos-de-scrum|eventos]])
+    sirve para detectarlos.
+  en: Among the [[roles-de-scrum|Scrum roles]], the Scrum Master removes obstacles; the Daily ([[eventos-de-scrum|events]])
+    helps spot them.

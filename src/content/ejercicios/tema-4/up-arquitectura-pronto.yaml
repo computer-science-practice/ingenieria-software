@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- proceso-unificado
+enunciado:
+  es: En la aplicación de reservas, ¿qué significa que el Proceso Unificado esté centrado en la arquitectura?
+  en: In the booking app, what does it mean that the Unified Process is architecture-centric?
+opciones:
+- texto:
+    es: Que muy pronto funciona de verdad una base sencilla del sistema
+    en: That a simple base of the system really works very early
+  correcta: true
+  porque:
+    es: Lo demás se construye sobre ella.
+    en: The rest is built on top of it.
+- texto:
+    es: Que se deja la arquitectura para el final, cuando hay más información
+    en: That the architecture is left for the end, when there is more information
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the opposite.
+- texto:
+    es: Que la arquitectura se dibuja entera antes de programar
+    en: That the architecture is fully drawn before programming
+  porque:
+    es: Se construye, no solo se dibuja.
+    en: It is built, not just drawn.
+- texto:
+    es: Que el arquitecto decide todo el proyecto él solo
+    en: That the architect decides the whole project alone
+  porque:
+    es: No habla de quién decide.
+    en: It is not about who decides.
+pistas:
+- es: ¿Se dibuja o se construye?
+  en: Is it drawn or built?
+explicacion:
+  es: El [[proceso-unificado|Proceso Unificado]] construye muy pronto una arquitectura que funciona, aunque
+    haga poco, y lo demás se construye sobre ella.
+  en: The [[proceso-unificado|Unified Process]] builds a working architecture very early, even if it does
+    little, and the rest is built on it.

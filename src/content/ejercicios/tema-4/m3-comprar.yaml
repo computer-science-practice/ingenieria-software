@@ -1,0 +1,49 @@
+tipo: test
+dificultad: baja
+conceptos:
+- procesos-de-metrica-3
+enunciado:
+  es: ¿En qué subproceso del desarrollo de Métrica 3 se hace esto? Comparar el coste de desarrollar la
+    aplicación con el de comprar un producto ya hecho.
+  en: In which Métrica 3 development subprocess is this done? Comparing the cost of developing the app
+    with buying a ready-made product.
+opciones:
+- texto:
+    es: EVS, estudio de viabilidad
+    en: EVS, feasibility study
+  correcta: true
+  porque:
+    es: ¿Merece la pena seguir? Compara alternativas.
+    en: Is it worth going on? It compares alternatives.
+- texto:
+    es: IAS, implantación y aceptación
+    en: IAS, implementation and acceptance
+  porque:
+    es: Entregarlo, que el cliente lo acepte y ponerlo en marcha.
+    en: Delivering it, client acceptance and going live.
+- texto:
+    es: DSI, diseño
+    en: DSI, design
+  porque:
+    es: La arquitectura, el entorno tecnológico y el diseño detallado.
+    en: Architecture, technological environment and detailed design.
+- texto:
+    es: CSI, construcción
+    en: CSI, construction
+  porque:
+    es: Programar, probar los componentes y escribir los manuales.
+    en: Programming, testing components and writing manuals.
+- texto:
+    es: ASI, análisis
+    en: ASI, analysis
+  porque:
+    es: La especificación detallada y el catálogo de requisitos.
+    en: The detailed specification and requirements catalogue.
+pistas:
+- es: 'Los cinco subprocesos van en cascada: viabilidad, análisis, diseño, construcción e implantación.'
+  en: 'The five subprocesses form a waterfall: feasibility, analysis, design, construction and implementation.'
+explicacion:
+  es: 'El desarrollo de [[procesos-de-metrica-3|Métrica 3]] tiene cinco subprocesos en cascada. Este es
+    EVS, estudio de viabilidad: ¿Merece la pena seguir? Compara alternativas.'
+  en: '[[procesos-de-metrica-3|Métrica 3]] development has five subprocesses in a waterfall. This is EVS,
+    feasibility study: is it worth going on? It compares alternatives.'

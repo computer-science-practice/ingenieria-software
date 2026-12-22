@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- roles-de-openup
+enunciado:
+  es: ¿Cuántos roles define OpenUP?
+  en: How many roles does OpenUP define?
+respuestas:
+  es:
+  - '6'
+  - seis
+  en:
+  - '6'
+  - six
+pistas:
+- es: Parte interesada, jefe de proyecto, analista…
+  en: Stakeholder, project manager, analyst…
+explicacion:
+  es: 'OpenUP define seis roles: parte interesada, jefe de proyecto, analista, arquitecto, desarrollador
+    y probador. Ver [[roles-de-openup|roles de OpenUP]].'
+  en: 'OpenUP defines six roles: stakeholder, project manager, analyst, architect, developer and tester.
+    See [[roles-de-openup|OpenUP roles]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- roles-de-openup
+enunciado:
+  es: En OpenUP, ¿qué roles del tema 2 junta el desarrollador?
+  en: In OpenUP, which topic 2 roles does the developer combine?
+opciones:
+- texto:
+    es: El analista funcional y el arquitecto
+    en: The functional analyst and the architect
+  porque:
+    es: Son el analista y el arquitecto de OpenUP.
+    en: They are OpenUP's analyst and architect.
+- texto:
+    es: El jefe de proyecto y el probador
+    en: The project manager and the tester
+  porque:
+    es: Son roles aparte en OpenUP.
+    en: They are separate roles in OpenUP.
+- texto:
+    es: El experto del dominio y el responsable de producto
+    en: The domain expert and the product owner
+  porque:
+    es: Serían partes interesadas.
+    en: They would be stakeholders.
+- texto:
+    es: El analista orgánico y el programador
+    en: The technical analyst and the programmer
+  correcta: true
+  porque:
+    es: Diseña en detalle, programa y prueba su parte.
+    en: They design in detail, program and test their part.
+pistas:
+- es: Diseña en detalle y programa.
+  en: Designs in detail and programs.
+explicacion:
+  es: 'En los [[roles-de-openup|roles de OpenUP]], el desarrollador diseña en detalle, programa y prueba
+    su parte: junta analista orgánico y programador.'
+  en: 'In the [[roles-de-openup|OpenUP roles]], the developer designs in detail, programs and tests their
+    part: combining technical analyst and programmer.'

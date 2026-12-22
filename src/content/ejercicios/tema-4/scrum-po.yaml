@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- roles-de-scrum
+enunciado:
+  es: En Scrum, ¿quién decide que el pago con el móvil va antes que el aviso de lluvia?
+  en: In Scrum, who decides that mobile payment goes before the rain warning?
+opciones:
+- texto:
+    es: El ayuntamiento, como parte interesada
+    en: The council, as a stakeholder
+  porque:
+    es: Opina, pero decide el Product Owner.
+    en: It gives its view, but the Product Owner decides.
+- texto:
+    es: El Scrum Master
+    en: The Scrum Master
+  porque:
+    es: Vela por que se siga Scrum; no decide el orden.
+    en: They ensure Scrum is followed; they do not decide the order.
+- texto:
+    es: El Product Owner
+    en: The Product Owner
+  correcta: true
+  porque:
+    es: Decide qué se hace y en qué orden.
+    en: They decide what is done and in what order.
+- texto:
+    es: Los Developers
+    en: The Developers
+  porque:
+    es: Deciden cómo se hace, no el orden.
+    en: They decide how, not the order.
+pistas:
+- es: ¿Quién ordena el Product Backlog?
+  en: Who orders the Product Backlog?
+explicacion:
+  es: En los [[roles-de-scrum|roles de Scrum]], el Product Owner decide qué se hace y en qué orden para
+    dar el máximo valor.
+  en: Among the [[roles-de-scrum|Scrum roles]], the Product Owner decides what is done and in what order
+    to maximise value.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- eventos-de-scrum
+- artefactos-de-scrum
+enunciado:
+  es: ¿Qué tres preguntas responde el Sprint Planning?
+  en: Which three questions does Sprint Planning answer?
+opciones:
+- texto:
+    es: Qué se hizo ayer, qué se hará hoy y qué lo impide
+    en: What was done yesterday, what will be done today and what blocks it
+  porque:
+    es: Eso recuerda al Daily Scrum.
+    en: That resembles the Daily Scrum.
+- texto:
+    es: Cuánto costará, cuánto durará y quién lo hará
+    en: How much it will cost, how long it will take and who will do it
+  porque:
+    es: No son las preguntas del Planning.
+    en: They are not the Planning questions.
+- texto:
+    es: Por qué es valioso, qué se puede terminar y cómo
+    en: Why it is valuable, what can be done and how
+  correcta: true
+  porque:
+    es: El resultado es el Sprint Backlog.
+    en: The result is the Sprint Backlog.
+- texto:
+    es: Qué ha ido bien, qué ha ido mal y qué mejorar
+    en: What went well, what went badly and what to improve
+  porque:
+    es: Eso es la Retrospective.
+    en: That is the Retrospective.
+pistas:
+- es: La primera da el Sprint Goal.
+  en: The first gives the Sprint Goal.
+explicacion:
+  es: El Sprint Planning responde por qué, qué y cómo, y produce el Sprint Backlog con su Sprint Goal.
+    Ver [[eventos-de-scrum|eventos de Scrum]] y [[artefactos-de-scrum|artefactos]].
+  en: Sprint Planning answers why, what and how, and produces the Sprint Backlog with its Sprint Goal.
+    See [[eventos-de-scrum|Scrum events]] and [[artefactos-de-scrum|artefacts]].

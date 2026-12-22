@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fases-del-proceso-unificado
+enunciado:
+  es: ¿Cuál es el orden de las fases del Proceso Unificado?
+  en: What is the order of the Unified Process phases?
+opciones:
+- texto:
+    es: Inicio, construcción, elaboración y transición
+    en: Inception, construction, elaboration and transition
+  porque:
+    es: La elaboración va antes de la construcción.
+    en: Elaboration comes before construction.
+- texto:
+    es: Inicio, elaboración, construcción y transición
+    en: Inception, elaboration, construction and transition
+  correcta: true
+  porque:
+    es: Cuatro fases, una tras otra.
+    en: Four phases, one after another.
+- texto:
+    es: Planificación, ejecución, control y cierre
+    en: Planning, executing, controlling and closing
+  porque:
+    es: Eso se parece a las fases de la guía PMBOK.
+    en: That resembles the PMBOK phases.
+- texto:
+    es: Requisitos, análisis, diseño y pruebas
+    en: Requirements, analysis, design and testing
+  porque:
+    es: Esas son etapas de la cascada.
+    en: Those are waterfall stages.
+pistas:
+- es: La arquitectura se construye antes que el resto.
+  en: The architecture is built before the rest.
+explicacion:
+  es: Las [[fases-del-proceso-unificado|fases del Proceso Unificado]] son inicio, elaboración, construcción
+    y transición; cada una acaba en un hito.
+  en: The [[fases-del-proceso-unificado|Unified Process phases]] are inception, elaboration, construction
+    and transition; each ends in a milestone.

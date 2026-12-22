@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- procesos-de-metrica-3
+enunciado:
+  es: En Métrica 3, ¿qué se hace en el PSI?
+  en: In Métrica 3, what is done in the PSI?
+opciones:
+- texto:
+    es: El mantenimiento del sistema ya entregado
+    en: The maintenance of the delivered system
+  porque:
+    es: Eso es el MSI.
+    en: That is the MSI.
+- texto:
+    es: El plan de pruebas del sistema
+    en: The system test plan
+  porque:
+    es: Empieza en el ASI.
+    en: It starts in the ASI.
+- texto:
+    es: El estudio de si merece la pena un proyecto concreto
+    en: The study of whether a specific project is worth it
+  porque:
+    es: Eso es el EVS.
+    en: That is the EVS.
+- texto:
+    es: Un plan de sistemas acorde con la estrategia de la organización
+    en: A systems plan in line with the organisation's strategy
+  correcta: true
+  porque:
+    es: Los proyectos posteriores tienen que encajar en él.
+    en: Later projects must fit in it.
+pistas:
+- es: Va antes de cualquier proyecto.
+  en: It comes before any project.
+explicacion:
+  es: Los tres procesos principales de [[procesos-de-metrica-3|Métrica 3]] son PSI (planificación), DSI
+    (desarrollo) y MSI (mantenimiento).
+  en: The three main [[procesos-de-metrica-3|Métrica 3]] processes are PSI (planning), DSI (development)
+    and MSI (maintenance).

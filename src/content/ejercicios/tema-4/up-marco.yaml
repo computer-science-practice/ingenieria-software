@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- proceso-unificado
+enunciado:
+  es: '¿Verdadero o falso? El Proceso Unificado no se aplica igual a la intranet de una empresa pequeña
+    que a un sistema militar: es un marco que se adapta.'
+  en: 'True or false? The Unified Process is not applied the same way to a small company''s intranet as
+    to a military system: it is an adaptable framework.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Es un proceso cerrado?
+  en: Is it a closed process?
+explicacion:
+  es: El [[proceso-unificado|Proceso Unificado]] es un marco que se adapta a cada proyecto; por eso tiene
+    variantes como RUP y OpenUP.
+  en: The [[proceso-unificado|Unified Process]] is a framework adapted to each project; that is why it
+    has variants such as RUP and OpenUP.

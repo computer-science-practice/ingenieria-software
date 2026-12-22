@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- eventos-de-scrum
+- scrum
+enunciado:
+  es: Un equipo Scrum decide que sus sprints durarán seis semanas, para que dé tiempo a más historias.
+    ¿Qué es cierto?
+  en: A Scrum team decides its sprints will last six weeks, to fit more stories in. What is true?
+opciones:
+- texto:
+    es: 'No sigue Scrum: un sprint dura un mes o menos'
+    en: 'It does not follow Scrum: a sprint lasts a month or less'
+  correcta: true
+  porque:
+    es: Es la regla de la guía.
+    en: That is the guide's rule.
+- texto:
+    es: Solo el Scrum Master puede decidir la duración
+    en: Only the Scrum Master can decide the length
+  porque:
+    es: Aunque lo decidiera, no podría pasar de un mes.
+    en: Even if they did, it could not exceed a month.
+- texto:
+    es: Es correcto si todos los sprints duran lo mismo
+    en: It is right if every sprint lasts the same
+  porque:
+    es: Además, no pueden pasar de un mes.
+    en: Also, they cannot exceed a month.
+- texto:
+    es: Es correcto, porque el equipo decide cómo trabaja
+    en: It is right, because the team decides how it works
+  porque:
+    es: El equipo decide cómo, dentro del marco.
+    en: The team decides how, within the framework.
+pistas:
+- es: ¿Cuánto puede durar un sprint como máximo?
+  en: How long can a sprint last at most?
+explicacion:
+  es: En [[scrum|Scrum]] el sprint dura siempre lo mismo, un mes o menos. Ver [[eventos-de-scrum|eventos
+    de Scrum]].
+  en: In [[scrum|Scrum]] the sprint always lasts the same, a month or less. See [[eventos-de-scrum|Scrum
+    events]].

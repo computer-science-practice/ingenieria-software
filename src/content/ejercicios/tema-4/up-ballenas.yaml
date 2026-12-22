@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- disciplinas-del-proceso-unificado
+enunciado:
+  es: En el gráfico de "ballenas" del Proceso Unificado, ¿en qué fase pesa más la implementación?
+  en: In the Unified Process "whale" chart, in which phase does implementation weigh most?
+opciones:
+- texto:
+    es: Transición
+    en: Transition
+  porque:
+    es: En la transición pesa el despliegue.
+    en: In transition deployment weighs most.
+- texto:
+    es: Inicio
+    en: Inception
+  porque:
+    es: En el inicio pesan los requisitos.
+    en: In inception requirements weigh most.
+- texto:
+    es: Elaboración
+    en: Elaboration
+  porque:
+    es: Se programa la arquitectura, pero pesan más los requisitos y el diseño.
+    en: The architecture is programmed, but requirements and design weigh more.
+- texto:
+    es: Construcción
+    en: Construction
+  correcta: true
+  porque:
+    es: Ahí se construye el resto de la funcionalidad.
+    en: That is where the rest of the functionality is built.
+pistas:
+- es: ¿Cuándo se programa casi todo?
+  en: When is almost everything programmed?
+explicacion:
+  es: 'Todas las [[disciplinas-del-proceso-unificado|disciplinas]] están en todas las fases, con distinto
+    peso: la implementación pesa en la construcción.'
+  en: 'All [[disciplinas-del-proceso-unificado|disciplines]] are in every phase, with different weights:
+    implementation weighs most in construction.'

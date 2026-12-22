@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- eventos-de-scrum
+enunciado:
+  es: Al acabar el sprint, el equipo enseña el incremento a la coordinadora de los polideportivos, que
+    pide ver también las pistas cubiertas. ¿En qué evento ocurre?
+  en: At the end of the sprint, the team shows the increment to the sports centres' coordinator, who asks
+    to also see the indoor courts. In which event does this happen?
+opciones:
+- texto:
+    es: Daily Scrum
+    en: Daily Scrum
+  porque:
+    es: Es diario y solo para los Developers.
+    en: It is daily and only for the Developers.
+- texto:
+    es: Sprint Retrospective
+    en: Sprint Retrospective
+  porque:
+    es: Mira cómo ha trabajado el equipo, sin partes interesadas.
+    en: It looks at how the team worked, without stakeholders.
+- texto:
+    es: Sprint Planning
+    en: Sprint Planning
+  porque:
+    es: Es al empezar el sprint.
+    en: It is at the start of the sprint.
+- texto:
+    es: Sprint Review
+    en: Sprint Review
+  correcta: true
+  porque:
+    es: Se enseña lo hecho a las partes interesadas.
+    en: What was done is shown to stakeholders.
+pistas:
+- es: Hay una parte interesada en la reunión.
+  en: There is a stakeholder in the meeting.
+explicacion:
+  es: En la Sprint Review se enseña el incremento y entre todos se decide qué hacer después. Ver [[eventos-de-scrum|eventos
+    de Scrum]].
+  en: In the Sprint Review the increment is shown and together everyone decides what to do next. See [[eventos-de-scrum|Scrum
+    events]].

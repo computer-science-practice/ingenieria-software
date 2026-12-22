@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- artefactos-de-scrum
+enunciado:
+  es: Al acabar un sprint, una historia está programada pero sin probar, y la Definition of Done pide
+    que esté probada. ¿Qué pasa con ella?
+  en: At the end of a sprint, a story is programmed but untested, and the Definition of Done requires
+    it to be tested. What happens to it?
+opciones:
+- texto:
+    es: Se alarga el sprint hasta probarla
+    en: The sprint is extended until it is tested
+  porque:
+    es: El sprint dura siempre lo mismo.
+    en: The sprint always lasts the same.
+- texto:
+    es: Entra en el incremento y se prueba en el siguiente sprint
+    en: It goes into the increment and is tested in the next sprint
+  porque:
+    es: No cumple la Definition of Done.
+    en: It does not meet the Definition of Done.
+- texto:
+    es: No entra en el incremento y vuelve al Product Backlog
+    en: It does not go into the increment and goes back to the Product Backlog
+  correcta: true
+  porque:
+    es: Lo que no cumple la Definition of Done no es parte del incremento.
+    en: What does not meet the Definition of Done is not part of the increment.
+- texto:
+    es: Entra en el incremento, porque ya está programada
+    en: It goes into the increment, because it is already programmed
+  porque:
+    es: Programada no es terminada.
+    en: Programmed is not done.
+pistas:
+- es: ¿Qué compromiso va con el Increment?
+  en: Which commitment goes with the Increment?
+explicacion:
+  es: 'El compromiso del Increment es la Definition of Done: lo que no la cumple no entra. Ver [[artefactos-de-scrum|artefactos
+    de Scrum]].'
+  en: 'The Increment''s commitment is the Definition of Done: whatever does not meet it is left out. See
+    [[artefactos-de-scrum|Scrum artefacts]].'

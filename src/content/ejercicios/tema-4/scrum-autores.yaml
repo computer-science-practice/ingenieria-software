@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- scrum
+enunciado:
+  es: ¿Cómo se describe Scrum?
+  en: How is Scrum described?
+opciones:
+- texto:
+    es: En un libro de 1999 de los autores de UML
+    en: In a 1999 book by the authors of UML
+  porque:
+    es: Ese es el Proceso Unificado.
+    en: That is the Unified Process.
+- texto:
+    es: En una guía corta y gratuita, la Guía de Scrum
+    en: In a short, free guide, the Scrum Guide
+  correcta: true
+  porque:
+    es: Sus autores la van revisando.
+    en: Its authors keep revising it.
+- texto:
+    es: En el Manifiesto ágil
+    en: In the Agile Manifesto
+  porque:
+    es: El manifiesto no describe ningún método concreto.
+    en: The manifesto does not describe any specific method.
+- texto:
+    es: En una norma de la Administración pública española
+    en: In a Spanish public administration standard
+  porque:
+    es: Esa es Métrica 3.
+    en: That is Métrica 3.
+pistas:
+- es: 'Es un marco: define lo mínimo.'
+  en: 'It is a framework: it defines the minimum.'
+explicacion:
+  es: '[[scrum|Scrum]] es un marco ágil descrito en la Guía de Scrum: tres responsabilidades, tres artefactos
+    y cinco eventos.'
+  en: '[[scrum|Scrum]] is an agile framework described in the Scrum Guide: three accountabilities, three
+    artefacts and five events.'

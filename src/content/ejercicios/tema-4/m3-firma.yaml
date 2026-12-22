@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- procesos-de-metrica-3
+enunciado:
+  es: ¿En qué subproceso del desarrollo de Métrica 3 se hace esto? Que el cliente firme que acepta el
+    sistema y se ponga en marcha.
+  en: In which Métrica 3 development subprocess is this done? The client signing that they accept the
+    system, and it going live.
+opciones:
+- texto:
+    es: DSI, diseño
+    en: DSI, design
+  porque:
+    es: La arquitectura, el entorno tecnológico y el diseño detallado.
+    en: Architecture, technological environment and detailed design.
+- texto:
+    es: EVS, estudio de viabilidad
+    en: EVS, feasibility study
+  porque:
+    es: ¿Merece la pena seguir? Compara alternativas.
+    en: Is it worth going on? It compares alternatives.
+- texto:
+    es: CSI, construcción
+    en: CSI, construction
+  porque:
+    es: Programar, probar los componentes y escribir los manuales.
+    en: Programming, testing components and writing manuals.
+- texto:
+    es: ASI, análisis
+    en: ASI, analysis
+  porque:
+    es: La especificación detallada y el catálogo de requisitos.
+    en: The detailed specification and requirements catalogue.
+- texto:
+    es: IAS, implantación y aceptación
+    en: IAS, implementation and acceptance
+  correcta: true
+  porque:
+    es: Entregarlo, que el cliente lo acepte y ponerlo en marcha.
+    en: Delivering it, client acceptance and going live.
+pistas:
+- es: 'Los cinco subprocesos van en cascada: viabilidad, análisis, diseño, construcción e implantación.'
+  en: 'The five subprocesses form a waterfall: feasibility, analysis, design, construction and implementation.'
+explicacion:
+  es: 'El desarrollo de [[procesos-de-metrica-3|Métrica 3]] tiene cinco subprocesos en cascada. Este es
+    IAS, implantación y aceptación: entregarlo, que el cliente lo acepte y ponerlo en marcha.'
+  en: '[[procesos-de-metrica-3|Métrica 3]] development has five subprocesses in a waterfall. This is IAS,
+    implementation and acceptance: delivering it, client acceptance and going live.'

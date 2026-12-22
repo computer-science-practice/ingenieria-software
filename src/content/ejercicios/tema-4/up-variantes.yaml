@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- proceso-unificado
+enunciado:
+  es: ¿Qué es OpenUP?
+  en: What is OpenUP?
+opciones:
+- texto:
+    es: Una herramienta para dibujar diagramas UML
+    en: A tool for drawing UML diagrams
+  porque:
+    es: Es un método, no una herramienta.
+    en: It is a method, not a tool.
+- texto:
+    es: Una versión de Scrum para proyectos grandes
+    en: A version of Scrum for large projects
+  porque:
+    es: No viene de Scrum.
+    en: It does not come from Scrum.
+- texto:
+    es: La variante comercial y más completa del Proceso Unificado
+    en: The commercial, most complete variant of the Unified Process
+  porque:
+    es: Esa es RUP.
+    en: That is RUP.
+- texto:
+    es: Una variante libre y ligera del Proceso Unificado
+    en: A free, lightweight variant of the Unified Process
+  correcta: true
+  porque:
+    es: El Proceso Unificado es un marco que se adapta.
+    en: The Unified Process is an adaptable framework.
+pistas:
+- es: 'Open: abierto, libre.'
+  en: 'Open: free.'
+explicacion:
+  es: 'El [[proceso-unificado|Proceso Unificado]] tiene variantes: RUP, comercial y completa, y OpenUP,
+    libre y ligera.'
+  en: 'The [[proceso-unificado|Unified Process]] has variants: RUP, commercial and complete, and OpenUP,
+    free and lightweight.'

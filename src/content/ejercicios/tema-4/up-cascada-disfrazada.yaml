@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fases-del-proceso-unificado
+enunciado:
+  es: 'Un equipo dice usar el Proceso Unificado: en el inicio escribe todos los requisitos, en la elaboración
+    dibuja todos los diagramas y en la construcción programa. ¿Qué hace mal?'
+  en: 'A team says it uses the Unified Process: in inception it writes all the requirements, in elaboration
+    it draws all the diagrams and in construction it programs. What is it doing wrong?'
+opciones:
+- texto:
+    es: 'Es una cascada disfrazada: la elaboración ya tiene que programar la arquitectura'
+    en: 'It is a disguised waterfall: elaboration must already program the architecture'
+  correcta: true
+  porque:
+    es: Las fases no son las etapas de la cascada.
+    en: The phases are not the waterfall stages.
+- texto:
+    es: Tendría que empezar por la construcción
+    en: It should start with construction
+  porque:
+    es: El orden de las fases es correcto.
+    en: The phase order is correct.
+- texto:
+    es: Le falta una fase de pruebas al final
+    en: It is missing a testing phase at the end
+  porque:
+    es: Se prueba en todas las iteraciones.
+    en: Testing is done in every iteration.
+- texto:
+    es: 'Nada: las fases del Proceso Unificado son las etapas de la cascada'
+    en: 'Nothing: the Unified Process phases are the waterfall stages'
+  porque:
+    es: Se parecen, pero no lo son.
+    en: They look alike, but they are not.
+pistas:
+- es: ¿Qué hay que tener funcionando al acabar la elaboración?
+  en: What must be working at the end of elaboration?
+explicacion:
+  es: En las [[fases-del-proceso-unificado|fases del Proceso Unificado]], la elaboración programa la arquitectura
+    y la construcción sigue revisando requisitos. Repartir las etapas entre las fases es una cascada disfrazada.
+  en: In the [[fases-del-proceso-unificado|Unified Process phases]], elaboration programs the architecture
+    and construction keeps revising requirements. Spreading the stages across phases is a disguised waterfall.
