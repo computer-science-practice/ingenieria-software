@@ -1,0 +1,13 @@
+nombre: { es: "CMMI", en: "CMMI" }
+tipo: definicion
+definicion:
+  es: "Un modelo para evaluar y mejorar el proceso de desarrollo de una organización, nacido en el Software Engineering Institute. Define cinco niveles de madurez: inicial, gestionado, definido, gestionado cuantitativamente y en optimización."
+  en: "A model for assessing and improving an organisation's development process, born at the Software Engineering Institute. It defines five maturity levels: initial, managed, defined, quantitatively managed and optimising."
+ejemplo:
+  es: "Una empresa en la que cada proyecto se hace a su manera, y sale bien o mal según quién lo lleve, está en el nivel 1."
+  en: "A company where each project is done its own way, and goes well or badly depending on who runs it, is at level 1."
+alias: { es: ["niveles de madurez", "CMM", "Capability Maturity Model Integration", "madurez del proceso"], en: ["maturity levels", "CMM", "Capability Maturity Model Integration", "process maturity"] }
+relacionados: [swebok, gestion-de-la-calidad]
+errores:
+  - es: "Pensar que CMMI dice qué método seguir: dice qué tiene que conseguir el proceso en cada nivel, no cómo."
+    en: "Thinking CMMI says which method to follow: it says what the process has to achieve at each level, not how."

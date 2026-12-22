@@ -37,7 +37,7 @@ order.
 2. [Activities and roles in a project](temario/tema-2/) · [summary](resumen/tema-2/)
 3. [Life cycles: waterfall, iterative and incremental, agile](temario/tema-3/) · [summary](resumen/tema-3/)
 4. [Development methods: the Unified Process, Scrum and Métrica 3](temario/tema-4/) · [summary](resumen/tema-4/)
-5. Reuse and abstraction: patterns, components, services, models, tools and standards
+5. [Reuse and abstraction: patterns, components, services, models, tools and standards](temario/tema-5/) · [summary](resumen/tema-5/)
 
 ### Requirements
 

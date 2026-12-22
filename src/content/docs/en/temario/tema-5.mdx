@@ -1,0 +1,296 @@
+---
+title: 'Topic 5. Reuse and abstraction: patterns, components, services, models, tools and standards'
+description: The techniques for not starting from scratch (libraries, frameworks, components, services, patterns and product lines), model-driven development, CASE tools and the profession's standards.
+sidebar:
+  label: '5. Reuse and abstraction: patterns, components, services, models, tools and standards'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+The booking app needs to store passwords, show a calendar, take card payments and send emails. Nobody
+in their right mind programs all of that from scratch: there are ready-made, tested pieces for each
+thing. Knowing what kind of piece each one is, and what you gain and risk by using it, is part of the
+job.
+
+This topic goes through the techniques that help avoid starting from scratch, the ones that raise the
+level of abstraction to work with models instead of code, the tools that support all the work and the
+standards the profession relies on. Remember the [[complejidad-esencial-y-accidental|accidental
+complexity]] from topic 1: almost everything in this topic serves to reduce it.
+
+## Reusing
+
+<Explica concepto="reutilizacion">
+
+**Reusing** means making use in a new system of something already made. Not only code: also designs,
+ideas, requirements or tests. It has four advantages:
+
+- **It finishes sooner**, because there is less to do.
+- **It costs less**, because the cost of the piece is shared among everyone who uses it.
+- **It fails less**, because the piece has already been used and tested, and others will have found
+  its errors.
+- **It is better**, because whoever made it specialised in that particular problem.
+
+But it is not free:
+
+- Making a piece **reusable** costs more than making it for a single use: it has to work in contexts
+  nobody knows yet and be documented so that someone who cannot read its code can use it.
+- An **error** in the piece shows up in every system that uses it.
+- **Versions** have to be kept under control: different systems will use different versions, and each
+  change has to take all of them into account.
+- And there are questions that are not technical: who pays for the piece, who maintains it, what
+  happens if in the end nobody reuses it.
+
+A classic piece of advice is not to make something generic until it has been solved well at least
+once: without a concrete case, it is not known what needs to be general.
+
+</Explica>
+
+For the versions problem a convention is widely used, **semantic versioning**: the version number has
+three parts, `MAJOR.MINOR.PATCH`, and each says what kind of change there was. Suppose the booking app
+uses version 2.3.1 of a calendar piece:
+
+1. They fix an error without changing anything else: it becomes **2.3.2**. It can be updated without
+   worry.
+2. They add a new feature without breaking the existing ones: it becomes **2.4.0**. It can also be
+   updated; what worked keeps working.
+3. They change an operation in an incompatible way: it becomes **3.0.0**. Before updating, all the code
+   that used that operation has to be checked.
+
+That way, whoever uses the piece knows, just from the number, whether updating might break something.
+
+## From class to service
+
+<Explica concepto="interfaz-e-implementacion">
+
+All reuse techniques rest on the same idea, which already appeared in object-oriented programming as
+[[programacion-orientada-objetos/encapsulacion|encapsulation]]: separating what is seen from what is
+hidden.
+
+- The **interface** of a piece is what its users see: which operations it offers and how they are
+  called.
+- The **implementation** is how it is built inside, and it stays hidden.
+
+A clock has an interface, the face that tells the time; whether it runs on a battery or is wound up is
+implementation, and whoever looks at it does not need to know. If a fix or an improvement only changes
+the implementation, nobody using the piece notices. This **information hiding** is what allows a piece
+to be changed without breaking the systems that use it.
+
+</Explica>
+
+<Explica concepto="biblioteca-o-marco">
+
+The simplest way to reuse is to use a **library**: a set of ready-made classes or functions that your
+program calls when it needs them, such as a date library that works out how many days are left until
+a booking. Languages like Java owe much of their success to what their libraries provide.
+
+A **framework** goes further: it gives the skeleton of the application and you only fill in your own
+parts. The difference is in who calls whom:
+
+- With a library, **your code calls** the library.
+- With a framework, **the framework calls** your code. A web framework receives each request from the
+  browser and decides which part of your code to run.
+
+With a framework the design is reused too, and it usually brings good practice already proven. In
+exchange, the application depends on it much more: changing framework is almost rebuilding it.
+
+</Explica>
+
+<Explica concepto="componente">
+
+A **component** is a piece made to be reused whole, formed by one or more classes. Unlike a library,
+you cannot take one loose class: it is all or nothing. Since it is designed from the start for others
+to use, it hides its implementation more carefully, and it is described by two things:
+
+- Its **interface**: which operations can be called and with what data.
+- Its **contract**: what must hold before calling each operation so it does not fail, and what effect
+  it has. Topic 13 comes back to contracts.
+
+A calendar component is placed in the booking screen: it is given the busy days and draws the month.
+Since nobody knows who will use it or how, whoever makes it must take great care of its quality: it
+has to withstand misuse without serious consequences, and its errors would pass to every system that
+uses it.
+
+</Explica>
+
+<Explica concepto="servicio">
+
+One step further is not to take the piece with you, but to use it where it is. A **service** is a
+complete piece of functionality that runs in another system and is used by calling it remotely. In a
+**service-oriented architecture**, the application is made of independent services that collaborate.
+
+Card payment is the typical example. The booking app does not carry the code that takes payment: it
+sends the amount to the bank's service and receives whether it was paid. The difference from a
+component is who looks after it:
+
+- A **component** is deployed inside your system. If a new version comes out, you decide when to
+  install it.
+- A **service** stays in its provider's system, which fixes and updates it on its own. Your app does
+  not change, but it depends on the service working.
+
+</Explica>
+
+## Reusing ideas: patterns
+
+<Explica concepto="patron">
+
+Sometimes two problems are alike, but not enough to solve them with the same piece of code. A booking
+that behaves differently if it is pending, paid or cancelled, and a court that behaves differently if
+it is free, taken or closed because of rain, have the same underlying problem, but they cannot be
+solved with the same class. What can be reused is the **idea**.
+
+A **pattern** is a general, named solution to a recurring problem, adapted each time it is applied.
+The idea comes from building architecture: in 1977 Christopher Alexander published a catalogue of
+patterns for designing houses and towns. In software it became popular in 1994 with the book *Design
+Patterns* by Gamma, Helm, Johnson and Vlissides, known as the *Gang of Four* (GoF). Today there are
+design, analysis and architecture patterns.
+
+A pattern is documented, at the very least, with:
+
+- **Name:** so it can be talked about in one word.
+- **Problem:** what it solves and when it appears.
+- **Solution:** which elements take part and how they collaborate; it is a template, not concrete code.
+- **Consequences:** what is gained and what is paid by applying it, to know when it suits and when not.
+
+For example, the **State** pattern solves the booking's problem: instead of filling every operation
+with conditions ("if it is pending…, if it is paid…"), each state becomes an object with its own
+behaviour. Its consequence is that adding a new state is easy, at the cost of having more classes.
+
+Besides reusing solutions, patterns give a **common vocabulary**: saying "a State goes here" saves a
+paragraph of explanation for anyone who knows the pattern. A very well-known pattern,
+[[programacion-orientada-objetos/modelo-vista-controlador|model-view-controller]], is covered in
+Object-Oriented Design and Programming.
+
+</Explica>
+
+<Explica concepto="linea-de-productos">
+
+A **product line** is a family of software products with a common base and parts configured for each
+client, like cars of the same model with different engines and trims. A company selling the booking
+app to councils and private gyms keeps a single base, and each client turns on its own modules: one
+group classes, another fee-paying members. Everything common is reused across products that, to the
+client, are different.
+
+</Explica>
+
+## Abstracting: working with models
+
+The history of programming is a climb: from machine code to assembler, from there to languages like C
+and then to Java. Each step lets you write closer to the problem and further from the machine. The
+next step being proposed is to stop writing code and work with models.
+
+<Explica concepto="ingenieria-dirigida-por-modelos">
+
+In **model-driven engineering** the main artefact is the [[modelo|models]], not the code. The code, if
+there is any, is generated from them, automatically if possible, just as a compiler generates machine
+code from Java. If what the system has to do changes, the model is changed and generated again.
+
+</Explica>
+
+<Explica concepto="mda">
+
+**Model-driven architecture** (MDA) is the OMG standard for this way of working. It separates what the
+system does from the technology it is built with, with three levels of model:
+
+1. **CIM** (*Computation Independent Model*): the domain model, in the experts' language. "A member
+   books a court for a time slot." It says nothing about computers.
+2. **PIM** (*Platform Independent Model*): the system already as software (classes, operations), but
+   without saying which technology it will be built with.
+3. **PSM** (*Platform Specific Model*): the system for a particular technology, such as Java with a
+   specific database. The program is generated from it.
+
+**Transformation rules**, one per platform, take you from the PIM to the PSM. So the same bookings PIM
+can give one PSM for Java and another for a different platform, and if the technology changes in ten
+years, the model is still valid.
+
+</Explica>
+
+<Explica concepto="lenguaje-especifico-del-dominio">
+
+Models do not have to be graphical. A **domain-specific language** (DSL) is a small language made for
+a single kind of problem. SQL is only for querying databases, and regular expressions only for
+describing text, but for that they are much handier than a general-purpose language like Java. The
+downside is that each covers only one piece, and a system needs several.
+
+</Explica>
+
+## Tools
+
+<Explica concepto="herramienta-case">
+
+**CASE tools** (*Computer Aided Software Engineering*) are the programs that help apply software
+engineering. There are many kinds:
+
+- process and project management: planning, estimating, tracking risks;
+- requirements management: storing them, seeing where each one comes from and which part of the code
+  meets it;
+- modelling: drawing UML diagrams while checking they are well formed;
+- reverse engineering: extracting models from an existing program;
+- integrated development environments, for programming, debugging and testing;
+- build, testing, metrics and configuration management tools.
+
+A modelling tool is not a drawing program: it knows what each symbol means and warns if an inheritance
+arrow joins two things that are not classes. Tools are worth more the better they integrate with each
+other: a **continuous integration** environment, for example, joins version control, building and
+testing so that each change is checked automatically.
+
+</Explica>
+
+## Standards
+
+An engineering discipline needs standards everyone accepts, to understand each other. In software that
+is hard, because the discipline is young and technology changes fast, and almost all of them are born
+amid controversy. The two most active bodies are the IEEE, through its Computer Society, and the OMG.
+Besides [[uml|UML]], from topic 2, three are widely cited.
+
+<Explica concepto="swebok">
+
+**SWEBOK** (*Software Engineering Body of Knowledge*) is the guide, published by the IEEE Computer
+Society, that gathers what the profession accepts as common knowledge in software engineering. It
+organises it into areas, such as requirements, design, construction, testing, maintenance,
+configuration management, management, process and quality, and marks the boundary with neighbouring
+disciplines such as computer science or project management.
+
+</Explica>
+
+<Explica concepto="cmmi">
+
+**CMMI** (*Capability Maturity Model Integration*) was born at Carnegie Mellon University's Software
+Engineering Institute to assess and improve an organisation's process. It defines five **maturity
+levels**:
+
+1. **Initial:** each project is done its own way; it goes well or badly depending on who runs it.
+2. **Managed:** each project is planned and tracked.
+3. **Defined:** the organisation has its own documented process, which every project follows.
+4. **Quantitatively managed:** the process is measured and controlled with numbers.
+5. **Optimising:** the measurements are used to improve the process continuously.
+
+It does not say which method to follow, but what the process has to achieve at each level. Some public
+administrations require a minimum level from the companies they hire.
+
+</Explica>
+
+<Explica concepto="pmbok">
+
+**PMBOK** (*Project Management Body of Knowledge*) is the Project Management Institute's guide to
+managing projects of any kind, not only software. The initiating, planning, executing, controlling and
+closing [[fases-de-un-proyecto|phases]] of topic 2 come from it, and it also organises management into
+knowledge areas, such as scope, schedule, cost, quality or risk.
+
+</Explica>
+
+## Practice
+
+1. Library, framework, component or service? A bank's program that takes card payments and to which the
+   app sends the amount; a set of functions for working with dates; a web application skeleton that
+   calls your code on each request; a calendar placed inside a screen.
+2. A piece you use is at version 4.1.7. What number will it have if they fix an error? And if they add
+   a compatible feature? And if they change an operation incompatibly? In which case must you check
+   your code before updating?
+3. Classify each sentence as CIM, PIM or PSM: "a `Booking` class with the operation `cancel()`"; "a
+   member can cancel a booking up to two hours before"; "the `Booking` class is stored in a table of a
+   specific database".
+4. A company does not document how it works; each project manager plans in their own way, but all of
+   them plan and track their projects. Which CMMI level is it at? What does it need to reach the next?
+5. Which four parts must a pattern description have, at the very least? Why do the consequences
+   matter?

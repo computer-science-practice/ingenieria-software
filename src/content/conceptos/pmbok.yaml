@@ -1,0 +1,7 @@
+nombre: { es: "PMBOK", en: "PMBOK" }
+tipo: definicion
+definicion:
+  es: "La guía del Project Management Institute sobre gestión de proyectos de cualquier tipo, no solo de software. Recoge las buenas prácticas que acepta la profesión: los grupos de procesos y las áreas de conocimiento, como el alcance, el cronograma, los costes, la calidad o los riesgos."
+  en: "The Project Management Institute's guide to managing projects of any kind, not only software. It gathers the good practice the profession accepts: the process groups and the knowledge areas, such as scope, schedule, cost, quality or risk."
+alias: { es: ["Project Management Body of Knowledge", "PMI", "áreas de conocimiento"], en: ["Project Management Body of Knowledge", "PMI", "knowledge areas"] }
+relacionados: [fases-de-un-proyecto, gestion-del-proyecto, swebok]

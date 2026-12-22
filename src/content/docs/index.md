@@ -38,7 +38,7 @@ orden.
 2. [Actividades y roles de un proyecto](temario/tema-2/) · [resumen](resumen/tema-2/)
 3. [Ciclos de vida: cascada, iterativo e incremental, ágil](temario/tema-3/) · [resumen](resumen/tema-3/)
 4. [Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3](temario/tema-4/) · [resumen](resumen/tema-4/)
-5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
+5. [Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares](temario/tema-5/) · [resumen](resumen/tema-5/)
 
 ### Requisitos
 

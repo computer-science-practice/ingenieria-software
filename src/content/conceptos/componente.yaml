@@ -1,0 +1,13 @@
+nombre: { es: "Componente", en: "Component" }
+tipo: definicion
+definicion:
+  es: "Una pieza de software hecha para reutilizarse entera, formada por una o varias clases, con una interfaz y un contrato que dicen cómo usarla y qué hace, sin mostrar cómo está hecha. Se despliega dentro del sistema que la usa."
+  en: "A piece of software made to be reused as a whole, formed by one or more classes, with an interface and a contract that say how to use it and what it does, without showing how it is built. It is deployed inside the system that uses it."
+ejemplo:
+  es: "Un componente de calendario que se mete en la pantalla de reservas: se le dan los días ocupados y él dibuja el mes."
+  en: "A calendar component placed in the booking screen: it is given the busy days and draws the month."
+alias: { es: ["componentes", "desarrollo basado en componentes", "IDL"], en: ["components", "component-based development", "IDL"] }
+relacionados: [interfaz-e-implementacion, servicio, biblioteca-o-marco]
+errores:
+  - es: "Usar una sola clase suelta de un componente: se reutiliza entero o no se reutiliza."
+    en: "Using a single loose class from a component: it is reused whole or not at all."

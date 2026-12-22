@@ -1,0 +1,13 @@
+nombre: { es: "Patrón", en: "Pattern" }
+tipo: definicion
+definicion:
+  es: "Una solución general, con nombre, a un problema que se repite en contextos distintos, que se adapta cada vez. Se documenta, como mínimo, con su nombre, el problema, la solución y las consecuencias."
+  en: "A general, named solution to a problem that recurs in different contexts, adapted each time. It is documented, at the very least, with its name, the problem, the solution and the consequences."
+ejemplo:
+  es: "El patrón Estado resuelve que un objeto se comporte distinto según su estado (una reserva pendiente, pagada o anulada) sin llenar cada operación de condiciones."
+  en: "The State pattern solves an object behaving differently depending on its state (a booking pending, paid or cancelled) without filling every operation with conditions."
+alias: { es: ["patrón de diseño", "patrones de diseño", "GoF", "patrón Estado", "patrón de análisis", "Alexander"], en: ["design pattern", "design patterns", "GoF", "Gang of Four", "State pattern", "analysis pattern", "Alexander"] }
+relacionados: [reutilizacion, { id: programacion-orientada-objetos/modelo-vista-controlador, nombre: { es: "Modelo-vista-controlador", en: "Model-view-controller" } }]
+errores:
+  - es: "Pensar que un patrón es código para copiar: es una idea que hay que adaptar a cada caso, y sus consecuencias dicen cuándo no conviene."
+    en: "Thinking a pattern is code to copy: it is an idea to be adapted to each case, and its consequences say when it does not suit."

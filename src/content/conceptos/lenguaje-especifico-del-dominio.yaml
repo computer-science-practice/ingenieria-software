@@ -1,0 +1,10 @@
+nombre: { es: "Lenguaje específico del dominio", en: "Domain-specific language" }
+tipo: definicion
+definicion:
+  es: "Un lenguaje pequeño hecho para un solo tipo de problema, de modo que en él se expresa ese problema de forma directa. Lo contrario es un lenguaje de propósito general, como Java o UML."
+  en: "A small language made for a single kind of problem, so that problem can be expressed in it directly. The opposite is a general-purpose language, such as Java or UML."
+ejemplo:
+  es: "SQL sirve solo para consultar bases de datos, y las expresiones regulares solo para describir textos, pero para eso son mucho más cómodos que Java."
+  en: "SQL is only for querying databases and regular expressions only for describing text, but for that they are much handier than Java."
+alias: { es: ["DSL", "lenguaje de dominio específico"], en: ["DSL"] }
+relacionados: [ingenieria-dirigida-por-modelos]

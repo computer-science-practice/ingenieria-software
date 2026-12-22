@@ -1,0 +1,13 @@
+nombre: { es: "Servicio", en: "Service" }
+tipo: definicion
+definicion:
+  es: "Una funcionalidad completa que se ejecuta en otro sistema, con su propio ciclo de vida, y que se usa llamándola a distancia. En una arquitectura orientada a servicios, la aplicación se forma con servicios independientes que colaboran."
+  en: "A complete piece of functionality that runs in another system, with its own life cycle, and is used by calling it remotely. In a service-oriented architecture, the application is made of independent services that collaborate."
+ejemplo:
+  es: "El cobro con tarjeta lo hace el servicio del banco: la aplicación de reservas le envía el importe y recibe si se ha pagado. Si el banco corrige un fallo, la aplicación no cambia."
+  en: "Card payment is done by the bank's service: the booking app sends it the amount and receives whether it was paid. If the bank fixes a fault, the app does not change."
+alias: { es: ["arquitectura orientada a servicios", "SOA", "servicio web", "microservicio", "API"], en: ["service-oriented architecture", "SOA", "web service", "microservice", "API"] }
+relacionados: [componente, reutilizacion]
+errores:
+  - es: "Confundirlo con un componente: el componente se despliega dentro de tu sistema; el servicio sigue en el de quien lo ofrece."
+    en: "Confusing it with a component: a component is deployed inside your system; a service stays in its provider's system."

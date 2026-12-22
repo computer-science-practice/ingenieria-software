@@ -1,0 +1,15 @@
+nombre: { es: "Reutilización", en: "Reuse" }
+tipo: definicion
+definicion:
+  es: "Aprovechar en un sistema nuevo algo ya hecho: código, diseños, ideas o requisitos. Se termina antes, cuesta menos y suele fallar menos, porque lo reutilizado ya está probado; a cambio, hacerlo reutilizable cuesta más y hay que cuidar sus versiones."
+  en: "Making use in a new system of something already made: code, designs, ideas or requirements. It finishes sooner, costs less and usually fails less, because what is reused is already tested; in exchange, making it reusable costs more and its versions need care."
+ejemplo:
+  es: "La aplicación de reservas no programa su propio cifrado de contraseñas: usa uno probado por miles de programas."
+  en: "The booking app does not program its own password encryption: it uses one tested by thousands of programs."
+alias: { es: ["reutilizar", "reúso", "reuso"], en: ["reusing", "reusability"] }
+relacionados: [interfaz-e-implementacion, biblioteca-o-marco, componente, servicio, patron]
+errores:
+  - es: "Hacer genérico algo antes de haberlo resuelto bien una vez: sin un caso concreto, no se sabe qué tiene que ser general."
+    en: "Making something generic before having solved it well once: without a concrete case, it is not known what needs to be general."
+  - es: "Olvidar que un error en una pieza reutilizada aparece en todos los sistemas que la usan."
+    en: "Forgetting that an error in a reused piece shows up in every system that uses it."

@@ -1,0 +1,7 @@
+nombre: { es: "SWEBOK", en: "SWEBOK" }
+tipo: definicion
+definicion:
+  es: "La guía del cuerpo de conocimiento de la ingeniería del software, publicada por la IEEE Computer Society: recoge lo que la profesión acepta como conocimiento común, organizado en áreas como requisitos, diseño, construcción, pruebas, mantenimiento, configuración, gestión, proceso y calidad."
+  en: "The guide to the software engineering body of knowledge, published by the IEEE Computer Society: it gathers what the profession accepts as common knowledge, organised into areas such as requirements, design, construction, testing, maintenance, configuration, management, process and quality."
+alias: { es: ["cuerpo de conocimiento de la ingeniería del software", "Software Engineering Body of Knowledge"], en: ["Software Engineering Body of Knowledge", "body of knowledge"] }
+relacionados: [cmmi, pmbok, ingenieria-del-software]

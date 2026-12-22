@@ -1,0 +1,13 @@
+nombre: { es: "Biblioteca o marco de trabajo", en: "Library or framework" }
+tipo: definicion
+definicion:
+  es: "Una biblioteca es un conjunto de clases o funciones que tu programa llama cuando las necesita. Un marco de trabajo (framework) da el esqueleto de la aplicación y es él quien llama a tu código; con él se reutiliza también el diseño, a cambio de depender más de él."
+  en: "A library is a set of classes or functions your program calls when it needs them. A framework gives the skeleton of the application and it is the one that calls your code; with it the design is reused too, at the cost of depending on it more."
+ejemplo:
+  es: "Una biblioteca de fechas calcula cuántos días faltan para una reserva cuando se lo pides. Un marco web recibe cada petición del navegador y decide qué parte de tu código ejecutar."
+  en: "A date library works out how many days are left until a booking when you ask it to. A web framework receives each request from the browser and decides which part of your code to run."
+alias: { es: ["biblioteca", "librería", "marco de trabajo", "framework", "bastimento", "inversión del control"], en: ["library", "framework", "inversion of control"] }
+relacionados: [reutilizacion, componente]
+errores:
+  - es: "Llamar \"librería\" a un marco: la diferencia está en quién llama a quién."
+    en: "Calling a framework a library: the difference is in who calls whom."

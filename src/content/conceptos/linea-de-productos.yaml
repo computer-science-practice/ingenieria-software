@@ -1,0 +1,10 @@
+nombre: { es: "Línea de productos", en: "Product line" }
+tipo: definicion
+definicion:
+  es: "Una familia de productos de software que comparten una base común y se diferencian en partes que se configuran para cada mercado o cliente."
+  en: "A family of software products sharing a common base and differing in parts that are configured for each market or client."
+ejemplo:
+  es: "Una empresa vende la aplicación de reservas a varios ayuntamientos y a gimnasios privados: la base es la misma, y cada uno activa sus módulos, como los socios o las clases de grupo."
+  en: "A company sells the booking app to several councils and private gyms: the base is the same, and each one turns on its own modules, such as members or group classes."
+alias: { es: ["líneas de producto", "familia de productos", "variantes"], en: ["product lines", "software product line", "product family"] }
+relacionados: [reutilizacion, a-medida-o-generico]

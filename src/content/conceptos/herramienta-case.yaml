@@ -1,0 +1,10 @@
+nombre: { es: "Herramienta CASE", en: "CASE tool" }
+tipo: definicion
+definicion:
+  es: "Un programa que ayuda a aplicar la ingeniería del software: gestionar el proyecto o los requisitos, modelar, probar, medir, gestionar la configuración o hacer ingeniería inversa. Lo útil es que estén integradas entre sí."
+  en: "A program that helps apply software engineering: managing the project or the requirements, modelling, testing, measuring, configuration management or reverse engineering. What matters is that they are integrated with each other."
+ejemplo:
+  es: "Una herramienta de modelado UML avisa si una flecha de herencia une dos cosas que no son clases, algo que un programa de dibujo no haría."
+  en: "A UML modelling tool warns if an inheritance arrow joins two things that are not classes, something a drawing program would not do."
+alias: { es: ["CASE", "ingeniería del software asistida por ordenador", "ingeniería inversa", "entorno integrado de desarrollo", "integración continua"], en: ["CASE", "computer-aided software engineering", "reverse engineering", "integrated development environment", "IDE", "continuous integration"] }
+relacionados: [modelo, gestion-de-la-configuracion]

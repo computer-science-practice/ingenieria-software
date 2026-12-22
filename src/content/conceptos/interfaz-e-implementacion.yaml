@@ -1,0 +1,10 @@
+nombre: { es: "Interfaz e implementación", en: "Interface and implementation" }
+tipo: definicion
+definicion:
+  es: "La interfaz de una pieza de software es lo que ven quienes la usan: qué operaciones ofrece y cómo se llaman. La implementación es cómo está hecha por dentro, y se oculta. Si un cambio solo toca la implementación, nadie que la use se entera."
+  en: "The interface of a piece of software is what its users see: which operations it offers and how they are called. The implementation is how it is built inside, and it is hidden. If a change touches only the implementation, nobody using it notices."
+ejemplo:
+  es: "Un reloj tiene una interfaz, la esfera que dice la hora; que funcione a pila o a cuerda es implementación."
+  en: "A clock has an interface, the face that tells the time; whether it runs on a battery or is wound up is implementation."
+alias: { es: ["ocultación de información", "interfaz", "implementación", "caja negra"], en: ["information hiding", "interface", "implementation", "black box"] }
+relacionados: [reutilizacion, componente, { id: programacion-orientada-objetos/encapsulacion, nombre: { es: "Encapsulación", en: "Encapsulation" } }, { id: programacion-orientada-objetos/interfaz-publica, nombre: { es: "Interfaz pública", en: "Public interface" } }]

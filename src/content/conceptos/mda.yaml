@@ -1,0 +1,13 @@
+nombre: { es: "Arquitectura dirigida por modelos", en: "Model-driven architecture" }
+tipo: definicion
+definicion:
+  es: "El estándar del OMG para la ingeniería dirigida por modelos. Parte de un modelo independiente de la computación (CIM, el del dominio), lo transforma en uno independiente de la plataforma (PIM) y este, con reglas de transformación, en uno específico de cada plataforma (PSM), del que sale el programa."
+  en: "The OMG standard for model-driven engineering. It starts from a computation-independent model (CIM, the domain model), transforms it into a platform-independent model (PIM) and this, with transformation rules, into a platform-specific model (PSM), from which the program comes."
+ejemplo:
+  es: "El mismo PIM de las reservas podría dar un PSM para Java y otro para otra plataforma: si cambia la tecnología, el modelo no cambia."
+  en: "The same bookings PIM could give one PSM for Java and another for a different platform: if the technology changes, the model does not."
+alias: { es: ["MDA", "CIM", "PIM", "PSM", "modelo independiente de la plataforma"], en: ["MDA", "CIM", "PIM", "PSM", "platform-independent model"] }
+relacionados: [ingenieria-dirigida-por-modelos, uml]
+errores:
+  - es: "Pensar que el PIM ya depende de un lenguaje de programación: es independiente de la plataforma; eso es el PSM."
+    en: "Thinking the PIM already depends on a programming language: it is platform-independent; that is the PSM."

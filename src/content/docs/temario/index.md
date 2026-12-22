@@ -14,7 +14,7 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 2. [Actividades y roles de un proyecto](tema-2/)
 3. [Ciclos de vida: cascada, iterativo e incremental, ágil](tema-3/)
 4. [Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3](tema-4/)
-5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
+5. [Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares](tema-5/)
 
 ## Requisitos
 

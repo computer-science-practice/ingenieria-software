@@ -6,8 +6,8 @@ definicion:
 ejemplo:
   es: "Comparar cada viernes las horas gastadas con las previstas es seguimiento y control; firmar que la aplicación cumple lo pactado es cierre."
   en: "Comparing hours spent with hours planned every Friday is monitoring and controlling; signing that the app meets what was agreed is closing."
-alias: { es: ["grupos de procesos", "PMBOK", "PMI", "iniciación", "cierre", "seguimiento y control"], en: ["process groups", "PMBOK", "PMI", "initiating", "closing", "monitoring and controlling"] }
-relacionados: [gestion-del-proyecto]
+alias: { es: ["grupos de procesos", "iniciación", "cierre", "seguimiento y control"], en: ["process groups", "initiating", "closing", "monitoring and controlling"] }
+relacionados: [gestion-del-proyecto, pmbok]
 errores:
   - es: "Pensar que van siempre una detrás de otra: se solapan, y en muchos métodos se planifica, se ejecuta y se controla una y otra vez."
     en: "Thinking they always come one after another: they overlap, and in many methods planning, executing and controlling happen again and again."

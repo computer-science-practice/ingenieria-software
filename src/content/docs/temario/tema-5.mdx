@@ -1,0 +1,301 @@
+---
+title: 'Tema 5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares'
+description: Las técnicas para no empezar de cero (bibliotecas, marcos, componentes, servicios, patrones y líneas de productos), el desarrollo dirigido por modelos, las herramientas CASE y los estándares de la profesión.
+sidebar:
+  label: '5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+La aplicación de reservas necesita guardar contraseñas, mostrar un calendario, cobrar con tarjeta y
+enviar correos. Nadie en su sano juicio programa todo eso desde cero: hay piezas hechas y probadas
+para cada cosa. Saber qué tipo de pieza es cada una, y qué se gana y qué se arriesga al usarla, es
+parte del oficio.
+
+Este tema recorre las técnicas que ayudan a no empezar de cero, las que suben el nivel de abstracción
+para trabajar con modelos en vez de código, las herramientas que apoyan todo el trabajo y los
+estándares en los que se apoya la profesión. Recuerda la [[complejidad-esencial-y-accidental|complejidad
+accidental]] del tema 1: casi todo lo de este tema sirve para reducirla.
+
+## Reutilizar
+
+<Explica concepto="reutilizacion">
+
+**Reutilizar** es aprovechar en un sistema nuevo algo ya hecho. No solo código: también diseños,
+ideas, requisitos o pruebas. Tiene cuatro ventajas:
+
+- **Se termina antes**, porque hay menos que hacer.
+- **Cuesta menos**, porque el coste de la pieza se reparte entre todos los que la usan.
+- **Falla menos**, porque la pieza ya se ha usado y probado, y otros habrán encontrado sus errores.
+- **Es mejor**, porque quien la hizo se especializó en ese problema concreto.
+
+Pero no sale gratis:
+
+- Hacer una pieza **reutilizable** cuesta más que hacerla para un solo uso: tiene que servir en
+  contextos que no se conocen y estar documentada para que la use alguien que no puede leer su código.
+- Un **error** en la pieza aparece en todos los sistemas que la usan.
+- Hay que llevar el control de las **versiones**: sistemas distintos usarán versiones distintas, y
+  cada cambio tiene que pensar en todos ellos.
+- Y hay preguntas que no son técnicas: quién paga la pieza, quién la mantiene, qué pasa si al final
+  nadie la reutiliza.
+
+Un consejo clásico es no hacer genérico algo hasta haberlo resuelto bien al menos una vez: sin un caso
+concreto, no se sabe qué tiene que ser general.
+
+</Explica>
+
+Para el problema de las versiones se usa mucho una convención, el **versionado semántico**: el
+número de versión tiene tres partes, `MAYOR.MENOR.PARCHE`, y cada una dice qué tipo de cambio hubo.
+Supón que la aplicación de reservas usa la versión 2.3.1 de una pieza de calendario:
+
+1. Corrigen un error sin cambiar nada más: pasa a la **2.3.2**. Se puede actualizar sin miedo.
+2. Añaden una función nueva sin romper las que había: pasa a la **2.4.0**. También se puede
+   actualizar; lo que funcionaba sigue funcionando.
+3. Cambian una operación de forma incompatible: pasa a la **3.0.0**. Antes de actualizar hay que
+   revisar todo el código que usaba esa operación.
+
+Así, quien usa la pieza sabe, solo por el número, si actualizar le puede romper algo.
+
+## De la clase al servicio
+
+<Explica concepto="interfaz-e-implementacion">
+
+Todas las técnicas de reutilización se apoyan en la misma idea, que ya apareció en la programación
+orientada a objetos como [[programacion-orientada-objetos/encapsulacion|encapsulación]]: separar lo que
+se ve de lo que se oculta.
+
+- La **interfaz** de una pieza es lo que ven quienes la usan: qué operaciones ofrece y cómo se llaman.
+- La **implementación** es cómo está hecha por dentro, y queda oculta.
+
+Un reloj tiene una interfaz, la esfera que dice la hora; que funcione a pila o a cuerda es
+implementación, y quien lo mira no necesita saberlo. Si un arreglo o una mejora solo cambia la
+implementación, nadie que use la pieza se entera. Esta **ocultación de información** es lo que permite
+cambiar una pieza sin romper los sistemas que la usan.
+
+</Explica>
+
+<Explica concepto="biblioteca-o-marco">
+
+La forma más sencilla de reutilizar es usar una **biblioteca**: un conjunto de clases o funciones ya
+hechas que tu programa llama cuando las necesita, como una biblioteca de fechas que calcula cuántos
+días faltan para una reserva. Lenguajes como Java deben mucho de su éxito a lo que traen hechas sus
+bibliotecas.
+
+Un **marco de trabajo** (*framework*) va más allá: da el esqueleto de la aplicación y tú solo rellenas
+las partes propias. La diferencia está en quién llama a quién:
+
+- Con una biblioteca, **tu código llama** a la biblioteca.
+- Con un marco, **el marco llama** a tu código. Un marco web recibe cada petición del navegador y
+  decide qué parte de tu código ejecutar.
+
+Con un marco se reutiliza también el diseño, y suele traer buenas prácticas ya probadas. A cambio, la
+aplicación depende mucho más de él: cambiar de marco es casi rehacerla.
+
+</Explica>
+
+<Explica concepto="componente">
+
+Un **componente** es una pieza hecha para reutilizarse entera, formada por una o varias clases. A
+diferencia de una biblioteca, no se puede coger una clase suelta: se usa todo o nada. Como se piensa
+desde el principio para que lo usen otros, oculta su implementación con más cuidado, y se describe
+con dos cosas:
+
+- Su **interfaz**: qué operaciones se pueden llamar y con qué datos.
+- Su **contrato**: qué hay que cumplir antes de llamar a cada operación para que no falle, y qué
+  efecto tiene. El tema 13 vuelve sobre los contratos.
+
+Un componente de calendario se mete en la pantalla de reservas: se le dan los días ocupados y él dibuja
+el mes. Como no se sabe quién lo usará ni cómo, quien lo hace tiene que cuidar mucho su calidad:
+tiene que aguantar un mal uso sin consecuencias graves, y sus errores pasarían a todos los sistemas
+que lo usan.
+
+</Explica>
+
+<Explica concepto="servicio">
+
+Un paso más es no llevarse la pieza, sino usarla donde está. Un **servicio** es una funcionalidad
+completa que se ejecuta en otro sistema y se usa llamándola a distancia. En una **arquitectura
+orientada a servicios**, la aplicación se forma con servicios independientes que colaboran.
+
+El cobro con tarjeta es el ejemplo típico. La aplicación de reservas no lleva dentro el código que
+cobra: envía el importe al servicio del banco y recibe si se ha pagado. La diferencia con un componente
+es quién se ocupa de él:
+
+- Un **componente** se despliega dentro de tu sistema. Si sale una versión nueva, tú decides cuándo
+  la instalas.
+- Un **servicio** sigue en el sistema de quien lo ofrece, que lo corrige y lo actualiza por su cuenta.
+  Tu aplicación no cambia, pero depende de que el servicio funcione.
+
+</Explica>
+
+## Reutilizar ideas: los patrones
+
+<Explica concepto="patron">
+
+A veces dos problemas se parecen, pero no tanto como para resolverlos con la misma pieza de código. Una
+reserva que se comporta distinto si está pendiente, pagada o anulada, y una pista que se comporta
+distinto si está libre, ocupada o cerrada por lluvia, tienen el mismo problema de fondo, pero no se
+pueden resolver con la misma clase. Lo que sí se puede reutilizar es la **idea**.
+
+Un **patrón** es una solución general, con nombre, a un problema que se repite, que se adapta cada vez
+que se aplica. La idea viene de la arquitectura de edificios: Christopher Alexander publicó en 1977
+un catálogo de patrones para diseñar casas y ciudades. En el software se popularizó en 1994 con el
+libro *Design Patterns* de Gamma, Helm, Johnson y Vlissides, conocidos como la "banda de los cuatro"
+(*Gang of Four*, GoF). Hoy hay patrones de diseño, de análisis y de arquitectura.
+
+Un patrón se documenta, como mínimo, con:
+
+- **Nombre:** para poder hablar de él con una palabra.
+- **Problema:** qué resuelve y cuándo aparece.
+- **Solución:** qué elementos intervienen y cómo colaboran; es una plantilla, no código concreto.
+- **Consecuencias:** qué se gana y qué se paga al aplicarlo, para saber cuándo conviene y cuándo no.
+
+Por ejemplo, el patrón **Estado** resuelve el problema de la reserva: en vez de llenar cada operación
+de condiciones ("si está pendiente…, si está pagada…"), cada estado se convierte en un objeto con su
+propio comportamiento. Su consecuencia es que añadir un estado nuevo es fácil, a cambio de tener más
+clases.
+
+Además de reutilizar soluciones, los patrones dan un **vocabulario común**: decir "aquí va un Estado"
+ahorra un párrafo de explicación a quien conoce el patrón. Un patrón muy conocido, el
+[[programacion-orientada-objetos/modelo-vista-controlador|modelo-vista-controlador]], se ve en
+Diseño y Programación Orientada a Objetos.
+
+</Explica>
+
+<Explica concepto="linea-de-productos">
+
+Una **línea de productos** es una familia de productos de software con una base común y partes que se
+configuran para cada cliente, como los coches de un mismo modelo con distintos motores y acabados.
+Una empresa que vende la aplicación de reservas a ayuntamientos y a gimnasios privados mantiene una
+sola base, y cada cliente activa sus módulos: uno las clases de grupo, otro los socios con cuota. Se
+reutiliza todo lo común entre productos que, para el cliente, son distintos.
+
+</Explica>
+
+## Abstraer: trabajar con modelos
+
+La historia de la programación es una subida de nivel: del código máquina al ensamblador, de ahí a
+lenguajes como C y después a Java. Cada paso deja escribir más cerca del problema y más lejos de la
+máquina. El siguiente paso que se propone es dejar de escribir código y trabajar con modelos.
+
+<Explica concepto="ingenieria-dirigida-por-modelos">
+
+En la **ingeniería dirigida por modelos** el artefacto principal son los [[modelo|modelos]], no el
+código. El código, si lo hay, se genera a partir de ellos, a ser posible de forma automática, como un
+compilador genera código máquina a partir de Java. Si cambia lo que tiene que hacer el sistema, se
+cambia el modelo y se vuelve a generar.
+
+</Explica>
+
+<Explica concepto="mda">
+
+La **arquitectura dirigida por modelos** (*Model Driven Architecture*, MDA) es el estándar del OMG para
+esta forma de trabajar. Separa lo que hace el sistema de la tecnología con que se construye, con tres
+niveles de modelo:
+
+1. **CIM** (*Computation Independent Model*, modelo independiente de la computación): el modelo del
+   dominio, en el lenguaje de los expertos. "Un socio reserva una pista para una franja horaria."
+   No dice nada de ordenadores.
+2. **PIM** (*Platform Independent Model*, modelo independiente de la plataforma): el sistema ya como
+   software (clases, operaciones), pero sin decir en qué tecnología se hará.
+3. **PSM** (*Platform Specific Model*, modelo específico de la plataforma): el sistema para una
+   tecnología concreta, como Java con una base de datos determinada. De él se genera el programa.
+
+Del PIM al PSM se pasa con **reglas de transformación**, una por plataforma. Así, el mismo PIM de las
+reservas puede dar un PSM para Java y otro para otra plataforma, y si dentro de diez años cambia la
+tecnología, el modelo sigue valiendo.
+
+</Explica>
+
+<Explica concepto="lenguaje-especifico-del-dominio">
+
+Los modelos no tienen por qué ser gráficos. Un **lenguaje específico del dominio** (*Domain Specific
+Language*, DSL) es un lenguaje pequeño hecho para un solo tipo de problema. SQL sirve solo para
+consultar bases de datos, y las expresiones regulares solo para describir textos, pero para eso son
+mucho más cómodos que un lenguaje de propósito general como Java. La contrapartida es que cada uno
+cubre solo un trozo, y un sistema necesita varios.
+
+</Explica>
+
+## Herramientas
+
+<Explica concepto="herramienta-case">
+
+Las **herramientas CASE** (*Computer Aided Software Engineering*, ingeniería del software asistida
+por ordenador) son los programas que ayudan a aplicar la ingeniería del software. Hay de muchos tipos:
+
+- de gestión del proceso y del proyecto: planificar, estimar, seguir los riesgos;
+- de gestión de requisitos: guardarlos, ver de dónde viene cada uno y qué parte del código lo cumple;
+- de modelado: dibujar diagramas UML comprobando que están bien formados;
+- de ingeniería inversa: sacar modelos a partir de un programa que ya existe;
+- entornos integrados de desarrollo, para programar, depurar y probar;
+- de construcción, pruebas, medida de métricas y gestión de la configuración.
+
+Una herramienta de modelado no es un programa de dibujo: sabe qué significa cada símbolo y avisa si
+una flecha de herencia une dos cosas que no son clases. Las herramientas valen más cuanto mejor se
+integran entre sí: un entorno de **integración continua**, por ejemplo, junta el control de versiones,
+la construcción y las pruebas para que cada cambio se compruebe solo.
+
+</Explica>
+
+## Estándares
+
+Una ingeniería necesita estándares que todos acepten, para entenderse. En el software es difícil,
+porque la disciplina es joven y la tecnología cambia deprisa, y casi todos nacen entre polémicas.
+Los dos organismos más activos son el IEEE, con su Computer Society, y el OMG. Además de
+[[uml|UML]], del tema 2, hay tres muy citados.
+
+<Explica concepto="swebok">
+
+El **SWEBOK** (*Software Engineering Body of Knowledge*) es la guía, publicada por la IEEE Computer
+Society, que recoge lo que la profesión acepta como conocimiento común de la ingeniería del software.
+Lo organiza en áreas, como los requisitos, el diseño, la construcción, las pruebas, el mantenimiento,
+la gestión de la configuración, la gestión, el proceso y la calidad, y marca la frontera con
+disciplinas vecinas como la informática teórica o la gestión de proyectos.
+
+</Explica>
+
+<Explica concepto="cmmi">
+
+El **CMMI** (*Capability Maturity Model Integration*) nació en el Software Engineering Institute de
+la Universidad Carnegie Mellon para evaluar y mejorar el proceso de una organización. Define cinco
+**niveles de madurez**:
+
+1. **Inicial:** cada proyecto se hace a su manera; sale bien o mal según quién lo lleve.
+2. **Gestionado:** cada proyecto se planifica y se sigue.
+3. **Definido:** la organización tiene un proceso propio, documentado, que siguen todos los proyectos.
+4. **Gestionado cuantitativamente:** el proceso se mide y se controla con números.
+5. **En optimización:** las medidas se usan para mejorar el proceso de forma continua.
+
+No dice qué método seguir, sino qué tiene que conseguir el proceso en cada nivel. Algunas
+administraciones piden un nivel mínimo a las empresas que contratan.
+
+</Explica>
+
+<Explica concepto="pmbok">
+
+El **PMBOK** (*Project Management Body of Knowledge*) es la guía del Project Management Institute para
+gestionar proyectos de cualquier tipo, no solo de software. De ella salen las
+[[fases-de-un-proyecto|fases]] de iniciación, planificación, ejecución, control y cierre del tema 2, y
+organiza además la gestión en áreas de conocimiento, como el alcance, el cronograma, los costes, la
+calidad o los riesgos.
+
+</Explica>
+
+## Para practicar
+
+1. ¿Biblioteca, marco, componente o servicio? Un programa de un banco que cobra con tarjeta y al que la
+   aplicación envía el importe; un conjunto de funciones para calcular fechas; un esqueleto de
+   aplicación web que llama a tu código en cada petición; un calendario que se mete en una pantalla.
+2. Una pieza que usas está en la versión 4.1.7. ¿Qué número tendrá si corrigen un error? ¿Y si añaden
+   una función compatible? ¿Y si cambian una operación de forma incompatible? ¿En qué caso debes
+   revisar tu código antes de actualizar?
+3. Clasifica cada frase como CIM, PIM o PSM: "una clase `Reserva` con la operación `anular()`"; "un
+   socio puede anular una reserva hasta dos horas antes"; "la clase `Reserva` se guarda en una tabla
+   de una base de datos concreta".
+4. Una empresa no documenta cómo trabaja; cada jefe de proyecto planifica a su manera, pero todos
+   planifican y siguen sus proyectos. ¿En qué nivel de CMMI está? ¿Qué le falta para subir al
+   siguiente?
+5. ¿Qué cuatro partes debe tener, como mínimo, la descripción de un patrón? ¿Por qué son importantes
+   las consecuencias?

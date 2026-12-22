@@ -1,0 +1,7 @@
+nombre: { es: "Ingeniería dirigida por modelos", en: "Model-driven engineering" }
+tipo: definicion
+definicion:
+  es: "Una forma de desarrollar en la que el artefacto principal son los modelos, no el código: el código, si lo hay, se genera a partir de ellos, a ser posible de forma automática."
+  en: "A way of developing in which the main artefact is the models, not the code: the code, if there is any, is generated from them, automatically if possible."
+alias: { es: ["MDE", "desarrollo dirigido por modelos", "MDD", "generación de código"], en: ["MDE", "model-driven development", "MDD", "code generation"] }
+relacionados: [mda, lenguaje-especifico-del-dominio, modelo]
