@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-verificable
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿Cuál es una forma verificable de decir "la aplicación será segura"?
+  en: Which is a verifiable way to say "the app will be secure"?
+opciones:
+- texto:
+    es: Solo la coordinadora cambia las tarifas
+    en: Only the coordinator changes prices
+  correcta: true
+  porque:
+    es: Se puede comprobar uno a uno.
+    en: Each can be checked.
+- texto:
+    es: Será imposible de atacar
+    en: It will be impossible to attack
+  porque:
+    es: No se puede comprobar.
+    en: It cannot be checked.
+- texto:
+    es: Usará técnicas de seguridad modernas
+    en: It will use modern security techniques
+  porque:
+    es: Eso es diseño, y además no se mide.
+    en: That is design, and it cannot be measured.
+- texto:
+    es: Tendrá muy buena seguridad
+    en: It will have very good security
+  porque:
+    es: Sigue sin medida.
+    en: It still has no measure.
+pistas:
+- es: ¿Cómo comprobarías que se cumple?
+  en: How would you check it is met?
+explicacion:
+  es: Un requisito de [[categorias-de-requisitos-no-funcionales|seguridad]] se vuelve [[requisito-verificable|verificable]]
+    cuando dice quién accede a qué y qué se registra.
+  en: A [[categorias-de-requisitos-no-funcionales|security]] requirement becomes [[requisito-verificable|verifiable]]
+    when it says who accesses what and what is logged.

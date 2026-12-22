@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- parte-interesada
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: El banco que cobra las reservas exige que los pagos le lleguen con su formato. ¿Qué es cierto?
+  en: The bank that charges bookings demands payments reach it in its format. What is true?
+opciones:
+- texto:
+    es: Es parte interesada y pide un requisito de aspecto
+    en: It is a stakeholder and asks for a look and feel requirement
+  porque:
+    es: No trata de cómo se ve.
+    en: It is not about how it looks.
+- texto:
+    es: No es parte interesada, porque no usa la aplicación
+    en: It is not a stakeholder, because it does not use the app
+  porque:
+    es: 'Le afecta: es parte interesada.'
+    en: 'It is affected: it is a stakeholder.'
+- texto:
+    es: Es un usuario y pide un requisito funcional
+    en: It is a user and asks for a functional requirement
+  porque:
+    es: No usa la aplicación ni pide una función.
+    en: It does not use the app or ask for a function.
+- texto:
+    es: Es parte interesada y pide un requisito operacional
+    en: It is a stakeholder asking for an operational requirement
+  correcta: true
+  porque:
+    es: Dice con qué otro sistema funciona y cómo.
+    en: It says which other system it works with and how.
+pistas:
+- es: ¿Le afecta el sistema? ¿Qué categoría trata de otros sistemas?
+  en: Does the system affect it? Which category is about other systems?
+explicacion:
+  es: El banco es una [[parte-interesada|parte interesada]], y su requisito es de la categoría operacional
+    y de entorno ([[categorias-de-requisitos-no-funcionales|categorías]]).
+  en: The bank is a [[parte-interesada|stakeholder]], and its requirement falls in the operational and
+    environmental category ([[categorias-de-requisitos-no-funcionales|categories]]).

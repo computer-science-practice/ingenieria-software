@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito
+enunciado:
+  es: ¿Verdadero o falso? Un requisito dice qué tiene que conseguir el sistema, no cómo está hecho por
+    dentro.
+  en: True or false? A requirement says what the system must achieve, not how it is built inside.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Sirve para separar las soluciones que valen de las que no?
+  en: Does it separate acceptable solutions from the rest?
+explicacion:
+  es: Un [[requisito|requisito]] separa las soluciones que valen de las que no, sin decir cómo construirlas.
+  en: A [[requisito|requirement]] separates acceptable solutions from the rest, without saying how to
+    build them.

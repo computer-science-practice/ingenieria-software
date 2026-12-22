@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "Atiende a 500 vecinos a la vez el lunes
+    a las 9."
+  en: Which Volere category does this non-functional requirement go in? "It serves 500 residents at once
+    on Monday at 9."
+opciones:
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: La usabilidad es facilidad de uso, accesibilidad e idiomas.
+    en: Usability is ease of use, accessibility and languages.
+- texto:
+    es: Legales
+    en: Legal
+  porque:
+    es: Estos son las leyes y normas que hay que cumplir.
+    en: These are the laws and rules to comply with.
+- texto:
+    es: Rendimiento
+    en: Performance
+  correcta: true
+  porque:
+    es: Es capacidad.
+    en: It is capacity.
+- texto:
+    es: Culturales
+    en: Cultural
+  porque:
+    es: Estos tratan de costumbres del lugar y decisiones políticas.
+    en: These concern local customs and political decisions.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

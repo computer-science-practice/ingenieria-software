@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: Con una disponibilidad del 99,9 %, ¿cuántos minutos puede estar parado un sistema en un mes de 30
+    días?
+  en: With 99,9 % availability, how many minutes can a system be down in a 30-day month?
+respuestas:
+  es:
+  - 43,2
+  - '43.2'
+  - 43,2 minutos
+  - 43.2 minutos
+  en:
+  - 43,2
+  - '43.2'
+  - 43,2 minutes
+  - 43.2 minutes
+pistas:
+- es: Un mes de 30 días tiene 30 · 24 horas.
+  en: A 30-day month has 30 · 24 hours.
+explicacion:
+  es: 30 · 24 = 720 horas; 0,001 · 720 = 0,72 horas, que son 0,72 · 60 = 43,2 minutos. Ver [[fiabilidad-y-disponibilidad|fiabilidad
+    y disponibilidad]].
+  en: 30 · 24 = 720 hours; 0,001 · 720 = 0,72 hours, that is 0,72 · 60 = 43,2 minutes. See [[fiabilidad-y-disponibilidad|reliability
+    and availability]].

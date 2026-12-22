@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: '"Estará en servicio el 99,9 % del tiempo." ¿Es fiabilidad o disponibilidad?'
+  en: '"It will be in service 99,9 % of the time." Is it reliability or availability?'
+opciones:
+- texto:
+    es: Fiabilidad
+    en: Reliability
+  porque:
+    es: La fiabilidad dice cuánto tiempo funciona sin fallar.
+    en: Reliability says how long it works without failing.
+- texto:
+    es: Disponibilidad
+    en: Availability
+  correcta: true
+  porque:
+    es: Dice qué parte del tiempo está en servicio.
+    en: It says what share of time it is in service.
+pistas:
+- es: ¿Habla de una parte del tiempo o de cuánto dura sin fallar?
+  en: Is it about a share of time or how long it runs without failing?
+explicacion:
+  es: La [[fiabilidad-y-disponibilidad|disponibilidad]] es la parte del tiempo en servicio; la fiabilidad,
+    cuánto tiempo funciona sin fallar.
+  en: '[[fiabilidad-y-disponibilidad|Availability]] is the share of time in service; reliability, how
+    long it works without failing.'

@@ -1,0 +1,32 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Es un requisito funcional o no funcional? "La recepción puede ver las reservas del día de todas
+    las pistas."
+  en: Is it a functional or non-functional requirement? "The front desk can see the day's bookings for
+    all courts."
+opciones:
+- texto:
+    es: No funcional
+    en: Non-functional
+  porque:
+    es: Dice qué hace el sistema.
+    en: It says what the system does.
+- texto:
+    es: Funcional
+    en: Functional
+  correcta: true
+  porque:
+    es: Dice qué puede hacer el sistema.
+    en: It says what the system can do.
+pistas:
+- es: ¿Describe lo que hace el sistema, o una cualidad o restricción de todo él?
+  en: Does it describe what the system does, or a quality or constraint of the whole system?
+explicacion:
+  es: Un [[requisito-funcional|requisito funcional]] dice qué hace el sistema; uno [[requisito-no-funcional|no
+    funcional]] pone una restricción o pide una cualidad a todo el sistema.
+  en: A [[requisito-funcional|functional requirement]] says what the system does; a [[requisito-no-funcional|non-functional]]
+    one sets a constraint or asks for a quality of the whole system.

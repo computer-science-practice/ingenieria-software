@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "Cumple las pautas WCAG para que la
+    usen personas con discapacidad."
+  en: Which Volere category does this non-functional requirement go in? "It meets the WCAG guidelines
+    so people with disabilities can use it."
+opciones:
+- texto:
+    es: Aspecto
+    en: Look and feel
+  porque:
+    es: 'El aspecto es cómo se ve: estilo e imagen.'
+    en: 'Look and feel is how it looks: style and image.'
+- texto:
+    es: Usabilidad
+    en: Usability
+  correcta: true
+  porque:
+    es: La accesibilidad está dentro de la usabilidad.
+    en: Accessibility is part of usability.
+- texto:
+    es: Rendimiento
+    en: Performance
+  porque:
+    es: El rendimiento es velocidad, capacidad, fiabilidad y disponibilidad.
+    en: Performance is speed, capacity, reliability and availability.
+- texto:
+    es: Operacionales y de entorno
+    en: Operational and environmental
+  porque:
+    es: Estos dicen dónde y con qué otros sistemas funciona.
+    en: These say where and with which other systems it works.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

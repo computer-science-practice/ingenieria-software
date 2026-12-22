@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Es un requisito funcional o no funcional? "El aviso de que se ha liberado una franja llega en menos
+    de un minuto."
+  en: Is it a functional or non-functional requirement? "The notice that a slot has been freed arrives
+    in under a minute."
+opciones:
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: No dice qué hace el sistema.
+    en: It does not say what the system does.
+- texto:
+    es: No funcional
+    en: Non-functional
+  correcta: true
+  porque:
+    es: 'No es una función nueva: dice lo rápida que tiene que ser una que ya existe.'
+    en: 'It is not a new function: it says how fast an existing one must be.'
+pistas:
+- es: ¿Describe lo que hace el sistema, o una cualidad o restricción de todo él?
+  en: Does it describe what the system does, or a quality or constraint of the whole system?
+explicacion:
+  es: Un [[requisito-funcional|requisito funcional]] dice qué hace el sistema; uno [[requisito-no-funcional|no
+    funcional]] pone una restricción o pide una cualidad a todo el sistema.
+  en: A [[requisito-funcional|functional requirement]] says what the system does; a [[requisito-no-funcional|non-functional]]
+    one sets a constraint or asks for a quality of the whole system.

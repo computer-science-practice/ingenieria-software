@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Es un requisito funcional o no funcional? "Se registra quién anula cada reserva y cuándo."
+  en: Is it a functional or non-functional requirement? "Who cancels each booking and when is recorded."
+opciones:
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: No dice qué hace el sistema.
+    en: It does not say what the system does.
+- texto:
+    es: No funcional
+    en: Non-functional
+  correcta: true
+  porque:
+    es: Es un requisito de seguridad (registro), que afecta a todo lo que se anula.
+    en: It is a security requirement (logging), affecting all cancellations.
+pistas:
+- es: ¿Describe lo que hace el sistema, o una cualidad o restricción de todo él?
+  en: Does it describe what the system does, or a quality or constraint of the whole system?
+explicacion:
+  es: Un [[requisito-funcional|requisito funcional]] dice qué hace el sistema; uno [[requisito-no-funcional|no
+    funcional]] pone una restricción o pide una cualidad a todo el sistema.
+  en: A [[requisito-funcional|functional requirement]] says what the system does; a [[requisito-no-funcional|non-functional]]
+    one sets a constraint or asks for a quality of the whole system.

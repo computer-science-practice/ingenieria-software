@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿Por qué se usan listas de categorías, como la de Volere, para los requisitos no funcionales?
+  en: Why are category lists, like Volere's, used for non-functional requirements?
+opciones:
+- texto:
+    es: Porque la ley obliga a usar Volere
+    en: Because the law requires using Volere
+  porque:
+    es: Es una plantilla libre, no una obligación.
+    en: It is a free template, not an obligation.
+- texto:
+    es: Para saber en qué orden programarlos
+    en: To know in which order to program them
+  porque:
+    es: Las categorías no dan un orden.
+    en: Categories give no order.
+- texto:
+    es: Porque son fáciles de olvidar
+    en: Because they are easy to forget
+  correcta: true
+  porque:
+    es: La lista hace de recordatorio.
+    en: The list acts as a reminder.
+- texto:
+    es: Porque los funcionales ya se clasifican solos
+    en: Because functional ones classify themselves
+  porque:
+    es: No es la razón.
+    en: That is not the reason.
+pistas:
+- es: ¿Quién dice "quiero que funcione con lector de pantalla" sin que se lo pregunten?
+  en: Who says "I want it to work with a screen reader" without being asked?
+explicacion:
+  es: Las [[categorias-de-requisitos-no-funcionales|categorías]] sirven para no olvidar ningún requisito
+    no funcional.
+  en: The [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement.

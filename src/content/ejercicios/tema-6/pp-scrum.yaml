@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito-de-producto-o-de-proceso
+enunciado:
+  es: ¿Es un requisito de producto o de proceso? "Se usará Scrum con sprints de dos semanas."
+  en: Is it a product or a process requirement? "Scrum will be used with two-week sprints."
+opciones:
+- texto:
+    es: De proceso
+    en: Process
+  correcta: true
+  porque:
+    es: Habla de cómo se desarrolla.
+    en: It is about how it is developed.
+- texto:
+    es: De producto
+    en: Product
+  porque:
+    es: No habla del sistema que se entrega.
+    en: It is not about the delivered system.
+pistas:
+- es: ¿Habla del sistema que se entrega o de cómo se hace?
+  en: Is it about the delivered system or how it is made?
+explicacion:
+  es: Los [[requisito-de-producto-o-de-proceso|requisitos de producto]] hablan del sistema que se entrega;
+    los de proceso, de cómo se desarrolla.
+  en: '[[requisito-de-producto-o-de-proceso|Product requirements]] are about the delivered system; process
+    ones, about how it is developed.'

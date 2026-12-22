@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trabajo-con-requisitos
+enunciado:
+  es: Sea cual sea el método, ¿qué cuatro cosas se hacen siempre con los requisitos?
+  en: Whatever the method, what four things are always done with requirements?
+opciones:
+- texto:
+    es: Escribirlos, programarlos, probarlos y entregarlos
+    en: Write, program, test and deliver them
+  porque:
+    es: Programar no es trabajo con requisitos.
+    en: Programming is not requirements work.
+- texto:
+    es: Dibujarlos, estimarlos, ordenarlos y borrarlos
+    en: Draw, estimate, order and delete them
+  porque:
+    es: No son las cuatro.
+    en: They are not the four.
+- texto:
+    es: Obtenerlos, gestionarlos, documentarlos y verificarlos
+    en: Elicit, manage, document and verify them
+  correcta: true
+  porque:
+    es: Lo que cambia es cuánto y cuándo.
+    en: What changes is how much and when.
+- texto:
+    es: Pedirlos, aprobarlos, firmarlos y archivarlos
+    en: Request, approve, sign and file them
+  porque:
+    es: No son las cuatro.
+    en: They are not the four.
+pistas:
+- es: Averiguarlos, elegirlos, escribirlos y comprobarlos.
+  en: Find out, choose, write and check them.
+explicacion:
+  es: El [[trabajo-con-requisitos|trabajo con requisitos]] es obtener, gestionar, documentar y verificar.
+  en: '[[trabajo-con-requisitos|Requirements work]] is eliciting, managing, documenting and verifying.'

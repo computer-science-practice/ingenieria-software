@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-verificable
+enunciado:
+  es: ¿Cuál es una forma verificable de decir "la aplicación será intuitiva"?
+  en: Which is a verifiable way to say "the app will be intuitive"?
+opciones:
+- texto:
+    es: Será tan intuitiva como las mejores
+    en: It will be as intuitive as the best
+  porque:
+    es: No se puede medir.
+    en: It cannot be measured.
+- texto:
+    es: Seguirá las mejores prácticas de diseño
+    en: It will follow design best practice
+  porque:
+    es: ¿Cuáles? No se puede comprobar.
+    en: Which ones? It cannot be checked.
+- texto:
+    es: Nueve de cada diez vecinos reservan solos
+    en: Nine in ten residents book on their own
+  correcta: true
+  porque:
+    es: Se puede medir con usuarios reales.
+    en: It can be measured with real users.
+- texto:
+    es: Tendrá un diseño moderno y limpio
+    en: It will have a modern, clean design
+  porque:
+    es: Es una opinión.
+    en: It is an opinion.
+pistas:
+- es: ¿Qué podrías contar con usuarios reales?
+  en: What could you count with real users?
+explicacion:
+  es: Un [[requisito-verificable|requisito verificable]] convierte la opinión en algo que se mide.
+  en: A [[requisito-verificable|verifiable requirement]] turns an opinion into something measurable.

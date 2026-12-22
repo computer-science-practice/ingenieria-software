@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "Solo la coordinadora puede cambiar
+    las tarifas."
+  en: Which Volere category does this non-functional requirement go in? "Only the coordinator can change
+    the prices."
+opciones:
+- texto:
+    es: Aspecto
+    en: Look and feel
+  porque:
+    es: 'El aspecto es cómo se ve: estilo e imagen.'
+    en: 'Look and feel is how it looks: style and image.'
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: La usabilidad es facilidad de uso, accesibilidad e idiomas.
+    en: Usability is ease of use, accessibility and languages.
+- texto:
+    es: Culturales
+    en: Cultural
+  porque:
+    es: Estos tratan de costumbres del lugar y decisiones políticas.
+    en: These concern local customs and political decisions.
+- texto:
+    es: Seguridad
+    en: Security
+  correcta: true
+  porque:
+    es: Dice quién accede a qué.
+    en: It says who accesses what.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

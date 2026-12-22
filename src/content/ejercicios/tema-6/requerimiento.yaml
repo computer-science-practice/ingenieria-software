@@ -1,0 +1,22 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- requisito
+enunciado:
+  es: ¿Cuál es la palabra correcta para la condición que tiene que cumplir un sistema?
+  en: What is the correct word for the condition a system must meet?
+respuestas:
+  es:
+  - requisito
+  - requisitos
+  en:
+  - requirement
+  - requirements
+pistas:
+- es: 'No es "requerimiento": eso es la acción de requerir.'
+  en: 'It is not "requerimiento": that is the act of requiring.'
+explicacion:
+  es: Un [[requisito|requisito]] es la condición que algo tiene que cumplir; un requerimiento, la acción
+    de requerir.
+  en: A [[requisito|requirement]] (requisito) is the condition something must meet; "requerimiento" is
+    the act of requiring.

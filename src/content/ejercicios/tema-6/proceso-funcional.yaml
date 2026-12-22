@@ -1,0 +1,32 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-de-producto-o-de-proceso
+- requisito-no-funcional
+enunciado:
+  es: ¿Verdadero o falso? Los requisitos de proceso suelen ser no funcionales, mientras que los de producto
+    pueden ser funcionales o no funcionales.
+  en: True or false? Process requirements are usually non-functional, while product ones can be functional
+    or non-functional.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: '"Se programará en Java": ¿dice qué hace el sistema?'
+  en: '"It will be programmed in Java": does it say what the system does?'
+explicacion:
+  es: 'Las dos clasificaciones se combinan: un [[requisito-de-producto-o-de-proceso|requisito de proceso]]
+    casi nunca dice qué hace el sistema, así que suele ser [[requisito-no-funcional|no funcional]].'
+  en: 'The two classifications combine: a [[requisito-de-producto-o-de-proceso|process requirement]] rarely
+    says what the system does, so it is usually [[requisito-no-funcional|non-functional]].'

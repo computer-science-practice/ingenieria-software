@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- parte-interesada
+enunciado:
+  es: ¿Qué es una parte interesada?
+  en: What is a stakeholder?
+opciones:
+- texto:
+    es: Solo las personas del equipo de desarrollo
+    en: Only the people on the development team
+  porque:
+    es: El equipo no es quien tiene las necesidades.
+    en: The team is not the one with the needs.
+- texto:
+    es: Cualquiera a quien el sistema afecta o le interesa
+    en: Anyone the system affects or who is interested in it
+  correcta: true
+  porque:
+    es: Personas u organizaciones.
+    en: People or organisations.
+- texto:
+    es: Solo quien usa el sistema cada día en su trabajo
+    en: Only whoever uses the system daily at work
+  porque:
+    es: Los usuarios son solo una parte.
+    en: Users are only one part.
+- texto:
+    es: Solo quien paga el proyecto
+    en: Only whoever pays for the project
+  porque:
+    es: Hay muchas más.
+    en: There are many more.
+pistas:
+- es: En inglés, stakeholder.
+  en: In English, stakeholder.
+explicacion:
+  es: Las [[parte-interesada|partes interesadas]] son personas u organizaciones afectadas, con interés
+    o con influencia en el sistema.
+  en: '[[parte-interesada|Stakeholders]] are people or organisations affected by, interested in or with
+    influence over the system.'

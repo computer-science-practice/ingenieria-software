@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-de-producto-o-de-proceso
+- requisito-funcional
+enunciado:
+  es: '"Un socio puede reservar una pista con hasta siete días de antelación." ¿Cómo se clasifica con
+    las dos clasificaciones?'
+  en: '"A member can book a court up to seven days ahead." How is it classified under both classifications?'
+opciones:
+- texto:
+    es: De producto y funcional
+    en: Product and functional
+  correcta: true
+  porque:
+    es: Habla del sistema que se entrega y de lo que hace.
+    en: It is about the delivered system and what it does.
+- texto:
+    es: De proceso y no funcional
+    en: Process and non-functional
+  porque:
+    es: No es ninguna de las dos.
+    en: It is neither.
+- texto:
+    es: De producto y no funcional
+    en: Product and non-functional
+  porque:
+    es: Dice qué hace el sistema.
+    en: It says what the system does.
+- texto:
+    es: De proceso y funcional
+    en: Process and functional
+  porque:
+    es: No habla de cómo se desarrolla.
+    en: It is not about how it is developed.
+pistas:
+- es: Producto o proceso es una clasificación; funcional o no, otra.
+  en: Product or process is one classification; functional or not, another.
+explicacion:
+  es: 'Las dos clasificaciones no se sustituyen: un [[requisito-de-producto-o-de-proceso|requisito de
+    producto]] puede ser [[requisito-funcional|funcional]] o no.'
+  en: 'The two classifications do not replace each other: a [[requisito-de-producto-o-de-proceso|product
+    requirement]] may be [[requisito-funcional|functional]] or not.'

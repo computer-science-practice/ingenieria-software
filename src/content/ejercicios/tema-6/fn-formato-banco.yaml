@@ -1,0 +1,32 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Es un requisito funcional o no funcional? "El pago se envía al banco con el formato de pagos del
+    banco."
+  en: Is it a functional or non-functional requirement? "Payment is sent to the bank in the bank's payment
+    format."
+opciones:
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: No dice qué hace el sistema.
+    en: It does not say what the system does.
+- texto:
+    es: No funcional
+    en: Non-functional
+  correcta: true
+  porque:
+    es: 'Es una restricción de entorno: con qué otro sistema funciona y cómo.'
+    en: 'It is an environmental constraint: which other system it works with and how.'
+pistas:
+- es: ¿Describe lo que hace el sistema, o una cualidad o restricción de todo él?
+  en: Does it describe what the system does, or a quality or constraint of the whole system?
+explicacion:
+  es: Un [[requisito-funcional|requisito funcional]] dice qué hace el sistema; uno [[requisito-no-funcional|no
+    funcional]] pone una restricción o pide una cualidad a todo el sistema.
+  en: A [[requisito-funcional|functional requirement]] says what the system does; a [[requisito-no-funcional|non-functional]]
+    one sets a constraint or asks for a quality of the whole system.

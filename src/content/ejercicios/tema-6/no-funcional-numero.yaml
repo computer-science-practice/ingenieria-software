@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-no-funcional
+enunciado:
+  es: ¿Verdadero o falso? Si un requisito lleva un número, es no funcional.
+  en: True or false? If a requirement has a number, it is non-functional.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en "se cobra la mitad si se anula tarde".
+  en: Think of "half is charged if cancelled late".
+explicacion:
+  es: 'Un número no hace no funcional un requisito: "se cobra la mitad" describe lo que hace una función.
+    Un [[requisito-no-funcional|no funcional]] afecta a todo el sistema.'
+  en: 'A number does not make a requirement non-functional: "half is charged" describes what a function
+    does. A [[requisito-no-funcional|non-functional]] one affects the whole system.'

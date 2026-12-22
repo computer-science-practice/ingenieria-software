@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Cuáles de estos requisitos de una aplicación de cita médica son no funcionales?
+  en: Which of these requirements of a medical appointment app are non-functional?
+opciones:
+- texto:
+    es: Las citas se muestran con la hora en formato de 24 horas
+    en: Appointments are shown in 24-hour format
+  correcta: true
+  porque:
+    es: Es cultural.
+    en: It is cultural.
+- texto:
+    es: Solo el médico ve el motivo de la consulta
+    en: Only the doctor sees the reason for the visit
+  correcta: true
+  porque:
+    es: Es de seguridad.
+    en: It is security.
+- texto:
+    es: Un paciente puede anular su cita hasta un día antes
+    en: A patient can cancel their appointment up to a day before
+  porque:
+    es: Lleva un número, pero es una función.
+    en: It has a number, but it is a function.
+- texto:
+    es: El administrativo puede mover una cita a otro día
+    en: Staff can move an appointment to another day
+  porque:
+    es: Es una función.
+    en: It is a function.
+pistas:
+- es: ¿Cuáles afectan a todo el sistema en vez de describir una función?
+  en: Which affect the whole system instead of describing a function?
+explicacion:
+  es: Los [[requisito-no-funcional|no funcionales]] ponen restricciones o cualidades; los [[requisito-funcional|funcionales]]
+    dicen qué hace el sistema, aunque lleven números.
+  en: '[[requisito-no-funcional|Non-functional]] ones set constraints or qualities; [[requisito-funcional|functional]]
+    ones say what the system does, even with numbers.'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "Las fechas se muestran como día/mes/año."
+  en: Which Volere category does this non-functional requirement go in? "Dates are shown as day/month/year."
+opciones:
+- texto:
+    es: Mantenimiento y soporte
+    en: Maintainability and support
+  porque:
+    es: Estos son lo que necesita quien la mantiene y ayuda.
+    en: These are what maintainers and support staff need.
+- texto:
+    es: Operacionales y de entorno
+    en: Operational and environmental
+  porque:
+    es: Estos dicen dónde y con qué otros sistemas funciona.
+    en: These say where and with which other systems it works.
+- texto:
+    es: Culturales
+    en: Cultural
+  correcta: true
+  porque:
+    es: Es una costumbre del lugar.
+    en: It is a local custom.
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: La usabilidad es facilidad de uso, accesibilidad e idiomas.
+    en: Usability is ease of use, accessibility and languages.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

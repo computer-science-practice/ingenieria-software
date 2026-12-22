@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-verificable
+enunciado:
+  es: '"La página de inicio tarda más de un minuto en cargar." ¿Por qué no es un requisito?'
+  en: '"The home page takes more than a minute to load." Why is it not a requirement?'
+opciones:
+- texto:
+    es: Habla de tecnología
+    en: It is about technology
+  porque:
+    es: No habla de tecnología.
+    en: It is not about technology.
+- texto:
+    es: Nadie lo quiere así
+    en: Nobody wants it that way
+  correcta: true
+  porque:
+    es: Un requisito tiene que cubrir la necesidad de alguien.
+    en: A requirement must meet someone's need.
+- texto:
+    es: No se puede medir
+    en: It cannot be measured
+  porque:
+    es: Sí se puede medir.
+    en: It can be measured.
+- texto:
+    es: Es funcional
+    en: It is functional
+  porque:
+    es: No describe una función.
+    en: It does not describe a function.
+pistas:
+- es: ¿Quién querría eso?
+  en: Who would want that?
+explicacion:
+  es: Para ser un [[requisito-verificable|requisito]], la característica tiene que ser observable y además
+    interesarle a alguien.
+  en: To be a [[requisito-verificable|requirement]], the characteristic must be observable and also matter
+    to someone.

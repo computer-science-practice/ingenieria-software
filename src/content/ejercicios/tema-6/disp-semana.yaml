@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: Un sistema puede estar parado como mucho 1,68 horas a la semana. ¿Qué disponibilidad tiene, en tanto
+    por ciento?
+  en: A system may be down at most 1,68 hours a week. What availability does it have, as a percentage?
+respuestas:
+  es:
+  - '99'
+  - 99 %
+  - 99%
+  en:
+  - '99'
+  - 99 %
+  - 99%
+pistas:
+- es: Una semana tiene 168 horas. ¿Qué parte son 1,68?
+  en: A week has 168 hours. What share is 1,68?
+explicacion:
+  es: 1,68 / 168 = 0,01 del tiempo parado, así que está disponible el 99 %. Ver [[fiabilidad-y-disponibilidad|fiabilidad
+    y disponibilidad]].
+  en: 1,68 / 168 = 0,01 of the time down, so it is available 99 %. See [[fiabilidad-y-disponibilidad|reliability
+    and availability]].

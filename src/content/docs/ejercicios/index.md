@@ -16,3 +16,7 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 3. [Ciclos de vida: cascada, iterativo e incremental, ágil](tema-3/) · [examen](tema-3/examen/)
 4. [Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3](tema-4/) · [examen](tema-4/examen/)
 5. [Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares](tema-5/) · [examen](tema-5/examen/)
+
+## Requisitos
+
+6. [Requisitos y partes interesadas](tema-6/) · [examen](tema-6/examen/)

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- parte-interesada
+enunciado:
+  es: ¿Cuáles de estas partes interesadas de la aplicación de reservas no son usuarios?
+  en: Which of these stakeholders of the booking app are not users?
+opciones:
+- texto:
+    es: La recepción de los polideportivos
+    en: The sports centres' front desk
+  porque:
+    es: Usa la aplicación cada día.
+    en: It uses the app every day.
+- texto:
+    es: Los vecinos que reservan
+    en: The residents who book
+  porque:
+    es: Son usuarios.
+    en: They are users.
+- texto:
+    es: La agencia de protección de datos
+    en: The data protection agency
+  correcta: true
+  porque:
+    es: Vigila que se cumpla la ley, pero no usa la aplicación.
+    en: It checks the law is followed, but does not use the app.
+- texto:
+    es: La concejalía de deportes, que paga el proyecto
+    en: The sports department, which pays for the project
+  correcta: true
+  porque:
+    es: Paga, pero no reserva.
+    en: It pays, but does not book.
+pistas:
+- es: ¿Quién toca la aplicación?
+  en: Who touches the app?
+explicacion:
+  es: Los usuarios siempre son [[parte-interesada|partes interesadas]], pero no todas las partes interesadas
+    son usuarios.
+  en: Users are always [[parte-interesada|stakeholders]], but not all stakeholders are users.

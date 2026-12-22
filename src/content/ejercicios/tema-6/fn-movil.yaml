@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Es un requisito funcional o no funcional? "La aplicación funciona en móviles con pantalla pequeña."
+  en: Is it a functional or non-functional requirement? "The app works on phones with small screens."
+opciones:
+- texto:
+    es: No funcional
+    en: Non-functional
+  correcta: true
+  porque:
+    es: Es una restricción sobre dónde funciona todo el sistema.
+    en: It is a constraint on where the whole system works.
+- texto:
+    es: Funcional
+    en: Functional
+  porque:
+    es: No dice qué hace el sistema.
+    en: It does not say what the system does.
+pistas:
+- es: ¿Describe lo que hace el sistema, o una cualidad o restricción de todo él?
+  en: Does it describe what the system does, or a quality or constraint of the whole system?
+explicacion:
+  es: Un [[requisito-funcional|requisito funcional]] dice qué hace el sistema; uno [[requisito-no-funcional|no
+    funcional]] pone una restricción o pide una cualidad a todo el sistema.
+  en: A [[requisito-funcional|functional requirement]] says what the system does; a [[requisito-no-funcional|non-functional]]
+    one sets a constraint or asks for a quality of the whole system.

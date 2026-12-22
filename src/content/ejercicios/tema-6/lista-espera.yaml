@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: 'La coordinadora dice: "Quiero que los socios puedan apuntarse a una lista de espera cuando una
+    pista está llena, y que les llegue un aviso al móvil en menos de un minuto si se libera". Separa cada
+    requisito en una sola idea. ¿Cuántos requisitos hay?'
+  en: 'The coordinator says: "I want members to be able to join a waiting list when a court is full, and
+    to get a phone notice in under a minute if it frees up". Split each requirement into a single idea.
+    How many requirements are there?'
+respuestas:
+  es:
+  - '3'
+  - tres
+  en:
+  - '3'
+  - three
+pistas:
+- es: 'La segunda idea esconde dos cosas: qué se hace y lo rápido que tiene que ser.'
+  en: 'The second idea hides two things: what is done and how fast it must be.'
+explicacion:
+  es: Apuntarse a la lista y avisar al liberarse son [[requisito-funcional|funcionales]]; que el aviso
+    llegue en menos de un minuto es [[requisito-no-funcional|no funcional]] (rendimiento).
+  en: Joining the list and notifying when freed are [[requisito-funcional|functional]]; the notice arriving
+    within a minute is [[requisito-no-funcional|non-functional]] (performance).

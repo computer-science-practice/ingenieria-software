@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito-de-producto-o-de-proceso
+enunciado:
+  es: ¿Es un requisito de producto o de proceso? "La aplicación funciona sin conexión y sincroniza al
+    recuperarla."
+  en: Is it a product or a process requirement? "The app works offline and syncs when the connection returns."
+opciones:
+- texto:
+    es: De proceso
+    en: Process
+  porque:
+    es: No habla de cómo se desarrolla.
+    en: It is not about how it is developed.
+- texto:
+    es: De producto
+    en: Product
+  correcta: true
+  porque:
+    es: Habla del sistema que se entrega.
+    en: It is about the delivered system.
+pistas:
+- es: ¿Habla del sistema que se entrega o de cómo se hace?
+  en: Is it about the delivered system or how it is made?
+explicacion:
+  es: Los [[requisito-de-producto-o-de-proceso|requisitos de producto]] hablan del sistema que se entrega;
+    los de proceso, de cómo se desarrolla.
+  en: '[[requisito-de-producto-o-de-proceso|Product requirements]] are about the delivered system; process
+    ones, about how it is developed.'

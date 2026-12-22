@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- parte-interesada
+enunciado:
+  es: ¿Cuál de estos requisitos lo pediría el departamento de informática del ayuntamiento, y nunca un
+    vecino?
+  en: Which of these requirements would the council's IT department ask for, and never a resident?
+opciones:
+- texto:
+    es: Avisa si llueve antes de la reserva
+    en: It warns of rain before the booking
+  porque:
+    es: Lo pediría un vecino.
+    en: A resident would ask for it.
+- texto:
+    es: Funciona en sus servidores de siempre
+    en: It runs on its usual servers
+  correcta: true
+  porque:
+    es: A los vecinos les da igual.
+    en: Residents do not care.
+- texto:
+    es: Se puede reservar desde el móvil
+    en: You can book from your phone
+  porque:
+    es: Lo pediría un vecino.
+    en: A resident would ask for it.
+- texto:
+    es: Se puede anular una reserva
+    en: A booking can be cancelled
+  porque:
+    es: Lo pediría un vecino.
+    en: A resident would ask for it.
+pistas:
+- es: ¿Qué le preocupa a quien mantiene los servidores?
+  en: What worries whoever maintains the servers?
+explicacion:
+  es: Si solo se pregunta a los usuarios, se pierden los requisitos de otras [[parte-interesada|partes
+    interesadas]].
+  en: If only users are asked, other [[parte-interesada|stakeholders']] requirements are lost.

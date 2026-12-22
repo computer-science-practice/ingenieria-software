@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: '"La aplicación no se cae más de una vez al mes." ¿Es fiabilidad o disponibilidad?'
+  en: '"The app does not go down more than once a month." Is it reliability or availability?'
+opciones:
+- texto:
+    es: Disponibilidad
+    en: Availability
+  porque:
+    es: No dice qué parte del tiempo está en servicio.
+    en: It does not say what share of time it is in service.
+- texto:
+    es: Fiabilidad
+    en: Reliability
+  correcta: true
+  porque:
+    es: Dice cuánto funciona sin fallar.
+    en: It says how long it works without failing.
+pistas:
+- es: ¿Habla de fallos o de tiempo en servicio?
+  en: Is it about failures or time in service?
+explicacion:
+  es: La [[fiabilidad-y-disponibilidad|fiabilidad]] dice cuánto tiempo funciona sin fallar; la disponibilidad,
+    qué parte del tiempo está en servicio.
+  en: '[[fiabilidad-y-disponibilidad|Reliability]] says how long it works without failing; availability,
+    what share of time it is in service.'

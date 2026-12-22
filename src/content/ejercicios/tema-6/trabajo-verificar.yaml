@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- trabajo-con-requisitos
+enunciado:
+  es: ¿Cómo se comprueba que el sistema terminado cumple sus requisitos?
+  en: How is it checked that the finished system meets its requirements?
+opciones:
+- texto:
+    es: Con pruebas
+    en: With tests
+  correcta: true
+  porque:
+    es: Es la cuarta cosa que se hace con los requisitos.
+    en: It is the fourth thing done with requirements.
+- texto:
+    es: Revisando el código fuente línea a línea
+    en: By reviewing the source code line by line
+  porque:
+    es: Se comprueba lo observable, no el código.
+    en: What is observable is checked, not the code.
+- texto:
+    es: Preguntando al equipo si los ha leído
+    en: By asking the team whether they read them
+  porque:
+    es: Leerlos no garantiza cumplirlos.
+    en: Reading them does not ensure meeting them.
+- texto:
+    es: Contando cuántos requisitos hay
+    en: By counting how many requirements there are
+  porque:
+    es: No dice si se cumplen.
+    en: It does not say whether they are met.
+pistas:
+- es: Verificar.
+  en: Verify.
+explicacion:
+  es: El [[trabajo-con-requisitos|trabajo con requisitos]] acaba verificando con pruebas que el sistema
+    los cumple.
+  en: '[[trabajo-con-requisitos|Requirements work]] ends by verifying with tests that the system meets
+    them.'

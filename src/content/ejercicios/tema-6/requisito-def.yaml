@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito
+enunciado:
+  es: ¿Qué es un requisito?
+  en: What is a requirement?
+opciones:
+- texto:
+    es: Una prueba que el sistema tiene que pasar al final
+    en: A test the system must pass at the end
+  porque:
+    es: Las pruebas verifican los requisitos, pero no lo son.
+    en: Tests verify requirements, but are not requirements.
+- texto:
+    es: Una decisión sobre cómo se programa el sistema por dentro
+    en: A decision on how the system is programmed inside
+  porque:
+    es: Un requisito dice qué, no cómo está hecho.
+    en: A requirement says what, not how it is made.
+- texto:
+    es: Una característica observable que cubre una necesidad de alguien
+    en: An observable characteristic meeting someone's need
+  correcta: true
+  porque:
+    es: Por eso dice qué consigue el sistema.
+    en: That is why it says what the system achieves.
+- texto:
+    es: La acción de pedir algo al equipo de desarrollo
+    en: The act of asking the development team for something
+  porque:
+    es: Eso sería un requerimiento.
+    en: That would be a request.
+pistas:
+- es: ¿Separa las soluciones que valen de las que no?
+  en: Does it separate acceptable solutions from the rest?
+explicacion:
+  es: Un [[requisito|requisito]] es una característica observable que cubre una necesidad o expresa una
+    restricción de una parte interesada.
+  en: A [[requisito|requirement]] is an observable characteristic meeting a need or expressing a constraint
+    of a stakeholder.

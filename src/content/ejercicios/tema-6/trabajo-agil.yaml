@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- trabajo-con-requisitos
+enunciado:
+  es: ¿Qué cambia entre un método en cascada y uno ágil en el trabajo con requisitos?
+  en: What changes between a waterfall and an agile method in requirements work?
+opciones:
+- texto:
+    es: Si se obtienen o no los requisitos
+    en: Whether requirements are elicited at all
+  porque:
+    es: Los dos los obtienen.
+    en: Both elicit them.
+- texto:
+    es: Cuánto se documenta y cuándo
+    en: How much is documented and when
+  correcta: true
+  porque:
+    es: La cascada lo escribe todo antes; el ágil, lo justo.
+    en: The waterfall writes everything first; agile, just enough.
+- texto:
+    es: Quién paga los requisitos
+    en: Who pays for the requirements
+  porque:
+    es: No es lo que cambia.
+    en: That is not what changes.
+- texto:
+    es: Si se verifican o no con pruebas
+    en: Whether they are verified with tests
+  porque:
+    es: Los dos los verifican.
+    en: Both verify them.
+pistas:
+- es: Las cuatro cosas se hacen siempre.
+  en: The four things are always done.
+explicacion:
+  es: En el [[trabajo-con-requisitos|trabajo con requisitos]], lo que cambia es cuánto se documenta y
+    cuándo.
+  en: In [[trabajo-con-requisitos|requirements work]], what changes is how much is documented and when.

@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: Un sistema debe estar disponible el 99,99 % del tiempo. ¿Cuántos minutos puede estar parado en un
+    año de 365 días?
+  en: A system must be available 99,99 % of the time. How many minutes can it be down in a 365-day year?
+respuestas:
+  es:
+  - 52,56
+  - '52.56'
+  - 52,56 minutos
+  - 52.56 minutos
+  en:
+  - 52,56
+  - '52.56'
+  - 52,56 minutes
+  - 52.56 minutes
+pistas:
+- es: Calcula primero las horas y pásalas a minutos.
+  en: First work out the hours and convert them to minutes.
+explicacion:
+  es: 0,0001 · 8.760 = 0,876 horas, y 0,876 · 60 = 52,56 minutos. Ver [[fiabilidad-y-disponibilidad|fiabilidad
+    y disponibilidad]].
+  en: 0,0001 · 8.760 = 0,876 hours, and 0,876 · 60 = 52,56 minutes. See [[fiabilidad-y-disponibilidad|reliability
+    and availability]].

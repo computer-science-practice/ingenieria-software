@@ -1,0 +1,25 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: ¿Cuántas horas tiene un año de 365 días?
+  en: How many hours are there in a 365-day year?
+respuestas:
+  es:
+  - '8760'
+  - '8.760'
+  - 8 760
+  en:
+  - '8760'
+  - '8.760'
+  - 8,760
+  - 8 760
+pistas:
+- es: Días por horas del día.
+  en: Days times hours per day.
+explicacion:
+  es: '365 · 24 = 8.760 horas: es la base para pasar la disponibilidad a horas. Ver [[fiabilidad-y-disponibilidad|fiabilidad
+    y disponibilidad]].'
+  en: '365 · 24 = 8.760 hours: the basis for converting availability to hours. See [[fiabilidad-y-disponibilidad|reliability
+    and availability]].'

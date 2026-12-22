@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-verificable
+enunciado:
+  es: ¿Cuál es la mejor forma de hacer verificable "las búsquedas serán rápidas"?
+  en: What is the best way to make "searches will be fast" verifiable?
+opciones:
+- texto:
+    es: Las búsquedas serán más rápidas que en otras aplicaciones
+    en: Searches will be faster than in other apps
+  porque:
+    es: ¿Qué aplicaciones? No se puede comprobar bien.
+    en: Which apps? It cannot be checked properly.
+- texto:
+    es: Las búsquedas usarán un buen índice en la base de datos del servidor
+    en: Searches will use a good index in the server's database
+  porque:
+    es: Eso es diseño, no un requisito observable.
+    en: That is design, not an observable requirement.
+- texto:
+    es: Las búsquedas serán muy rápidas, sobre todo las de pistas libres
+    en: Searches will be very fast, especially free court searches
+  porque:
+    es: Sigue sin medida.
+    en: It still has no measure.
+- texto:
+    es: Una búsqueda de pistas libres responde en menos de un segundo con 200 vecinos conectados
+    en: A free court search answers in under a second with 200 residents connected
+  correcta: true
+  porque:
+    es: Se puede medir.
+    en: It can be measured.
+pistas:
+- es: Hace falta un número y unas condiciones.
+  en: It needs a number and conditions.
+explicacion:
+  es: Un [[requisito-verificable|requisito verificable]] dice qué medir y en qué condiciones.
+  en: A [[requisito-verificable|verifiable requirement]] says what to measure and under what conditions.

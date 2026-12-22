@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: ¿Es un requisito funcional o no funcional? "Un socio puede reservar una pista con hasta siete días
+    de antelación."
+  en: Is it a functional or non-functional requirement? "A member can book a court up to seven days ahead."
+opciones:
+- texto:
+    es: No funcional
+    en: Non-functional
+  porque:
+    es: Dice qué hace el sistema.
+    en: It says what the system does.
+- texto:
+    es: Funcional
+    en: Functional
+  correcta: true
+  porque:
+    es: Lleva un número, pero dice qué hace el sistema.
+    en: It has a number, but says what the system does.
+pistas:
+- es: ¿Describe lo que hace el sistema, o una cualidad o restricción de todo él?
+  en: Does it describe what the system does, or a quality or constraint of the whole system?
+explicacion:
+  es: Un [[requisito-funcional|requisito funcional]] dice qué hace el sistema; uno [[requisito-no-funcional|no
+    funcional]] pone una restricción o pide una cualidad a todo el sistema.
+  en: A [[requisito-funcional|functional requirement]] says what the system does; a [[requisito-no-funcional|non-functional]]
+    one sets a constraint or asks for a quality of the whole system.

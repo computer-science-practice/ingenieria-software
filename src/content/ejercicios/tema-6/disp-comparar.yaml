@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: Al pasar de un 99 % a un 99,9 % de disponibilidad, ¿cuántas horas al año de parada se ahorran, en
+    un año de 365 días?
+  en: Going from 99 % to 99,9 % availability, how many hours of downtime a year are saved, in a 365-day
+    year?
+respuestas:
+  es:
+  - 78,84
+  - '78.84'
+  - 78,84 horas
+  - 78.84 horas
+  en:
+  - 78,84
+  - '78.84'
+  - 78,84 hours
+  - 78.84 hours
+pistas:
+- es: Calcula las horas de parada con cada una y réstalas.
+  en: Work out the downtime hours with each and subtract.
+explicacion:
+  es: Con el 99 % son 87,6 horas; con el 99,9 %, 8,76. Se ahorran 87,6 − 8,76 = 78,84 horas. Ver [[fiabilidad-y-disponibilidad|fiabilidad
+    y disponibilidad]].
+  en: With 99 % it is 87,6 hours; with 99,9 %, 8,76. 87,6 − 8,76 = 78,84 hours are saved. See [[fiabilidad-y-disponibilidad|reliability
+    and availability]].

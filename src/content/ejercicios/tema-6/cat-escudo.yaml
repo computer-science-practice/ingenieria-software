@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "La aplicación usa los colores y el
+    escudo del ayuntamiento."
+  en: Which Volere category does this non-functional requirement go in? "The app uses the council's colours
+    and coat of arms."
+opciones:
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: La usabilidad es facilidad de uso, accesibilidad e idiomas.
+    en: Usability is ease of use, accessibility and languages.
+- texto:
+    es: Seguridad
+    en: Security
+  porque:
+    es: La seguridad es quién accede a qué, privacidad y registro.
+    en: Security is who accesses what, privacy and logging.
+- texto:
+    es: Mantenimiento y soporte
+    en: Maintainability and support
+  porque:
+    es: Estos son lo que necesita quien la mantiene y ayuda.
+    en: These are what maintainers and support staff need.
+- texto:
+    es: Aspecto
+    en: Look and feel
+  correcta: true
+  porque:
+    es: Trata de cómo se ve.
+    en: It is about how it looks.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

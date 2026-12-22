@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito-verificable
+enunciado:
+  es: ¿Cuál de estos requisitos es verificable?
+  en: Which of these requirements is verifiable?
+opciones:
+- texto:
+    es: La aplicación gustará a la mayoría de los vecinos que la prueben
+    en: Most residents who try the app will like it
+  porque:
+    es: No dice cómo medirlo.
+    en: It does not say how to measure it.
+- texto:
+    es: Un vecino nuevo reserva una pista en menos de tres minutos, sin ayuda
+    en: A new resident books a court in under three minutes, unaided
+  correcta: true
+  porque:
+    es: Se puede medir.
+    en: It can be measured.
+- texto:
+    es: La aplicación será fácil de usar para cualquier vecino del municipio
+    en: The app will be easy to use for any resident of the town
+  porque:
+    es: Es una opinión.
+    en: It is an opinion.
+- texto:
+    es: La aplicación será intuitiva y agradable
+    en: The app will be intuitive and pleasant
+  porque:
+    es: No se puede comprobar.
+    en: It cannot be checked.
+pistas:
+- es: ¿Cuál se puede comprobar con un cronómetro?
+  en: Which one can be checked with a stopwatch?
+explicacion:
+  es: Un [[requisito-verificable|requisito verificable]] se refiere a algo que se puede observar y medir.
+  en: A [[requisito-verificable|verifiable requirement]] refers to something that can be observed and
+    measured.

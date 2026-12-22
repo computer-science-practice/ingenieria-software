@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- parte-interesada
+enunciado:
+  es: En una aplicación para pedir cita en un centro de salud, ¿cuáles son partes interesadas aunque no
+    la usen?
+  en: In an app to book appointments at a health centre, which are stakeholders even though they do not
+    use it?
+opciones:
+- texto:
+    es: La consejería de sanidad que la paga
+    en: The health department that pays for it
+  correcta: true
+  porque:
+    es: Tiene interés e influencia.
+    en: It has interest and influence.
+- texto:
+    es: El paciente que pide cita
+    en: The patient booking an appointment
+  porque:
+    es: Es usuario.
+    en: They are a user.
+- texto:
+    es: El administrativo que gestiona las agendas
+    en: The administrative staff managing schedules
+  porque:
+    es: Es usuario.
+    en: They are a user.
+- texto:
+    es: La agencia que vigila la protección de datos de salud
+    en: The agency overseeing health data protection
+  correcta: true
+  porque:
+    es: Le afecta lo que se guarda.
+    en: What is stored concerns it.
+pistas:
+- es: ¿Quién paga, vigila o se ve afectado sin tocar la aplicación?
+  en: Who pays, oversees or is affected without touching the app?
+explicacion:
+  es: 'No todas las [[parte-interesada|partes interesadas]] son usuarios: quien paga o vigila también
+    tiene requisitos.'
+  en: 'Not all [[parte-interesada|stakeholders]] are users: those who pay or oversee also have requirements.'

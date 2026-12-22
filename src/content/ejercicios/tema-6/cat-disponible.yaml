@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "No se cae más de una vez al mes."
+  en: Which Volere category does this non-functional requirement go in? "It does not go down more than
+    once a month."
+opciones:
+- texto:
+    es: Seguridad
+    en: Security
+  porque:
+    es: La seguridad es quién accede a qué, privacidad y registro.
+    en: Security is who accesses what, privacy and logging.
+- texto:
+    es: Operacionales y de entorno
+    en: Operational and environmental
+  porque:
+    es: Estos dicen dónde y con qué otros sistemas funciona.
+    en: These say where and with which other systems it works.
+- texto:
+    es: Rendimiento
+    en: Performance
+  correcta: true
+  porque:
+    es: Es fiabilidad, que Volere pone en rendimiento.
+    en: It is reliability, which Volere puts under performance.
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: La usabilidad es facilidad de uso, accesibilidad e idiomas.
+    en: Usability is ease of use, accessibility and languages.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

@@ -1,0 +1,27 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: ¿Cuántas horas al año puede estar parado un sistema con una disponibilidad del 99,5 %, en un año
+    de 365 días?
+  en: How many hours a year can a system with 99,5 % availability be down, in a 365-day year?
+respuestas:
+  es:
+  - 43,8
+  - '43.8'
+  - 43,8 horas
+  - 43.8 horas
+  en:
+  - 43,8
+  - '43.8'
+  - 43,8 hours
+  - 43.8 hours
+pistas:
+- es: Parado está el 0,5 % de 8.760 horas.
+  en: It is down 0,5 % of 8.760 hours.
+explicacion:
+  es: (1 − 0,995) · 8.760 = 0,005 · 8.760 = 43,8 horas. Ver [[fiabilidad-y-disponibilidad|fiabilidad y
+    disponibilidad]].
+  en: (1 − 0,995) · 8.760 = 0,005 · 8.760 = 43,8 hours. See [[fiabilidad-y-disponibilidad|reliability
+    and availability]].

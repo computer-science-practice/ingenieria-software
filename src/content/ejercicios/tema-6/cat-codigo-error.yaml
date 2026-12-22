@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-requisitos-no-funcionales
+enunciado:
+  es: ¿En qué categoría de Volere va este requisito no funcional? "Cada error guarda un código que la
+    recepción puede consultar para ayudar al vecino."
+  en: Which Volere category does this non-functional requirement go in? "Each error stores a code the
+    front desk can look up to help the resident."
+opciones:
+- texto:
+    es: Mantenimiento y soporte
+    en: Maintainability and support
+  correcta: true
+  porque:
+    es: Ayuda a quien da soporte a los usuarios.
+    en: It helps those who support users.
+- texto:
+    es: Seguridad
+    en: Security
+  porque:
+    es: La seguridad es quién accede a qué, privacidad y registro.
+    en: Security is who accesses what, privacy and logging.
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: La usabilidad es facilidad de uso, accesibilidad e idiomas.
+    en: Usability is ease of use, accessibility and languages.
+- texto:
+    es: Rendimiento
+    en: Performance
+  porque:
+    es: El rendimiento es velocidad, capacidad, fiabilidad y disponibilidad.
+    en: Performance is speed, capacity, reliability and availability.
+pistas:
+- es: '¿De qué trata: de cómo se ve, de lo rápido que va, de quién accede, de leyes…?'
+  en: 'What is it about: how it looks, how fast it goes, who accesses it, laws…?'
+explicacion:
+  es: 'Las [[categorias-de-requisitos-no-funcionales|categorías]] de Volere ayudan a no olvidar ningún
+    requisito no funcional: aspecto, usabilidad, rendimiento, operacionales, mantenimiento, seguridad,
+    culturales y legales.'
+  en: 'The Volere [[categorias-de-requisitos-no-funcionales|categories]] help not to forget any non-functional
+    requirement: look and feel, usability, performance, operational, maintainability, security, cultural
+    and legal.'

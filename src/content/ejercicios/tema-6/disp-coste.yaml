@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fiabilidad-y-disponibilidad
+enunciado:
+  es: El ayuntamiento pide una disponibilidad del 99,99 % para la aplicación de reservas "por si acaso".
+    ¿Qué conviene hacer?
+  en: The council asks for 99,99 % availability for the booking app "just in case". What should be done?
+opciones:
+- texto:
+    es: Preguntar cuánta hace falta de verdad
+    en: Ask how much is really needed
+  correcta: true
+  porque:
+    es: Exige servidores de repuesto y actualizar sin parar.
+    en: It requires spare servers and updating without stopping.
+- texto:
+    es: Cambiarlo por "estará casi siempre disponible"
+    en: Change it to "it will almost always be available"
+  porque:
+    es: Eso no es verificable.
+    en: That is not verifiable.
+- texto:
+    es: Cambiarlo por un requisito de fiabilidad, que es lo mismo
+    en: Change it to a reliability requirement, which is the same
+  porque:
+    es: No son lo mismo.
+    en: They are not the same.
+- texto:
+    es: 'Aceptarlo: cuanta más disponibilidad, mejor, y no cuesta más'
+    en: 'Accept it: the more availability the better, and it costs no more'
+  porque:
+    es: Cuesta mucho más.
+    en: It costs much more.
+pistas:
+- es: ¿Qué cuesta pasar del 99 % al 99,9 %?
+  en: What does going from 99 % to 99,9 % cost?
+explicacion:
+  es: Cada 9 de [[fiabilidad-y-disponibilidad|disponibilidad]] obliga a más medios; hay que pedir lo que
+    hace falta.
+  en: Each 9 of [[fiabilidad-y-disponibilidad|availability]] demands more resources; ask for what is needed.

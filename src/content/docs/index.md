@@ -45,7 +45,7 @@ orden.
 
 ### Requisitos
 
-6. [Requisitos y partes interesadas](temario/tema-6/) · [resumen](resumen/tema-6/)
+6. [Requisitos y partes interesadas](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 7. [Cómo se obtienen los requisitos](temario/tema-7/) · [resumen](resumen/tema-7/)
 8. [Valorar, priorizar y elegir](temario/tema-8/) · [resumen](resumen/tema-8/)
 9. [Escribir requisitos e historias de usuario](temario/tema-9/) · [resumen](resumen/tema-9/)

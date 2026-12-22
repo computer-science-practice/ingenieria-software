@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-funcional
+- requisito-no-funcional
+enunciado:
+  es: '"El vecino puede descargar el recibo de su reserva en PDF, y la descarga tarda menos de tres segundos."
+    ¿Qué es cierto?'
+  en: '"The resident can download the receipt of their booking as a PDF, and the download takes under
+    three seconds." What is true?'
+opciones:
+- texto:
+    es: Es un solo requisito no funcional, porque lleva un número
+    en: It is a single non-functional requirement, because it has a number
+  porque:
+    es: El número no lo decide.
+    en: The number does not decide it.
+- texto:
+    es: Es un solo requisito funcional
+    en: It is a single functional requirement
+  porque:
+    es: Esconde una medida de rendimiento.
+    en: It hides a performance measure.
+- texto:
+    es: 'Son dos requisitos: uno funcional y otro no funcional'
+    en: 'They are two requirements: one functional and one non-functional'
+  correcta: true
+  porque:
+    es: Qué se hace y lo rápido que tiene que ser.
+    en: What is done and how fast it must be.
+- texto:
+    es: Son dos requisitos funcionales
+    en: They are two functional requirements
+  porque:
+    es: Lo rápido que va no es una función.
+    en: How fast it goes is not a function.
+pistas:
+- es: ¿Cuántas ideas hay en la frase?
+  en: How many ideas are in the sentence?
+explicacion:
+  es: Una frase puede esconder un [[requisito-funcional|funcional]] y un [[requisito-no-funcional|no funcional]];
+    conviene separarlos.
+  en: A sentence may hide a [[requisito-funcional|functional]] and a [[requisito-no-funcional|non-functional]]
+    requirement; it is best to separate them.
