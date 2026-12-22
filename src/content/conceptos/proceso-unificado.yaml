@@ -1,0 +1,10 @@
+nombre: { es: "Proceso Unificado", en: "Unified Process" }
+tipo: definicion
+definicion:
+  es: "Un marco de procesos iterativo e incremental, dirigido por los casos de uso y centrado en la arquitectura, que se adapta a cada proyecto. Lo publicaron Jacobson, Booch y Rumbaugh en 1999; RUP y OpenUP son dos de sus variantes."
+  en: "An iterative and incremental process framework, use-case driven and architecture-centric, that is tailored to each project. Jacobson, Booch and Rumbaugh published it in 1999; RUP and OpenUP are two of its variants."
+ejemplo:
+  es: "La primera iteración de la aplicación de reservas construye una versión mínima de la arquitectura completa, del móvil al servidor, para comprobar que funciona."
+  en: "The first iteration of the booking app builds a minimal version of the whole architecture, from the phone to the server, to check that it works."
+alias: { es: ["UP", "RUP", "OpenUP", "Rational Unified Process", "proceso unificado de desarrollo"], en: ["UP", "RUP", "OpenUP", "Rational Unified Process", "Unified Software Development Process"] }
+relacionados: [fases-del-proceso-unificado, disciplinas-del-proceso-unificado, iterativo-e-incremental, uml]

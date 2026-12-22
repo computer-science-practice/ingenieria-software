@@ -1,0 +1,13 @@
+nombre: { es: "Procesos de Métrica 3", en: "Métrica 3 processes" }
+tipo: definicion
+definicion:
+  es: "PSI: plan de sistemas de información, alineado con la estrategia de la organización. DSI, el desarrollo, en cinco subprocesos en cascada: estudio de viabilidad (EVS), análisis (ASI), diseño (DSI), construcción (CSI) e implantación y aceptación (IAS). MSI: mantenimiento."
+  en: "PSI: information systems plan, aligned with the organisation's strategy. DSI, development, in five waterfall subprocesses: feasibility study (EVS), analysis (ASI), design (DSI), construction (CSI) and implementation and acceptance (IAS). MSI: maintenance."
+ejemplo:
+  es: "Decidir si conviene hacer la aplicación o comprarla es EVS; escribir el catálogo de requisitos es ASI; instalarla y que el cliente la acepte es IAS."
+  en: "Deciding whether to build the app or buy it is EVS; writing the requirements catalogue is ASI; installing it and getting the client to accept it is IAS."
+alias: { es: ["plan de sistemas de información", "estudio de viabilidad del sistema", "análisis del sistema de información", "diseño del sistema de información", "construcción del sistema de información", "implantación y aceptación"], en: ["information systems plan", "system feasibility study", "information system analysis", "information system design", "information system construction", "implementation and acceptance"] }
+relacionados: [metrica-3]
+errores:
+  - es: "Confundir las dos siglas DSI: el proceso de desarrollo entero y, dentro de él, el subproceso de diseño se llaman igual."
+    en: "Mixing up the two DSI abbreviations: the whole development process and, within it, the design subprocess share the same initials."

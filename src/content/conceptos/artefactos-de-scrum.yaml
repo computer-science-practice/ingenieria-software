@@ -1,0 +1,13 @@
+nombre: { es: "Artefactos de Scrum", en: "Scrum artefacts" }
+tipo: definicion
+definicion:
+  es: "El Product Backlog, la lista ordenada de todo lo que falta por hacer en el producto (con su compromiso, el Product Goal); el Sprint Backlog, lo elegido para un sprint y cómo se hará (con el Sprint Goal); y el Increment, lo terminado, que cumple la Definition of Done."
+  en: "The Product Backlog, the ordered list of everything still to do in the product (with its commitment, the Product Goal); the Sprint Backlog, what was chosen for a sprint and how it will be done (with the Sprint Goal); and the Increment, what is finished, which meets the Definition of Done."
+ejemplo:
+  es: "\"Reservar pistas de pádel\" está en el Product Backlog; al elegirlo para el sprint, se parte en tareas como \"pantalla de horarios de pádel\" en el Sprint Backlog."
+  en: "\"Book padel courts\" is in the Product Backlog; once chosen for the sprint, it is split into tasks such as \"padel timetable screen\" in the Sprint Backlog."
+alias: { es: ["Product Backlog", "Sprint Backlog", "Increment", "incremento", "pila del producto", "Definition of Done", "definición de terminado", "Product Goal", "Sprint Goal"], en: ["Product Backlog", "Sprint Backlog", "Increment", "Definition of Done", "Product Goal", "Sprint Goal"] }
+relacionados: [scrum, eventos-de-scrum]
+errores:
+  - es: "Dar por terminado algo que no cumple la Definition of Done, por ejemplo, sin probar: no forma parte del incremento."
+    en: "Counting as finished something that does not meet the Definition of Done, for example untested: it is not part of the increment."

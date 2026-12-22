@@ -1,0 +1,13 @@
+nombre: { es: "Responsabilidades en Scrum", en: "Accountabilities in Scrum" }
+tipo: definicion
+definicion:
+  es: "El equipo Scrum tiene un Product Owner, que decide qué se hace y en qué orden; un Scrum Master, que vela por que se siga Scrum y quita obstáculos; y los Developers, que hacen el trabajo y deciden ellos mismos cómo. No hay más jerarquía."
+  en: "The Scrum Team has a Product Owner, who decides what is done and in what order; a Scrum Master, who makes sure Scrum is followed and removes obstacles; and the Developers, who do the work and decide for themselves how. There is no other hierarchy."
+ejemplo:
+  es: "Si el servidor de pruebas lleva tres días caído y nadie lo arregla, el Scrum Master se ocupa de que se arregle; no decide qué tareas hace cada uno."
+  en: "If the test server has been down for three days and nobody fixes it, the Scrum Master sees that it gets fixed; they do not decide which tasks each person does."
+alias: { es: ["Scrum Master", "Product Owner", "Developers", "equipo Scrum", "roles de Scrum"], en: ["Scrum Master", "Product Owner", "Developers", "Scrum Team", "Scrum roles"] }
+relacionados: [scrum, responsable-de-producto]
+errores:
+  - es: "Tratar al Scrum Master como jefe del equipo: no asigna tareas; el equipo se organiza solo."
+    en: "Treating the Scrum Master as the team's boss: they do not assign tasks; the team organises itself."

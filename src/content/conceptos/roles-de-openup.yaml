@@ -1,0 +1,7 @@
+nombre: { es: "Roles de OpenUP", en: "OpenUP roles" }
+tipo: definicion
+definicion:
+  es: "Los seis roles de OpenUP, la variante libre y ligera del Proceso Unificado: parte interesada, jefe de proyecto, analista, arquitecto, desarrollador (que diseña en detalle, programa y prueba su parte) y probador."
+  en: "The six roles of OpenUP, the open, lightweight variant of the Unified Process: stakeholder, project manager, analyst, architect, developer (who designs in detail, programs and tests their part) and tester."
+alias: { es: ["OpenUP", "desarrollador"], en: ["OpenUP", "developer"] }
+relacionados: [proceso-unificado, rol, analista-funcional]

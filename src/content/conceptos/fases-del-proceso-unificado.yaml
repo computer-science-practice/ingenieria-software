@@ -1,0 +1,13 @@
+nombre: { es: "Fases del Proceso Unificado", en: "Phases of the Unified Process" }
+tipo: definicion
+definicion:
+  es: "Inicio (alcance, viabilidad y riesgos), elaboración (requisitos estables, riesgos principales resueltos, arquitectura que funciona), construcción (el resto de la funcionalidad) y transición (entregar a los usuarios). Cada fase tiene varias iteraciones y acaba en un hito en el que se decide si seguir."
+  en: "Inception (scope, feasibility and risks), elaboration (stable requirements, main risks resolved, working architecture), construction (the rest of the functionality) and transition (delivery to users). Each phase has several iterations and ends in a milestone where it is decided whether to go on."
+ejemplo:
+  es: "Al acabar la elaboración, la arquitectura ya funciona con las reservas de tenis y el pago, y se decide si sirve para todo lo demás."
+  en: "At the end of elaboration the architecture already works with tennis bookings and payment, and it is decided whether it will serve for everything else."
+alias: { es: ["inicio", "elaboración", "construcción", "transición", "inception", "hitos del proceso unificado"], en: ["inception", "elaboration", "construction", "transition", "Unified Process milestones"] }
+relacionados: [proceso-unificado, disciplinas-del-proceso-unificado]
+errores:
+  - es: "Hacer en cada fase un solo tipo de trabajo (requisitos en el inicio, programar en la construcción): es la cascada con otros nombres. En todas las fases se hace un poco de todo."
+    en: "Doing only one kind of work in each phase (requirements in inception, programming in construction): that is waterfall under other names. Every phase does a bit of everything."

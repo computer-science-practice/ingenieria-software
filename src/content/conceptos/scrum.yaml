@@ -1,0 +1,7 @@
+nombre: { es: "Scrum", en: "Scrum" }
+tipo: definicion
+definicion:
+  es: "Un marco ágil, iterativo e incremental, que define lo mínimo: tres responsabilidades, tres artefactos y cinco eventos. El trabajo se hace en sprints de duración fija, de un mes o menos, y cada uno acaba con un incremento que funciona."
+  en: "An agile, iterative and incremental framework that defines the minimum: three accountabilities, three artefacts and five events. Work is done in fixed-length sprints of one month or less, each ending with a working increment."
+alias: { es: ["marco Scrum", "Guía de Scrum", "Schwaber", "Sutherland"], en: ["Scrum framework", "Scrum Guide", "Schwaber", "Sutherland"] }
+relacionados: [roles-de-scrum, artefactos-de-scrum, eventos-de-scrum, manifiesto-agil]

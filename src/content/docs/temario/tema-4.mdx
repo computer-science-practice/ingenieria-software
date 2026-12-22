@@ -1,0 +1,253 @@
+---
+title: 'Tema 4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3'
+description: Tres métodos de desarrollo reales, uno de cada familia, Métrica 3 en cascada, el Proceso Unificado iterativo e incremental y Scrum ágil, con sus fases, actividades, roles y artefactos.
+sidebar:
+  label: '4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Un ciclo de vida dice en qué orden van las etapas, pero no basta para trabajar. ¿Quién escribe los
+requisitos? ¿Qué documento se entrega al acabar el análisis? ¿Cada cuánto se reúne el equipo? Las
+prácticas sueltas tampoco funcionan bien: si no se analiza todo al principio, hay que poder cambiar
+barato después, y eso exige otras prácticas que lo compensen. Un [[metodo-de-desarrollo|método de
+desarrollo]] junta todo eso en un conjunto coherente.
+
+Este tema presenta tres métodos, uno de cada familia del tema 3: Métrica 3, en cascada; el Proceso
+Unificado, iterativo e incremental; y Scrum, ágil. No se trata de aprenderlos al detalle, sino de
+saber cómo se organiza cada uno y en qué se diferencian.
+
+## Métrica 3
+
+<Explica concepto="metrica-3">
+
+**Métrica** es el método de desarrollo que preparó la Administración pública española para que lo
+usaran como referencia todos sus organismos; su tercera versión, **Métrica 3**, es de comienzos de
+los años 2000. Sigue el [[ciclo-en-cascada|ciclo en cascada]] y es muy completo: no solo cubre el
+desarrollo, sino también lo que pasa antes y después. Además de sus procesos, tiene apartados
+(llamados interfaces) para lo que atraviesa todo el proyecto: la gestión del proyecto, la seguridad,
+el aseguramiento de la calidad y la gestión de la configuración.
+
+</Explica>
+
+<Explica concepto="procesos-de-metrica-3">
+
+Métrica 3 tiene tres procesos principales:
+
+1. **PSI, planificación de sistemas de información.** Antes de ningún proyecto, la organización hace un
+   plan que asegura que sus sistemas de información siguen su estrategia. Todos los proyectos que
+   empiecen después tienen que encajar en él.
+2. **DSI, desarrollo de sistemas de información.** Es el desarrollo propiamente dicho, en cinco
+   subprocesos que van en cascada:
+   - **EVS, estudio de viabilidad del sistema:** ¿merece la pena seguir? Se estudian criterios
+     económicos, técnicos, legales y operativos, y se comparan alternativas, como desarrollar o
+     comprar un producto ya hecho.
+   - **ASI, análisis del sistema de información:** la especificación detallada, con el catálogo de
+     requisitos y los modelos. Aquí empieza también el plan de pruebas.
+   - **DSI, diseño del sistema de información:** la arquitectura y el entorno tecnológico, y el diseño
+     detallado de cada componente.
+   - **CSI, construcción del sistema de información:** programar y probar los componentes, y escribir
+     los manuales.
+   - **IAS, implantación y aceptación del sistema:** entregarlo, que el cliente lo acepte y ponerlo en
+     marcha.
+3. **MSI, mantenimiento de sistemas de información.**
+
+Ojo con las siglas: **DSI** es a la vez el proceso entero de desarrollo y, dentro de él, el subproceso
+de diseño.
+
+</Explica>
+
+Si el ayuntamiento hiciera la aplicación de reservas con Métrica 3, el EVS decidiría entre hacerla o
+comprar una, el ASI produciría un catálogo con todos los requisitos antes de diseñar nada, y los
+vecinos no la verían hasta el IAS.
+
+## El Proceso Unificado
+
+<Explica concepto="proceso-unificado">
+
+El **Proceso Unificado** (*Unified Process*, UP) nació con la idea de hacer con los métodos lo que
+[[uml|UML]] había hecho con las notaciones: reunir lo mejor de varios en uno. Sus autores son los
+mismos de UML, Ivar Jacobson, Grady Booch y James Rumbaugh, que lo publicaron en un libro de 1999.
+
+No es un proceso cerrado, sino un **marco** que se adapta: no se aplica igual a la intranet de una
+empresa pequeña que a un sistema militar. Por eso tiene variantes, como **RUP** (*Rational Unified
+Process*), la comercial y más completa, y **OpenUP**, una versión libre y ligera que recoge los
+valores ágiles.
+
+Sus autores lo resumen en tres rasgos:
+
+- **Iterativo e incremental**, como se vio en el tema 3.
+- **Dirigido por los casos de uso:** los requisitos se describen como casos de uso (temas 10 y 11), y
+  cada iteración se planifica, se construye y se prueba a partir de ellos.
+- **Centrado en la arquitectura:** muy pronto se construye una arquitectura que funciona de verdad,
+  aunque haga poco, y lo demás se construye sobre ella.
+
+Además, ataca primero los riesgos: lo más arriesgado se construye antes. Y recomienda usar modelos
+visuales con UML, verificar la calidad en todas las etapas y controlar los cambios.
+
+</Explica>
+
+<Explica concepto="fases-del-proceso-unificado">
+
+En el tiempo, un proyecto pasa por cuatro **fases**, una detrás de otra. Cada fase tiene una o varias
+iteraciones y acaba en un **hito**, un momento en el que se revisa lo hecho y se decide si seguir:
+
+| Fase | Qué se consigue | Pregunta del hito |
+|---|---|---|
+| Inicio | El alcance, una idea de la solución, una primera estimación, los riesgos y los casos de uso principales | ¿Estamos de acuerdo en el alcance y merece la pena seguir? |
+| Elaboración | Requisitos estables, los riesgos principales eliminados y una arquitectura que funciona | ¿La arquitectura sirve para todo el proyecto y los riesgos están bajo control? |
+| Construcción | El resto de la funcionalidad, el producto y su documentación | ¿Está todo lo que había que hacer, listo para entregar? |
+| Transición | El producto en manos de los usuarios: pruebas con usuarios reales, migración, formación | ¿Se han cumplido los objetivos y el cliente lo acepta? |
+
+Las fases recuerdan a las etapas de la cascada, pero no lo son. En la cascada, el análisis termina antes
+de programar nada; en el Proceso Unificado, la elaboración ya programa la arquitectura, y la
+construcción sigue revisando requisitos. Hay muchos equipos que dicen seguir el Proceso Unificado y
+en realidad hacen una [[cascada-disfrazada|cascada disfrazada]]: requisitos en el inicio, diseño en
+la elaboración, programación en la construcción.
+
+</Explica>
+
+<Explica concepto="disciplinas-del-proceso-unificado">
+
+Además de las fases, el Proceso Unificado organiza el trabajo en **disciplinas**, que son sus
+[[actividades-del-desarrollo|actividades]]:
+
+- **Modelado del negocio:** entender cómo funciona la organización, con casos de uso del negocio que
+  sirvan de lenguaje común entre expertos del dominio y técnicos.
+- **Requisitos:** qué debe hacer el sistema, con el modelo de casos de uso.
+- **Análisis y diseño:** cómo se va a construir, en modelos que guían a quien programa.
+- **Implementación:** escribir el código, probar cada componente por separado y montar el sistema.
+- **Pruebas:** comprobar que las partes funcionan juntas; como se prueba en todas las iteraciones, los
+  errores se encuentran pronto.
+- **Despliegue:** producir las versiones y entregarlas a los usuarios.
+- **De apoyo:** gestión de la configuración y los cambios, gestión del proyecto y entorno (adaptar el
+  propio proceso y las herramientas).
+
+Todas las disciplinas están en todas las fases, con distinto peso. Se suele dibujar como un gráfico de
+"ballenas": una fila por disciplina y una columna por fase, con una curva que crece donde la
+disciplina tiene más trabajo. Los requisitos pesan mucho en el inicio y la elaboración; la
+implementación, en la construcción; el despliegue, en la transición.
+
+</Explica>
+
+<Explica concepto="roles-de-openup">
+
+OpenUP define seis roles, que corresponden a los del tema 2:
+
+- **Parte interesada:** cualquiera con interés en el resultado del proyecto.
+- **Jefe de proyecto:** planifica, coordina con las partes interesadas y mantiene al equipo centrado.
+- **Analista:** recoge, ordena y prioriza los requisitos; es el [[analista-funcional|analista
+  funcional]].
+- **Arquitecto:** decide la arquitectura.
+- **Desarrollador:** diseña en detalle, programa y prueba su parte; junta el analista orgánico y el
+  programador.
+- **Probador:** prepara y ejecuta las pruebas del sistema montado.
+
+</Explica>
+
+## Scrum
+
+<Explica concepto="scrum">
+
+**Scrum** es el método ágil más extendido. Ken Schwaber y Jeff Sutherland lo presentaron en los años
+noventa, y lo describen en una guía corta y gratuita, la Guía de Scrum, que van revisando (aquí se sigue la
+versión de 2020). Más que un método completo, es un **marco**: define lo mínimo y deja el resto al equipo.
+Son solo tres responsabilidades, tres artefactos y cinco eventos. Como casi todos los métodos ágiles,
+es [[iterativo-e-incremental|iterativo e incremental]]: el trabajo se hace en **sprints** de duración
+fija, de un mes o menos, y cada sprint acaba con un incremento que funciona.
+
+Sus términos se suelen usar en inglés, también en los equipos españoles.
+
+</Explica>
+
+<Explica concepto="roles-de-scrum">
+
+El **equipo Scrum** es pequeño, normalmente de diez personas o menos, y no tiene jerarquías internas.
+Dentro hay tres responsabilidades:
+
+- **Product Owner:** una sola persona que representa a las partes interesadas y decide qué se hace y en
+  qué orden, para dar el máximo valor. Es el [[responsable-de-producto|responsable de producto]] del
+  tema 2.
+- **Scrum Master:** vela por que se entienda y se siga Scrum, y quita los obstáculos que frenan al
+  equipo. No es un jefe: no reparte tareas.
+- **Developers:** quienes hacen el trabajo. No se especializan en una sola actividad: entre todos saben
+  analizar, programar y probar. Deciden ellos cómo se organizan; nadie, ni el Scrum Master, les dice
+  cómo hacerlo.
+
+Las demás personas, como el ayuntamiento o los vecinos, son partes interesadas: están implicadas, pero
+no forman parte del equipo.
+
+</Explica>
+
+<Explica concepto="artefactos-de-scrum">
+
+Scrum tiene tres **artefactos**, y cada uno va con un compromiso que lo orienta:
+
+- **Product Backlog:** la lista ordenada de todo lo que falta por hacer en el producto, cada elemento
+  normalmente como una historia de usuario (tema 9) con su valor y su coste estimado. Su compromiso es
+  el **Product Goal**, el estado al que se quiere llevar el producto.
+- **Sprint Backlog:** lo elegido del Product Backlog para un sprint y el plan para hacerlo, con cada
+  elemento partido en tareas más pequeñas. Su compromiso es el **Sprint Goal**, el único objetivo del
+  sprint.
+- **Increment:** lo terminado en el sprint, que se suma a todo lo anterior y funciona. Su compromiso es
+  la **Definition of Done**, la descripción de qué tiene que cumplir algo para darse por terminado (por
+  ejemplo, probado y revisado). Lo que no la cumple no forma parte del incremento.
+
+</Explica>
+
+<Explica concepto="eventos-de-scrum">
+
+Los **eventos** marcan el ritmo:
+
+- **Sprint:** el contenedor de todos los demás. Dura siempre lo mismo, un mes o menos, y empieza el
+  siguiente en cuanto acaba uno.
+- **Sprint Planning:** al empezar, el equipo responde tres preguntas: por qué es valioso este sprint
+  (el Sprint Goal), qué se puede terminar en él y cómo se hará. El resultado es el Sprint Backlog.
+- **Daily Scrum:** cada día, 15 minutos como máximo, los Developers revisan cómo van hacia el Sprint
+  Goal y ajustan el plan del día. Sirve también para ver dónde pueden ayudarse.
+- **Sprint Review:** al acabar, el equipo enseña lo hecho a las partes interesadas, y entre todos
+  deciden qué hacer a continuación.
+- **Sprint Retrospective:** al final de todo, el equipo mira cómo ha trabajado (personas, herramientas,
+  proceso) y decide qué mejorar en el siguiente sprint.
+
+</Explica>
+
+Un sprint de dos semanas de la aplicación de reservas, paso a paso:
+
+1. **Planning.** La Product Owner propone como objetivo "que los vecinos puedan reservar pádel". Los
+   Developers eligen del Product Backlog las historias "reservar pádel" y "ver horarios de pádel", y
+   las parten en tareas en el Sprint Backlog.
+2. **Daily.** El tercer día, un desarrollador dice que el servidor de pruebas no funciona; el Scrum
+   Master se encarga de que lo arreglen.
+3. **Final del sprint.** "Ver horarios" cumple la Definition of Done; "reservar pádel" está programada
+   pero sin probar, así que no entra en el incremento y vuelve al Product Backlog.
+4. **Review.** Se enseña a la coordinadora de los polideportivos; pide que se vean también las pistas
+   cubiertas, y la Product Owner lo añade al Product Backlog.
+5. **Retrospective.** El equipo ve que las pruebas se dejan para el final y decide probar cada tarea en
+   cuanto se acaba.
+
+## Comparar los tres
+
+| | Métrica 3 | Proceso Unificado | Scrum |
+|---|---|---|---|
+| Familia | Cascada | Iterativo e incremental | Ágil |
+| Alcance | Plan, desarrollo y mantenimiento | Desarrollo, adaptable | Desarrollo, lo mínimo |
+| Primera versión que funciona | Al final | Pronto: la arquitectura funciona en la elaboración | Al final del primer sprint |
+| Roles | Especialistas por etapa | Seis roles; el desarrollador diseña, programa y prueba | Product Owner, Scrum Master y Developers sin especializar |
+| Documentos | Muchos, fijados por el método | Los que el proyecto adapte | Tres artefactos |
+| Encaja con | Objetivo y solución claros; Administración | Proyectos grandes con solución por descubrir | Equipos pequeños con solución por descubrir |
+
+## Para practicar
+
+1. ¿En qué subproceso de Métrica 3 se hace cada cosa? Comparar el coste de desarrollar con el de
+   comprar un producto; elegir la base de datos; escribir el manual de usuario; que el cliente firme
+   que acepta el sistema.
+2. Un equipo dice usar el Proceso Unificado: en el inicio escribe todos los requisitos, en la
+   elaboración dibuja todos los diagramas y en la construcción programa. ¿Qué está haciendo mal?
+3. ¿En qué fase del Proceso Unificado acaba cada uno de estos hitos? "La arquitectura funciona y los
+   riesgos grandes están resueltos"; "el cliente acepta el producto".
+4. En Scrum, ¿quién decide cada cosa? Que el pago con el móvil va antes que el aviso de lluvia; que una
+   tarea la hacen dos Developers juntos; que el equipo prueba cada tarea en cuanto termina.
+5. Al acabar un sprint, una historia está programada pero sin probar, y la Definition of Done pide que
+   esté probada. ¿Forma parte del incremento? ¿Qué se hace con ella?

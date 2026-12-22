@@ -1,0 +1,10 @@
+nombre: { es: "Disciplinas del Proceso Unificado", en: "Disciplines of the Unified Process" }
+tipo: definicion
+definicion:
+  es: "Las actividades del Proceso Unificado: modelado del negocio, requisitos, análisis y diseño, implementación, pruebas y despliegue, más las de apoyo (configuración y cambios, gestión del proyecto, entorno). Todas están en todas las fases, con más o menos peso."
+  en: "The activities of the Unified Process: business modelling, requirements, analysis and design, implementation, testing and deployment, plus supporting ones (configuration and change, project management, environment). They are all in every phase, with more or less weight."
+ejemplo:
+  es: "En la elaboración se dedica más esfuerzo a los requisitos que a la implementación; en la construcción, al revés."
+  en: "In elaboration more effort goes into requirements than implementation; in construction, the other way round."
+alias: { es: ["modelado del negocio", "casos de uso del negocio", "actividades del proceso unificado", "gráfico de ballenas"], en: ["business modelling", "business use cases", "Unified Process activities", "hump chart"] }
+relacionados: [fases-del-proceso-unificado, actividades-del-desarrollo]

@@ -1,0 +1,13 @@
+nombre: { es: "Métrica 3", en: "Métrica 3" }
+tipo: definicion
+definicion:
+  es: "El método de desarrollo de la Administración pública española, en su tercera versión, de comienzos de los años 2000. Sigue un ciclo en cascada y cubre tres procesos: planificación de sistemas de información (PSI), desarrollo (DSI) y mantenimiento (MSI)."
+  en: "The development method of the Spanish public administration, in its third version, from the early 2000s. It follows a waterfall cycle and covers three processes: information systems planning (PSI), development (DSI) and maintenance (MSI)."
+ejemplo:
+  es: "Un ministerio que encarga un sistema puede exigir en el contrato que se entreguen los productos que pide Métrica 3 en cada proceso."
+  en: "A ministry ordering a system can require in the contract that the outputs Métrica 3 asks for in each process be delivered."
+alias: { es: ["Métrica", "Metrica v3", "PSI", "DSI", "MSI", "EVS", "ASI", "CSI", "IAS"], en: ["Metrica", "Metrica v3", "PSI", "DSI", "MSI", "EVS", "ASI", "CSI", "IAS"] }
+relacionados: [procesos-de-metrica-3, ciclo-en-cascada]
+errores:
+  - es: "Pensar que Métrica 3 solo cubre el desarrollo: empieza antes, con el plan de sistemas de información, y sigue después, con el mantenimiento."
+    en: "Thinking Métrica 3 covers only development: it starts earlier, with the information systems plan, and goes on afterwards, with maintenance."

@@ -1,0 +1,10 @@
+nombre: { es: "Eventos de Scrum", en: "Scrum events" }
+tipo: definicion
+definicion:
+  es: "El Sprint, que contiene a los demás; la Sprint Planning, que decide qué se hará y cómo; la Daily Scrum, de 15 minutos cada día, para que los Developers vean cómo van hacia el objetivo; la Sprint Review, que enseña lo hecho a las partes interesadas; y la Sprint Retrospective, que busca cómo mejorar la forma de trabajar."
+  en: "The Sprint, which contains the rest; Sprint Planning, which decides what will be done and how; the Daily Scrum, 15 minutes each day, for the Developers to see how they are progressing towards the goal; the Sprint Review, which shows what was done to the stakeholders; and the Sprint Retrospective, which looks for ways to improve how the team works."
+alias: { es: ["Sprint", "Sprint Planning", "Daily Scrum", "Sprint Review", "Sprint Retrospective", "reunión diaria", "retrospectiva", "planificación del sprint"], en: ["Sprint", "Sprint Planning", "Daily Scrum", "Sprint Review", "Sprint Retrospective", "daily stand-up", "retrospective"] }
+relacionados: [scrum, artefactos-de-scrum, iteracion-de-duracion-fija]
+errores:
+  - es: "Confundir la Review con la Retrospective: la Review mira el producto con las partes interesadas; la Retrospective mira cómo ha trabajado el equipo."
+    en: "Confusing the Review with the Retrospective: the Review looks at the product with the stakeholders; the Retrospective looks at how the team has worked."

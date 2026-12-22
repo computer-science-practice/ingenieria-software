@@ -1,0 +1,256 @@
+---
+title: 'Topic 4. Development methods: the Unified Process, Scrum and Métrica 3'
+description: Three real development methods, one from each family, Métrica 3 for waterfall, the iterative and incremental Unified Process and agile Scrum, with their phases, activities, roles and artefacts.
+sidebar:
+  label: '4. Development methods: the Unified Process, Scrum and Métrica 3'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A life cycle says in what order the stages go, but it is not enough to work with. Who writes the
+requirements? Which document is handed over when analysis ends? How often does the team meet? Loose
+practices do not work well either: if everything is not analysed at the start, it must be cheap to
+change later, and that needs other practices to make up for it. A [[metodo-de-desarrollo|development
+method]] brings all of that together into a coherent whole.
+
+This topic presents three methods, one from each family in topic 3: Métrica 3, waterfall; the Unified
+Process, iterative and incremental; and Scrum, agile. The point is not to learn them in detail, but to
+know how each one is organised and how they differ.
+
+## Métrica 3
+
+<Explica concepto="metrica-3">
+
+**Métrica** is the development method the Spanish public administration prepared for all its bodies
+to use as a reference; its third version, **Métrica 3**, is from the early 2000s. It follows the
+[[ciclo-en-cascada|waterfall cycle]] and is very thorough: it covers not only development but also
+what happens before and after. Besides its processes, it has sections (called interfaces) for what
+cuts across the whole project: project management, security, quality assurance and configuration
+management.
+
+</Explica>
+
+<Explica concepto="procesos-de-metrica-3">
+
+Métrica 3 has three main processes:
+
+1. **PSI, information systems planning.** Before any project, the organisation draws up a plan that
+   makes sure its information systems follow its strategy. Every project started afterwards has to fit
+   into it.
+2. **DSI, information systems development.** Development proper, in five subprocesses that run as a
+   waterfall:
+   - **EVS, system feasibility study:** is it worth going on? Economic, technical, legal and
+     operational criteria are studied, and alternatives compared, such as developing or buying a
+     ready-made product.
+   - **ASI, information system analysis:** the detailed specification, with the requirements catalogue
+     and the models. The test plan also starts here.
+   - **DSI, information system design:** the architecture and the technical environment, and the
+     detailed design of each component.
+   - **CSI, information system construction:** programming and testing the components, and writing the
+     manuals.
+   - **IAS, system implementation and acceptance:** delivering it, getting the client to accept it and
+     putting it into service.
+3. **MSI, information systems maintenance.**
+
+Watch the abbreviations: **DSI** is both the whole development process and, within it, the design
+subprocess.
+
+</Explica>
+
+If the council built the booking app with Métrica 3, the EVS would decide between building it or
+buying one, the ASI would produce a catalogue with every requirement before anything was designed,
+and residents would not see it until the IAS.
+
+## The Unified Process
+
+<Explica concepto="proceso-unificado">
+
+The **Unified Process** (UP) was born with the idea of doing for methods what [[uml|UML]] had done for
+notations: bringing the best of several into one. Its authors are the same as UML's, Ivar Jacobson,
+Grady Booch and James Rumbaugh, who published it in a 1999 book.
+
+It is not a closed process but a **framework** that is tailored: it is not applied the same way to a
+small company's intranet as to a military system. That is why it has variants, such as **RUP**
+(*Rational Unified Process*), the commercial and most complete one, and **OpenUP**, an open,
+lightweight version that takes on agile values.
+
+Its authors sum it up in three features:
+
+- **Iterative and incremental**, as seen in topic 3.
+- **Use-case driven:** requirements are described as use cases (topics 10 and 11), and each iteration
+  is planned, built and tested from them.
+- **Architecture-centric:** very early on, an architecture that really works is built, even if it does
+  little, and everything else is built on top of it.
+
+It also tackles risks first: the riskiest parts are built earlier. And it recommends visual models in
+UML, checking quality at every stage and controlling changes.
+
+</Explica>
+
+<Explica concepto="fases-del-proceso-unificado">
+
+Over time, a project goes through four **phases**, one after another. Each phase has one or more
+iterations and ends in a **milestone**, a point where what was done is reviewed and it is decided
+whether to go on:
+
+| Phase | What is achieved | Milestone question |
+|---|---|---|
+| Inception | The scope, an idea of the solution, a first estimate, the risks and the main use cases | Do we agree on the scope and is it worth going on? |
+| Elaboration | Stable requirements, the main risks removed and a working architecture | Will the architecture serve for the whole project and are the risks under control? |
+| Construction | The rest of the functionality, the product and its documentation | Is everything that had to be done there, ready to deliver? |
+| Transition | The product in users' hands: tests with real users, migration, training | Have the objectives been met and does the client accept it? |
+
+The phases look like waterfall stages, but they are not. In waterfall, analysis ends before anything is
+programmed; in the Unified Process, elaboration already programs the architecture, and construction
+keeps revising requirements. Many teams that say they follow the Unified Process are really doing a
+[[cascada-disfrazada|disguised waterfall]]: requirements in inception, design in elaboration,
+programming in construction.
+
+</Explica>
+
+<Explica concepto="disciplinas-del-proceso-unificado">
+
+Besides the phases, the Unified Process organises the work into **disciplines**, which are its
+[[actividades-del-desarrollo|activities]]:
+
+- **Business modelling:** understanding how the organisation works, with business use cases that act as
+  a common language between domain experts and technical staff.
+- **Requirements:** what the system must do, with the use case model.
+- **Analysis and design:** how it will be built, in models that guide whoever programs.
+- **Implementation:** writing the code, testing each component separately and putting the system
+  together.
+- **Testing:** checking the parts work together; since testing happens in every iteration, errors are
+  found early.
+- **Deployment:** producing the releases and delivering them to users.
+- **Supporting:** configuration and change management, project management and environment (tailoring
+  the process itself and the tools).
+
+Every discipline is in every phase, with different weight. It is usually drawn as a "hump" chart: one
+row per discipline and one column per phase, with a curve that rises where the discipline has more
+work. Requirements weigh heavily in inception and elaboration; implementation, in construction;
+deployment, in transition.
+
+</Explica>
+
+<Explica concepto="roles-de-openup">
+
+OpenUP defines six roles, which match those in topic 2:
+
+- **Stakeholder:** anyone with an interest in the project's result.
+- **Project manager:** plans, coordinates with the stakeholders and keeps the team focused.
+- **Analyst:** gathers, orders and prioritises the requirements; this is the
+  [[analista-funcional|functional analyst]].
+- **Architect:** decides the architecture.
+- **Developer:** designs in detail, programs and tests their part; combines the technical analyst and
+  the programmer.
+- **Tester:** prepares and runs the tests of the assembled system.
+
+</Explica>
+
+## Scrum
+
+<Explica concepto="scrum">
+
+**Scrum** is the most widespread agile method. Ken Schwaber and Jeff Sutherland presented it in the
+1990s, and they describe it in a short, free guide, the Scrum Guide, which they keep revising (this
+topic follows the 2020 version). More than a complete method, it is a **framework**: it defines the
+minimum and leaves the rest to the team. There are only three accountabilities, three artefacts and
+five events. Like almost all agile methods, it is [[iterativo-e-incremental|iterative and
+incremental]]: work is done in fixed-length **sprints** of one month or less, and each sprint ends with
+a working increment.
+
+Its terms are usually used in English, in Spanish teams too.
+
+</Explica>
+
+<Explica concepto="roles-de-scrum">
+
+The **Scrum Team** is small, normally ten people or fewer, and has no internal hierarchy. Within it
+there are three accountabilities:
+
+- **Product Owner:** a single person who represents the stakeholders and decides what is done and in
+  what order, to give the most value. This is the [[responsable-de-producto|product owner]] from
+  topic 2.
+- **Scrum Master:** makes sure Scrum is understood and followed, and removes the obstacles slowing the
+  team down. Not a boss: does not hand out tasks.
+- **Developers:** the people who do the work. They do not specialise in a single activity: between
+  them they can analyse, program and test. They decide how to organise themselves; nobody, not even the
+  Scrum Master, tells them how to do it.
+
+Everyone else, such as the council or the residents, is a stakeholder: involved, but not part of the
+team.
+
+</Explica>
+
+<Explica concepto="artefactos-de-scrum">
+
+Scrum has three **artefacts**, and each comes with a commitment that guides it:
+
+- **Product Backlog:** the ordered list of everything still to do in the product, each item normally a
+  user story (topic 9) with its value and estimated cost. Its commitment is the **Product Goal**, the
+  state the product is meant to reach.
+- **Sprint Backlog:** what was chosen from the Product Backlog for a sprint and the plan to do it, with
+  each item split into smaller tasks. Its commitment is the **Sprint Goal**, the sprint's single
+  objective.
+- **Increment:** what was finished in the sprint, which adds to everything before and works. Its
+  commitment is the **Definition of Done**, the description of what something must meet to count as
+  finished (for example, tested and reviewed). Whatever does not meet it is not part of the increment.
+
+</Explica>
+
+<Explica concepto="eventos-de-scrum">
+
+The **events** set the pace:
+
+- **Sprint:** the container for all the others. It always lasts the same, one month or less, and the
+  next one starts as soon as one ends.
+- **Sprint Planning:** at the start, the team answers three questions: why this sprint is valuable (the
+  Sprint Goal), what can be finished in it and how it will be done. The result is the Sprint Backlog.
+- **Daily Scrum:** every day, 15 minutes at most, the Developers check how they are progressing towards
+  the Sprint Goal and adjust the day's plan. It also shows where they can help each other.
+- **Sprint Review:** at the end, the team shows what was done to the stakeholders, and together they
+  decide what to do next.
+- **Sprint Retrospective:** last of all, the team looks at how it worked (people, tools, process) and
+  decides what to improve in the next sprint.
+
+</Explica>
+
+A two-week sprint of the booking app, step by step:
+
+1. **Planning.** The Product Owner proposes the goal "residents can book padel". The Developers choose
+   the stories "book padel" and "see padel times" from the Product Backlog, and split them into tasks
+   in the Sprint Backlog.
+2. **Daily.** On the third day, a developer says the test server is not working; the Scrum Master sees
+   that it gets fixed.
+3. **End of the sprint.** "See times" meets the Definition of Done; "book padel" is programmed but
+   untested, so it does not go into the increment and returns to the Product Backlog.
+4. **Review.** It is shown to the sports centres' coordinator; she asks for the indoor courts to be
+   shown too, and the Product Owner adds that to the Product Backlog.
+5. **Retrospective.** The team sees that testing is left until the end and decides to test each task as
+   soon as it is finished.
+
+## Comparing the three
+
+| | Métrica 3 | Unified Process | Scrum |
+|---|---|---|---|
+| Family | Waterfall | Iterative and incremental | Agile |
+| Scope | Plan, development and maintenance | Development, tailorable | Development, the minimum |
+| First working version | At the end | Early: the architecture works in elaboration | At the end of the first sprint |
+| Roles | Specialists for each stage | Six roles; the developer designs, programs and tests | Product Owner, Scrum Master and unspecialised Developers |
+| Documents | Many, set by the method | Those the project tailors | Three artefacts |
+| Suits | Clear goal and solution; public administration | Large projects with a solution to discover | Small teams with a solution to discover |
+
+## Practice
+
+1. In which Métrica 3 subprocess is each thing done? Comparing the cost of developing with buying a
+   product; choosing the database; writing the user manual; the client signing that they accept the
+   system.
+2. A team says it uses the Unified Process: in inception it writes all the requirements, in elaboration
+   it draws all the diagrams and in construction it programs. What is it doing wrong?
+3. Which Unified Process phase ends with each of these milestones? "The architecture works and the big
+   risks are resolved"; "the client accepts the product".
+4. In Scrum, who decides each thing? That payment by phone goes before the rain warning; that two
+   Developers do a task together; that the team tests each task as soon as it is finished.
+5. At the end of a sprint, a story is programmed but untested, and the Definition of Done requires it
+   to be tested. Is it part of the increment? What happens to it?
