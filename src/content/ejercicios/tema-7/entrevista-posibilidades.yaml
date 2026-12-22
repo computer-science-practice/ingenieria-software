@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrevista
+enunciado:
+  es: Los socios nunca piden que la aplicación les proponga la pista que suelen reservar, porque no saben
+    que se puede. ¿Qué consejo de las entrevistas lo resuelve?
+  en: Members never ask for the app to suggest the court they usually book, because they do not know it
+    can. Which interview advice solves this?
+opciones:
+- texto:
+    es: No hacer preguntas que empujen la respuesta
+    en: Not asking questions that push the answer
+  porque:
+    es: No es el problema.
+    en: It is not the problem.
+- texto:
+    es: No limitarse a cómo se trabaja hoy
+    en: Not limiting oneself to how work is done today
+  correcta: true
+  porque:
+    es: Hay que enseñar posibilidades.
+    en: Possibilities must be shown.
+- texto:
+    es: Explicar lo que cuesta cada alternativa
+    en: Explaining what each alternative costs
+  porque:
+    es: Primero tienen que conocerla.
+    en: First they need to know about it.
+- texto:
+    es: Entrevistar a más gente
+    en: Interviewing more people
+  porque:
+    es: Nadie la pedirá si no sabe que existe.
+    en: Nobody will ask for it without knowing it exists.
+pistas:
+- es: Nadie pide lo que no sabe que existe.
+  en: Nobody asks for what they do not know exists.
+explicacion:
+  es: 'En una [[entrevista|entrevista]] no hay que limitarse a cómo se trabaja hoy: hay que enseñar lo
+    que se podría hacer.'
+  en: 'In an [[entrevista|interview]] one must not stick to how work is done today: show what could be
+    done.'

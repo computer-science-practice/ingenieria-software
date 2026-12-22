@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: ¿Cuál es el orden de los pasos de una lluvia de ideas?
+  en: What is the order of the steps of a brainstorming session?
+opciones:
+- texto:
+    es: Proponer, formar el grupo, refinar y agrupar
+    en: Propose, form the group, refine and group
+  porque:
+    es: Primero hay que formar el grupo.
+    en: The group must be formed first.
+- texto:
+    es: Refinar, proponer, agrupar y votar
+    en: Refine, propose, group and vote
+  porque:
+    es: No son los pasos.
+    en: Those are not the steps.
+- texto:
+    es: Formar el grupo, agrupar, proponer y refinar
+    en: Form the group, group, propose and refine
+  porque:
+    es: No se puede agrupar antes de proponer.
+    en: You cannot group before proposing.
+- texto:
+    es: Formar el grupo, proponer, agrupar y refinar
+    en: Form the group, propose, group and refine
+  correcta: true
+  porque:
+    es: Son los cuatro pasos.
+    en: Those are the four steps.
+pistas:
+- es: Primero, quién; luego, qué.
+  en: First, who; then, what.
+explicacion:
+  es: 'La [[lluvia-de-ideas|lluvia de ideas]] va en cuatro pasos: formar el grupo, proponer, agrupar y
+    refinar.'
+  en: '[[lluvia-de-ideas|Brainstorming]] has four steps: form the group, propose, group and refine.'

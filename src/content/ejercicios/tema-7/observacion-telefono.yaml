@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- observacion
+enunciado:
+  es: Observando a la recepcionista, ves que apunta en un papel el teléfono del socio para copiarlo en
+    otra pantalla. ¿Qué requisito sugiere?
+  en: Watching the receptionist, you see her write the member's phone on paper to copy it into another
+    screen. Which requirement does it suggest?
+opciones:
+- texto:
+    es: Se quita el campo del teléfono
+    en: The phone field is removed
+  porque:
+    es: El teléfono hace falta.
+    en: The phone is needed.
+- texto:
+    es: La recepcionista hará un curso de informática
+    en: The receptionist will take a computer course
+  porque:
+    es: El problema está en la aplicación.
+    en: The problem is in the app.
+- texto:
+    es: La aplicación recuerda el teléfono entre pantallas
+    en: The app remembers the phone between screens
+  correcta: true
+  porque:
+    es: Así no hace falta el papel.
+    en: Then no paper is needed.
+- texto:
+    es: La recepción tendrá libretas nuevas
+    en: The front desk will get new notebooks
+  porque:
+    es: No es un requisito del sistema.
+    en: It is not a system requirement.
+pistas:
+- es: ¿Qué le ahorraría el papel?
+  en: What would save her the paper?
+explicacion:
+  es: La [[observacion|observación]] descubre requisitos que el usuario ya ni nota, porque se ha acostumbrado
+    a dar rodeos.
+  en: '[[observacion|Observation]] uncovers requirements the user no longer notices, having got used to
+    workarounds.'

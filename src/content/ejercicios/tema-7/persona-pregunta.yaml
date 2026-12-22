@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- persona-ficticia
+- rol-de-usuario
+enunciado:
+  es: ¿Qué ventaja tiene una persona ficticia sobre un rol de usuario?
+  en: What advantage does a persona have over a user role?
+opciones:
+- texto:
+    es: Sustituye a las entrevistas
+    en: It replaces interviews
+  porque:
+    es: No las sustituye.
+    en: It does not replace them.
+- texto:
+    es: Dice los requisitos de seguridad
+    en: It states security requirements
+  porque:
+    es: No dice requisitos.
+    en: It states no requirements.
+- texto:
+    es: Es más fácil ponerse en su lugar
+    en: It is easier to put yourself in their place
+  correcta: true
+  porque:
+    es: '"¿Sabría Carmen hacer esto?"'
+    en: '"Could Carmen do this?"'
+- texto:
+    es: Representa a más usuarios que el rol
+    en: It represents more users than the role
+  porque:
+    es: Representa al mismo rol.
+    en: It represents the same role.
+pistas:
+- es: Ponerle cara a un grupo.
+  en: Putting a face on a group.
+explicacion:
+  es: Una [[persona-ficticia|persona ficticia]] pone cara a un [[rol-de-usuario|rol]], y así es más fácil
+    ponerse en su lugar.
+  en: A [[persona-ficticia|persona]] puts a face on a [[rol-de-usuario|role]], making it easier to put
+    yourself in their place.

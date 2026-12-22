@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- observacion
+enunciado:
+  es: ¿Qué técnica conviene más para esto? Descubrir que en la piscina hay tanto ruido que el socorrista
+    no oye los avisos del móvil.
+  en: Which technique suits this best? Discovering the pool is so noisy the lifeguard cannot hear phone
+    notices.
+opciones:
+- texto:
+    es: Un prototipo
+    en: A prototype
+  porque:
+    es: No hace falta imitar el producto para esto.
+    en: There is no need to imitate the product for this.
+- texto:
+    es: Una entrevista
+    en: An interview
+  porque:
+    es: Habla con pocas personas, una a una.
+    en: It talks to a few people, one at a time.
+- texto:
+    es: Un cuestionario
+    en: A questionnaire
+  porque:
+    es: Sus preguntas cerradas no descubren requisitos nuevos.
+    en: Its closed questions do not uncover new requirements.
+- texto:
+    es: La observación
+    en: Observation
+  correcta: true
+  porque:
+    es: 'Nadie lo diría en una entrevista: hay que estar allí.'
+    en: 'Nobody would say it in an interview: you have to be there.'
+pistas:
+- es: ¿Hay que hablar a fondo, preguntar a muchos, mirar, enseñar algo o repasar una lista?
+  en: Do you need to talk in depth, ask many, watch, show something or go through a list?
+explicacion:
+  es: 'Cada técnica de obtención sirve para algo: la [[entrevista|entrevista]] para hablar a fondo, el
+    [[cuestionario|cuestionario]] para afinar con mucha gente, la [[observacion|observación]] para lo
+    que nadie dice, el [[prototipo|prototipo]] para enseñar y comparar, la [[lista-de-comprobacion|lista
+    de comprobación]] para los no funcionales y la [[lluvia-de-ideas|lluvia de ideas]] para empezar.'
+  en: 'Each elicitation technique has its use: the [[entrevista|interview]] to talk in depth, the [[cuestionario|questionnaire]]
+    to refine with many people, [[observacion|observation]] for what nobody says, the [[prototipo|prototype]]
+    to show and compare, the [[lista-de-comprobacion|checklist]] for non-functional ones and [[lluvia-de-ideas|brainstorming]]
+    to get started.'

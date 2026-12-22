@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-candidato
+enunciado:
+  es: ¿Por qué es crítico identificar primero a todas las partes interesadas?
+  en: Why is it critical to identify all stakeholders first?
+opciones:
+- texto:
+    es: Porque las partes interesadas programan
+    en: Because stakeholders program
+  porque:
+    es: No programan.
+    en: They do not program.
+- texto:
+    es: Una olvidada puede hundir el proyecto
+    en: A forgotten one can sink the project
+  correcta: true
+  porque:
+    es: Como una subvención que exige accesibilidad.
+    en: Like a grant that requires accessibility.
+- texto:
+    es: Porque cada una paga una parte
+    en: Because each one pays a share
+  porque:
+    es: No todas pagan.
+    en: Not all of them pay.
+- texto:
+    es: Porque así se elige el ciclo de vida
+    en: Because that decides the life cycle
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+pistas:
+- es: Piensa en una subvención con condiciones.
+  en: Think of a grant with conditions.
+explicacion:
+  es: 'La obtención va en dos pasos: primero las partes interesadas, después sus [[requisito-candidato|requisitos]].
+    Olvidar una parte puede hundir el proyecto.'
+  en: 'Elicitation has two steps: first stakeholders, then their [[requisito-candidato|requirements]].
+    Forgetting one can sink the project.'

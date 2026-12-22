@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- requisito-candidato
+enunciado:
+  es: ¿Por qué "reservar con un mes de antelación", que piden los vecinos, es un requisito candidato legítimo
+    aunque la coordinadora pida lo contrario?
+  en: Why is "booking a month ahead", requested by residents, a legitimate candidate requirement even
+    though the coordinator asks the opposite?
+opciones:
+- texto:
+    es: Responde a una necesidad real de una parte interesada
+    en: It meets a real need of a stakeholder
+  correcta: true
+  porque:
+    es: Decidir entre los dos es otro paso.
+    en: Deciding between them is another step.
+- texto:
+    es: Porque ya se ha decidido incluirlo
+    en: Because it has already been decided to include it
+  porque:
+    es: Si es candidato, aún no.
+    en: If it is a candidate, not yet.
+- texto:
+    es: Porque no contradice ningún otro
+    en: Because it contradicts no other
+  porque:
+    es: Contradice el de la coordinadora.
+    en: It contradicts the coordinator's.
+- texto:
+    es: Porque los vecinos son más que la coordinadora
+    en: Because residents outnumber the coordinator
+  porque:
+    es: No se decide por mayoría.
+    en: It is not decided by majority.
+pistas:
+- es: ¿Qué hace legítimo a un requisito candidato?
+  en: What makes a candidate requirement legitimate?
+explicacion:
+  es: Un [[requisito-candidato|requisito candidato]] es legítimo si responde a una necesidad real, aunque
+    contradiga a otro.
+  en: A [[requisito-candidato|candidate requirement]] is legitimate if it meets a real need, even if it
+    contradicts another.

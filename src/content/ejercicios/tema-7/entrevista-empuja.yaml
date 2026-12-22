@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrevista
+enunciado:
+  es: ¿Cuál de estas preguntas de entrevista no empuja la respuesta?
+  en: Which of these interview questions does not push the answer?
+opciones:
+- texto:
+    es: ¿Cuánto tiempo te parecería aceptable esperar?
+    en: How long would you find acceptable to wait?
+  correcta: true
+  porque:
+    es: Deja contestar de verdad.
+    en: It lets them really answer.
+- texto:
+    es: ¿Querrías que el sistema no se cayera nunca?
+    en: Would you like the system never to go down?
+  porque:
+    es: Nadie dirá que no.
+    en: Nobody will say no.
+- texto:
+    es: ¿Quieres que la reserva se confirme en menos de un segundo?
+    en: Do you want the booking confirmed in under a second?
+  porque:
+    es: Solo tiene una respuesta.
+    en: It has only one answer.
+- texto:
+    es: ¿Verdad que sería útil reservar desde el móvil?
+    en: Wouldn't booking from your phone be useful?
+  porque:
+    es: Empuja a decir que sí.
+    en: It pushes for a yes.
+pistas:
+- es: ¿En cuál cabe más de una respuesta?
+  en: Which one allows more than one answer?
+explicacion:
+  es: En una [[entrevista|entrevista]] no hay que hacer preguntas que empujen la respuesta.
+  en: In an [[entrevista|interview]] you must not ask questions that push the answer.

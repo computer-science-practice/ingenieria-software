@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- prototipo
+- iterativo-e-incremental
+enunciado:
+  es: La primera iteración de una aplicación ya permite entregar un trabajo de verdad. ¿Es un prototipo?
+  en: The first iteration of an app already lets you hand in real work. Is it a prototype?
+opciones:
+- texto:
+    es: 'Sí: todo lo que no está terminado es un prototipo'
+    en: 'Yes: anything unfinished is a prototype'
+  porque:
+    es: No es la diferencia.
+    en: That is not the difference.
+- texto:
+    es: Sí, porque se enseña a los usuarios
+    en: Yes, because it is shown to users
+  porque:
+    es: También se enseñan las versiones parciales.
+    en: Partial versions are shown too.
+- texto:
+    es: No, porque un prototipo nunca funciona
+    en: No, because a prototype never works
+  porque:
+    es: Puede funcionar en parte; lo que importa es que se tira.
+    en: It may partly work; what matters is it is thrown away.
+- texto:
+    es: 'No: es una versión parcial, que forma parte del producto'
+    en: 'No: it is a partial version, part of the product'
+  correcta: true
+  porque:
+    es: Un prototipo se tira.
+    en: A prototype is thrown away.
+pistas:
+- es: ¿Se tira cuando ha servido?
+  en: Is it thrown away once it has served?
+explicacion:
+  es: Un [[prototipo|prototipo]] no forma parte del producto; la versión de un ciclo [[iterativo-e-incremental|incremental]]
+    sí.
+  en: A [[prototipo|prototype]] is not part of the product; the version from an [[iterativo-e-incremental|incremental]]
+    cycle is.

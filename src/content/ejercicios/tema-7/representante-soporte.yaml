@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- representante-de-una-parte-interesada
+enunciado:
+  es: Si no se puede hablar con los usuarios, ¿quiénes suelen ser buenos representantes suyos?
+  en: If users cannot be reached, who are usually good representatives?
+opciones:
+- texto:
+    es: El jefe o responsable de los usuarios
+    en: The users' manager or supervisor
+  porque:
+    es: Usa el sistema de otra forma.
+    en: They use the system differently.
+- texto:
+    es: Formadores y personal de soporte
+    en: Trainers and support staff
+  correcta: true
+  porque:
+    es: Hablan con los usuarios a diario.
+    en: They talk to users daily.
+- texto:
+    es: Los comerciales que venden el producto
+    en: The sales staff who sell the product
+  porque:
+    es: Priorizan lo que ayuda a vender.
+    en: They prioritise what helps sell.
+- texto:
+    es: Los desarrolladores
+    en: The developers
+  porque:
+    es: No conocen el trabajo diario.
+    en: They do not know the daily work.
+pistas:
+- es: ¿Quién sabe qué les cuesta a los usuarios?
+  en: Who knows what users struggle with?
+explicacion:
+  es: Un [[representante-de-una-parte-interesada|representante]] nunca es tan fiable como la parte interesada;
+    los formadores y el soporte son de los mejores.
+  en: A [[representante-de-una-parte-interesada|representative]] is never as reliable as the stakeholder;
+    trainers and support are among the best.

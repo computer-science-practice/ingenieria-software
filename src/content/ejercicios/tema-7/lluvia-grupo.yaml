@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: Para la lluvia de ideas de las partes interesadas, la jefa de proyecto reúne solo a los cinco desarrolladores.
+    ¿Qué falla?
+  en: For the stakeholder brainstorming, the project manager gathers only the five developers. What is
+    wrong?
+opciones:
+- texto:
+    es: Cinco personas son demasiadas
+    en: Five people are too many
+  porque:
+    es: El número no es el problema.
+    en: The number is not the problem.
+- texto:
+    es: El grupo tiene que mezclar papeles distintos
+    en: The group must mix different roles
+  correcta: true
+  porque:
+    es: Así se complementan.
+    en: That way they complement each other.
+- texto:
+    es: Las partes interesadas no se buscan con lluvia de ideas
+    en: Stakeholders are not found by brainstorming
+  porque:
+    es: Sí se buscan así.
+    en: They are.
+- texto:
+    es: Faltaría criticar cada idea al proponerla
+    en: Each idea should be criticised when proposed
+  porque:
+    es: Eso corta las ideas.
+    en: That cuts off ideas.
+pistas:
+- es: ¿Quién falta en la sala?
+  en: Who is missing from the room?
+explicacion:
+  es: 'El primer paso de la [[lluvia-de-ideas|lluvia de ideas]] es formar un grupo con papeles distintos:
+    desarrolladores, usuarios, la jefa de proyecto.'
+  en: 'The first step of [[lluvia-de-ideas|brainstorming]] is forming a group with different roles: developers,
+    users, the project manager.'

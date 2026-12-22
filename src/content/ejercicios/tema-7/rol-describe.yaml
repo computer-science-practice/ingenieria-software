@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- rol-de-usuario
+enunciado:
+  es: ¿Qué se describe de cada rol de usuario?
+  en: What is described for each user role?
+opciones:
+- texto:
+    es: Cuánto paga por usar el sistema
+    en: How much it pays to use the system
+  porque:
+    es: No es lo que se describe.
+    en: That is not what is described.
+- texto:
+    es: Su uso del sistema y lo que sabe
+    en: Its use of the system and what it knows
+  correcta: true
+  porque:
+    es: Del dominio y de informática.
+    en: About the domain and about computing.
+- texto:
+    es: Su nombre, su edad y su historia
+    en: Their name, age and story
+  porque:
+    es: Eso es una persona ficticia.
+    en: That is a persona.
+- texto:
+    es: La lista de pantallas que puede ver
+    en: The list of screens it can see
+  porque:
+    es: Eso es diseño.
+    en: That is design.
+pistas:
+- es: Frecuencia, conocimiento del dominio y de informática.
+  en: Frequency, domain knowledge and computer knowledge.
+explicacion:
+  es: 'Cada [[rol-de-usuario|rol de usuario]] se describe en pocas líneas: para qué lo usa, con qué frecuencia
+    y cuánto sabe del dominio y de informática.'
+  en: 'Each [[rol-de-usuario|user role]] is described in a few lines: what it is used for, how often and
+    how much is known about the domain and computing.'

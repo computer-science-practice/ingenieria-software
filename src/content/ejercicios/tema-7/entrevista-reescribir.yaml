@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrevista
+enunciado:
+  es: ¿Cuál es la mejor forma de reescribir "¿Querrías que el sistema no se cayera nunca?"?
+  en: What is the best way to rewrite "Would you like the system never to go down?"?
+opciones:
+- texto:
+    es: ¿Cuánto te molesta que se caiga?
+    en: How much does it annoy you when it goes down?
+  porque:
+    es: Da por hecho que molesta y no dice cuánto se puede tolerar.
+    en: It assumes it annoys and does not say how much is tolerable.
+- texto:
+    es: ¿Querrías que el sistema estuviera siempre en marcha?
+    en: Would you like the system always to be up?
+  porque:
+    es: Es la misma pregunta.
+    en: It is the same question.
+- texto:
+    es: ¿Qué pasaría si no pudieras reservar durante una hora?
+    en: What would happen if you could not book for an hour?
+  correcta: true
+  porque:
+    es: Deja ver cuánto importa de verdad.
+    en: It shows how much it really matters.
+- texto:
+    es: ¿Verdad que el sistema no debería caerse nunca?
+    en: Surely the system should never go down?
+  porque:
+    es: Sigue empujando.
+    en: It still pushes.
+pistas:
+- es: Busca una pregunta en la que quepa más de una respuesta.
+  en: Look for a question that allows more than one answer.
+explicacion:
+  es: Una buena pregunta de [[entrevista|entrevista]] deja contestar de verdad y ayuda a saber cuánto
+    importa cada cosa.
+  en: A good [[entrevista|interview]] question lets people really answer and helps learn how much each
+    thing matters.

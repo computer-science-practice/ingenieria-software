@@ -20,3 +20,4 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 ## Requisitos
 
 6. [Requisitos y partes interesadas](tema-6/) · [examen](tema-6/examen/)
+7. [Cómo se obtienen los requisitos](tema-7/) · [examen](tema-7/examen/)

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- entrevista
+enunciado:
+  es: A "¿quieres que avise si llueve?" todos dicen que sí. ¿Qué consejo de las entrevistas se olvida?
+  en: To "do you want a rain warning?" everyone says yes. Which interview advice is forgotten?
+opciones:
+- texto:
+    es: Explicar lo que cuesta cada alternativa
+    en: Explaining what each alternative costs
+  correcta: true
+  porque:
+    es: Con el coste, la respuesta cambia.
+    en: With the cost, the answer changes.
+- texto:
+    es: Hacer una lluvia de ideas antes
+    en: Brainstorming first
+  porque:
+    es: No es un consejo de las entrevistas.
+    en: It is not interview advice.
+- texto:
+    es: Elegir bien a quién se entrevista
+    en: Choosing well whom to interview
+  porque:
+    es: No es el problema de la pregunta.
+    en: It is not the problem with the question.
+- texto:
+    es: No limitarse a cómo se trabaja hoy
+    en: Not limiting oneself to how work is done today
+  porque:
+    es: No es eso.
+    en: It is not that.
+pistas:
+- es: ¿Y si retrasara dos meses el pago con el móvil?
+  en: And if it delayed mobile payment by two months?
+explicacion:
+  es: 'En una [[entrevista|entrevista]] hay que explicar lo que cuesta cada alternativa: gratis, todos
+    lo quieren todo.'
+  en: 'In an [[entrevista|interview]] the cost of each alternative must be explained: free, everyone wants
+    everything.'

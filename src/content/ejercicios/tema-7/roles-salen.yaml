@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rol-de-usuario
+- lluvia-de-ideas
+enunciado:
+  es: ¿Verdadero o falso? Los roles de usuario suelen salir de una lluvia de ideas.
+  en: True or false? User roles usually come out of a brainstorming session.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cómo se empieza cuando no hay por dónde empezar?
+  en: How do you start when there is nowhere to start?
+explicacion:
+  es: La [[lluvia-de-ideas|lluvia de ideas]] sirve para encontrar partes interesadas y también los [[rol-de-usuario|roles
+    de usuario]].
+  en: '[[lluvia-de-ideas|Brainstorming]] helps find stakeholders and also [[rol-de-usuario|user roles]].'

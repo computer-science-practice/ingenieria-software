@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- observacion
+enunciado:
+  es: ¿Qué se puede observar?
+  en: What can be observed?
+opciones:
+- texto:
+    es: Solo los documentos de requisitos
+    en: Only the requirements documents
+  porque:
+    es: Se observa a los usuarios.
+    en: Users are observed.
+- texto:
+    es: Solo el sistema actual
+    en: Only the current system
+  porque:
+    es: También el nuevo o un prototipo.
+    en: Also the new one or a prototype.
+- texto:
+    es: El sistema actual, el nuevo o un prototipo
+    en: The current system, the new one or a prototype
+  correcta: true
+  porque:
+    es: Las tres sirven.
+    en: All three work.
+- texto:
+    es: Solo el producto terminado
+    en: Only the finished product
+  porque:
+    es: Entonces sería tarde.
+    en: That would be too late.
+pistas:
+- es: No hace falta que exista el sistema nuevo.
+  en: The new system need not exist.
+explicacion:
+  es: La [[observacion|observación]] mira a los usuarios con el sistema actual, una versión parcial o
+    un prototipo.
+  en: '[[observacion|Observation]] watches users with the current system, a partial version or a prototype.'

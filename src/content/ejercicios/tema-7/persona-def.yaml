@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona-ficticia
+enunciado:
+  es: '"Carmen tiene 71 años, juega al pádel tres mañanas por semana y solo usa el móvil para la mensajería."
+    ¿Qué técnica es?'
+  en: '"Carmen is 71, plays padel three mornings a week and only uses her phone for messaging." Which
+    technique is it?'
+opciones:
+- texto:
+    es: Un cuestionario
+    en: A questionnaire
+  porque:
+    es: No hay preguntas.
+    en: There are no questions.
+- texto:
+    es: Un rol de usuario
+    en: A user role
+  porque:
+    es: El rol es el grupo; Carmen lo encarna.
+    en: The role is the group; Carmen embodies it.
+- texto:
+    es: Una persona ficticia
+    en: A persona
+  correcta: true
+  porque:
+    es: Pone cara a un rol.
+    en: It puts a face on a role.
+- texto:
+    es: Un requisito candidato
+    en: A candidate requirement
+  porque:
+    es: No pide nada al sistema.
+    en: It asks nothing of the system.
+pistas:
+- es: Tiene nombre y edad.
+  en: She has a name and age.
+explicacion:
+  es: Una [[persona-ficticia|persona ficticia]] es alguien inventado, con nombre e historia, para cada
+    rol.
+  en: A [[persona-ficticia|persona]] is someone invented, with a name and story, for each role.

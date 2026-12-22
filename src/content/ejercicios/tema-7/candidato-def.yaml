@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- requisito-candidato
+enunciado:
+  es: ¿Qué es un requisito candidato?
+  en: What is a candidate requirement?
+opciones:
+- texto:
+    es: Uno que propone el equipo de desarrollo
+    en: One proposed by the development team
+  porque:
+    es: Lo pide una parte interesada.
+    en: A stakeholder asks for it.
+- texto:
+    es: Uno que ya está programado y falta probar
+    en: One already programmed and awaiting testing
+  porque:
+    es: Todavía ni se ha decidido incluirlo.
+    en: It has not even been decided to include it.
+- texto:
+    es: Uno que se ha descartado por caro
+    en: One discarded as too expensive
+  porque:
+    es: Aún no se ha decidido nada.
+    en: Nothing has been decided yet.
+- texto:
+    es: Uno pedido, pero aún sin decidir si entra
+    en: One requested, but not yet decided
+  correcta: true
+  porque:
+    es: Puede contradecir a otros.
+    en: It may contradict others.
+pistas:
+- es: ¿Se ha decidido ya?
+  en: Has it been decided yet?
+explicacion:
+  es: Un [[requisito-candidato|requisito candidato]] lo ha pedido una parte interesada, pero todavía no
+    se ha decidido si entra.
+  en: A [[requisito-candidato|candidate requirement]] was requested by a stakeholder, but whether it goes
+    in is not yet decided.

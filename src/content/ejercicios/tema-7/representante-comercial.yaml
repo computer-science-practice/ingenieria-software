@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representante-de-una-parte-interesada
+enunciado:
+  es: Una empresa que vende la aplicación de reservas a muchos ayuntamientos pregunta a sus comerciales
+    qué necesitan los recepcionistas. ¿Qué riesgo hay?
+  en: A company selling the booking app to many councils asks its sales staff what receptionists need.
+    What is the risk?
+opciones:
+- texto:
+    es: Que usan el sistema más que nadie
+    en: That they use the system more than anyone
+  porque:
+    es: No lo usan.
+    en: They do not use it.
+- texto:
+    es: Que se fijan demasiado en la tecnología
+    en: That they focus too much on technology
+  porque:
+    es: Ese es el riesgo de los desarrolladores.
+    en: That is the developers' risk.
+- texto:
+    es: 'Ninguno: hablan con los ayuntamientos cada día'
+    en: 'None: they talk to councils daily'
+  porque:
+    es: Hablan con quien compra, no con quien usa.
+    en: They talk to buyers, not users.
+- texto:
+    es: Conocen al cliente, pero no a los usuarios
+    en: They know the client, but not the users
+  correcta: true
+  porque:
+    es: Y priorizan lo que ayuda a vender.
+    en: And they prioritise what helps sell.
+pistas:
+- es: ¿Con quién hablan los comerciales?
+  en: Whom do sales staff talk to?
+explicacion:
+  es: 'Cada [[representante-de-una-parte-interesada|representante]] tiene su riesgo: los comerciales conocen
+    al cliente, no a los usuarios.'
+  en: 'Each [[representante-de-una-parte-interesada|representative]] has its risk: sales staff know the
+    client, not the users.'

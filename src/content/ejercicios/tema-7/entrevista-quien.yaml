@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- entrevista
+enunciado:
+  es: Para la aplicación de reservas se entrevista solo a los socios que juegan al tenis en el polideportivo
+    más cercano a la oficina. ¿Qué falla?
+  en: For the booking app only tennis-playing members at the sports centre nearest the office are interviewed.
+    What is wrong?
+opciones:
+- texto:
+    es: Se limitan a cómo se trabaja hoy
+    en: They stick to how work is done today
+  porque:
+    es: No es lo que falla aquí.
+    en: That is not what is wrong here.
+- texto:
+    es: No representan a todas las partes interesadas
+    en: They do not represent all stakeholders
+  correcta: true
+  porque:
+    es: Se elige a quien está más a mano.
+    en: Whoever is closest is chosen.
+- texto:
+    es: Las preguntas empujan la respuesta
+    en: The questions push the answer
+  porque:
+    es: No se dice nada de las preguntas.
+    en: Nothing is said about the questions.
+- texto:
+    es: 'Nada: los socios son los usuarios principales'
+    en: 'Nothing: members are the main users'
+  porque:
+    es: Faltan recepción, coordinadora y más.
+    en: Front desk, coordinator and more are missing.
+pistas:
+- es: ¿Y los de pádel, la recepción o la coordinadora?
+  en: What about padel players, the front desk or the coordinator?
+explicacion:
+  es: En una [[entrevista|entrevista]], hay que elegir gente variada que represente a todas las partes
+    interesadas.
+  en: In [[entrevista|interviewing]], varied people representing all stakeholders must be chosen.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representante-de-una-parte-interesada
+enunciado:
+  es: El jefe de estudios se ofrece a contar lo que necesitan los profesores de una aplicación para entregar
+    trabajos. ¿Qué riesgo tiene?
+  en: The head of studies offers to explain what teachers need from an app to hand in work. What is the
+    risk?
+opciones:
+- texto:
+    es: Usa el sistema de otra forma y le interesan más los informes
+    en: They use the system differently and care more about reports
+  correcta: true
+  porque:
+    es: No vive el día a día de los profesores.
+    en: They do not live the teachers' daily routine.
+- texto:
+    es: Que prioriza lo que ayuda a vender
+    en: That they prioritise what helps sell
+  porque:
+    es: Ese es el riesgo de los comerciales.
+    en: That is the sales staff's risk.
+- texto:
+    es: 'Ninguno: es quien mejor conoce a los profesores'
+    en: 'None: they know teachers best'
+  porque:
+    es: Un representante nunca es tan fiable.
+    en: A representative is never as reliable.
+- texto:
+    es: Que se fija demasiado en la tecnología
+    en: That they focus too much on technology
+  porque:
+    es: Ese es el riesgo de los desarrolladores.
+    en: That is the developers' risk.
+pistas:
+- es: Es el jefe de los usuarios.
+  en: They are the users' manager.
+explicacion:
+  es: Un [[representante-de-una-parte-interesada|representante]] puede conocer a la parte interesada solo
+    en parte; el jefe usa el sistema de otra forma.
+  en: A [[representante-de-una-parte-interesada|representative]] may only partly know the stakeholder;
+    the manager uses the system differently.

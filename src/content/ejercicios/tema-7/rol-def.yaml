@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rol-de-usuario
+enunciado:
+  es: ¿Qué es un rol de usuario?
+  en: What is a user role?
+opciones:
+- texto:
+    es: Una persona concreta con nombre e historia
+    en: A specific person with name and story
+  porque:
+    es: Eso es una persona ficticia.
+    en: That is a persona.
+- texto:
+    es: Usuarios que usan el sistema de forma parecida
+    en: Users who use the system similarly
+  correcta: true
+  porque:
+    es: Se supone que tendrán requisitos parecidos.
+    en: They are assumed to have similar requirements.
+- texto:
+    es: Un papel del equipo de desarrollo
+    en: A role in the development team
+  porque:
+    es: Habla de usuarios, no del equipo.
+    en: It is about users, not the team.
+- texto:
+    es: Los permisos de acceso que tiene un usuario
+    en: The access permissions a user has
+  porque:
+    es: No se trata de permisos.
+    en: It is not about permissions.
+pistas:
+- es: Agrupar a muchos usuarios.
+  en: Grouping many users.
+explicacion:
+  es: Un [[rol-de-usuario|rol de usuario]] agrupa usuarios según cómo usan el sistema.
+  en: A [[rol-de-usuario|user role]] groups users by how they use the system.

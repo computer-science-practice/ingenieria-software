@@ -1,0 +1,47 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prototipo
+enunciado:
+  es: ¿Qué técnica conviene más para esto? Ver si Carmen, de 71 años, sabe reservar una pista antes de
+    programar nada.
+  en: Which technique suits this best? Seeing whether Carmen, 71, can book a court before programming
+    anything.
+opciones:
+- texto:
+    es: La observación
+    en: Observation
+  porque:
+    es: Mirar el trabajo no sirve para todo.
+    en: Watching work does not suit everything.
+- texto:
+    es: Un cuestionario
+    en: A questionnaire
+  porque:
+    es: Sus preguntas cerradas no descubren requisitos nuevos.
+    en: Its closed questions do not uncover new requirements.
+- texto:
+    es: Un prototipo
+    en: A prototype
+  correcta: true
+  porque:
+    es: Unas pantallas enlazadas bastan para observarla.
+    en: Some linked screens are enough to observe her.
+- texto:
+    es: Una lluvia de ideas
+    en: A brainstorming session
+  porque:
+    es: Sirve para empezar a encontrar ideas, no para esto.
+    en: It helps to start finding ideas, not for this.
+pistas:
+- es: ¿Hay que hablar a fondo, preguntar a muchos, mirar, enseñar algo o repasar una lista?
+  en: Do you need to talk in depth, ask many, watch, show something or go through a list?
+explicacion:
+  es: 'Cada técnica de obtención sirve para algo: la [[entrevista|entrevista]] para hablar a fondo, el
+    [[cuestionario|cuestionario]] para afinar con mucha gente, la [[observacion|observación]] para lo
+    que nadie dice, el [[prototipo|prototipo]] para enseñar y comparar, la [[lista-de-comprobacion|lista
+    de comprobación]] para los no funcionales y la [[lluvia-de-ideas|lluvia de ideas]] para empezar.'
+  en: 'Each elicitation technique has its use: the [[entrevista|interview]] to talk in depth, the [[cuestionario|questionnaire]]
+    to refine with many people, [[observacion|observation]] for what nobody says, the [[prototipo|prototype]]
+    to show and compare, the [[lista-de-comprobacion|checklist]] for non-functional ones and [[lluvia-de-ideas|brainstorming]]
+    to get started.'

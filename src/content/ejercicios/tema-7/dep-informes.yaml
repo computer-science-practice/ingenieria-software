@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dependencias-entre-requisitos
+enunciado:
+  es: ¿Qué relación hay entre estos dos requisitos? "Informe de uso de cada pista" e "informe de uso de
+    cada polideportivo".
+  en: What is the relationship between these two requirements? "Usage report per court" and "usage report
+    per sports centre".
+opciones:
+- texto:
+    es: Uno cambia el coste del otro
+    en: One changes the cost of the other
+  correcta: true
+  porque:
+    es: 'Con el primero hecho, el segundo es sumar: cuesta mucho menos.'
+    en: 'With the first done, the second is just adding up: it costs much less.'
+- texto:
+    es: Uno necesita el otro
+    en: One needs the other
+  porque:
+    es: No es que uno no tenga sentido sin el otro.
+    en: It is not that one makes no sense without the other.
+- texto:
+    es: Uno cambia el valor del otro
+    en: One changes the value of the other
+  porque:
+    es: No se habla de lo que vale para el usuario.
+    en: It is not about its value to the user.
+- texto:
+    es: Uno incluye al otro
+    en: One includes the other
+  porque:
+    es: Cumplir uno no cumple el otro.
+    en: Meeting one does not meet the other.
+pistas:
+- es: ¿Uno no tiene sentido sin el otro? ¿Cumplir uno cumple el otro? ¿Cambia lo que cuesta, o lo que
+    vale?
+  en: Is one meaningless without the other? Does meeting one meet the other? Does it change the cost,
+    or the value?
+explicacion:
+  es: 'Las [[dependencias-entre-requisitos|dependencias entre requisitos]] son de cuatro tipos: uno necesita
+    otro, uno incluye a otro, uno cambia el coste o el valor de otro.'
+  en: '[[dependencias-entre-requisitos|Dependencies between requirements]] are of four types: one needs
+    another, one includes another, one changes the cost or value of another.'

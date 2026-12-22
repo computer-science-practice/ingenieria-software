@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- lista-de-comprobacion
+enunciado:
+  es: Recorriendo la lista de comprobación, al llegar a la seguridad alguien pregunta "¿quién puede ver
+    las reservas de otro socio?". ¿Qué ha pasado?
+  en: Going through the checklist, on reaching security someone asks "who can see another member's bookings?".
+    What has happened?
+opciones:
+- texto:
+    es: Ha aparecido un requisito que nadie había dicho
+    en: A requirement nobody had mentioned has appeared
+  correcta: true
+  porque:
+    es: Es para lo que sirve la lista.
+    en: That is what the list is for.
+- texto:
+    es: Se ha encontrado un requisito funcional nuevo
+    en: A new functional requirement was found
+  porque:
+    es: Es de seguridad, no funcional.
+    en: It is security, not functional.
+- texto:
+    es: Se ha decidido el diseño de la base de datos
+    en: The database design was decided
+  porque:
+    es: No se decide nada de diseño.
+    en: No design is decided.
+- texto:
+    es: 'Se ha perdido el tiempo: ya estaba en las entrevistas'
+    en: 'Time was wasted: it was already in the interviews'
+  porque:
+    es: Nadie lo había dicho.
+    en: Nobody had said it.
+pistas:
+- es: ¿Lo había dicho alguien?
+  en: Had anyone said it?
+explicacion:
+  es: Las [[lista-de-comprobacion|listas de comprobación]] hacen aparecer requisitos no funcionales que
+    nadie nombra.
+  en: '[[lista-de-comprobacion|Checklists]] bring out non-functional requirements nobody names.'

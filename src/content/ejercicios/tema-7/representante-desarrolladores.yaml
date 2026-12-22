@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- representante-de-una-parte-interesada
+enunciado:
+  es: ¿Cuándo son buenos representantes los propios desarrolladores?
+  en: When are developers themselves good representatives?
+opciones:
+- texto:
+    es: Cuando el proyecto es pequeño
+    en: When the project is small
+  porque:
+    es: El tamaño no cambia el riesgo.
+    en: Size does not change the risk.
+- texto:
+    es: Siempre, porque conocen la tecnología
+    en: Always, because they know the technology
+  porque:
+    es: Se fijan en la tecnología, no en el trabajo diario.
+    en: They focus on technology, not daily work.
+- texto:
+    es: Si la herramienta es para desarrolladores
+    en: If the tool is for developers
+  correcta: true
+  porque:
+    es: Y aun así separando lo que quieren de lo que les apetece programar.
+    en: Even then separating what they want from what they fancy programming.
+- texto:
+    es: Nunca
+    en: Never
+  porque:
+    es: Hay un caso en que sí.
+    en: There is one case in which they are.
+pistas:
+- es: ¿Quiénes serían los usuarios?
+  en: Who would the users be?
+explicacion:
+  es: Los desarrolladores solo son buenos [[representante-de-una-parte-interesada|representantes]] de
+    otros desarrolladores.
+  en: Developers are only good [[representante-de-una-parte-interesada|representatives]] of other developers.

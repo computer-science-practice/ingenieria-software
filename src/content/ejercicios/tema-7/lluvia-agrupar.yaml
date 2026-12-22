@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: En una lluvia de ideas salen "quien encarga la aplicación", "quien la paga" y "vecinos". ¿Qué se
+    hace al agrupar?
+  en: In a brainstorming session "whoever commissions the app", "whoever pays for it" and "residents"
+    come up. What is done when grouping?
+opciones:
+- texto:
+    es: Juntar las dos primeras
+    en: Merge the first two
+  correcta: true
+  porque:
+    es: Encargar y pagar suelen ser lo mismo.
+    en: Commissioning and paying are usually the same.
+- texto:
+    es: Dejar las tres separadas
+    en: Keep all three apart
+  porque:
+    es: Las dos primeras son casi la misma.
+    en: The first two are almost the same.
+- texto:
+    es: Borrar las tres
+    en: Delete all three
+  porque:
+    es: No hay motivo.
+    en: There is no reason.
+- texto:
+    es: Juntar las tres en una sola
+    en: Merge all three into one
+  porque:
+    es: Los vecinos son otra cosa.
+    en: Residents are something else.
+pistas:
+- es: ¿Cuáles son casi la misma idea?
+  en: Which are almost the same idea?
+explicacion:
+  es: Al agrupar, la [[lluvia-de-ideas|lluvia de ideas]] junta las ideas que son casi la misma.
+  en: When grouping, [[lluvia-de-ideas|brainstorming]] merges ideas that are almost the same.

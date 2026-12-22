@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- requisito-candidato
+enunciado:
+  es: Los vecinos piden reservar con un mes de antelación; la coordinadora, que no se pueda con más de
+    siete días. ¿Qué se hace al obtener los requisitos?
+  en: Residents ask to book a month ahead; the coordinator, that it not be possible more than seven days
+    ahead. What is done while eliciting requirements?
+opciones:
+- texto:
+    es: Apuntar los dos, sin perder ninguno
+    en: Note both, losing neither
+  correcta: true
+  porque:
+    es: Decidir es el paso siguiente.
+    en: Deciding is the next step.
+- texto:
+    es: Quedarse solo con el de la coordinadora
+    en: Keep only the coordinator's
+  porque:
+    es: Aún no toca decidir.
+    en: It is not time to decide yet.
+- texto:
+    es: Descartar los dos porque se contradicen
+    en: Discard both because they contradict
+  porque:
+    es: Los dos responden a necesidades reales.
+    en: Both meet real needs.
+- texto:
+    es: Quedarse solo con el de los vecinos
+    en: Keep only the residents'
+  porque:
+    es: Aún no toca decidir.
+    en: It is not time to decide yet.
+pistas:
+- es: ¿Toca decidir ya?
+  en: Is it time to decide?
+explicacion:
+  es: Los [[requisito-candidato|requisitos candidatos]] pueden contradecirse; al obtenerlos, lo importante
+    es no perder ninguno.
+  en: '[[requisito-candidato|Candidate requirements]] may contradict; when eliciting, the key is to lose
+    none.'

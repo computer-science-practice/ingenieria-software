@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lista-de-comprobacion
+enunciado:
+  es: ¿Para qué tipo de requisitos se usan sobre todo las listas de comprobación?
+  en: What kind of requirements are checklists mainly used for?
+opciones:
+- texto:
+    es: Los de proceso
+    en: Process ones
+  porque:
+    es: No es su uso principal.
+    en: It is not their main use.
+- texto:
+    es: Los candidatos
+    en: Candidate ones
+  porque:
+    es: Todos los obtenidos son candidatos.
+    en: All elicited ones are candidates.
+- texto:
+    es: Los no funcionales
+    en: Non-functional ones
+  correcta: true
+  porque:
+    es: La gente no los nombra al describir lo que quiere.
+    en: People do not mention them when describing what they want.
+- texto:
+    es: Los funcionales
+    en: Functional ones
+  porque:
+    es: Esos salen solos al describir lo que se quiere hacer.
+    en: Those come out naturally when describing what to do.
+pistas:
+- es: La gente describe lo que quiere hacer.
+  en: People describe what they want to do.
+explicacion:
+  es: Las [[lista-de-comprobacion|listas de comprobación]], como las categorías de Volere, recorren tipos
+    de requisito para no olvidar los no funcionales.
+  en: '[[lista-de-comprobacion|Checklists]], like the Volere categories, go through requirement types
+    so non-functional ones are not forgotten.'

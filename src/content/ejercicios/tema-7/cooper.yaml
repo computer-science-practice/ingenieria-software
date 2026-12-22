@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- persona-ficticia
+enunciado:
+  es: ¿Verdadero o falso? La técnica de las personas ficticias la difundió el diseñador Alan Cooper a
+    finales de los años noventa.
+  en: True or false? The persona technique was popularised by designer Alan Cooper in the late nineties.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Un diseñador de interfaces.
+  en: An interface designer.
+explicacion:
+  es: 'Alan Cooper difundió las [[persona-ficticia|personas ficticias]]: para cada rol, alguien inventado
+    con nombre e historia.'
+  en: 'Alan Cooper popularised [[persona-ficticia|personas]]: for each role, someone invented with a name
+    and story.'

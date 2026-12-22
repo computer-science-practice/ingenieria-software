@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuestionario
+- entrevista
+enunciado:
+  es: Un equipo empieza un proyecto mandando un cuestionario a 2.000 socios, sin haber hablado antes con
+    nadie. ¿Qué problema tiene?
+  en: A team starts a project by sending a questionnaire to 2.000 members, without having talked to anyone
+    first. What is the problem?
+opciones:
+- texto:
+    es: Que 2.000 son demasiados para un cuestionario
+    en: That 2.000 is too many for a questionnaire
+  porque:
+    es: Para eso sirve, para mucha gente.
+    en: That is what it is for, many people.
+- texto:
+    es: Que un cuestionario no se puede usar con socios
+    en: That a questionnaire cannot be used with members
+  porque:
+    es: Sí se puede.
+    en: It can.
+- texto:
+    es: 'Ninguno: es la mejor forma de empezar'
+    en: 'None: it is the best way to start'
+  porque:
+    es: Se suele usar después de las entrevistas.
+    en: It is usually used after interviews.
+- texto:
+    es: Solo descubrirá lo que ya sabía preguntar
+    en: It will only find what it already knew to ask
+  correcta: true
+  porque:
+    es: Las preguntas cerradas no descubren requisitos nuevos.
+    en: Closed questions do not uncover new requirements.
+pistas:
+- es: ¿Cuándo se suele usar un cuestionario?
+  en: When is a questionnaire usually used?
+explicacion:
+  es: El [[cuestionario|cuestionario]] afina requisitos conocidos; para descubrirlos hacen falta antes
+    [[entrevista|entrevistas]].
+  en: The [[cuestionario|questionnaire]] refines known requirements; uncovering them first needs [[entrevista|interviews]].

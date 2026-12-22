@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lluvia-de-ideas
+enunciado:
+  es: En una lluvia de ideas, ¿cuándo se critican las ideas?
+  en: In a brainstorming session, when are ideas criticised?
+opciones:
+- texto:
+    es: Antes de proponerlas
+    en: Before proposing them
+  porque:
+    es: No se pueden criticar antes de tenerlas.
+    en: They cannot be criticised before they exist.
+- texto:
+    es: 'Nunca: todas se quedan'
+    en: 'Never: all of them stay'
+  porque:
+    es: Se agrupan y se refinan.
+    en: They are grouped and refined.
+- texto:
+    es: Al agrupar, no al proponer
+    en: When grouping, not when proposing
+  correcta: true
+  porque:
+    es: Criticar al proponer corta las ideas siguientes.
+    en: Criticising while proposing cuts off the next ideas.
+- texto:
+    es: En cuanto se propone cada una
+    en: As soon as each one is proposed
+  porque:
+    es: Así se cortan las que vendrían después.
+    en: That cuts off those that would follow.
+pistas:
+- es: ¿Qué pasa si alguien oye "esa idea es mala"?
+  en: What happens if someone hears "that idea is bad"?
+explicacion:
+  es: En la [[lluvia-de-ideas|lluvia de ideas]] se proponen todas sin criticar; se critican al agrupar.
+  en: In [[lluvia-de-ideas|brainstorming]] all ideas are proposed without criticism; they are criticised
+    when grouping.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- observacion
+enunciado:
+  es: ¿Qué técnica conviene más para esto? Descubrir qué pasos repite la recepcionista sin darse cuenta.
+  en: Which technique suits this best? Discovering which steps the receptionist repeats without noticing.
+opciones:
+- texto:
+    es: La observación
+    en: Observation
+  correcta: true
+  porque:
+    es: Lo que el usuario ya no ve, se ve mirándolo trabajar.
+    en: What the user no longer notices is seen by watching them work.
+- texto:
+    es: Un cuestionario
+    en: A questionnaire
+  porque:
+    es: Sus preguntas cerradas no descubren requisitos nuevos.
+    en: Its closed questions do not uncover new requirements.
+- texto:
+    es: Un prototipo
+    en: A prototype
+  porque:
+    es: No hace falta imitar el producto para esto.
+    en: There is no need to imitate the product for this.
+- texto:
+    es: Una entrevista
+    en: An interview
+  porque:
+    es: Habla con pocas personas, una a una.
+    en: It talks to a few people, one at a time.
+pistas:
+- es: ¿Hay que hablar a fondo, preguntar a muchos, mirar, enseñar algo o repasar una lista?
+  en: Do you need to talk in depth, ask many, watch, show something or go through a list?
+explicacion:
+  es: 'Cada técnica de obtención sirve para algo: la [[entrevista|entrevista]] para hablar a fondo, el
+    [[cuestionario|cuestionario]] para afinar con mucha gente, la [[observacion|observación]] para lo
+    que nadie dice, el [[prototipo|prototipo]] para enseñar y comparar, la [[lista-de-comprobacion|lista
+    de comprobación]] para los no funcionales y la [[lluvia-de-ideas|lluvia de ideas]] para empezar.'
+  en: 'Each elicitation technique has its use: the [[entrevista|interview]] to talk in depth, the [[cuestionario|questionnaire]]
+    to refine with many people, [[observacion|observation]] for what nobody says, the [[prototipo|prototype]]
+    to show and compare, the [[lista-de-comprobacion|checklist]] for non-functional ones and [[lluvia-de-ideas|brainstorming]]
+    to get started.'

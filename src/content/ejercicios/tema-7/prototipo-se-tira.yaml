@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- prototipo
+enunciado:
+  es: ¿Qué distingue a un prototipo?
+  en: What sets a prototype apart?
+opciones:
+- texto:
+    es: No forma parte del producto final
+    en: It is not part of the final product
+  correcta: true
+  porque:
+    es: Cuando ha servido, se tira.
+    en: Once it has served, it is thrown away.
+- texto:
+    es: Es la primera versión del producto
+    en: It is the first version of the product
+  porque:
+    es: Eso sería una versión parcial.
+    en: That would be a partial version.
+- texto:
+    es: Tiene que hacerse con la tecnología final
+    en: It must use the final technology
+  porque:
+    es: Se hace con la más rápida.
+    en: It is made with the fastest one.
+- texto:
+    es: Solo lo ven los desarrolladores
+    en: Only developers see it
+  porque:
+    es: Se enseña a los usuarios.
+    en: It is shown to users.
+pistas:
+- es: ¿Qué pasa con él después?
+  en: What happens to it afterwards?
+explicacion:
+  es: Un [[prototipo|prototipo]] imita el producto y se tira cuando ha servido.
+  en: A [[prototipo|prototype]] imitates the product and is thrown away once it has served.

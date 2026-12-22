@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- prototipo
+enunciado:
+  es: El prototipo de la aplicación de reservas ha gustado tanto que el ayuntamiento pide entregarlo ya
+    como producto, "porque ya funciona". ¿Qué conviene responder?
+  en: The booking app prototype was liked so much that the council asks to deliver it as the product,
+    "because it already works". What should be answered?
+opciones:
+- texto:
+    es: Que sí, porque así se ahorra tiempo
+    en: Yes, because it saves time
+  porque:
+    es: Se pagaría luego al mantenerlo.
+    en: It would be paid for later in maintenance.
+- texto:
+    es: Que sí, si se prueba un poco más
+    en: Yes, if it is tested a bit more
+  porque:
+    es: El problema no es solo probarlo.
+    en: The problem is not just testing.
+- texto:
+    es: 'Que no: se hizo deprisa, sin pensar en mantenerlo'
+    en: 'No: it was made quickly, without thinking about maintenance'
+  correcta: true
+  porque:
+    es: Un prototipo se tira.
+    en: A prototype is thrown away.
+- texto:
+    es: Que sí, porque un prototipo es una versión parcial
+    en: Yes, because a prototype is a partial version
+  porque:
+    es: No lo es.
+    en: It is not.
+pistas:
+- es: ¿Con qué tecnología y con qué cuidado se hizo?
+  en: With what technology and care was it made?
+explicacion:
+  es: 'Un [[prototipo|prototipo]] se hace deprisa y con la tecnología más rápida: hay que resistir la
+    tentación de convertirlo en el producto.'
+  en: 'A [[prototipo|prototype]] is made quickly with the fastest technology: resist the temptation to
+    turn it into the product.'

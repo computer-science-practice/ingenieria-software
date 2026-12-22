@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dependencias-entre-requisitos
+enunciado:
+  es: ¿Para qué sirve apuntar las dependencias entre requisitos al obtenerlos?
+  en: What is the point of noting dependencies between requirements when eliciting them?
+opciones:
+- texto:
+    es: Para valorar, priorizar y elegir después
+    en: To value, prioritise and choose later
+  correcta: true
+  porque:
+    es: Cambian el coste, el valor y el orden.
+    en: They change cost, value and order.
+- texto:
+    es: Para decidir la tecnología
+    en: To decide the technology
+  porque:
+    es: No tienen que ver con la tecnología.
+    en: They have nothing to do with technology.
+- texto:
+    es: Para borrar los requisitos repetidos
+    en: To delete repeated requirements
+  porque:
+    es: No es su fin.
+    en: That is not their purpose.
+- texto:
+    es: Para saber quién pidió cada requisito
+    en: To know who asked for each requirement
+  porque:
+    es: Eso es otra cosa.
+    en: That is something else.
+pistas:
+- es: Lo siguiente, tras obtenerlos.
+  en: What comes next, after eliciting them.
+explicacion:
+  es: 'Las [[dependencias-entre-requisitos|dependencias]] cuentan al valorar, priorizar y elegir: un requisito
+    puede ir antes, costar menos o valer más por otro.'
+  en: '[[dependencias-entre-requisitos|Dependencies]] count when valuing, prioritising and choosing: one
+    requirement may go first, cost less or be worth more because of another.'

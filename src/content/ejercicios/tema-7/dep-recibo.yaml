@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dependencias-entre-requisitos
+enunciado:
+  es: ¿Qué relación hay entre estos dos requisitos? "Descargar el recibo de una reserva" y "pagar la reserva".
+  en: What is the relationship between these two requirements? "Download a booking receipt" and "pay for
+    the booking".
+opciones:
+- texto:
+    es: Uno necesita el otro
+    en: One needs the other
+  correcta: true
+  porque:
+    es: Sin pago no hay recibo que descargar.
+    en: Without payment there is no receipt to download.
+- texto:
+    es: Uno incluye al otro
+    en: One includes the other
+  porque:
+    es: Cumplir uno no cumple el otro.
+    en: Meeting one does not meet the other.
+- texto:
+    es: Uno cambia el coste del otro
+    en: One changes the cost of the other
+  porque:
+    es: No se habla de lo que cuesta hacerlo.
+    en: It is not about how much it costs to build.
+- texto:
+    es: Uno cambia el valor del otro
+    en: One changes the value of the other
+  porque:
+    es: No se habla de lo que vale para el usuario.
+    en: It is not about its value to the user.
+pistas:
+- es: ¿Uno no tiene sentido sin el otro? ¿Cumplir uno cumple el otro? ¿Cambia lo que cuesta, o lo que
+    vale?
+  en: Is one meaningless without the other? Does meeting one meet the other? Does it change the cost,
+    or the value?
+explicacion:
+  es: 'Las [[dependencias-entre-requisitos|dependencias entre requisitos]] son de cuatro tipos: uno necesita
+    otro, uno incluye a otro, uno cambia el coste o el valor de otro.'
+  en: '[[dependencias-entre-requisitos|Dependencies between requirements]] are of four types: one needs
+    another, one includes another, one changes the cost or value of another.'

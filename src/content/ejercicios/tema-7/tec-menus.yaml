@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- observacion
+enunciado:
+  es: ¿Qué técnica conviene más para esto? Ver cuántos menús abre la recepcionista para consultar las
+    reservas del día.
+  en: Which technique suits this best? Seeing how many menus the receptionist opens to check the day's
+    bookings.
+opciones:
+- texto:
+    es: La observación
+    en: Observation
+  correcta: true
+  porque:
+    es: 'Ella ya no se da cuenta: hay que mirarla.'
+    en: 'She no longer notices: you have to watch her.'
+- texto:
+    es: Una lluvia de ideas
+    en: A brainstorming session
+  porque:
+    es: Sirve para empezar a encontrar ideas, no para esto.
+    en: It helps to start finding ideas, not for this.
+- texto:
+    es: Una lista de comprobación
+    en: A checklist
+  porque:
+    es: Sirve sobre todo para no olvidar no funcionales.
+    en: It mainly helps not to forget non-functional ones.
+- texto:
+    es: Un cuestionario
+    en: A questionnaire
+  porque:
+    es: Sus preguntas cerradas no descubren requisitos nuevos.
+    en: Its closed questions do not uncover new requirements.
+pistas:
+- es: ¿Hay que hablar a fondo, preguntar a muchos, mirar, enseñar algo o repasar una lista?
+  en: Do you need to talk in depth, ask many, watch, show something or go through a list?
+explicacion:
+  es: 'Cada técnica de obtención sirve para algo: la [[entrevista|entrevista]] para hablar a fondo, el
+    [[cuestionario|cuestionario]] para afinar con mucha gente, la [[observacion|observación]] para lo
+    que nadie dice, el [[prototipo|prototipo]] para enseñar y comparar, la [[lista-de-comprobacion|lista
+    de comprobación]] para los no funcionales y la [[lluvia-de-ideas|lluvia de ideas]] para empezar.'
+  en: 'Each elicitation technique has its use: the [[entrevista|interview]] to talk in depth, the [[cuestionario|questionnaire]]
+    to refine with many people, [[observacion|observation]] for what nobody says, the [[prototipo|prototype]]
+    to show and compare, the [[lista-de-comprobacion|checklist]] for non-functional ones and [[lluvia-de-ideas|brainstorming]]
+    to get started.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- observacion
+enunciado:
+  es: ¿Para qué requisitos sirve sobre todo la observación?
+  en: Which requirements is observation mainly useful for?
+opciones:
+- texto:
+    es: De proceso
+    en: Process
+  porque:
+    es: No se trata de cómo se desarrolla.
+    en: It is not about how it is developed.
+- texto:
+    es: Legales
+    en: Legal
+  porque:
+    es: Las leyes no se observan mirando a los usuarios.
+    en: Laws are not observed by watching users.
+- texto:
+    es: De usabilidad
+    en: Usability
+  correcta: true
+  porque:
+    es: Se ve qué le cuesta al usuario.
+    en: You see what the user struggles with.
+- texto:
+    es: De rendimiento del servidor
+    en: Server performance
+  porque:
+    es: No se ve mirando a la gente.
+    en: It is not seen by watching people.
+pistas:
+- es: Lo que se ve mirando a alguien trabajar.
+  en: What you see by watching someone work.
+explicacion:
+  es: La [[observacion|observación]] descubre lo que los usuarios ya no dicen, sobre todo de usabilidad.
+  en: '[[observacion|Observation]] uncovers what users no longer mention, especially usability.'

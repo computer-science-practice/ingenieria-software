@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- rol-de-usuario
+- persona-ficticia
+enunciado:
+  es: En una aplicación para entregar trabajos en un instituto, "Lucía, 15 años, entrega desde el móvil
+    en el autobús y suele apurar hasta el último minuto". ¿Qué es cierto?
+  en: In an app for handing in school work, "Lucía, 15, submits from her phone on the bus and usually
+    leaves it to the last minute". What is true?
+opciones:
+- texto:
+    es: Es una parte interesada que no es usuaria
+    en: It is a non-user stakeholder
+  porque:
+    es: Usa la aplicación.
+    en: She uses the app.
+- texto:
+    es: Es un requisito funcional
+    en: It is a functional requirement
+  porque:
+    es: No dice qué hace el sistema.
+    en: It does not say what the system does.
+- texto:
+    es: Es una persona ficticia del rol alumno
+    en: It is a persona for the student role
+  correcta: true
+  porque:
+    es: Pone cara al rol.
+    en: It puts a face on the role.
+- texto:
+    es: Es un rol de usuario
+    en: It is a user role
+  porque:
+    es: El rol es el grupo, no una persona.
+    en: The role is the group, not a person.
+pistas:
+- es: ¿Tiene nombre propio?
+  en: Does she have a name?
+explicacion:
+  es: Una [[persona-ficticia|persona ficticia]] encarna un [[rol-de-usuario|rol]]; de ella salen preguntas
+    como "¿podrá Lucía entregar desde el autobús?".
+  en: A [[persona-ficticia|persona]] embodies a [[rol-de-usuario|role]]; questions like "can Lucía submit
+    from the bus?" come from her.

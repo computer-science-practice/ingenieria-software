@@ -1,0 +1,33 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lista-de-comprobacion
+- entrevista
+- observacion
+enunciado:
+  es: ¿Verdadero o falso? Las entrevistas y la observación encuentran sobre todo requisitos funcionales,
+    porque la gente describe lo que quiere hacer.
+  en: True or false? Interviews and observation mostly find functional requirements, because people describe
+    what they want to do.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué técnica se usa entonces para los no funcionales?
+  en: Which technique is then used for non-functional ones?
+explicacion:
+  es: Por eso se completan con [[lista-de-comprobacion|listas de comprobación]] para los no funcionales.
+    Ver también [[entrevista|entrevista]] y [[observacion|observación]].
+  en: That is why they are complemented with [[lista-de-comprobacion|checklists]] for non-functional ones.
+    See also [[entrevista|interview]] and [[observacion|observation]].

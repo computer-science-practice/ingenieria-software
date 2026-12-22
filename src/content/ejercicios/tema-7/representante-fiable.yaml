@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- representante-de-una-parte-interesada
+enunciado:
+  es: ¿Verdadero o falso? Un representante que conoce bien a la parte interesada es tan fiable como ella
+    misma.
+  en: True or false? A representative who knows the stakeholder well is as reliable as the stakeholder
+    itself.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Tiene el representante intereses propios?
+  en: Does the representative have interests of their own?
+explicacion:
+  es: 'Un [[representante-de-una-parte-interesada|representante]] nunca es tan fiable: puede conocerla
+    solo en parte y tiene sus propios intereses.'
+  en: 'A [[representante-de-una-parte-interesada|representative]] is never as reliable: they may only
+    partly know it and have their own interests.'

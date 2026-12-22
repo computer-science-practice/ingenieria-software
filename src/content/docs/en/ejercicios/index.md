@@ -20,3 +20,4 @@ checked instantly. Many are about a short case, a requirement or a UML diagram.
 ## Requirements
 
 6. [Requirements and stakeholders](tema-6/) · [exam](tema-6/examen/)
+7. [Eliciting requirements](tema-7/) · [exam](tema-7/examen/)

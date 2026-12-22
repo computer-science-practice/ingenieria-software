@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuestionario
+enunciado:
+  es: ¿Verdadero o falso? Un cuestionario sirve poco para descubrir requisitos nuevos, porque solo se
+    contesta lo que se pregunta.
+  en: True or false? A questionnaire is of little use for discovering new requirements, because only what
+    is asked gets answered.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Son abiertas o cerradas sus preguntas?
+  en: Are its questions open or closed?
+explicacion:
+  es: 'El [[cuestionario|cuestionario]] usa preguntas cerradas: sirve para afinar requisitos conocidos
+    con mucha gente, normalmente después de las entrevistas.'
+  en: 'The [[cuestionario|questionnaire]] uses closed questions: it refines known requirements with many
+    people, usually after interviews.'
