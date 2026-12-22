@@ -1,0 +1,13 @@
+nombre: { es: "Asociación en el modelo del dominio", en: "Association in the domain model" }
+tipo: definicion
+definicion:
+  es: "Una línea entre dos clases que dice que sus ejemplares pueden estar relacionados y que al sistema le interesa recordarlo. Puede llevar un nombre, que forme una frase con las dos clases (con una flecha que indica el sentido de lectura), nombres de rol y, siempre, la multiplicidad de cada extremo."
+  en: "A line between two classes saying that their instances can be related and that the system is interested in remembering it. It can have a name, which makes a sentence with the two classes (with an arrow showing the reading direction), role names and, always, the multiplicity of each end."
+ejemplo:
+  es: "Socio hace ▸ Reserva: cada reserva la hace un socio, y un socio puede hacer muchas."
+  en: "Member makes ▸ Booking: each booking is made by one member, and a member can make many."
+alias: { es: ["asociación", "asociaciones", "nombre de una asociación", "relación"], en: ["association", "associations", "association name", "relationship"] }
+relacionados: [multiplicidad-de-una-asociacion, nombre-de-rol, asociacion-o-atributo, { id: programacion-orientada-objetos/asociacion, nombre: { es: "Asociación", en: "Association" } }, { id: diseno-bases-datos/relacion, nombre: { es: "Relación entre entidades", en: "Relationship between entities" } }]
+errores:
+  - es: "Dibujar la navegabilidad (flechas en los extremos): en el modelo del dominio no se decide desde qué lado se recorre la asociación; eso es diseño."
+    en: "Drawing navigability (arrowheads on the ends): the domain model does not decide from which side the association is traversed; that is design."

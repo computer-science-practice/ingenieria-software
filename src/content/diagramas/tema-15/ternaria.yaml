@@ -1,0 +1,6 @@
+entidades:
+  socio: { nombre: Socio|Member, en: [0, 0], atributos: ["dni: Dni|idCard: IdCard"] }
+  pareja: { nombre: Pareja|Pair, en: [2, 0], atributos: ["nombre: String|name: String"] }
+  liga: { nombre: Liga|League, en: [1, 1], atributos: ["temporada: Nat|season: Nat"] }
+relaciones:
+  - { entre: [{ entidad: socio, m: "*" }, { entidad: pareja, m: "0..1" }, { entidad: liga, m: "*" }], en: [1, 0], nombre: juega|plays }

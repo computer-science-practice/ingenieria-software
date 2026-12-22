@@ -1,0 +1,6 @@
+entidades:
+  socio: { nombre: Socio|Member, en: [0, 0], atributos: ["dni: Dni|idCard: IdCard"] }
+  curso: { nombre: Curso|Course, en: [2, 0], atributos: ["nombre: String|name: String", "plazas: Nat|places: Nat"] }
+  inscripcion: { nombre: Inscripcion|Enrolment, en: [1, 1], atributos: ["fecha: Fecha|date: Date", "pagada: Boolean|paid: Boolean"] }
+relaciones:
+  - { de: socio, a: curso, m: ["*", "*"], asociativa: inscripcion }

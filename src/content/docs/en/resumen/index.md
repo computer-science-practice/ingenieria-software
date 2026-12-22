@@ -33,6 +33,6 @@ A condensed version of each topic, for revision.
 ## Domain model
 
 14. [From the problem statement to the classes](tema-14/)
-15. Associations
+15. [Associations](tema-15/)
 16. Inheritance in the domain
 17. Constraints and derived information

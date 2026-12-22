@@ -1,0 +1,13 @@
+nombre: { es: "Multiplicidad de una asociación", en: "Multiplicity of an association" }
+tipo: definicion
+definicion:
+  es: "En cada extremo de la asociación, cuántos ejemplares de esa clase puede tener asociados un ejemplar de la otra: 1, 0..1, *, 1..* u otro intervalo. Se lee desde el extremo contrario. En el modelo del dominio se escribe siempre, aunque UML suponga 1 si falta."
+  en: "At each end of the association, how many instances of that class an instance of the other can have associated: 1, 0..1, *, 1..* or another range. It is read from the opposite end. In the domain model it is always written, even though UML assumes 1 if it is missing."
+ejemplo:
+  es: "Polideportivo 1 —— 1..* Pista: cada polideportivo tiene al menos una pista; cada pista está en exactamente un polideportivo."
+  en: "SportsCentre 1 —— 1..* Court: each sports centre has at least one court; each court is in exactly one sports centre."
+alias: { es: ["multiplicidad", "cardinalidad", "uno a varios", "varios a varios"], en: ["multiplicity", "cardinality", "one to many", "many to many"] }
+relacionados: [asociacion-en-el-dominio, atributo-de-una-clase, { id: diseno-bases-datos/multiplicidad, nombre: { es: "Multiplicidad", en: "Multiplicity" } }, { id: diseno-bases-datos/leer-las-multiplicidades, nombre: { es: "Leer las multiplicidades", en: "Reading multiplicities" } }]
+errores:
+  - es: "Leer la multiplicidad desde su propio lado: el 1..* junto a Pista habla de cuántas pistas tiene un polideportivo, no de cuántos polideportivos tiene una pista."
+    en: "Reading the multiplicity from its own side: the 1..* next to Court is about how many courts a sports centre has, not how many sports centres a court has."

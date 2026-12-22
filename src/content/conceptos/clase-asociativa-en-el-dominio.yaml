@@ -1,0 +1,13 @@
+nombre: { es: "Clase asociativa en el modelo del dominio", en: "Association class in the domain model" }
+tipo: definicion
+definicion:
+  es: "Una clase unida con una línea discontinua a una asociación, para dar atributos (o asociaciones) a cada pareja de ejemplares relacionados. Siempre se puede sustituir por una clase normal con dos asociaciones, con multiplicidad 1 en los extremos de las clases originales y, junto a la nueva clase, las multiplicidades que tenía la asociación."
+  en: "A class joined by a dashed line to an association, to give attributes (or associations) to each pair of related instances. It can always be replaced by an ordinary class with two associations, with multiplicity 1 at the ends of the original classes and, next to the new class, the multiplicities the association had."
+ejemplo:
+  es: "Socio * —— * Curso con la clase asociativa Inscripcion (fecha, pagada), o Socio 1 —— * Inscripcion * —— 1 Curso."
+  en: "Member * —— * Course with the association class Enrolment (date, paid), or Member 1 —— * Enrolment * —— 1 Course."
+alias: { es: ["clase asociativa", "clase de asociación"], en: ["association class"] }
+relacionados: [asociacion-en-el-dominio, { id: programacion-orientada-objetos/clase-asociativa, nombre: { es: "Clase asociativa", en: "Association class" } }, { id: diseno-bases-datos/donde-poner-el-atributo, nombre: { es: "Dónde poner el dato de una relación", en: "Where to put the data of a relationship" } }]
+errores:
+  - es: "Poner en la clase asociativa un dato que es de una de las clases: si cada reserva es de una sola pista, la hora de la reserva es de Reserva, no de la pareja Reserva–Pista."
+    en: "Putting in the association class data that belongs to one of the classes: if each booking is for a single court, the booking time belongs to Booking, not to the Booking–Court pair."

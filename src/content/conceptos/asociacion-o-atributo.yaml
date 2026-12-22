@@ -1,0 +1,13 @@
+nombre: { es: "Asociación, no atributo", en: "Association, not attribute" }
+tipo: regla
+definicion:
+  es: "Para relacionar dos clases del dominio se usa siempre una asociación, nunca un atributo cuyo tipo sea la otra clase ni uno que guarde su identificador. Los dos extremos de una asociación son propiedades inversas, y el diagrama lo muestra; un atributo lo esconde."
+  en: "To relate two domain classes an association is always used, never an attribute whose type is the other class or one that stores its identifier. The two ends of an association are inverse properties, and the diagram shows it; an attribute hides it."
+ejemplo:
+  es: "Mal: Reserva con dniSocio: Dni o socio: Socio. Bien: una asociación entre Socio y Reserva."
+  en: "Wrong: Booking with memberIdCard: IdCard or member: Member. Right: an association between Member and Booking."
+alias: { es: ["clave foránea en el modelo", "atributo de tipo clase"], en: ["foreign key in the model", "class-typed attribute"] }
+relacionados: [asociacion-en-el-dominio, clase-o-atributo, { id: diseno-bases-datos/clave-foranea, nombre: { es: "Clave foránea", en: "Foreign key" } }]
+errores:
+  - es: "Copiar en el modelo del dominio las claves foráneas de una base de datos: son la forma de guardar una asociación en tablas, no parte del dominio."
+    en: "Copying a database's foreign keys into the domain model: they are the way of storing an association in tables, not part of the domain."

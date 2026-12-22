@@ -1,0 +1,203 @@
+---
+title: 'Topic 15. Associations'
+description: 'How domain classes are related: associations, multiplicities, roles, association classes, composition, order and ternary associations.'
+sidebar:
+  label: '15. Associations'
+  order: 15
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Topic 14's classes were unconnected: a booking did not know which court it was for or who had made it.
+This topic relates them. Much of what follows was seen, under other names, in the conceptual design of
+databases and in the associations of object-oriented programming; here we look at what changes when
+the diagram describes the domain.
+
+## Associations and multiplicities
+
+<Explica concepto="asociacion-en-el-dominio">
+
+An **association** is a line between two classes saying that their instances can be related and that
+the system is interested in remembering it. These are topic 14's classes, now associated:
+
+<Diagrama nombre="tema-15/reservas" />
+
+The association's **name** is optional. If given, a verb that makes a sentence with the two classes is
+best, with a triangle showing which way it is read: "Member makes ▸ Booking", "SportsCentre has ▸
+Court".
+
+The domain model does not draw [[programacion-orientada-objetos/navegabilidad|navigability]] (the
+arrowheads on the ends): from which side the association will be traversed is a design decision, not
+something about the sports centre.
+
+</Explica>
+
+<Explica concepto="multiplicidad-de-una-asociacion">
+
+At each end goes the **multiplicity**: how many instances of that class **one** instance of the other
+can have associated. The same notation as for topic 14's attributes is used. It is always read from
+the opposite end:
+
+- SportsCentre **1** —— **1..\*** Court: a sports centre has at least one court (the 1..\* is next to
+  Court) and a court is in exactly one sports centre (the 1, next to SportsCentre).
+- Member **1** —— **\*** Booking: a member can have any number of bookings, including none; a booking
+  belongs to exactly one member.
+
+UML assumes 1 if an end has no multiplicity, but in the domain model they are always written, so there
+is no doubt. Each number is a decision to be checked with the domain expert: can a sports centre exist
+without courts while it is being built? If the answer is yes, the 1..\* becomes \*.
+
+</Explica>
+
+## Roles
+
+<Explica concepto="nombre-de-rol">
+
+Each end of the association can have a **role name**: what, from one class, the associated instances
+of the other are called. If none is given, the class name in lower case is assumed: from Member, its
+bookings are called "bookings" (in the plural, because there are several); from Booking, its member is
+called "member".
+
+They can almost always be left out, but they are mandatory when there could be confusion. The clearest
+case is two associations between the same classes:
+
+<Diagrama nombre="tema-15/roles" />
+
+An employee works at a sports centre (their workplace, whose staff they are part of), and each sports
+centre has a manager. Without the roles, you could not tell which association is which.
+
+</Explica>
+
+<Explica concepto="asociacion-reflexiva">
+
+The other case where roles are needed is the **reflexive association**, that of a class with itself. In
+the diagram above, a member may have joined recommended by another, their sponsor, and each member can
+recommend many, those they sponsored. Without the roles, the line from Member to Member would not say
+who recommends whom.
+
+</Explica>
+
+<Explica concepto="asociacion-o-atributo">
+
+In UML, a class has **properties**: its attributes and the ends of its associations. The association
+between Member and Booking gives Booking a property `member` and Member a property `bookings`. The same
+could be written with attributes, `member: Member` in Booking and `bookings: Booking [*]` in Member,
+but it would be worse: it would not show that they are the same relationship seen from both sides.
+
+That is why there is a rule: **domain classes are related with associations, never with attributes**.
+The most typical mistake is made by those who come from databases and put in Booking an attribute
+`memberIdCard: IdCard`. It is a [[diseno-bases-datos/clave-foranea|foreign key]]: the way of storing an
+association in a table, which does not belong to the domain. In the domain model, only the line.
+
+</Explica>
+
+## Association classes
+
+<Explica concepto="clase-asociativa-en-el-dominio">
+
+Sometimes the relationship itself has data. A member can enrol in many courses, and a course has many
+members; for each enrolment, the date and whether it is paid matter. That data does not belong to the
+member (who has many enrolments) or to the course (which has many enrolled): it belongs to each
+member-course **pair**. It is captured with an **association class**, joined to the association by a
+dashed line:
+
+<Diagrama nombre="tema-15/asociativa" />
+
+Every association class can also be written as an ordinary class with two associations:
+
+<Diagrama nombre="tema-15/sin-asociativa" />
+
+The multiplicities are always transformed the same way: next to Member and next to Course, 1 (each
+enrolment is of one member and for one course); next to Enrolment, those the original association had
+(a member has \* enrolments, one per course). Some people prefer this second form, because it uses
+fewer symbols.
+
+You have to make sure the data really belongs to the pair. If each session of a course belongs to a
+single course, the session's time belongs to Session, not to an association class between Session and
+Course. The mistake appears above all when one of the ends has multiplicity 1.
+
+</Explica>
+
+## Composition and order
+
+<Explica concepto="composicion-en-el-dominio">
+
+Some associations are of **whole and part**. **Composition** is the strongest, and it is drawn with a
+black diamond next to the whole: each part belongs to a single whole at a time and does not exist
+without it, so if the whole disappears, so do its parts. A course's sessions are a good example:
+
+<Diagrama nombre="tema-15/cursos" />
+
+UML also has **aggregation**, with a white diamond: a whole-part relationship, but with no special
+rule, so it says nothing an ordinary association does not. That is why UML's own authors recommend not
+using it. Not every "has" is a composition: a sports centre has members, but the members are not parts
+of it and do not disappear if it closes.
+
+</Explica>
+
+<Explica concepto="orden-y-repeticion">
+
+By default, the instances associated with a given one form a **set**: they have no order and there can
+be no repeats. The members enrolled in a course are a set: "Ana and Luis" is the same as "Luis and
+Ana", and Ana cannot be enrolled twice in the same course.
+
+If order matters, `{ordered}` is added next to the multiplicity. In the diagram above, a course's
+waiting list (the waiting role) is ordered, because who comes first matters, and so are the course's
+sessions. To allow repeats there is `{nonunique}`, but in analysis it is almost never needed. The
+diagram also shows two associations between Member and Course with their roles: being enrolled and
+being on the waiting list are different relationships (to keep it simple, here without the Enrolment
+class).
+
+</Explica>
+
+## Ternary associations
+
+<Explica concepto="asociacion-ternaria-en-el-dominio">
+
+An association can join three classes or more. It is drawn with a diamond reached by all the lines, and
+the multiplicity of each end says how many instances of that class there are for **each pair** of the
+other two:
+
+<Diagrama nombre="tema-15/ternaria" />
+
+The 0..1 next to Pair says that, in each league, a member plays in at most one pair. Binary
+associations could not say it so directly. But ternary ones are hard to understand: what exactly does
+the \* next to Member mean? Not even experts always agree, and many tools do not support them. Since
+the domain model is there so that everyone understands the problem, they are best avoided, unless the
+whole team reads them well, and replaced by a class with three associations and a written constraint
+(topic 17).
+
+</Explica>
+
+## Finding the associations
+
+<Explica concepto="categorias-de-asociaciones">
+
+Associations are found like classes: by reading the statement (verbs tend to give them away: "books",
+"teaches", "belongs") and by going through a list of **typical pairs**:
+
+- a thing and its **description**: Court and Price;
+- a person and their **roles**: Resident and Member;
+- an event and **those who take part**: Booking and Member;
+- an event and its **lines**: Course and Session;
+- a **container** and its contents, or a **whole** and its parts: SportsCentre and Court;
+- two **related events**: Booking and Payment.
+
+Only those worth remembering are drawn. Two classes having something to do with each other is not
+enough: the system needs to know which instance goes with which.
+
+</Explica>
+
+## Practice
+
+1. Read aloud, in both directions: Course 1 —— 1..\* Session; Instructor 0..1 —— \* Course.
+2. Add multiplicities: an instructor can teach several courses, and each course is taught by a single
+   instructor; an instructor works at one or several sports centres, and each sports centre has at
+   least one instructor.
+3. What is wrong with Course having the attribute `instructorIdCard: IdCard`? How is it fixed?
+4. A member rates the courts they have played on, with a score from 1 to 5 and an optional comment, and
+   each member can only rate each court once. Draw (on paper) the model with an association class and
+   then without it.
+5. Composition or ordinary association? a) SportsCentre and Court. b) Course and Instructor. c) Booking
+   and Payment.

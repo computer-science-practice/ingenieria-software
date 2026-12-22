@@ -1,0 +1,10 @@
+nombre: { es: "Nombre de rol", en: "Role name" }
+tipo: definicion
+definicion:
+  es: "El nombre que recibe un extremo de la asociación: cómo se llama, desde una clase, el ejemplar o los ejemplares asociados de la otra. Si falta, se entiende el nombre de la clase en minúscula (en plural si son varios). Hay que ponerlo cuando puede haber confusión: dos asociaciones entre las mismas clases o una asociación reflexiva."
+  en: "The name given to an end of the association: what, from one class, the associated instance or instances of the other are called. If missing, the class name in lower case is assumed (in the plural if there are several). It must be given when there could be confusion: two associations between the same classes or a reflexive association."
+ejemplo:
+  es: "Entre Empleado y Polideportivo, plantilla / lugarDeTrabajo y responsable / dirige distinguen las dos asociaciones."
+  en: "Between Employee and SportsCentre, staff / workplace and manager / runs tell the two associations apart."
+alias: { es: ["rol", "roles", "papel", "extremo de asociación"], en: ["role", "roles", "association end"] }
+relacionados: [asociacion-en-el-dominio, asociacion-reflexiva, { id: diseno-bases-datos/papel-en-una-relacion, nombre: { es: "Papel en una relación", en: "Role in a relationship" } }]

@@ -1,0 +1,9 @@
+# Dos asociaciones entre las mismas clases y una reflexiva: los roles las distinguen.
+entidades:
+  empleado: { nombre: Empleado|Employee, en: [0, 0], atributos: ["nombre: String|name: String"] }
+  polideportivo: { nombre: Polideportivo|SportsCentre, en: [2, 0], atributos: ["nombre: String|name: String"] }
+  socio: { nombre: Socio|Member, en: [0, 1], atributos: ["dni: Dni|idCard: IdCard"] }
+relaciones:
+  - { de: empleado, a: polideportivo, m: ["*", "1"], roles: [plantilla|staff, lugarDeTrabajo|workplace] }
+  - { de: empleado, a: polideportivo, m: ["1", "0..1"], roles: [responsable|manager, dirige|runs] }
+  - { de: socio, a: socio, m: ["0..1", "*"], roles: [padrino|sponsor, apadrinados|sponsored] }

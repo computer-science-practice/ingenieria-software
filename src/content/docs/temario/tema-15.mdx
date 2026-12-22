@@ -1,0 +1,201 @@
+---
+title: 'Tema 15. Asociaciones'
+description: 'Cómo se relacionan las clases del dominio: asociaciones, multiplicidades, roles, clases asociativas, composición, orden y asociaciones ternarias.'
+sidebar:
+  label: '15. Asociaciones'
+  order: 15
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Las clases del tema 14 estaban sueltas: una reserva no sabía de qué pista era ni quién la había hecho.
+Este tema las relaciona. Mucho de lo que sigue se vio, con otros nombres, en el diseño conceptual de
+bases de datos y en las asociaciones de la programación orientada a objetos; aquí se ve qué cambia
+cuando el diagrama describe el dominio.
+
+## Asociaciones y multiplicidades
+
+<Explica concepto="asociacion-en-el-dominio">
+
+Una **asociación** es una línea entre dos clases que dice que sus ejemplares pueden estar
+relacionados y que al sistema le interesa recordarlo. Estas son las clases del tema 14, ya asociadas:
+
+<Diagrama nombre="tema-15/reservas" />
+
+El **nombre** de la asociación es opcional. Si se pone, es mejor un verbo que forme una frase con las
+dos clases, con un triángulo que indica en qué sentido se lee: "Socio hace ▸ Reserva", "Polideportivo
+tiene ▸ Pista".
+
+En el modelo del dominio no se dibuja la [[programacion-orientada-objetos/navegabilidad|navegabilidad]]
+(las flechas en los extremos): desde qué lado se recorrerá la asociación es una decisión de diseño, no
+algo del polideportivo.
+
+</Explica>
+
+<Explica concepto="multiplicidad-de-una-asociacion">
+
+En cada extremo va la **multiplicidad**: cuántos ejemplares de esa clase puede tener asociados **un**
+ejemplar de la otra. Se usa la misma notación que en los atributos del tema 14. Se lee siempre desde
+el extremo contrario:
+
+- Polideportivo **1** —— **1..\*** Pista: un polideportivo tiene al menos una pista (el 1..\* está
+  junto a Pista) y una pista está en exactamente un polideportivo (el 1, junto a Polideportivo).
+- Socio **1** —— **\*** Reserva: un socio puede tener cualquier número de reservas, también ninguna; una
+  reserva es de exactamente un socio.
+
+UML supone 1 si un extremo no lleva multiplicidad, pero en el modelo del dominio se escriben siempre,
+para que no haya dudas. Cada número es una decisión que hay que comprobar con el experto del dominio:
+¿puede existir un polideportivo sin pistas mientras se construye? Si la respuesta es sí, el 1..\* pasa
+a ser \*.
+
+</Explica>
+
+## Roles
+
+<Explica concepto="nombre-de-rol">
+
+Cada extremo de la asociación puede llevar un **nombre de rol**: cómo se llaman, desde una clase, los
+ejemplares asociados de la otra. Si no se pone, se entiende el nombre de la clase en minúscula: desde
+Socio, sus reservas se llaman "reservas" (en plural, porque son varias); desde Reserva, su socio se
+llama "socio".
+
+Casi siempre se pueden omitir, pero son obligatorios cuando puede haber confusión. El caso más claro
+son dos asociaciones entre las mismas clases:
+
+<Diagrama nombre="tema-15/roles" />
+
+Un empleado trabaja en un polideportivo (su lugarDeTrabajo, del que forma parte de la plantilla), y
+cada polideportivo tiene un responsable. Sin los roles, no se sabría qué asociación es cuál.
+
+</Explica>
+
+<Explica concepto="asociacion-reflexiva">
+
+El otro caso en que hacen falta roles es la **asociación reflexiva**, la de una clase consigo misma.
+En el diagrama de arriba, un socio puede haber entrado recomendado por otro, su padrino, y cada socio
+puede recomendar a muchos, sus apadrinados. Sin los roles, la línea de Socio a Socio no diría quién
+recomienda a quién.
+
+</Explica>
+
+<Explica concepto="asociacion-o-atributo">
+
+En UML, una clase tiene **propiedades**: sus atributos y los extremos de sus asociaciones. La
+asociación entre Socio y Reserva da a Reserva una propiedad `socio` y a Socio una propiedad `reservas`.
+Se podría escribir lo mismo con atributos, `socio: Socio` en Reserva y `reservas: Reserva [*]` en
+Socio, pero sería peor: no se vería que son la misma relación vista desde los dos lados.
+
+Por eso hay una regla: **las clases del dominio se relacionan con asociaciones, nunca con
+atributos**. El error más típico es el de quien viene de las bases de datos y pone en Reserva un
+atributo `dniSocio: Dni`. Es una [[diseno-bases-datos/clave-foranea|clave foránea]]: la forma de
+guardar una asociación en una tabla, que no pertenece al dominio. En el modelo del dominio, solo la
+línea.
+
+</Explica>
+
+## Clases asociativas
+
+<Explica concepto="clase-asociativa-en-el-dominio">
+
+A veces la relación misma tiene datos. Un socio puede inscribirse en muchos cursos, y un curso tiene
+muchos socios; de cada inscripción interesa la fecha y si está pagada. Esos datos no son del socio
+(tiene muchas inscripciones) ni del curso (tiene muchos inscritos): son de cada **pareja** socio-curso.
+Se recogen con una **clase asociativa**, unida a la asociación con una línea discontinua:
+
+<Diagrama nombre="tema-15/asociativa" />
+
+Toda clase asociativa se puede escribir también como una clase normal con dos asociaciones:
+
+<Diagrama nombre="tema-15/sin-asociativa" />
+
+Las multiplicidades se transforman siempre igual: junto a Socio y junto a Curso, 1 (cada inscripción
+es de un socio y de un curso); junto a Inscripcion, las que tenía la asociación original (un socio
+tiene \* inscripciones, una por curso). Hay quien prefiere esta segunda forma, porque usa menos
+símbolos.
+
+Hay que vigilar que el dato sea de verdad de la pareja. Si cada sesión de un curso es de un solo curso,
+la hora de la sesión es de Sesion, no de una clase asociativa entre Sesion y Curso. El error aparece
+sobre todo cuando uno de los extremos tiene multiplicidad 1.
+
+</Explica>
+
+## Composición y orden
+
+<Explica concepto="composicion-en-el-dominio">
+
+Algunas asociaciones son de **todo y parte**. La **composición** es la más fuerte, y se dibuja con un
+rombo negro junto al todo: cada parte pertenece a un solo todo a la vez y no existe sin él, así que si
+el todo desaparece, sus partes también. Las sesiones de un curso son un buen ejemplo:
+
+<Diagrama nombre="tema-15/cursos" />
+
+UML tiene también la **agregación**, con rombo blanco: una relación de todo y parte, pero sin ninguna
+regla especial, así que no dice nada que no diga una asociación normal. Por eso los propios autores de
+UML recomiendan no usarla. No todo "tiene" es una composición: un polideportivo tiene socios, pero los
+socios no son partes suyas ni desaparecen si cierra.
+
+</Explica>
+
+<Explica concepto="orden-y-repeticion">
+
+Por defecto, los ejemplares asociados a uno dado forman un **conjunto**: no tienen orden ni puede haber
+repetidos. Los inscritos en un curso son un conjunto: da igual decir "Ana y Luis" que "Luis y Ana", y
+Ana no puede estar inscrita dos veces en el mismo curso.
+
+Si el orden importa, se añade `{ordered}` junto a la multiplicidad. En el diagrama de arriba, la lista
+de espera de un curso (el rol enEspera) está ordenada, porque importa quién va primero, y también las
+sesiones del curso. Para permitir repetidos existe `{nonunique}`, pero en el análisis casi nunca hace
+falta. El diagrama muestra además dos asociaciones entre Socio y Curso con sus roles: estar inscrito y
+estar en espera son relaciones distintas (para simplificar, aquí sin la clase Inscripcion).
+
+</Explica>
+
+## Asociaciones ternarias
+
+<Explica concepto="asociacion-ternaria-en-el-dominio">
+
+Una asociación puede unir tres clases o más. Se dibuja con un rombo al que llegan todas las líneas, y la
+multiplicidad de cada extremo dice cuántos ejemplares de esa clase hay para **cada pareja** de las
+otras dos:
+
+<Diagrama nombre="tema-15/ternaria" />
+
+El 0..1 junto a Pareja dice que, en cada liga, un socio juega como mucho en una pareja. Con
+asociaciones binarias no se podría decir así de directamente. Pero las ternarias se entienden mal:
+¿qué quiere decir exactamente el \* junto a Socio? Ni los expertos se ponen siempre de acuerdo, y
+muchas herramientas no las admiten. Como el modelo del dominio sirve para que todos entiendan el
+problema, es mejor evitarlas, salvo que todo el equipo las lea bien, y sustituirlas por una clase con
+tres asociaciones y una restricción escrita (tema 17).
+
+</Explica>
+
+## Encontrar las asociaciones
+
+<Explica concepto="categorias-de-asociaciones">
+
+Las asociaciones se encuentran como las clases: leyendo el enunciado (los verbos suelen delatarlas:
+"reserva", "da", "pertenece") y repasando una lista de **parejas típicas**:
+
+- una cosa y su **descripción**: Pista y Tarifa;
+- una persona y sus **papeles**: Vecino y Socio;
+- un hecho y **quienes participan**: Reserva y Socio;
+- un hecho y sus **líneas**: Curso y Sesion;
+- un **contenedor** y su contenido, o un **todo** y sus partes: Polideportivo y Pista;
+- dos **hechos relacionados**: Reserva y Pago.
+
+Solo se dibujan las que interesa recordar. Que dos clases tengan algo que ver no basta: hace falta que
+el sistema necesite saber qué ejemplar va con cuál.
+
+</Explica>
+
+## Para practicar
+
+1. Lee en voz alta, en las dos direcciones: Curso 1 —— 1..\* Sesion; Monitor 0..1 —— \* Curso.
+2. Pon multiplicidades: un monitor puede dar varios cursos, y cada curso lo da un único monitor; un
+   monitor trabaja en uno o varios polideportivos, y cada polideportivo tiene al menos un monitor.
+3. ¿Qué tiene de malo que Curso tenga el atributo `dniMonitor: Dni`? ¿Cómo se arregla?
+4. Un socio valora las pistas en las que ha jugado, con una puntuación del 1 al 5 y un comentario
+   opcional, y cada socio solo puede valorar una vez cada pista. Dibuja (en papel) el modelo con una
+   clase asociativa y después sin ella.
+5. ¿Composición o asociación normal? a) Polideportivo y Pista. b) Curso y Monitor. c) Reserva y Pago.

@@ -1,0 +1,10 @@
+nombre: { es: "Asociación ternaria en el modelo del dominio", en: "Ternary association in the domain model" }
+tipo: definicion
+definicion:
+  es: "Una asociación entre tres clases, dibujada con un rombo al que llegan las tres líneas. La multiplicidad de cada extremo dice cuántos ejemplares de esa clase hay para cada pareja de las otras dos. Expresa algunas restricciones que con binarias no se ven, pero se entiende mal; en el análisis conviene evitarla salvo que todos la lean bien."
+  en: "An association between three classes, drawn with a diamond reached by the three lines. The multiplicity of each end says how many instances of that class there are for each pair of the other two. It expresses some constraints binary ones do not show, but it is hard to understand; in analysis it is best avoided unless everyone reads it well."
+ejemplo:
+  es: "Socio, Pareja y Liga: el 0..1 junto a Pareja dice que, en cada liga, un socio juega como mucho en una pareja."
+  en: "Member, Pair and League: the 0..1 next to Pair says that, in each league, a member plays in at most one pair."
+alias: { es: ["ternaria", "asociación n-aria"], en: ["ternary", "n-ary association"] }
+relacionados: [multiplicidad-de-una-asociacion, clase-asociativa-en-el-dominio, { id: diseno-bases-datos/relacion-ternaria, nombre: { es: "Relación ternaria", en: "Ternary relationship" } }, { id: diseno-bases-datos/ternaria-o-binarias, nombre: { es: "¿Ternaria o binarias?", en: "Ternary or binary?" } }]

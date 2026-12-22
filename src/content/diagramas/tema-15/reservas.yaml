@@ -1,0 +1,10 @@
+# Las clases del tema 14, ya asociadas.
+entidades:
+  polideportivo: { nombre: Polideportivo|SportsCentre, en: [0, 0], atributos: ["nombre: String|name: String", "direccion: Direccion|address: Address"] }
+  pista: { nombre: Pista|Court, en: [1, 0], atributos: ["numero: Nat|number: Nat", "deporte: Deporte|sport: Sport", "cubierta: Boolean|indoor: Boolean"] }
+  socio: { nombre: Socio|Member, en: [0, 1], atributos: ["dni: Dni|idCard: IdCard", "nombre: String|name: String"] }
+  reserva: { nombre: Reserva|Booking, en: [1, 1], atributos: ["dia: Fecha|day: Date", "horaInicio: Hora|startTime: Time", "importe: Importe|amount: Amount"] }
+relaciones:
+  - { de: polideportivo, a: pista, m: ["1", "1..*"], nombre: tiene ▸|has ▸ }
+  - { de: socio, a: reserva, m: ["1", "*"], nombre: hace ▸|makes ▸ }
+  - { de: reserva, a: pista, m: ["*", "1"], nombre: es de ▸|is for ▸, codo: v }

@@ -1,0 +1,13 @@
+nombre: { es: "Composición en el modelo del dominio", en: "Composition in the domain model" }
+tipo: definicion
+definicion:
+  es: "Una asociación todo-parte fuerte, con un rombo negro junto al todo: cada parte pertenece a un solo todo a la vez y no existe sin él; si el todo desaparece, sus partes también. La agregación, con rombo blanco, es una relación todo-parte sin ninguna regla especial, y se recomienda no usarla."
+  en: "A strong whole-part association, with a black diamond next to the whole: each part belongs to a single whole at a time and does not exist without it; if the whole disappears, so do its parts. Aggregation, with a white diamond, is a whole-part relationship with no special rule, and it is recommended not to use it."
+ejemplo:
+  es: "Curso ◆—— Sesion: las sesiones son de un único curso, y si el curso se borra, sus sesiones también."
+  en: "Course ◆—— Session: the sessions belong to a single course, and if the course is deleted, so are its sessions."
+alias: { es: ["composición", "agregación", "todo-parte", "rombo negro"], en: ["composition", "aggregation", "whole-part", "black diamond"] }
+relacionados: [asociacion-en-el-dominio, orden-y-repeticion, { id: programacion-orientada-objetos/composicion, nombre: { es: "Composición", en: "Composition" } }, { id: diseno-bases-datos/composicion, nombre: { es: "Composición", en: "Composition" } }]
+errores:
+  - es: "Usar la composición para cualquier \"tiene\": un polideportivo tiene socios, pero los socios no son partes suyas ni desaparecen con él."
+    en: "Using composition for any \"has\": a sports centre has members, but members are not parts of it and do not disappear with it."

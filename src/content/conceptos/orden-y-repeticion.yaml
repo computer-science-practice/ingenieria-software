@@ -1,0 +1,10 @@
+nombre: { es: "Orden y repetición en una asociación", en: "Order and repetition in an association" }
+tipo: definicion
+definicion:
+  es: "Por defecto, los ejemplares asociados a uno dado forman un conjunto: sin orden y sin repetidos. Si el orden importa, se añade {ordered} junto a la multiplicidad; si un mismo ejemplar puede aparecer varias veces, {nonunique}, algo que en el análisis casi nunca hace falta."
+  en: "By default, the instances associated with a given one form a set: unordered and without repeats. If order matters, {ordered} is added next to the multiplicity; if the same instance can appear several times, {nonunique}, which is almost never needed in analysis."
+ejemplo:
+  es: "La lista de espera de un curso: Socio * {ordered}, porque importa quién va primero. Los inscritos, en cambio, no tienen orden."
+  en: "A course's waiting list: Member * {ordered}, because who comes first matters. The enrolled members, on the other hand, have no order."
+alias: { es: ["{ordered}", "{nonunique}", "asociación ordenada", "conjunto"], en: ["{ordered}", "{nonunique}", "ordered association", "set"] }
+relacionados: [multiplicidad-de-una-asociacion, { id: diseno-bases-datos/restriccion-de-orden, nombre: { es: "Relación ordenada", en: "Ordered relationship" } }, { id: diseno-bases-datos/una-vez-por-pareja, nombre: { es: "Una vez por pareja", en: "Once per pair" } }, { id: programacion-orientada-objetos/lista-en-una-asociacion, nombre: { es: "Lista en una asociación", en: "List in an association" } }]

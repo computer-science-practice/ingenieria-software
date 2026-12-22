@@ -1,0 +1,10 @@
+nombre: { es: "Asociación reflexiva", en: "Reflexive association" }
+tipo: definicion
+definicion:
+  es: "Una asociación de una clase consigo misma: relaciona ejemplares de la misma clase. Necesita nombres de rol en los dos extremos, porque si no, no se sabe quién es quién."
+  en: "An association of a class with itself: it relates instances of the same class. It needs role names at both ends, because otherwise you cannot tell who is who."
+ejemplo:
+  es: "Socio padrino 0..1 —— * apadrinados Socio: un socio puede haber entrado recomendado por otro, que puede recomendar a muchos."
+  en: "Member sponsor 0..1 —— * sponsored Member: a member may have joined recommended by another, who can recommend many."
+alias: { es: ["asociación recursiva", "reflexiva"], en: ["recursive association", "self-association"] }
+relacionados: [nombre-de-rol, { id: diseno-bases-datos/relacion-reflexiva, nombre: { es: "Relación reflexiva", en: "Reflexive relationship" } }]

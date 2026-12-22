@@ -1,0 +1,10 @@
+nombre: { es: "Categorías de asociaciones", en: "Categories of association" }
+tipo: definicion
+definicion:
+  es: "Parejas de clases que suelen estar asociadas y que se repasan para encontrar asociaciones olvidadas: una cosa y su descripción, una persona y sus papeles, un hecho y quienes participan en él, un hecho y sus líneas, una línea y lo que describe, un contenedor y su contenido, un todo y sus partes, un hecho y otro hecho relacionado."
+  en: "Pairs of classes that are often associated and that are gone through to find forgotten associations: a thing and its description, a person and their roles, an event and those who take part in it, an event and its lines, a line and what it describes, a container and its contents, a whole and its parts, an event and another related event."
+ejemplo:
+  es: "Reserva y Pago son dos hechos relacionados: cada pago corresponde a una reserva."
+  en: "Booking and Payment are two related events: each payment corresponds to a booking."
+alias: { es: ["identificar asociaciones", "lista de categorías de asociación"], en: ["finding associations", "association category list"] }
+relacionados: [categorias-de-clases, asociacion-en-el-dominio]

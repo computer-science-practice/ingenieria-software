@@ -1,0 +1,9 @@
+# Composición, orden y dos asociaciones distintas entre Curso y Socio.
+entidades:
+  curso: { nombre: Curso|Course, en: [1, 0], atributos: ["nombre: String|name: String", "plazas: Nat|places: Nat"] }
+  sesion: { nombre: Sesion|Session, en: [2, 0], atributos: ["dia: Fecha|day: Date", "hora: Hora|time: Time"] }
+  socio: { nombre: Socio|Member, en: [0, 0], atributos: ["dni: Dni|idCard: IdCard"] }
+relaciones:
+  - { de: curso, a: sesion, m: ["1", "1..* {ordered}"], tipo: composicion }
+  - { de: socio, a: curso, m: ["*", "*"], roles: [inscritos|enrolled, cursos|courses] }
+  - { de: socio, a: curso, m: ["* {ordered}", "*"], roles: [enEspera|waiting, esperas|waitingFor] }

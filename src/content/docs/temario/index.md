@@ -33,6 +33,6 @@ Explicación completa de cada tema de la asignatura. Los temas se publican uno a
 ## Modelo del dominio
 
 14. [Del enunciado a las clases](tema-14/)
-15. Asociaciones
+15. [Asociaciones](tema-15/)
 16. Herencia en el dominio
 17. Restricciones e información derivada
