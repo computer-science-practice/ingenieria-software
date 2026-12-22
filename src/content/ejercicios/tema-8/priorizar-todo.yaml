@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- priorizar-requisitos
+enunciado:
+  es: Se pregunta a cada parte interesada "¿este requisito es importante?", uno por uno, y todos responden
+    que sí. ¿Qué falla?
+  en: Each stakeholder is asked "is this requirement important?", one by one, and they all say yes. What
+    is wrong?
+opciones:
+- texto:
+    es: Se ha preguntado a demasiada gente
+    en: Too many people were asked
+  porque:
+    es: El problema es la pregunta.
+    en: The problem is the question.
+- texto:
+    es: Habría que haber estimado el coste antes
+    en: Cost should have been estimated first
+  porque:
+    es: No es lo que falla.
+    en: That is not what is wrong.
+- texto:
+    es: La pregunta no obliga a elegir
+    en: The question does not force a choice
+  correcta: true
+  porque:
+    es: A nadie le gusta renunciar a nada.
+    en: Nobody likes to give anything up.
+- texto:
+    es: Los requisitos son todos imprescindibles
+    en: The requirements are all essential
+  porque:
+    es: Casi nunca lo son.
+    en: They almost never are.
+pistas:
+- es: Si todo es importante, nada lo es.
+  en: If everything is important, nothing is.
+explicacion:
+  es: Para [[priorizar-requisitos|priorizar]] se usan técnicas que obligan a elegir, como los cien puntos
+    o MoSCoW.
+  en: To [[priorizar-requisitos|prioritise]] techniques that force choices are used, like the hundred
+    points or MoSCoW.

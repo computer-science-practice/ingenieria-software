@@ -21,3 +21,4 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 
 6. [Requisitos y partes interesadas](tema-6/) · [examen](tema-6/examen/)
 7. [Cómo se obtienen los requisitos](tema-7/) · [examen](tema-7/examen/)
+8. [Valorar, priorizar y elegir](tema-8/) · [examen](tema-8/examen/)

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparacion-y-triangulacion
+enunciado:
+  es: '"Anular una reserva" se parece a "cambiar la hora de una reserva", que vale 3 puntos, así que se
+    le dan 3. ¿Qué técnica es?'
+  en: '"Cancel a booking" resembles "change a booking''s time", worth 3 points, so it is given 3. Which
+    technique is it?'
+opciones:
+- texto:
+    es: Comparación
+    en: Comparison
+  correcta: true
+  porque:
+    es: Se busca uno parecido ya estimado.
+    en: A similar one already estimated is sought.
+- texto:
+    es: MoSCoW
+    en: MoSCoW
+  porque:
+    es: MoSCoW prioriza, no estima.
+    en: MoSCoW prioritises, it does not estimate.
+- texto:
+    es: Reparto de cien puntos
+    en: Hundred-point method
+  porque:
+    es: Ese reparto prioriza.
+    en: That method prioritises.
+- texto:
+    es: Planning poker
+    en: Planning poker
+  porque:
+    es: No hay cartas ni grupo.
+    en: There are no cards or group.
+pistas:
+- es: Se mira un requisito parecido.
+  en: A similar requirement is looked at.
+explicacion:
+  es: La [[comparacion-y-triangulacion|comparación]] da a un requisito un valor parecido al de otro ya
+    estimado.
+  en: '[[comparacion-y-triangulacion|Comparison]] gives a requirement a value similar to another already
+    estimated.'

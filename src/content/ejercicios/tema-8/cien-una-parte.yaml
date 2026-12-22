@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Dos partes interesadas reparten cien puntos cada una. Los vecinos dan 40 a lista de espera, 50 a
+    pagar con tarjeta, 10 a informes de uso; la recepción da 30 a lista de espera, 0 a pagar con tarjeta,
+    70 a informes de uso. ¿Qué requisito ha subido sobre todo gracias a una sola parte interesada?
+  en: Two stakeholders each share out a hundred points. Residents give 40 to waiting list, 50 to pay by
+    card, 10 to usage reports; the front desk gives 30 to waiting list, 0 to pay by card, 70 to usage
+    reports. Which requirement has risen mainly thanks to a single stakeholder?
+opciones:
+- texto:
+    es: Informes de uso
+    en: Usage reports
+  correcta: true
+  porque:
+    es: Casi todos sus puntos vienen de una sola parte.
+    en: Almost all its points come from a single stakeholder.
+- texto:
+    es: Lista de espera
+    en: Waiting list
+  porque:
+    es: Sus puntos vienen repartidos.
+    en: Its points come from several stakeholders.
+- texto:
+    es: Pagar con tarjeta
+    en: Pay by card
+  porque:
+    es: Sus puntos vienen repartidos.
+    en: Its points come from several stakeholders.
+pistas:
+- es: Mira de dónde vienen los puntos de cada uno, no solo el total.
+  en: Look at where each one's points come from, not only the total.
+explicacion:
+  es: 'Totales: lista de espera, 70; pagar con tarjeta, 50; informes de uso, 80. El [[reparto-de-cien-puntos|reparto
+    de cien puntos]] suma los puntos de todos: suben los requisitos muy importantes para alguien y los
+    que importan algo a muchos.'
+  en: 'Totals: waiting list, 70; pay by card, 50; usage reports, 80. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- retorno-de-la-inversion
+enunciado:
+  es: Una aplicación cuesta 60.000 € y ahorra 25.000 € al año. ¿En cuántos años se recupera lo invertido?
+  en: An app costs €60.000 and saves €25.000 a year. In how many years is the investment recovered?
+respuestas:
+  es:
+  - 2,4
+  - '2.4'
+  - 2,4 años
+  - 2.4 años
+  en:
+  - 2,4
+  - '2.4'
+  - 2,4 years
+  - 2.4 years
+pistas:
+- es: Divide lo invertido entre lo que se ahorra cada año.
+  en: Divide the investment by the yearly saving.
+explicacion:
+  es: 60.000 / 25.000 = 2,4 años. Ver [[retorno-de-la-inversion|retorno de la inversión]].
+  en: 60.000 / 25.000 = 2,4 years. See [[retorno-de-la-inversion|return on investment]].

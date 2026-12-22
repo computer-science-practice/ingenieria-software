@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: En la primera iteración, un equipo terminó requisitos por valor de 30 puntos y gastó 210 horas.
+    Quedan 120 puntos. ¿Cuántas horas harán falta para el resto?
+  en: In the first iteration, a team finished requirements worth 30 points and spent 210 hours. 120 points
+    remain. How many hours will the rest need?
+respuestas:
+  es:
+  - '840'
+  - 840 horas
+  en:
+  - '840'
+  - 840 hours
+pistas:
+- es: Primero, cuántas horas cuesta un punto.
+  en: First, how many hours one point costs.
+explicacion:
+  es: Cada punto cuesta 210 / 30 = 7 horas; los 120 que quedan, 120 · 7 = 840 horas. Medir cuánto cuesta
+    un punto es lo que hace útiles las [[unidades-de-estimacion|unidades ficticias]].
+  en: Each point costs 210 / 30 = 7 hours; the 120 remaining, 120 · 7 = 840 hours. Measuring what a point
+    costs is what makes [[unidades-de-estimacion|fictitious units]] useful.

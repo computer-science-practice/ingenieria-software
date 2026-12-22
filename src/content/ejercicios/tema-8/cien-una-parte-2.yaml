@@ -1,0 +1,51 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Tres partes interesadas reparten cien puntos cada una. Los vecinos dan 40 a pagar con el móvil,
+    30 a lista de espera, 10 a informes de uso, 20 a aviso de lluvia; la recepción da 20 a pagar con el
+    móvil, 50 a lista de espera, 10 a informes de uso, 20 a aviso de lluvia; la coordinadora da 0 a pagar
+    con el móvil, 10 a lista de espera, 80 a informes de uso, 10 a aviso de lluvia. ¿Qué requisito ha
+    subido sobre todo gracias a una sola parte interesada?
+  en: Three stakeholders each share out a hundred points. Residents give 40 to mobile payment, 30 to waiting
+    list, 10 to usage reports, 20 to rain warning; the front desk gives 20 to mobile payment, 50 to waiting
+    list, 10 to usage reports, 20 to rain warning; the coordinator gives 0 to mobile payment, 10 to waiting
+    list, 80 to usage reports, 10 to rain warning. Which requirement has risen mainly thanks to a single
+    stakeholder?
+opciones:
+- texto:
+    es: Aviso de lluvia
+    en: Rain warning
+  porque:
+    es: Sus puntos vienen repartidos.
+    en: Its points come from several stakeholders.
+- texto:
+    es: Informes de uso
+    en: Usage reports
+  correcta: true
+  porque:
+    es: Casi todos sus puntos vienen de una sola parte.
+    en: Almost all its points come from a single stakeholder.
+- texto:
+    es: Pagar con el móvil
+    en: Mobile payment
+  porque:
+    es: Sus puntos vienen repartidos.
+    en: Its points come from several stakeholders.
+- texto:
+    es: Lista de espera
+    en: Waiting list
+  porque:
+    es: Sus puntos vienen repartidos.
+    en: Its points come from several stakeholders.
+pistas:
+- es: Mira de dónde vienen los puntos de cada uno, no solo el total.
+  en: Look at where each one's points come from, not only the total.
+explicacion:
+  es: 'Totales: pagar con el móvil, 60; lista de espera, 90; informes de uso, 100; aviso de lluvia, 50.
+    El [[reparto-de-cien-puntos|reparto de cien puntos]] suma los puntos de todos: suben los requisitos
+    muy importantes para alguien y los que importan algo a muchos.'
+  en: 'Totals: mobile payment, 60; waiting list, 90; usage reports, 100; rain warning, 50. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: ¿Qué ventaja tienen las unidades reales, como horas, sobre los puntos?
+  en: What advantage do real units, such as hours, have over points?
+opciones:
+- texto:
+    es: Obligan a medir lo que cuesta cada punto
+    en: They force measuring what each point costs
+  porque:
+    es: Eso es de los puntos.
+    en: That belongs to points.
+- texto:
+    es: No hace falta recalcularlas nunca
+    en: They never need recalculating
+  porque:
+    es: Tampoco es cierto.
+    en: That is not true either.
+- texto:
+    es: Se pueden comparar entre equipos sin problema
+    en: They can be compared between teams freely
+  porque:
+    es: No es lo que dice el tema.
+    en: That is not what the topic says.
+- texto:
+    es: Se entienden enseguida
+    en: They are understood straight away
+  correcta: true
+  porque:
+    es: Dan idea de cuánta gente y tiempo hace falta.
+    en: They give an idea of how many people and how much time are needed.
+pistas:
+- es: 2.000 horas, ¿qué te dicen?
+  en: '2.000 hours: what do they tell you?'
+explicacion:
+  es: Las [[unidades-de-estimacion|unidades reales]] se entienden enseguida; los puntos obligan a medir
+    y facilitan recalcular.
+  en: '[[unidades-de-estimacion|Real units]] are understood straight away; points force measuring and
+    make recalculation easy.'

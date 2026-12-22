@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Tres partes interesadas reparten cien puntos cada una. Los vecinos dan 40 a aviso de lluvia, 10
+    a mapa de pistas, 50 a pagar con tarjeta, 0 a informes de uso; la recepción da 20 a aviso de lluvia,
+    20 a mapa de pistas, 20 a pagar con tarjeta, 40 a informes de uso; la coordinadora da 10 a aviso de
+    lluvia, 0 a mapa de pistas, 40 a pagar con tarjeta, 50 a informes de uso. ¿Qué requisito queda primero?
+  en: Three stakeholders each share out a hundred points. Residents give 40 to rain warning, 10 to court
+    map, 50 to pay by card, 0 to usage reports; the front desk gives 20 to rain warning, 20 to court map,
+    20 to pay by card, 40 to usage reports; the coordinator gives 10 to rain warning, 0 to court map,
+    40 to pay by card, 50 to usage reports. Which requirement comes first?
+opciones:
+- texto:
+    es: Aviso de lluvia
+    en: Rain warning
+  porque:
+    es: Suma 70.
+    en: It adds up to 70.
+- texto:
+    es: Mapa de pistas
+    en: Court map
+  porque:
+    es: Suma 30.
+    en: It adds up to 30.
+- texto:
+    es: Pagar con tarjeta
+    en: Pay by card
+  correcta: true
+  porque:
+    es: Suma 110, más que ninguno.
+    en: It adds up to 110, more than any other.
+- texto:
+    es: Informes de uso
+    en: Usage reports
+  porque:
+    es: Suma 90.
+    en: It adds up to 90.
+pistas:
+- es: Suma los puntos de cada requisito.
+  en: Add up each requirement's points.
+explicacion:
+  es: 'Totales: aviso de lluvia, 70; mapa de pistas, 30; pagar con tarjeta, 110; informes de uso, 90.
+    El [[reparto-de-cien-puntos|reparto de cien puntos]] suma los puntos de todos: suben los requisitos
+    muy importantes para alguien y los que importan algo a muchos.'
+  en: 'Totals: rain warning, 70; court map, 30; pay by card, 110; usage reports, 90. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

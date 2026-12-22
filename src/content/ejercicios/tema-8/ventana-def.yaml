@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- ventana-de-mercado
+enunciado:
+  es: ¿Qué es la ventana de mercado?
+  en: What is the market window?
+opciones:
+- texto:
+    es: El precio máximo que se puede cobrar
+    en: The maximum price that can be charged
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: La pantalla principal de la aplicación
+    en: The app's main screen
+  porque:
+    es: No es eso.
+    en: That is not it.
+- texto:
+    es: El tiempo durante el que el producto interesa
+    en: The time during which the product is of interest
+  correcta: true
+  porque:
+    es: Lo novedoso hoy puede no interesar en dos años.
+    en: What is new today may not interest anyone in two years.
+- texto:
+    es: Quién podría querer el producto
+    en: Who might want the product
+  porque:
+    es: Eso es el mercado potencial.
+    en: That is the potential market.
+pistas:
+- es: Una ventana se cierra.
+  en: A window closes.
+explicacion:
+  es: La [[ventana-de-mercado|ventana de mercado]] es el tiempo durante el que el producto interesa.
+  en: The [[ventana-de-mercado|market window]] is the time during which the product is of interest.

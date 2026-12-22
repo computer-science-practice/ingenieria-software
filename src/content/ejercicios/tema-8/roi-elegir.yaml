@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- retorno-de-la-inversion
+- priorizar-requisitos
+enunciado:
+  es: Dos requisitos cuestan lo mismo y tienen la misma prioridad. Uno ahorra 2.000 € al mes desde el
+    primer día; el otro, más llamativo, no ahorra nada medible. ¿Por cuál conviene empezar?
+  en: Two requirements cost the same and have the same priority. One saves €2.000 a month from day one;
+    the other, flashier, saves nothing measurable. Which should come first?
+opciones:
+- texto:
+    es: Por el más llamativo
+    en: The flashier one
+  porque:
+    es: Lo llamativo no se justifica con números.
+    en: Flashiness is not justified by numbers.
+- texto:
+    es: Por ninguno hasta hacer un planning poker
+    en: Neither until a planning poker is played
+  porque:
+    es: El coste ya se sabe.
+    en: The cost is already known.
+- texto:
+    es: Por el que ahorra desde el primer día
+    en: The one that saves from day one
+  correcta: true
+  porque:
+    es: Recupera antes lo invertido.
+    en: It recovers the investment sooner.
+- texto:
+    es: 'Da igual: tienen la misma prioridad'
+    en: 'It does not matter: same priority'
+  porque:
+    es: El ROI desempata.
+    en: ROI breaks the tie.
+pistas:
+- es: A igualdad de lo demás, ¿qué mira el ROI?
+  en: All else equal, what does ROI look at?
+explicacion:
+  es: A igualdad de lo demás, conviene empezar por lo que antes recupera la inversión ([[retorno-de-la-inversion|ROI]]),
+    aunque [[priorizar-requisitos|priorizar]] parezca decir otra cosa.
+  en: All else equal, start with what recovers the investment soonest ([[retorno-de-la-inversion|ROI]]),
+    even if [[priorizar-requisitos|prioritising]] seems to say otherwise.

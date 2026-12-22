@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: ¿Verdadero o falso? Se pueden comparar los puntos de un equipo con los puntos de otro equipo distinto.
+  en: True or false? One team's points can be compared with another team's points.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué es un punto en sí mismo?
+  en: What is a point in itself?
+explicacion:
+  es: 'Un punto solo es relativo dentro de un equipo: no se mezclan [[unidades-de-estimacion|unidades]]
+    ni se comparan los puntos de dos equipos.'
+  en: 'A point is only relative within a team: [[unidades-de-estimacion|units]] are not mixed and two
+    teams'' points are not compared.'

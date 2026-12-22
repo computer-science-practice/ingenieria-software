@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: En un reparto de cien puntos, la coordinadora no da ningún punto a los informes de uso, que le importan
+    mucho, porque "seguro que otros ya los votan". ¿Qué riesgo de la técnica es?
+  en: In a hundred-point allocation, the coordinator gives no points to usage reports, which matter a
+    lot to her, because "surely others will vote for them". Which risk of the technique is this?
+opciones:
+- texto:
+    es: Que un grupo pequeño quede abajo
+    en: A small group ending up low
+  porque:
+    es: No es el caso.
+    en: That is not the case.
+- texto:
+    es: Que se haga la media
+    en: Averaging
+  porque:
+    es: No se hace media.
+    en: No average is taken.
+- texto:
+    es: Que la suma no dé cien
+    en: The sum not reaching a hundred
+  porque:
+    es: La suma es la misma.
+    en: The sum is the same.
+- texto:
+    es: Votar con estrategia
+    en: Strategic voting
+  correcta: true
+  porque:
+    es: No pone puntos a lo que le importa.
+    en: She gives no points to what matters to her.
+pistas:
+- es: ¿Dice lo que de verdad le importa?
+  en: Is she saying what really matters to her?
+explicacion:
+  es: 'El [[reparto-de-cien-puntos|reparto de cien puntos]] tiene dos riesgos: dejar abajo lo que importa
+    a un grupo pequeño y el voto con estrategia.'
+  en: 'The [[reparto-de-cien-puntos|hundred-point method]] has two risks: leaving low what matters to
+    a small group, and strategic voting.'

@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Dos partes interesadas reparten cien puntos cada una. Los vecinos dan 50 a lista de espera, 30 a
+    pagar con tarjeta, 20 a aviso de lluvia; la recepción da 20 a lista de espera, 20 a pagar con tarjeta,
+    60 a aviso de lluvia. ¿Cuántos puntos suma el requisito "lista de espera"?
+  en: Two stakeholders each share out a hundred points. Residents give 50 to waiting list, 30 to pay by
+    card, 20 to rain warning; the front desk gives 20 to waiting list, 20 to pay by card, 60 to rain warning.
+    How many points does the "waiting list" requirement add up to?
+respuestas:
+  es:
+  - '70'
+  en:
+  - '70'
+pistas:
+- es: Suma lo que le da cada parte interesada.
+  en: Add what each stakeholder gives it.
+explicacion:
+  es: 'Totales: lista de espera, 70; pagar con tarjeta, 50; aviso de lluvia, 80. El [[reparto-de-cien-puntos|reparto
+    de cien puntos]] suma los puntos de todos: suben los requisitos muy importantes para alguien y los
+    que importan algo a muchos.'
+  en: 'Totals: waiting list, 70; pay by card, 50; rain warning, 80. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

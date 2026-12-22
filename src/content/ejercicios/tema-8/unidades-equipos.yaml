@@ -1,0 +1,40 @@
+tipo: test
+dificultad: alta
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: El equipo A hace 30 puntos por iteración y el equipo B, 60. ¿Qué se puede concluir?
+  en: Team A does 30 points per iteration and team B, 60. What can be concluded?
+opciones:
+- texto:
+    es: Que conviene pasar gente de A a B
+    en: That people should move from A to B
+  porque:
+    es: No hay base para decidirlo.
+    en: There is no basis to decide.
+- texto:
+    es: Que A estima peor que B
+    en: That A estimates worse than B
+  porque:
+    es: No se puede saber así.
+    en: It cannot be known this way.
+- texto:
+    es: Que B trabaja el doble que A
+    en: That B works twice as hard as A
+  porque:
+    es: Sus puntos no se pueden comparar.
+    en: Their points cannot be compared.
+- texto:
+    es: Nada, sin saber lo que vale cada punto
+    en: Nothing, without knowing each point's worth
+  correcta: true
+  porque:
+    es: Los puntos solo son relativos dentro de cada equipo.
+    en: Points are only relative within each team.
+pistas:
+- es: ¿Qué es un punto en sí mismo?
+  en: What is a point in itself?
+explicacion:
+  es: 'No se pueden mezclar [[unidades-de-estimacion|unidades]]: los puntos de dos equipos distintos no
+    se comparan.'
+  en: '[[unidades-de-estimacion|Units]] cannot be mixed: two different teams'' points are not compared.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ventana-de-mercado
+enunciado:
+  es: Si la aplicación de reservas solo está en castellano, ¿qué se limita?
+  en: If the booking app is only in Spanish, what is limited?
+opciones:
+- texto:
+    es: Las cartas del planning poker
+    en: The planning poker cards
+  porque:
+    es: No tiene que ver.
+    en: It has nothing to do with it.
+- texto:
+    es: El mercado potencial
+    en: The potential market
+  correcta: true
+  porque:
+    es: No se venderá a ayuntamientos de otros países.
+    en: It will not sell to councils in other countries.
+- texto:
+    es: El retorno de la inversión del primer año
+    en: First-year return on investment
+  porque:
+    es: No es lo que se limita directamente.
+    en: That is not what is directly limited.
+- texto:
+    es: La ventana de mercado
+    en: The market window
+  porque:
+    es: La ventana es el tiempo.
+    en: The window is time.
+pistas:
+- es: ¿Quién podría comprarla?
+  en: Who could buy it?
+explicacion:
+  es: El mercado potencial es quién podría quererlo; la [[ventana-de-mercado|ventana]], cuánto tiempo
+    interesa.
+  en: The potential market is who might want it; the [[ventana-de-mercado|window]], how long it is of
+    interest.

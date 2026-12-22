@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- planning-poker
+enunciado:
+  es: ¿Cuál de estas series se parece a la de las cartas del planning poker?
+  en: Which of these series resembles the planning poker cards?
+opciones:
+- texto:
+    es: 1, 2, 3, 4, 5, 6, 7, 8, 9
+    en: 1, 2, 3, 4, 5, 6, 7, 8, 9
+  porque:
+    es: Los números grandes no están tan juntos.
+    en: Large numbers are not so close together.
+- texto:
+    es: 1, 2, 4, 8, 16, 32, 64
+    en: 1, 2, 4, 8, 16, 32, 64
+  porque:
+    es: No es la serie habitual.
+    en: It is not the usual series.
+- texto:
+    es: 1, 2, 3, 5, 8, 13, 20, 40, 100
+    en: 1, 2, 3, 5, 8, 13, 20, 40, 100
+  correcta: true
+  porque:
+    es: Recuerda a la de Fibonacci.
+    en: It resembles Fibonacci's.
+- texto:
+    es: 10, 20, 30, 40, 50, 60, 70
+    en: 10, 20, 30, 40, 50, 60, 70
+  porque:
+    es: No reflejan que lo grande es menos preciso.
+    en: They do not reflect that large is less precise.
+pistas:
+- es: Cuanto más grande, más separadas.
+  en: The bigger, the further apart.
+explicacion:
+  es: Las cartas del [[planning-poker|planning poker]] se separan más cuanto más grandes, porque una estimación
+    grande es menos precisa.
+  en: '[[planning-poker|Planning poker]] cards are further apart the larger they are, because a large
+    estimate is less precise.'

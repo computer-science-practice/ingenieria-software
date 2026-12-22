@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valorar-un-requisito
+enunciado:
+  es: ¿Qué es valorar un requisito?
+  en: What is valuing a requirement?
+opciones:
+- texto:
+    es: Medir cuánto vale para el cliente
+    en: Measuring how much it is worth to the client
+  porque:
+    es: 'Eso no se mide: se prioriza.'
+    en: 'That is not measured: it is prioritised.'
+- texto:
+    es: Decidir si es imprescindible
+    en: Deciding whether it is essential
+  porque:
+    es: Eso es priorizar.
+    en: That is prioritising.
+- texto:
+    es: Comprobar que el sistema lo cumple
+    en: Checking the system meets it
+  porque:
+    es: Eso es verificar.
+    en: That is verifying.
+- texto:
+    es: Estimar cuánto costará hacerlo
+    en: Estimating how much it will cost to build
+  correcta: true
+  porque:
+    es: Su valor para el cliente se prioriza aparte.
+    en: Its value to the client is prioritised separately.
+pistas:
+- es: Valorar es del lado del coste.
+  en: Valuing is on the cost side.
+explicacion:
+  es: '[[valorar-un-requisito|Valorar]] es estimar el coste; el valor para el cliente se trata al priorizar.'
+  en: '[[valorar-un-requisito|Valuing]] is estimating cost; value to the client is handled when prioritising.'

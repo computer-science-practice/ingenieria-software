@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- moscow
+enunciado:
+  es: ¿En qué grupo de MoSCoW va este requisito? En la primera entrega, "reservar desde el reloj", que
+    se ha decidido dejar para más adelante.
+  en: Which MoSCoW group does this requirement go in? In the first delivery, "book from a smartwatch",
+    which has been put off for later.
+opciones:
+- texto:
+    es: Must have
+    en: Must have
+  porque:
+    es: Sin él no merece la pena entregar.
+    en: Without it delivery is not worthwhile.
+- texto:
+    es: Won't have
+    en: Won't have
+  correcta: true
+  porque:
+    es: Se ha decidido que esta vez no entra.
+    en: It has been decided it does not go in this time.
+- texto:
+    es: Should have
+    en: Should have
+  porque:
+    es: Importante, pero se puede entregar sin él.
+    en: Important, but delivery is possible without it.
+- texto:
+    es: Could have
+    en: Could have
+  porque:
+    es: Estaría bien si da tiempo.
+    en: Nice if there is time.
+pistas:
+- es: ¿Se puede entregar sin él? ¿Importa mucho o solo estaría bien?
+  en: Can it be delivered without it? Does it matter a lot or would it just be nice?
+explicacion:
+  es: '[[moscow|MoSCoW]] clasifica en Must, Should, Could y Won''t, y obliga a decir de antemano qué se
+    deja fuera.'
+  en: '[[moscow|MoSCoW]] sorts into Must, Should, Could and Won''t, and forces saying in advance what
+    is left out.'

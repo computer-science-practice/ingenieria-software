@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- planning-poker
+enunciado:
+  es: En un planning poker para "pagar con tarjeta" salen 2, 3, 3 y 13. ¿Por qué no se arregla poniendo
+    5, cerca de la media?
+  en: In planning poker for "pay by card" 2, 3, 3 and 13 come out. Why is it not fixed by putting 5, near
+    the average?
+opciones:
+- texto:
+    es: Porque 5 no es una carta de la serie
+    en: Because 5 is not a card in the series
+  porque:
+    es: Sí lo es.
+    en: It is.
+- texto:
+    es: Porque vienen de suposiciones distintas
+    en: Because they come from different assumptions
+  correcta: true
+  porque:
+    es: Hay que descubrir cuál es la buena.
+    en: The right one must be found.
+- texto:
+    es: Porque el 13 no cuenta
+    en: Because the 13 does not count
+  porque:
+    es: Puede ser el que tiene razón.
+    en: It may be the right one.
+- texto:
+    es: Porque la media siempre sale baja
+    en: Because the average always comes out low
+  porque:
+    es: No es la razón.
+    en: That is not the reason.
+pistas:
+- es: Quien puso 13 sabía algo del banco.
+  en: Whoever put 13 knew something about the bank.
+explicacion:
+  es: 'En el [[planning-poker|planning poker]] no se hace la media: un 2 y un 13 vienen de suposiciones
+    distintas, y hay que aclararlas.'
+  en: 'In [[planning-poker|planning poker]] no average is taken: a 2 and a 13 come from different assumptions,
+    which must be cleared up.'

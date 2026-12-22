@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- planning-poker
+enunciado:
+  es: En un planning poker salen 3, 5, 5 y 20. ¿Qué se hace a continuación?
+  en: In planning poker 3, 5, 5 and 20 come out. What is done next?
+opciones:
+- texto:
+    es: Se descarta el 20 por exagerado
+    en: Discard the 20 as exaggerated
+  porque:
+    es: Quizá sabe algo que los demás no.
+    en: They may know something the others do not.
+- texto:
+    es: Se pone 8, más o menos la media
+    en: Put 8, roughly the average
+  porque:
+    es: No se hace la media.
+    en: No average is taken.
+- texto:
+    es: Se pone 5, que es lo que más se repite
+    en: Put 5, the most repeated
+  porque:
+    es: No se decide por mayoría sin hablar.
+    en: It is not decided by majority without discussion.
+- texto:
+    es: Los del 3 y el 20 explican y se repite
+    en: The 3 and the 20 explain and it is repeated
+  correcta: true
+  porque:
+    es: Así se descubre qué suposición es buena.
+    en: That reveals which assumption is right.
+pistas:
+- es: ¿Quién tiene que hablar?
+  en: Who has to speak?
+explicacion:
+  es: En el [[planning-poker|planning poker]], si no hay acuerdo, explican los extremos y se repite la
+    votación.
+  en: In [[planning-poker|planning poker]], if there is no agreement, the extremes explain and the vote
+    is repeated.

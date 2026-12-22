@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- seleccionar-requisitos
+enunciado:
+  es: Un requisito usa una tecnología que nadie del equipo conoce. ¿Cuándo conviene hacerlo?
+  en: A requirement uses a technology nobody on the team knows. When is it best done?
+opciones:
+- texto:
+    es: Cuando lo diga el reparto de cien puntos
+    en: When the hundred-point method says so
+  porque:
+    es: El riesgo también cuenta.
+    en: Risk counts too.
+- texto:
+    es: 'Nunca: hay que quitarlo'
+    en: 'Never: it must be removed'
+  porque:
+    es: Puede ser valioso.
+    en: It may be valuable.
+- texto:
+    es: Al final, cuando el equipo sepa más
+    en: At the end, when the team knows more
+  porque:
+    es: El riesgo no desaparece esperando.
+    en: The risk does not disappear by waiting.
+- texto:
+    es: 'Pronto: si resulta imposible, mejor saberlo pronto'
+    en: 'Early: if it proves impossible, better to know early'
+  correcta: true
+  porque:
+    es: El riesgo no desaparece esperando.
+    en: The risk does not disappear by waiting.
+pistas:
+- es: ¿Desaparece el riesgo con el tiempo?
+  en: Does the risk go away with time?
+explicacion:
+  es: 'Al [[seleccionar-requisitos|seleccionar]] cuentan también los riesgos: lo técnico y desconocido
+    conviene hacerlo pronto.'
+  en: 'When [[seleccionar-requisitos|selecting]] risks count too: unknown technical work is best done
+    early.'

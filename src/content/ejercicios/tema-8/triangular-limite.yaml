@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparacion-y-triangulacion
+enunciado:
+  es: ¿Cuál es el límite de la comparación y la triangulación?
+  en: What is the limit of comparison and triangulation?
+opciones:
+- texto:
+    es: Solo sirven con horas, no con puntos
+    en: They only work with hours, not points
+  porque:
+    es: Son útiles sobre todo con puntos.
+    en: They are especially useful with points.
+- texto:
+    es: En el primer requisito no hay con qué comparar
+    en: For the first requirement there is nothing to compare with
+  correcta: true
+  porque:
+    es: Necesitan estimaciones anteriores.
+    en: They need earlier estimates.
+- texto:
+    es: Hacen falta al menos diez personas
+    en: At least ten people are needed
+  porque:
+    es: No es una técnica de grupo.
+    en: It is not a group technique.
+- texto:
+    es: Dan siempre estimaciones muy altas
+    en: They always give very high estimates
+  porque:
+    es: No es así.
+    en: That is not so.
+pistas:
+- es: ¿Qué necesitan para funcionar?
+  en: What do they need to work?
+explicacion:
+  es: La [[comparacion-y-triangulacion|comparación y la triangulación]] necesitan estimaciones anteriores.
+  en: '[[comparacion-y-triangulacion|Comparison and triangulation]] need earlier estimates.'

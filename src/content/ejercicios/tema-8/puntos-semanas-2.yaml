@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: En la primera iteración, un equipo terminó requisitos por valor de 45 puntos y gastó 270 horas.
+    Quedan 180 puntos, y el equipo tiene 3 personas que dedican 24 horas por semana cada una. ¿Cuántas
+    semanas llevará el resto, aproximadamente?
+  en: In the first iteration, a team finished requirements worth 45 points and spent 270 hours. 180 points
+    remain, and the team has 3 people who each give 24 hours a week. About how many weeks will the rest
+    take?
+respuestas:
+  es:
+  - '15'
+  - 15 semanas
+  en:
+  - '15'
+  - 15 weeks
+pistas:
+- es: Horas por punto, horas que quedan y horas por semana del equipo.
+  en: Hours per point, hours remaining and the team's hours per week.
+explicacion:
+  es: 'Cada punto cuesta 270 / 45 = 6 horas; quedan 180 · 6 = 1.080 horas; el equipo hace 3 · 24 = 72
+    horas por semana: 1.080 / 72 = 15 semanas. Medir cuánto cuesta un punto es lo que hace útiles las
+    [[unidades-de-estimacion|unidades ficticias]].'
+  en: 'Each point costs 270 / 45 = 6 hours; 180 · 6 = 1.080 hours remain; the team does 3 · 24 = 72 hours
+    a week: 1.080 / 72 = 15 weeks. Measuring what a point costs is what makes [[unidades-de-estimacion|fictitious
+    units]] useful.'

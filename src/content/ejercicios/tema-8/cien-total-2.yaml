@@ -1,0 +1,26 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Dos partes interesadas reparten cien puntos cada una. Los vecinos dan 30 a mapa de pistas, 70 a
+    pagar con el móvil, 0 a informes de uso; la recepción da 10 a mapa de pistas, 30 a pagar con el móvil,
+    60 a informes de uso. ¿Cuántos puntos suma el requisito "pagar con el móvil"?
+  en: Two stakeholders each share out a hundred points. Residents give 30 to court map, 70 to mobile payment,
+    0 to usage reports; the front desk gives 10 to court map, 30 to mobile payment, 60 to usage reports.
+    How many points does the "mobile payment" requirement add up to?
+respuestas:
+  es:
+  - '100'
+  en:
+  - '100'
+pistas:
+- es: Suma lo que le da cada parte interesada.
+  en: Add what each stakeholder gives it.
+explicacion:
+  es: 'Totales: mapa de pistas, 40; pagar con el móvil, 100; informes de uso, 60. El [[reparto-de-cien-puntos|reparto
+    de cien puntos]] suma los puntos de todos: suben los requisitos muy importantes para alguien y los
+    que importan algo a muchos.'
+  en: 'Totals: court map, 40; mobile payment, 100; usage reports, 60. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

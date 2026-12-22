@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccionar-requisitos
+- dependencias-entre-requisitos
+enunciado:
+  es: Con 20 puntos, entran "pagar con tarjeta" (8), "lista de espera" (5) y "mapa de pistas" (3), y sobran
+    4. "Aviso de lluvia" (8) no cabe. ¿Qué es cierto?
+  en: With 20 points, "pay by card" (8), "waiting list" (5) and "court map" (3) go in, and 4 are left.
+    "Rain warning" (8) does not fit. What is true?
+opciones:
+- texto:
+    es: El aviso entra igual, porque solo se pasa en 1 punto
+    en: The warning goes in anyway, as it only exceeds by 1 point
+  porque:
+    es: 16 + 8 = 24, se pasa en 4.
+    en: 16 + 8 = 24, it exceeds by 4.
+- texto:
+    es: 'No hay otra opción: el aviso no entra nunca'
+    en: 'There is no other option: the warning never goes in'
+  porque:
+    es: Se puede sacar uno elegido para hacerle sitio.
+    en: A chosen one can be removed to make room.
+- texto:
+    es: Hay que quitar el pago con tarjeta, que es el más caro
+    en: Payment must be removed, as it is the most expensive
+  porque:
+    es: Es el más prioritario.
+    en: It is the highest priority.
+- texto:
+    es: Quitando el mapa y la lista cabría el aviso; depende de cuánto valgan
+    en: Removing the map and the list, the warning would fit; it depends on their value
+  correcta: true
+  porque:
+    es: Saltar o sacar son las dos opciones.
+    en: Skipping or removing are the two options.
+pistas:
+- es: 8 + 5 + 3 = 16. ¿Qué habría que quitar para meter 8?
+  en: 8 + 5 + 3 = 16. What would have to go to fit 8?
+explicacion:
+  es: Al [[seleccionar-requisitos|seleccionar]], si uno no cabe, se salta o se saca otro para hacerle
+    sitio; también hay que mirar las [[dependencias-entre-requisitos|dependencias]].
+  en: When [[seleccionar-requisitos|selecting]], if one does not fit, skip it or remove another to make
+    room; [[dependencias-entre-requisitos|dependencies]] must also be checked.

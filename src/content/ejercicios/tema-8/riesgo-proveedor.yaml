@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- seleccionar-requisitos
+enunciado:
+  es: Un requisito depende de una pieza que un proveedor va a entregar tarde. ¿Qué conviene?
+  en: A requirement depends on a part a supplier will deliver late. What is advisable?
+opciones:
+- texto:
+    es: Hacerlo con una pieza inventada y cambiarla luego
+    en: Do it with a made-up part and swap it later
+  porque:
+    es: No es lo que propone el tema.
+    en: That is not what the topic proposes.
+- texto:
+    es: Quitarlo de la lista para siempre
+    en: Remove it from the list for good
+  porque:
+    es: Solo hay que esperar.
+    en: One just has to wait.
+- texto:
+    es: Hacerlo cuanto antes, como cualquier riesgo
+    en: Do it as soon as possible, like any risk
+  porque:
+    es: Sin la pieza no se puede hacer.
+    en: Without the part it cannot be done.
+- texto:
+    es: Dejarlo para más adelante, cuando la haya entregado
+    en: Leave it for later, once it has been delivered
+  correcta: true
+  porque:
+    es: Este riesgo sí se reduce esperando.
+    en: This risk does shrink by waiting.
+pistas:
+- es: ¿Desaparece este riesgo con el tiempo?
+  en: Does this risk disappear with time?
+explicacion:
+  es: 'Al [[seleccionar-requisitos|seleccionar]], no todos los riesgos se tratan igual: uno técnico va
+    pronto; uno que depende de un proveedor puede esperar.'
+  en: 'When [[seleccionar-requisitos|selecting]], not all risks are handled alike: a technical one goes
+    early; one depending on a supplier can wait.'

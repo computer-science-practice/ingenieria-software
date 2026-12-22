@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Tres partes interesadas reparten cien puntos cada una. Los vecinos dan 60 a pagar con tarjeta, 0
+    a informes de uso, 40 a aviso de lluvia; la recepción da 30 a pagar con tarjeta, 50 a informes de
+    uso, 20 a aviso de lluvia; la coordinadora da 10 a pagar con tarjeta, 80 a informes de uso, 10 a aviso
+    de lluvia. ¿Cuántos puntos suma el requisito "informes de uso"?
+  en: Three stakeholders each share out a hundred points. Residents give 60 to pay by card, 0 to usage
+    reports, 40 to rain warning; the front desk gives 30 to pay by card, 50 to usage reports, 20 to rain
+    warning; the coordinator gives 10 to pay by card, 80 to usage reports, 10 to rain warning. How many
+    points does the "usage reports" requirement add up to?
+respuestas:
+  es:
+  - '130'
+  en:
+  - '130'
+pistas:
+- es: Suma lo que le da cada parte interesada.
+  en: Add what each stakeholder gives it.
+explicacion:
+  es: 'Totales: pagar con tarjeta, 100; informes de uso, 130; aviso de lluvia, 70. El [[reparto-de-cien-puntos|reparto
+    de cien puntos]] suma los puntos de todos: suben los requisitos muy importantes para alguien y los
+    que importan algo a muchos.'
+  en: 'Totals: pay by card, 100; usage reports, 130; rain warning, 70. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- reparto-de-cien-puntos
+enunciado:
+  es: Dos partes interesadas reparten cien puntos cada una. Los vecinos dan 50 a lista de espera, 40 a
+    pagar con tarjeta, 10 a informes de uso; la recepción da 10 a lista de espera, 50 a pagar con tarjeta,
+    40 a informes de uso. ¿Qué requisito queda primero?
+  en: Two stakeholders each share out a hundred points. Residents give 50 to waiting list, 40 to pay by
+    card, 10 to usage reports; the front desk gives 10 to waiting list, 50 to pay by card, 40 to usage
+    reports. Which requirement comes first?
+opciones:
+- texto:
+    es: Informes de uso
+    en: Usage reports
+  porque:
+    es: Suma 50.
+    en: It adds up to 50.
+- texto:
+    es: Lista de espera
+    en: Waiting list
+  porque:
+    es: Suma 60.
+    en: It adds up to 60.
+- texto:
+    es: Pagar con tarjeta
+    en: Pay by card
+  correcta: true
+  porque:
+    es: Suma 90, más que ninguno.
+    en: It adds up to 90, more than any other.
+pistas:
+- es: Suma los puntos de cada requisito.
+  en: Add up each requirement's points.
+explicacion:
+  es: 'Totales: lista de espera, 60; pagar con tarjeta, 90; informes de uso, 50. El [[reparto-de-cien-puntos|reparto
+    de cien puntos]] suma los puntos de todos: suben los requisitos muy importantes para alguien y los
+    que importan algo a muchos.'
+  en: 'Totals: waiting list, 60; pay by card, 90; usage reports, 50. The [[reparto-de-cien-puntos|hundred-point
+    method]] adds up everyone''s points: requirements very important to someone rise, as do those that
+    matter somewhat to many.'

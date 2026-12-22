@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: Tras varias iteraciones, cada punto pasa a costar 7 horas en vez de 6. ¿Qué hay que hacer con el
+    plan?
+  en: After several iterations, each point now costs 7 hours instead of 6. What must be done with the
+    plan?
+opciones:
+- texto:
+    es: Volver a estimar todos los requisitos
+    en: Re-estimate all requirements
+  porque:
+    es: Es justo lo que los puntos evitan.
+    en: It is exactly what points avoid.
+- texto:
+    es: 'Nada: la cifra no cambia el plan'
+    en: 'Nothing: the figure does not change the plan'
+  porque:
+    es: Sí cambia las horas que quedan.
+    en: It does change the hours left.
+- texto:
+    es: Cambiar esa cifra y recalcular
+    en: Change that figure and recalculate
+  correcta: true
+  porque:
+    es: No hay que reestimar los requisitos uno a uno.
+    en: There is no need to re-estimate requirements one by one.
+- texto:
+    es: Pasar todas las estimaciones a horas
+    en: Convert all estimates to hours
+  porque:
+    es: No hace falta.
+    en: There is no need.
+pistas:
+- es: ¿Qué ventaja tienen los puntos?
+  en: What advantage do points have?
+explicacion:
+  es: Con [[unidades-de-estimacion|puntos]], basta cambiar las horas por punto para recalcular el plan.
+  en: With [[unidades-de-estimacion|points]], changing the hours per point is enough to recalculate the
+    plan.

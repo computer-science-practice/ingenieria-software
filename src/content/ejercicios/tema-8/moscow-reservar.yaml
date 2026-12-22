@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- moscow
+enunciado:
+  es: ¿En qué grupo de MoSCoW va este requisito? En la primera entrega de la aplicación de reservas, "reservar
+    una pista".
+  en: Which MoSCoW group does this requirement go in? In the booking app's first delivery, "book a court".
+opciones:
+- texto:
+    es: Could have
+    en: Could have
+  porque:
+    es: Estaría bien si da tiempo.
+    en: Nice if there is time.
+- texto:
+    es: Won't have
+    en: Won't have
+  porque:
+    es: Esta vez no.
+    en: Not this time.
+- texto:
+    es: Should have
+    en: Should have
+  porque:
+    es: Importante, pero se puede entregar sin él.
+    en: Important, but delivery is possible without it.
+- texto:
+    es: Must have
+    en: Must have
+  correcta: true
+  porque:
+    es: Sin reservar, la aplicación no sirve para nada.
+    en: Without booking, the app is useless.
+pistas:
+- es: ¿Se puede entregar sin él? ¿Importa mucho o solo estaría bien?
+  en: Can it be delivered without it? Does it matter a lot or would it just be nice?
+explicacion:
+  es: '[[moscow|MoSCoW]] clasifica en Must, Should, Could y Won''t, y obliga a decir de antemano qué se
+    deja fuera.'
+  en: '[[moscow|MoSCoW]] sorts into Must, Should, Could and Won''t, and forces saying in advance what
+    is left out.'

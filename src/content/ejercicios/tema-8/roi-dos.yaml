@@ -1,0 +1,33 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- retorno-de-la-inversion
+enunciado:
+  es: Una aplicación cuesta 30.000 € y ahorra 12.000 € al año. ¿Cuál es el retorno de la inversión a los
+    2 años, en tanto por ciento?
+  en: An app costs €30.000 and saves €12.000 a year. What is the return on investment after 2 years, as
+    a percentage?
+respuestas:
+  es:
+  - '-20'
+  - -20 %
+  - -20%
+  - -20 por ciento
+  - −20
+  - −20 %
+  en:
+  - '-20'
+  - -20 %
+  - -20%
+  - -20 per cent
+  - −20
+  - −20 %
+pistas:
+- es: ROI = (lo ganado − lo invertido) / lo invertido.
+  en: ROI = (gain − investment) / investment.
+explicacion:
+  es: 'En 2 años ahorra 2 · 12.000 = 24.000 €; ROI = (24.000 − 30.000) / 30.000 = -0,2, un -20 %. Es negativo:
+    a los 2 años aún no se ha recuperado lo invertido. Ver [[retorno-de-la-inversion|retorno de la inversión]].'
+  en: 'In 2 years it saves 2 · 12.000 = €24.000; ROI = (24.000 − 30.000) / 30.000 = -0,2, that is -20
+    %. It is negative: after 2 years the investment has not yet been recovered. See [[retorno-de-la-inversion|return
+    on investment]].'

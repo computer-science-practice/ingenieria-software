@@ -1,0 +1,24 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- unidades-de-estimacion
+enunciado:
+  es: En la primera iteración, un equipo terminó requisitos por valor de 25 puntos y gastó 200 horas.
+    ¿Cuántas horas cuesta cada punto?
+  en: In the first iteration, a team finished requirements worth 25 points and spent 200 hours. How many
+    hours does each point cost?
+respuestas:
+  es:
+  - '8'
+  - 8 horas
+  en:
+  - '8'
+  - 8 hours
+pistas:
+- es: Reparte las horas entre los puntos.
+  en: Share the hours among the points.
+explicacion:
+  es: Cada punto cuesta 200 / 25 = 8 horas. Medir cuánto cuesta un punto es lo que hace útiles las [[unidades-de-estimacion|unidades
+    ficticias]].
+  en: Each point costs 200 / 25 = 8 hours. Measuring what a point costs is what makes [[unidades-de-estimacion|fictitious
+    units]] useful.

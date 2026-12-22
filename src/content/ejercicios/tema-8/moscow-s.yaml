@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- moscow
+enunciado:
+  es: En MoSCoW, ¿qué significa la S?
+  en: In MoSCoW, what does the S stand for?
+opciones:
+- texto:
+    es: Should have
+    en: Should have
+  correcta: true
+  porque:
+    es: Es el segundo grupo.
+    en: It is the second group.
+- texto:
+    es: Should not
+    en: Should not
+  porque:
+    es: Ese es Won't have.
+    en: That is Won't have.
+- texto:
+    es: Small
+    en: Small
+  porque:
+    es: No clasifica por tamaño.
+    en: It does not classify by size.
+- texto:
+    es: Sí o sí
+    en: Absolutely
+  porque:
+    es: Ese es Must have.
+    en: That is Must have.
+pistas:
+- es: Must, Should, Could, Won't.
+  en: Must, Should, Could, Won't.
+explicacion:
+  es: Las mayúsculas de [[moscow|MoSCoW]] son las iniciales de Must, Should, Could y Won't have.
+  en: The capitals in [[moscow|MoSCoW]] are the initials of Must, Should, Could and Won't have.

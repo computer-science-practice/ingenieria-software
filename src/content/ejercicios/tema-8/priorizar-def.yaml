@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- priorizar-requisitos
+enunciado:
+  es: ¿Por qué se habla de priorizar el valor de los requisitos, y no de estimarlo?
+  en: Why do we speak of prioritising requirements' value rather than estimating it?
+opciones:
+- texto:
+    es: Basta saber cuál vale más que cuál
+    en: It is enough to know which is worth more
+  correcta: true
+  porque:
+    es: No hace falta medirlo.
+    en: There is no need to measure it.
+- texto:
+    es: Porque se mide en horas
+    en: Because it is measured in hours
+  porque:
+    es: El coste se mide en horas, no el valor.
+    en: Cost is measured in hours, not value.
+- texto:
+    es: Porque el valor lo estima el equipo
+    en: Because the team estimates value
+  porque:
+    es: Lo dan las partes interesadas.
+    en: Stakeholders give it.
+- texto:
+    es: Porque el valor no importa
+    en: Because value does not matter
+  porque:
+    es: Importa mucho.
+    en: It matters a lot.
+pistas:
+- es: ¿Hace falta un número?
+  en: Is a number needed?
+explicacion:
+  es: 'Para [[priorizar-requisitos|priorizar]] no hace falta medir el valor: basta con ordenarlo.'
+  en: 'To [[priorizar-requisitos|prioritise]] there is no need to measure value: ordering is enough.'

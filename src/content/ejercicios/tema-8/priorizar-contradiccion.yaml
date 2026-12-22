@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- priorizar-requisitos
+- requisito-candidato
+enunciado:
+  es: Los vecinos quieren reservar con un mes de antelación y la coordinadora, con siete días como mucho.
+    ¿Cómo ayuda priorizar?
+  en: Residents want to book a month ahead and the coordinator, seven days at most. How does prioritising
+    help?
+opciones:
+- texto:
+    es: Entra el que más vale
+    en: The one worth more goes in
+  correcta: true
+  porque:
+    es: Priorizar también decide entre requisitos que se contradicen.
+    en: Prioritising also decides between contradictory requirements.
+- texto:
+    es: Entran los dos, con un plazo intermedio
+    en: Both go in, with an intermediate deadline
+  porque:
+    es: No es lo que hace priorizar.
+    en: That is not what prioritising does.
+- texto:
+    es: 'No ayuda: hay que descartar los dos'
+    en: 'It does not help: both must be dropped'
+  porque:
+    es: Sí ayuda a elegir.
+    en: It does help choose.
+- texto:
+    es: Entra el más barato
+    en: The cheaper one goes in
+  porque:
+    es: Priorizar mira el valor, no el coste.
+    en: Prioritising looks at value, not cost.
+pistas:
+- es: ¿Qué se compara al priorizar?
+  en: What is compared when prioritising?
+explicacion:
+  es: '[[priorizar-requisitos|Priorizar]] sirve también para decidir entre [[requisito-candidato|requisitos
+    candidatos]] que se contradicen: entra el que más vale.'
+  en: '[[priorizar-requisitos|Prioritising]] also decides between contradictory [[requisito-candidato|candidate
+    requirements]]: the one worth more goes in.'

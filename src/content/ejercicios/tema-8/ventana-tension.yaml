@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ventana-de-mercado
+enunciado:
+  es: Una empresa quiere añadir diez funciones más a su aplicación de reservas antes de venderla. ¿Qué
+    riesgo corre?
+  en: A company wants to add ten more features to its booking app before selling it. What risk does it
+    run?
+opciones:
+- texto:
+    es: Que el ROI salga negativo seguro
+    en: That ROI is certainly negative
+  porque:
+    es: No se sabe.
+    en: That is not known.
+- texto:
+    es: Estrechar el mercado potencial
+    en: Narrowing the potential market
+  porque:
+    es: 'Al revés: lo amplía.'
+    en: 'The opposite: it widens it.'
+- texto:
+    es: 'Ninguno: más funciones siempre venden más'
+    en: 'None: more features always sell more'
+  porque:
+    es: Un producto peor ha ganado a menudo por llegar antes.
+    en: A worse product has often won by arriving first.
+- texto:
+    es: Retrasar la salida y perder la ventana
+    en: Delaying launch and missing the window
+  correcta: true
+  porque:
+    es: Más funciones amplían el mercado, pero retrasan.
+    en: More features widen the market, but delay.
+pistas:
+- es: ¿Qué pasa con el tiempo de salida?
+  en: What happens to launch time?
+explicacion:
+  es: El mercado potencial y la [[ventana-de-mercado|ventana de mercado]] tiran en sentidos contrarios.
+  en: The potential market and the [[ventana-de-mercado|market window]] pull in opposite directions.

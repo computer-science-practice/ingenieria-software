@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- planning-poker
+enunciado:
+  es: En la primera vuelta de un planning poker para "pagar con tarjeta" salen 2, 3, 3 y 13. Quien puso
+    13 explica que el banco exige una prueba de seguridad antes de aceptar pagos, y quien puso 2 no lo
+    sabía. ¿Qué es lo esperable en la segunda vuelta?
+  en: In the first round of planning poker for "pay by card" 2, 3, 3 and 13 come out. Whoever put 13 explains
+    the bank requires a security test before accepting payments, and whoever put 2 did not know. What
+    is to be expected in the second round?
+opciones:
+- texto:
+    es: Que se quede en 5, la media de la primera
+    en: That it stays at 5, the first round's average
+  porque:
+    es: No se hace la media.
+    en: No average is taken.
+- texto:
+    es: Que se quede en 3, lo más repetido
+    en: That it stays at 3, the most repeated
+  porque:
+    es: Ahora todos saben lo del banco.
+    en: Now everyone knows about the bank.
+- texto:
+    es: Que se descarte la estimación de quien puso 13
+    en: That the 13 estimate is discarded
+  porque:
+    es: Era la mejor informada.
+    en: It was the best informed.
+- texto:
+    es: Que todos suban, ya con la misma información
+    en: That everyone goes up, now with the same information
+  correcta: true
+  porque:
+    es: La diferencia venía de saber cosas distintas.
+    en: The difference came from knowing different things.
+pistas:
+- es: ¿Qué ha cambiado entre las dos vueltas?
+  en: What changed between the two rounds?
+explicacion:
+  es: El [[planning-poker|planning poker]] busca que todos estimen con la misma información, no promediar
+    opiniones.
+  en: '[[planning-poker|Planning poker]] seeks everyone estimating with the same information, not averaging
+    opinions.'

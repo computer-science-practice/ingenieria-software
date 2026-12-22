@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-y-triangulacion
+enunciado:
+  es: '"Anular" se estima en 3 puntos porque es más que "ver mis reservas" (2) y menos que "reservar"
+    (5). ¿Qué técnica es?'
+  en: '"Cancel" is estimated at 3 points because it is more than "see my bookings" (2) and less than "book"
+    (5). Which technique is it?'
+opciones:
+- texto:
+    es: Planning poker
+    en: Planning poker
+  porque:
+    es: No hay cartas.
+    en: There are no cards.
+- texto:
+    es: MoSCoW
+    en: MoSCoW
+  porque:
+    es: MoSCoW prioriza.
+    en: MoSCoW prioritises.
+- texto:
+    es: Triangulación
+    en: Triangulation
+  correcta: true
+  porque:
+    es: Se compara con uno mayor y otro menor.
+    en: It is compared with a bigger and a smaller one.
+- texto:
+    es: Reparto de cien puntos
+    en: Hundred-point method
+  porque:
+    es: Ese reparto prioriza, no estima.
+    en: That method prioritises, it does not estimate.
+pistas:
+- es: Se compara con dos, no con uno.
+  en: It is compared with two, not one.
+explicacion:
+  es: La [[comparacion-y-triangulacion|triangulación]] compara con uno mayor y otro menor, para que un
+    punto valga lo mismo en todas las estimaciones.
+  en: '[[comparacion-y-triangulacion|Triangulation]] compares with a bigger and a smaller one, so a point
+    is worth the same across estimates.'

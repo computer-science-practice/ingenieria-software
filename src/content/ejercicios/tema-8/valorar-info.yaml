@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valorar-un-requisito
+enunciado:
+  es: Los desarrolladores creen que pagar con tarjeta es una semana de trabajo; el ayuntamiento cree que
+    son dos meses. ¿Qué conviene hacer antes de discutir números?
+  en: Developers think card payment is a week's work; the council thinks two months. What should be done
+    before arguing about numbers?
+opciones:
+- texto:
+    es: Quedarse con la más alta, por prudencia
+    en: Keep the highest, to be safe
+  porque:
+    es: Antes hay que entender la diferencia.
+    en: First the difference must be understood.
+- texto:
+    es: Asegurarse de que todos tienen la misma información
+    en: Make sure everyone has the same information
+  correcta: true
+  porque:
+    es: El ayuntamiento sabe lo del contrato con el banco.
+    en: The council knows about the bank contract.
+- texto:
+    es: 'Hacer la media: unas cinco semanas'
+    en: 'Average: about five weeks'
+  porque:
+    es: La diferencia viene de saber cosas distintas.
+    en: The difference comes from knowing different things.
+- texto:
+    es: Quedarse con la de los desarrolladores, que programan
+    en: Keep the developers' estimate, as they program
+  porque:
+    es: No saben lo del banco.
+    en: They do not know about the bank.
+pistas:
+- es: ¿Por qué no coinciden?
+  en: Why do they not agree?
+explicacion:
+  es: 'Al [[valorar-un-requisito|valorar]], las opiniones suelen diferir porque se sabe cosas distintas:
+    hay que compartir la información primero.'
+  en: 'When [[valorar-un-requisito|valuing]], opinions often differ because people know different things:
+    share information first.'

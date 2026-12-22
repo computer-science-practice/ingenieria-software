@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- moscow
+enunciado:
+  es: Al clasificar con MoSCoW, el ayuntamiento pone 18 de sus 20 requisitos en Must. ¿Qué problema hay?
+  en: Using MoSCoW, the council puts 18 of its 20 requirements in Must. What is the problem?
+opciones:
+- texto:
+    es: La clasificación ya no ayuda a decidir
+    en: The classification no longer helps decide
+  correcta: true
+  porque:
+    es: Es su trampa.
+    en: It is its trap.
+- texto:
+    es: 'Ninguno: así se asegura de que entren'
+    en: 'None: that ensures they go in'
+  porque:
+    es: No caben todos.
+    en: They do not all fit.
+- texto:
+    es: Que MoSCoW solo admite cuatro Must
+    en: That MoSCoW only allows four Musts
+  porque:
+    es: No hay tal límite.
+    en: There is no such limit.
+- texto:
+    es: Que faltan requisitos en Won't
+    en: That Won't has too few
+  porque:
+    es: Es consecuencia de lo mismo.
+    en: It is a consequence of the same thing.
+pistas:
+- es: ¿Qué decide una lista con casi todo en Must?
+  en: What does a list with almost everything in Must decide?
+explicacion:
+  es: 'La trampa de [[moscow|MoSCoW]] es poner casi todo en Must: entonces no sirve para elegir.'
+  en: 'The trap of [[moscow|MoSCoW]] is putting almost everything in Must: then it does not help choose.'

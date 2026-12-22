@@ -1,0 +1,28 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- retorno-de-la-inversion
+enunciado:
+  es: Una aplicación cuesta 60.000 € y ahorra 25.000 € al año. ¿Cuál es el retorno de la inversión a los
+    3 años, en tanto por ciento?
+  en: An app costs €60.000 and saves €25.000 a year. What is the return on investment after 3 years, as
+    a percentage?
+respuestas:
+  es:
+  - '25'
+  - 25 %
+  - 25%
+  - 25 por ciento
+  en:
+  - '25'
+  - 25 %
+  - 25%
+  - 25 per cent
+pistas:
+- es: ROI = (lo ganado − lo invertido) / lo invertido.
+  en: ROI = (gain − investment) / investment.
+explicacion:
+  es: En 3 años ahorra 3 · 25.000 = 75.000 €; ROI = (75.000 − 60.000) / 60.000 = 0,25, un 25 %. Ver [[retorno-de-la-inversion|retorno
+    de la inversión]].
+  en: In 3 years it saves 3 · 25.000 = €75.000; ROI = (75.000 − 60.000) / 60.000 = 0,25, that is 25 %.
+    See [[retorno-de-la-inversion|return on investment]].

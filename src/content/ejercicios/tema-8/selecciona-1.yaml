@@ -1,0 +1,45 @@
+tipo: test
+dificultad: baja
+conceptos:
+- seleccionar-requisitos
+enunciado:
+  es: 'Un equipo tiene 15 puntos de capacidad para la próxima iteración. Estos son los requisitos, por
+    orden de prioridad, con su coste en puntos: A (6), B (7), C (4), D (2). Si se recorre la lista en
+    orden y se salta lo que no cabe, ¿cuáles entran?'
+  en: 'A team has 15 points of capacity for the next iteration. These are the requirements, in priority
+    order, with their cost in points: A (6), B (7), C (4), D (2). Going through the list in order and
+    skipping what does not fit, which ones go in?'
+opciones:
+- texto:
+    es: A y B
+    en: A and B
+  porque:
+    es: Se para en el primero que no cabe, pero hay que saltarlo y seguir.
+    en: It stops at the first that does not fit, but it should skip it and go on.
+- texto:
+    es: A, B, C y D
+    en: A, B, C and D
+  porque:
+    es: Se pasa de la capacidad.
+    en: It exceeds the capacity.
+- texto:
+    es: A, B y D
+    en: A, B and D
+  correcta: true
+  porque:
+    es: Suman 15 de 15, y lo que se salta no cabe.
+    en: They add up to 15 of 15, and what is skipped does not fit.
+- texto:
+    es: A, C y D
+    en: A, C and D
+  porque:
+    es: Elige por coste, no por prioridad.
+    en: It chooses by cost, not by priority.
+pistas:
+- es: Ve sumando, y si uno se pasa, sáltalo y prueba el siguiente.
+  en: Keep adding up, and if one exceeds it, skip it and try the next.
+explicacion:
+  es: Se recorre la lista de más a menos prioritario y se añade cada requisito mientras quepa. Ver [[seleccionar-requisitos|seleccionar
+    requisitos]].
+  en: The list is gone through from most to least priority, adding each requirement while it fits. See
+    [[seleccionar-requisitos|selecting requirements]].
