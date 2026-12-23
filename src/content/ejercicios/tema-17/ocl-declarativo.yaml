@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ocl
+enunciado:
+  es: ¿Verdadero o falso? Una expresión OCL puede cambiar el valor de un atributo, por ejemplo para corregir
+    un dato que incumple una restricción.
+  en: True or false? An OCL expression can change an attribute's value, for example to fix data breaking
+    a constraint.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dice qué se cumple o cómo conseguirlo?
+  en: Does it say what holds or how to achieve it?
+explicacion:
+  es: '[[ocl|OCL]] es declarativo: dice qué tiene que cumplirse, no cómo conseguirlo, y nunca cambia nada.'
+  en: '[[ocl|OCL]] is declarative: it says what must hold, not how to achieve it, and never changes anything.'

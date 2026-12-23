@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- identificador-de-una-clase
+enunciado:
+  es: En el modelo, Inscripcion no tiene ningún atributo con {id}. ¿Cómo se distingue una inscripción
+    de otra?
+  en: In the model, Enrolment has no attribute marked {id}. How is one enrolment told from another?
+opciones:
+- texto:
+    es: Por el DNI del socio guardado en ella
+    en: By the member's ID card stored in it
+  porque:
+    es: Eso sería una clave foránea.
+    en: That would be a foreign key.
+- texto:
+    es: 'No se puede: hay que añadirle un número {id}'
+    en: 'It cannot: an {id} number must be added'
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: Por su socio, su curso y su propia identidad
+    en: By its member, its course and its own identity
+  correcta: true
+  porque:
+    es: No le hace falta identificador propio.
+    en: It needs no identifier of its own.
+- texto:
+    es: Por su fecha, que no se repite nunca
+    en: By its date, which never repeats
+  porque:
+    es: Se puede repetir.
+    en: It can repeat.
+pistas:
+- es: ¿Tiene identidad un ejemplar aunque no tenga {id}?
+  en: Does an instance have identity even without {id}?
+explicacion:
+  es: 'No toda clase necesita un [[identificador-de-una-clase|identificador]]: cada ejemplar tiene su
+    propia identidad, y una inscripción se distingue por su socio y su curso.'
+  en: 'Not every class needs an [[identificador-de-una-clase|identifier]]: each instance has its own identity,
+    and an enrolment is told apart by its member and course.'

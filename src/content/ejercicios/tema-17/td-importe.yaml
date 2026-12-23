@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipo-de-datos
+- enumeracion-en-el-dominio
+enunciado:
+  es: ¿Qué es? Importe, con cantidad y moneda.
+  en: What is it? Amount, with quantity and currency.
+opciones:
+- texto:
+    es: Una clase
+    en: A class
+  porque:
+    es: Sus ejemplares tienen identidad.
+    en: Its instances have identity.
+- texto:
+    es: Un tipo de datos
+    en: A data type
+  correcta: true
+  porque:
+    es: No tiene sentido hablar de dos 15 € distintos.
+    en: Two different 15 € make no sense.
+- texto:
+    es: Una enumeración
+    en: An enumeration
+  porque:
+    es: Es una lista cerrada de valores.
+    en: It is a closed list of values.
+pistas:
+- es: ¿Tienen identidad sus ejemplares? ¿Es una lista cerrada?
+  en: Do its instances have identity? Is it a closed list?
+explicacion:
+  es: Los valores de un [[tipo-de-datos|tipo de datos]] no tienen identidad ni cambian; una [[enumeracion-en-el-dominio|enumeración]]
+    es un tipo de datos con una lista cerrada de valores.
+  en: A [[tipo-de-datos|data type]]'s values have no identity and do not change; an [[enumeracion-en-el-dominio|enumeration]]
+    is a data type with a closed list of values.

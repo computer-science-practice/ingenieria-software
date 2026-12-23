@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- informacion-derivada
+- derivacion-en-ocl
+enunciado:
+  es: ¿Qué le falta a un atributo /plazasLibres si solo lleva la barra?
+  en: What does a /freePlaces attribute lack if it only has the slash?
+opciones:
+- texto:
+    es: Su regla de derivación
+    en: Its derivation rule
+  correcta: true
+  porque:
+    es: La barra no dice cómo se calcula.
+    en: The slash does not say how it is computed.
+- texto:
+    es: 'Nada: la barra basta'
+    en: 'Nothing: the slash is enough'
+  porque:
+    es: No dice cómo.
+    en: It does not say how.
+- texto:
+    es: Su identificador
+    en: Its identifier
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: Un valor por defecto
+    en: A default value
+  porque:
+    es: Se calcula.
+    en: It is computed.
+pistas:
+- es: ¿Cómo se calcula?
+  en: How is it computed?
+explicacion:
+  es: Toda [[informacion-derivada|información derivada]] va acompañada de su regla de derivación, en español
+    o en OCL con derive. Ver [[derivacion-en-ocl|derivación en OCL]].
+  en: All [[informacion-derivada|derived information]] comes with its derivation rule, in Spanish or OCL
+    with derive. See [[derivacion-en-ocl|derivation in OCL]].

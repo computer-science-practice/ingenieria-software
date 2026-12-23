@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipo-de-datos
+enunciado:
+  es: ¿Verdadero o falso? Los campos de un tipo de datos estructurado, como la calle y el municipio de
+    Direccion, se dibujan como asociaciones.
+  en: True or false? The fields of a structured data type, like Address's street and town, are drawn as
+    associations.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Atributos o asociaciones?
+  en: Attributes or associations?
+explicacion:
+  es: Un [[tipo-de-datos|tipo de datos]] estructurado se puede dibujar con <<dataType>>, y sus campos
+    se escriben como atributos, nunca como asociaciones.
+  en: A structured [[tipo-de-datos|data type]] can be drawn with <<dataType>>, and its fields are written
+    as attributes, never associations.

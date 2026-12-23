@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ocl
+- restriccion-de-integridad
+enunciado:
+  es: La regla "no hay dos reservas de la misma pista el mismo día a la misma hora" se escribe en OCL.
+    ¿Qué gana con ello?
+  en: The rule "no two bookings of the same court on the same day at the same time" is written in OCL.
+    What does it gain?
+opciones:
+- texto:
+    es: Que ya no haga falta el diagrama de clases
+    en: That the class diagram is no longer needed
+  porque:
+    es: Lo acompaña.
+    en: It goes with it.
+- texto:
+    es: Que el sistema la cumpla solo, sin programarla
+    en: That the system meets it alone, without programming it
+  porque:
+    es: OCL no cambia nada.
+    en: OCL changes nothing.
+- texto:
+    es: Obliga a precisar qué es "la misma hora"
+    en: It forces saying what "the same time" is
+  correcta: true
+  porque:
+    es: El español lo dejaba en el aire.
+    en: Spanish left it open.
+- texto:
+    es: 'Nada: el español ya era preciso del todo'
+    en: 'Nothing: Spanish was fully precise'
+  porque:
+    es: Era ambiguo.
+    en: It was ambiguous.
+pistas:
+- es: ¿Era ambigua en español?
+  en: Was it ambiguous in Spanish?
+explicacion:
+  es: '[[ocl|OCL]] merece la pena cuando la ambigüedad sale cara: escribir una [[restriccion-de-integridad|restricción]]
+    en OCL obliga a decidir lo que el español deja en el aire.'
+  en: '[[ocl|OCL]] is worth it when ambiguity is costly: writing a [[restriccion-de-integridad|constraint]]
+    in OCL forces deciding what Spanish leaves open.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- restriccion-de-integridad
+enunciado:
+  es: ¿Se ve en el diagrama o hay que escribirla? Una pista descubierta no se puede reservar si hay aviso
+    de lluvia.
+  en: Does it show in the diagram or must it be written? An outdoor court cannot be booked if there is
+    a rain warning.
+opciones:
+- texto:
+    es: Hay que escribirla aparte
+    en: It must be written apart
+  correcta: true
+  porque:
+    es: Es una regla que ningún dibujo expresa.
+    en: It is a rule no drawing expresses.
+- texto:
+    es: Se ve en el diagrama
+    en: It shows in the diagram
+  porque:
+    es: La dicen una multiplicidad, unas llaves o un {id}.
+    en: A multiplicity, braces or an {id} say it.
+pistas:
+- es: ¿Hay algún símbolo del diagrama que lo diga?
+  en: Is there a diagram symbol saying it?
+explicacion:
+  es: Algunas [[restriccion-de-integridad|restricciones de integridad]] se ven en el diagrama (multiplicidades,
+    {ordered}, {disjoint}, {id}); las demás se escriben aparte, en español o en OCL.
+  en: Some [[restriccion-de-integridad|integrity constraints]] show in the diagram (multiplicities, {ordered},
+    {disjoint}, {id}); the rest are written apart, in Spanish or OCL.

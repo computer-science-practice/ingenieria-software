@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- invariante-en-ocl
+enunciado:
+  es: ¿Qué quiere decir "A implies B" en OCL?
+  en: What does "A implies B" mean in OCL?
+opciones:
+- texto:
+    es: A o B
+    en: A or B
+  porque:
+    es: Eso es or.
+    en: That is or.
+- texto:
+    es: A y B a la vez
+    en: Both A and B
+  porque:
+    es: Eso es and.
+    en: That is and.
+- texto:
+    es: Si B, entonces A
+    en: If B, then A
+  porque:
+    es: Al revés.
+    en: The other way round.
+- texto:
+    es: Si A, entonces B
+    en: If A, then B
+  correcta: true
+  porque:
+    es: Si A es falso, se cumple.
+    en: If A is false, it holds.
+pistas:
+- es: Es una condición.
+  en: It is a condition.
+explicacion:
+  es: En un [[invariante-en-ocl|invariante]], implies quiere decir "si A, entonces B".
+  en: In an [[invariante-en-ocl|invariant]], implies means "if A, then B".

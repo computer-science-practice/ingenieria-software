@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sintaxis-completa-de-un-atributo
+enunciado:
+  es: '¿Qué dice fechaAlta: Fecha {readOnly}?'
+  en: 'What does joinDate: Date {readOnly} say?'
+opciones:
+- texto:
+    es: Que nadie la puede leer
+    en: That nobody can read it
+  porque:
+    es: Al contrario.
+    en: The opposite.
+- texto:
+    es: Que no cambia una vez puesta
+    en: That it does not change once set
+  correcta: true
+  porque:
+    es: Es una propiedad.
+    en: It is a property.
+- texto:
+    es: Que no puede repetirse
+    en: That it cannot repeat
+  porque:
+    es: Eso es {id}.
+    en: That is {id}.
+- texto:
+    es: Que se calcula sola
+    en: That it computes itself
+  porque:
+    es: Eso es la barra.
+    en: That is the slash.
+pistas:
+- es: Solo lectura…
+  en: Read only…
+explicacion:
+  es: '{readOnly} es una propiedad de la [[sintaxis-completa-de-un-atributo|sintaxis completa de un atributo]]:
+    el valor no cambia una vez puesto.'
+  en: '{readOnly} is a property of the [[sintaxis-completa-de-un-atributo|full attribute syntax]]: the
+    value does not change once set.'

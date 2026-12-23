@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- enumeracion-en-el-dominio
+- colecciones-en-ocl
+enunciado:
+  es: ¿Cómo se escribe en OCL el valor confirmada de la enumeración EstadoReserva?
+  en: How is the value confirmed of the enumeration BookingState written in OCL?
+opciones:
+- texto:
+    es: EstadoReserva::confirmada
+    en: BookingState::confirmed
+  correcta: true
+  porque:
+    es: Tipo::valor.
+    en: Type::value.
+- texto:
+    es: '"confirmada"'
+    en: '"confirmed"'
+  porque:
+    es: No es un texto.
+    en: It is not a text.
+- texto:
+    es: EstadoReserva->confirmada
+    en: BookingState->confirmed
+  porque:
+    es: La flecha es para colecciones.
+    en: The arrow is for collections.
+- texto:
+    es: EstadoReserva.confirmada
+    en: BookingState.confirmed
+  porque:
+    es: El punto es para navegar.
+    en: The dot is for navigating.
+pistas:
+- es: Dos signos de dos puntos.
+  en: Two colons.
+explicacion:
+  es: Los valores de una [[enumeracion-en-el-dominio|enumeración]] se escriben en OCL como Tipo::valor.
+  en: An [[enumeracion-en-el-dominio|enumeration]]'s values are written in OCL as Type::value.

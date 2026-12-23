@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- colecciones-en-ocl
+enunciado:
+  es: ¿Qué operación de OCL conviene para comprobar o calcular esto? las reservas confirmadas de una pista,
+    para contarlas después
+  en: Which OCL operation is best to check or compute this? a court's confirmed bookings, to count them
+    later
+opciones:
+- texto:
+    es: ->isEmpty()
+    en: ->isEmpty()
+  porque:
+    es: Dice si no hay ninguno.
+    en: Says whether there are none.
+- texto:
+    es: ->size()
+    en: ->size()
+  porque:
+    es: Cuenta los elementos.
+    en: Counts the elements.
+- texto:
+    es: ->select(...)
+    en: ->select(...)
+  correcta: true
+  porque:
+    es: Se quedan las que cumplen.
+    en: Those meeting it remain.
+- texto:
+    es: ->isUnique(...)
+    en: ->isUnique(...)
+  porque:
+    es: Dice si la expresión no se repite.
+    en: Says whether the expression does not repeat.
+pistas:
+- es: ¿Se cuenta, se busca uno, se piden todos, alguno, o se filtra?
+  en: Does one count, look for one, require all, some, or filter?
+explicacion:
+  es: 'Sobre una colección se aplican operaciones con la flecha: size, isEmpty, includes, forAll, exists,
+    select, isUnique. Ver [[colecciones-en-ocl|colecciones en OCL]].'
+  en: 'Operations are applied to a collection with the arrow: size, isEmpty, includes, forAll, exists,
+    select, isUnique. See [[colecciones-en-ocl|collections in OCL]].'

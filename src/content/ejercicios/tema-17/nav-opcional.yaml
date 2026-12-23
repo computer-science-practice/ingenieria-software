@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- navegacion-en-ocl
+enunciado:
+  es: En self.curso.edadMinima->notEmpty() implies …, ¿por qué se comprueba primero notEmpty?
+  en: In self.curso.edadMinima->notEmpty() implies …, why is notEmpty checked first?
+opciones:
+- texto:
+    es: Porque edadMinima es [0..1] y puede no tener valor
+    en: Because minimumAge is [0..1] and may have no value
+  correcta: true
+  porque:
+    es: Primero se comprueba que exista.
+    en: One first checks it exists.
+- texto:
+    es: Porque edadMinima es una colección de varios valores
+    en: Because minimumAge is a collection of several values
+  porque:
+    es: Es [0..1].
+    en: It is [0..1].
+- texto:
+    es: Porque así lo exige la sintaxis de implies
+    en: Because implies syntax requires it
+  porque:
+    es: No lo exige.
+    en: It does not.
+- texto:
+    es: Para contar las inscripciones del curso
+    en: To count the course's enrolments
+  porque:
+    es: No cuenta eso.
+    en: It does not count that.
+pistas:
+- es: ¿Qué multiplicidad tiene edadMinima?
+  en: What multiplicity does minimumAge have?
+explicacion:
+  es: Si un atributo es opcional, antes de compararlo se comprueba que exista. Ver [[navegacion-en-ocl|navegación
+    en OCL]].
+  en: If an attribute is optional, one checks it exists before comparing it. See [[navegacion-en-ocl|navigation
+    in OCL]].

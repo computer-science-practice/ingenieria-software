@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- invariante-en-ocl
+enunciado:
+  es: 'En context Curso inv conPlazas: self.plazas > 0, ¿qué es self?'
+  en: 'In context Course inv conPlazas: self.plazas > 0, what is self?'
+opciones:
+- texto:
+    es: El atributo plazas
+    en: The places attribute
+  porque:
+    es: Es el curso.
+    en: It is the course.
+- texto:
+    es: La clase Curso entera
+    en: The whole Course class
+  porque:
+    es: Es cada ejemplar.
+    en: It is each instance.
+- texto:
+    es: El primer curso que se creó
+    en: The first course created
+  porque:
+    es: Vale para todos.
+    en: It holds for all.
+- texto:
+    es: Cada ejemplar de Curso
+    en: Each instance of Course
+  correcta: true
+  porque:
+    es: El invariante vale para todos.
+    en: The invariant holds for all.
+pistas:
+- es: ¿De quién se habla en el invariante?
+  en: Who does the invariant speak about?
+explicacion:
+  es: En un [[invariante-en-ocl|invariante]], context dice la clase e inv que es un invariante; self es
+    cada ejemplar de la clase.
+  en: In an [[invariante-en-ocl|invariant]], context gives the class and inv says it is an invariant;
+    self is each instance of the class.

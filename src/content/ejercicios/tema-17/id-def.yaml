@@ -1,0 +1,63 @@
+tipo: test
+dificultad: baja
+conceptos:
+- identificador-de-una-clase
+enunciado:
+  es: ¿Qué dice {id} junto al dni de Socio?
+  en: What does {id} next to Member's idCard say?
+figura:
+  diagrama:
+    entidades:
+      socio:
+        nombre: Socio|Member
+        en:
+        - 0
+        - 0
+        atributos:
+        - 'dni: Dni {id}|idCard: IdCard {id}'
+        - 'nombre: String|name: String'
+        - 'nacimiento: Fecha|birth: Date'
+        - '/edad: Nat|/age: Nat'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'codigo: String {id}|code: String {id}'
+        - 'plazas: Nat|places: Nat'
+        - '/libres: Nat|/free: Nat'
+opciones:
+- texto:
+    es: Que el DNI se calcula a partir de otros datos
+    en: That the ID card is computed from other data
+  porque:
+    es: Eso sería la barra.
+    en: That would be the slash.
+- texto:
+    es: Que no puede haber dos socios con el mismo DNI
+    en: That no two members can have the same ID card
+  correcta: true
+  porque:
+    es: Es un identificador.
+    en: It is an identifier.
+- texto:
+    es: Que el DNI es la clave foránea de otra tabla
+    en: That the ID card is another table's foreign key
+  porque:
+    es: No hay tablas en el dominio.
+    en: There are no tables in the domain.
+- texto:
+    es: Que el DNI no cambia una vez puesto
+    en: That the ID card does not change once set
+  porque:
+    es: Eso es {readOnly}.
+    en: That is {readOnly}.
+pistas:
+- es: ¿Puede repetirse?
+  en: Can it repeat?
+explicacion:
+  es: Un [[identificador-de-una-clase|identificador]] es un atributo, o varios, cuyo valor no puede repetirse
+    en dos ejemplares; se marca con {id}.
+  en: An [[identificador-de-una-clase|identifier]] is one or more attributes whose value cannot repeat
+    in two instances; it is marked {id}.

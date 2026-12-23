@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- navegacion-en-ocl
+- colecciones-en-ocl
+enunciado:
+  es: ¿Cuándo se usa la flecha -> en lugar del punto?
+  en: When is the arrow -> used instead of the dot?
+opciones:
+- texto:
+    es: Para aplicar una operación a una colección
+    en: To apply an operation to a collection
+  correcta: true
+  porque:
+    es: Como ->size().
+    en: Like ->size().
+- texto:
+    es: Para navegar por un rol de una asociación
+    en: To navigate along an association role
+  porque:
+    es: Eso es el punto.
+    en: That is the dot.
+- texto:
+    es: Para escribir una condición con implies
+    en: To write a condition with implies
+  porque:
+    es: Es una palabra.
+    en: It is a word.
+- texto:
+    es: Para llegar a un atributo de self
+    en: To reach an attribute of self
+  porque:
+    es: Eso es el punto.
+    en: That is the dot.
+pistas:
+- es: self.inscripciones->size()
+  en: self.inscripciones->size()
+explicacion:
+  es: Con el punto se navega a atributos y roles; con la [[colecciones-en-ocl|flecha]], se aplican operaciones
+    sobre una colección.
+  en: The dot navigates to attributes and roles; the [[colecciones-en-ocl|arrow]] applies operations to
+    a collection.

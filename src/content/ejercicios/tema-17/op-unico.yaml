@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- colecciones-en-ocl
+enunciado:
+  es: ¿Qué operación de OCL conviene para comprobar o calcular esto? que no haya dos cursos con el mismo
+    código, sin usar {id}
+  en: Which OCL operation is best to check or compute this? that no two courses share a code, without
+    {id}
+opciones:
+- texto:
+    es: ->isUnique(...)
+    en: ->isUnique(...)
+  correcta: true
+  porque:
+    es: El código no se repite.
+    en: The code does not repeat.
+- texto:
+    es: ->forAll(...)
+    en: ->forAll(...)
+  porque:
+    es: Dice si todos cumplen la condición.
+    en: Says whether all meet the condition.
+- texto:
+    es: ->includes(x)
+    en: ->includes(x)
+  porque:
+    es: Dice si x está.
+    en: Says whether x is in it.
+- texto:
+    es: ->size()
+    en: ->size()
+  porque:
+    es: Cuenta los elementos.
+    en: Counts the elements.
+pistas:
+- es: ¿Se cuenta, se busca uno, se piden todos, alguno, o se filtra?
+  en: Does one count, look for one, require all, some, or filter?
+explicacion:
+  es: 'Sobre una colección se aplican operaciones con la flecha: size, isEmpty, includes, forAll, exists,
+    select, isUnique. Ver [[colecciones-en-ocl|colecciones en OCL]].'
+  en: 'Operations are applied to a collection with the arrow: size, isEmpty, includes, forAll, exists,
+    select, isUnique. See [[colecciones-en-ocl|collections in OCL]].'

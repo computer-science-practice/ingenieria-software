@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipo-de-datos
+enunciado:
+  es: ¿Verdadero o falso? Cambiar la hora de una reserva de las 18:00 a las 19:00 es modificar el valor
+    18:00.
+  en: True or false? Changing a booking's time from 18:00 to 19:00 is modifying the value 18:00.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Si se modificara el 18:00, ¿qué pasaría con las demás reservas de esa hora?
+  en: If 18:00 were modified, what would happen to the other bookings at that time?
+explicacion:
+  es: 'Los valores de un [[tipo-de-datos|tipo de datos]] no cambian: cambiar la hora es ponerle otra;
+    si se modificaran, cambiarían todas las reservas de las 18:00.'
+  en: '[[tipo-de-datos|Data type]] values do not change: changing the time is giving it another; if they
+    were modified, all 18:00 bookings would change.'

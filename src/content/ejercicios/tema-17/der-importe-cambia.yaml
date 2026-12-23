@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- informacion-derivada
+enunciado:
+  es: ¿Atributo derivado o guardado? El importe pagado por una reserva, si las tarifas cambian y hay que
+    saber cuánto se pagó.
+  en: Derived or stored attribute? The amount paid for a booking, if rates change and what was paid must
+    be known.
+opciones:
+- texto:
+    es: Guardado, sin barra
+    en: Stored, no slash
+  correcta: true
+  porque:
+    es: Si la tarifa cambia, no se podría recalcular.
+    en: If the rate changes, it could not be recomputed.
+- texto:
+    es: Derivado, con barra
+    en: Derived, with a slash
+  porque:
+    es: Se calcula a partir de otros datos.
+    en: It is computed from other data.
+pistas:
+- es: ¿Se puede calcular siempre con lo que ya hay?
+  en: Can it always be computed from what is already there?
+explicacion:
+  es: La [[informacion-derivada|información derivada]] se puede calcular a partir de otra; se marca con
+    una barra y lleva su regla de derivación.
+  en: '[[informacion-derivada|Derived information]] can be computed from other data; it is marked with
+    a slash and comes with its derivation rule.'

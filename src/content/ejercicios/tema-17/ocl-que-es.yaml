@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ocl
+enunciado:
+  es: ¿Para qué sirve OCL?
+  en: What is OCL for?
+opciones:
+- texto:
+    es: Para escribir con precisión lo que el diagrama no dice
+    en: To write precisely what the diagram does not say
+  correcta: true
+  porque:
+    es: Restricciones, derivaciones y contratos.
+    en: Constraints, derivations and contracts.
+- texto:
+    es: Para consultar la base de datos
+    en: To query the database
+  porque:
+    es: No es SQL.
+    en: It is not SQL.
+- texto:
+    es: Para programar el sistema a partir del modelo
+    en: To program the system from the model
+  porque:
+    es: 'Es declarativo: no cambia nada.'
+    en: 'It is declarative: it changes nothing.'
+- texto:
+    es: Para dibujar los diagramas de clases
+    en: To draw class diagrams
+  porque:
+    es: Acompaña a los diagramas.
+    en: It goes with diagrams.
+pistas:
+- es: Lo que ningún dibujo expresa.
+  en: What no drawing expresses.
+explicacion:
+  es: '[[ocl|OCL]] es un lenguaje declarativo que acompaña a UML para escribir restricciones, reglas de
+    derivación y contratos sin ambigüedad.'
+  en: '[[ocl|OCL]] is a declarative language accompanying UML to write constraints, derivation rules and
+    contracts unambiguously.'

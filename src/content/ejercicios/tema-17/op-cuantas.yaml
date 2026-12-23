@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- colecciones-en-ocl
+enunciado:
+  es: ¿Qué operación de OCL conviene para comprobar o calcular esto? cuántas sesiones tiene un curso
+  en: Which OCL operation is best to check or compute this? how many sessions a course has
+opciones:
+- texto:
+    es: ->forAll(...)
+    en: ->forAll(...)
+  porque:
+    es: Dice si todos cumplen la condición.
+    en: Says whether all meet the condition.
+- texto:
+    es: ->exists(...)
+    en: ->exists(...)
+  porque:
+    es: Dice si alguno la cumple.
+    en: Says whether some meet it.
+- texto:
+    es: ->size()
+    en: ->size()
+  correcta: true
+  porque:
+    es: Cuenta.
+    en: It counts.
+- texto:
+    es: ->includes(x)
+    en: ->includes(x)
+  porque:
+    es: Dice si x está.
+    en: Says whether x is in it.
+pistas:
+- es: ¿Se cuenta, se busca uno, se piden todos, alguno, o se filtra?
+  en: Does one count, look for one, require all, some, or filter?
+explicacion:
+  es: 'Sobre una colección se aplican operaciones con la flecha: size, isEmpty, includes, forAll, exists,
+    select, isUnique. Ver [[colecciones-en-ocl|colecciones en OCL]].'
+  en: 'Operations are applied to a collection with the arrow: size, isEmpty, includes, forAll, exists,
+    select, isUnique. See [[colecciones-en-ocl|collections in OCL]].'

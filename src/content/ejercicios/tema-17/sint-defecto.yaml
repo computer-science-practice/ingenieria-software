@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- sintaxis-completa-de-un-atributo
+enunciado:
+  es: '¿Qué dice pagada: Boolean = false en Inscripcion?'
+  en: 'What does paid: Boolean = false in Enrolment say?'
+opciones:
+- texto:
+    es: Que toda inscripción empieza sin pagar
+    en: That every enrolment starts unpaid
+  correcta: true
+  porque:
+    es: Es el valor por defecto.
+    en: It is the default value.
+- texto:
+    es: Que una inscripción nunca se puede pagar
+    en: That an enrolment can never be paid
+  porque:
+    es: Puede cambiar.
+    en: It can change.
+- texto:
+    es: Que pagada es derivada
+    en: That paid is derived
+  porque:
+    es: Eso es la barra.
+    en: That is the slash.
+- texto:
+    es: Que pagada es opcional
+    en: That paid is optional
+  porque:
+    es: Eso es [0..1].
+    en: That is [0..1].
+pistas:
+- es: ¿Qué va detrás del igual?
+  en: What goes after the equals sign?
+explicacion:
+  es: En la [[sintaxis-completa-de-un-atributo|sintaxis completa de un atributo]], lo que va tras el igual
+    es el valor por defecto.
+  en: In the [[sintaxis-completa-de-un-atributo|full attribute syntax]], what follows the equals sign
+    is the default value.

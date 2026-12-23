@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- navegacion-en-ocl
+enunciado:
+  es: Con Socio 1 —— * Inscripcion * —— 1 Curso, ¿qué devuelve self.curso desde una inscripción?
+  en: With Member 1 —— * Enrolment * —— 1 Course, what does self.curso return from an enrolment?
+opciones:
+- texto:
+    es: Una colección de cursos
+    en: A collection of courses
+  porque:
+    es: Hay uno.
+    en: There is one.
+- texto:
+    es: Un número
+    en: A number
+  porque:
+    es: Es un curso.
+    en: It is a course.
+- texto:
+    es: Un curso
+    en: A course
+  correcta: true
+  porque:
+    es: Al otro lado hay exactamente uno.
+    en: There is exactly one on the other side.
+- texto:
+    es: Una colección de inscripciones
+    en: A collection of enrolments
+  porque:
+    es: Es el curso.
+    en: It is the course.
+pistas:
+- es: ¿Cuál es la multiplicidad junto a Curso?
+  en: What is the multiplicity next to Course?
+explicacion:
+  es: Al [[navegacion-en-ocl|navegar]] por un rol, se obtiene un ejemplar si al otro lado hay como mucho
+    uno, y una colección si puede haber varios.
+  en: When [[navegacion-en-ocl|navigating]] along a role, one gets an instance if there is at most one
+    on the other side, and a collection if there can be several.

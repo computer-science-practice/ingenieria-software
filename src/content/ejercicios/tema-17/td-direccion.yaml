@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipo-de-datos
+- enumeracion-en-el-dominio
+enunciado:
+  es: ¿Qué es? Direccion, con calle, número, código postal y municipio.
+  en: What is it? Address, with street, number, postcode and town.
+opciones:
+- texto:
+    es: Una enumeración
+    en: An enumeration
+  porque:
+    es: Es una lista cerrada de valores.
+    en: It is a closed list of values.
+- texto:
+    es: Un tipo de datos
+    en: A data type
+  correcta: true
+  porque:
+    es: Un valor estructurado sin identidad.
+    en: A structured value with no identity.
+- texto:
+    es: Una clase
+    en: A class
+  porque:
+    es: Sus ejemplares tienen identidad.
+    en: Its instances have identity.
+pistas:
+- es: ¿Tienen identidad sus ejemplares? ¿Es una lista cerrada?
+  en: Do its instances have identity? Is it a closed list?
+explicacion:
+  es: Los valores de un [[tipo-de-datos|tipo de datos]] no tienen identidad ni cambian; una [[enumeracion-en-el-dominio|enumeración]]
+    es un tipo de datos con una lista cerrada de valores.
+  en: A [[tipo-de-datos|data type]]'s values have no identity and do not change; an [[enumeracion-en-el-dominio|enumeration]]
+    is a data type with a closed list of values.

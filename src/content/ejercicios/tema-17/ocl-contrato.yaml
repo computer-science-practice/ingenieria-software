@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- derivacion-en-ocl
+enunciado:
+  es: 'En context Sistema::contarReservasDelDia(p: Polideportivo, d: Fecha) : Nat, post: result = p.pistas.reservas->select(r
+    | r.dia = d)->size(), ¿qué es result?'
+  en: 'In context System::countBookingsOfDay(p: SportsCentre, d: Date) : Nat, post: result = p.pistas.reservas->select(r
+    | r.dia = d)->size(), what is result?'
+opciones:
+- texto:
+    es: Las reservas del día, sin contar
+    en: The day's bookings, uncounted
+  porque:
+    es: Se cuentan con size.
+    en: They are counted with size.
+- texto:
+    es: El valor de antes de la operación
+    en: The value before the operation
+  porque:
+    es: Eso es @pre.
+    en: That is @pre.
+- texto:
+    es: Las pistas del polideportivo p
+    en: The sports centre p's courts
+  porque:
+    es: Es el resultado.
+    en: It is the result.
+- texto:
+    es: El número que devuelve la operación
+    en: The number the operation returns
+  correcta: true
+  porque:
+    es: result es lo que devuelve.
+    en: result is what it returns.
+pistas:
+- es: Va en la postcondición de una operación que devuelve Nat.
+  en: It is in the postcondition of an operation returning Nat.
+explicacion:
+  es: En la postcondición de un contrato en OCL, result es lo que devuelve la operación. Ver [[derivacion-en-ocl|derivación
+    en OCL]].
+  en: In an OCL contract postcondition, result is what the operation returns. See [[derivacion-en-ocl|derivation
+    in OCL]].

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- colecciones-en-ocl
+enunciado:
+  es: ¿Qué operación de OCL conviene para comprobar o calcular esto? si un socio ya está inscrito en un
+    curso dado
+  en: Which OCL operation is best to check or compute this? whether a member is already enrolled on a
+    given course
+opciones:
+- texto:
+    es: ->forAll(...)
+    en: ->forAll(...)
+  porque:
+    es: Dice si todos cumplen la condición.
+    en: Says whether all meet the condition.
+- texto:
+    es: ->exists(...)
+    en: ->exists(...)
+  porque:
+    es: Dice si alguno la cumple.
+    en: Says whether some meet it.
+- texto:
+    es: ->includes(x)
+    en: ->includes(x)
+  correcta: true
+  porque:
+    es: Busca un elemento.
+    en: It looks for an element.
+- texto:
+    es: ->isUnique(...)
+    en: ->isUnique(...)
+  porque:
+    es: Dice si la expresión no se repite.
+    en: Says whether the expression does not repeat.
+pistas:
+- es: ¿Se cuenta, se busca uno, se piden todos, alguno, o se filtra?
+  en: Does one count, look for one, require all, some, or filter?
+explicacion:
+  es: 'Sobre una colección se aplican operaciones con la flecha: size, isEmpty, includes, forAll, exists,
+    select, isUnique. Ver [[colecciones-en-ocl|colecciones en OCL]].'
+  en: 'Operations are applied to a collection with the arrow: size, isEmpty, includes, forAll, exists,
+    select, isUnique. See [[colecciones-en-ocl|collections in OCL]].'

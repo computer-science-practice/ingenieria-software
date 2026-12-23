@@ -1,0 +1,36 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipo-de-datos
+- enumeracion-en-el-dominio
+enunciado:
+  es: '¿Qué es? EstadoReserva: confirmada, anulada, jugada o noPresentada.'
+  en: 'What is it? BookingState: confirmed, cancelled, played or noShow.'
+opciones:
+- texto:
+    es: Un tipo de datos
+    en: A data type
+  porque:
+    es: Sus valores no tienen identidad ni cambian.
+    en: Its values have no identity and do not change.
+- texto:
+    es: Una clase
+    en: A class
+  porque:
+    es: Sus ejemplares tienen identidad.
+    en: Its instances have identity.
+- texto:
+    es: Una enumeración
+    en: An enumeration
+  correcta: true
+  porque:
+    es: Los valores posibles son esos cuatro.
+    en: The possible values are those four.
+pistas:
+- es: ¿Tienen identidad sus ejemplares? ¿Es una lista cerrada?
+  en: Do its instances have identity? Is it a closed list?
+explicacion:
+  es: Los valores de un [[tipo-de-datos|tipo de datos]] no tienen identidad ni cambian; una [[enumeracion-en-el-dominio|enumeración]]
+    es un tipo de datos con una lista cerrada de valores.
+  en: A [[tipo-de-datos|data type]]'s values have no identity and do not change; an [[enumeracion-en-el-dominio|enumeration]]
+    is a data type with a closed list of values.

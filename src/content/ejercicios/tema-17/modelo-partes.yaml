@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-del-dominio-completo
+enunciado:
+  es: ¿Qué parte no forma parte del modelo del dominio completo?
+  en: Which part is not part of the complete domain model?
+opciones:
+- texto:
+    es: Las restricciones de integridad que no se ven en el diagrama
+    en: Integrity constraints not shown in the diagram
+  porque:
+    es: Sí forman parte.
+    en: They are part.
+- texto:
+    es: Un glosario con los términos del dominio
+    en: A glossary of domain terms
+  porque:
+    es: Sí, si hace falta.
+    en: Yes, if needed.
+- texto:
+    es: Las pantallas de la aplicación
+    en: The application's screens
+  correcta: true
+  porque:
+    es: Son del modelo de la interfaz.
+    en: They belong to the interface model.
+- texto:
+    es: Las reglas de derivación de la información derivada
+    en: Derivation rules for derived information
+  porque:
+    es: Sí forman parte.
+    en: They are part.
+pistas:
+- es: 'Cuatro partes: diagrama, restricciones, derivaciones y glosario.'
+  en: 'Four parts: diagram, constraints, derivations and glossary.'
+explicacion:
+  es: El [[modelo-del-dominio-completo|modelo del dominio completo]] tiene el diagrama de clases, las
+    restricciones que no se ven, las reglas de derivación y, si hace falta, un glosario.
+  en: The [[modelo-del-dominio-completo|complete domain model]] has the class diagram, the constraints
+    not shown, the derivation rules and, if needed, a glossary.

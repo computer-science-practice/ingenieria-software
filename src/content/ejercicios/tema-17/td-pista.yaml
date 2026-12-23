@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipo-de-datos
+- enumeracion-en-el-dominio
+enunciado:
+  es: ¿Qué es? Pista, aunque dos pistas puedan tener los mismos datos.
+  en: What is it? Court, even though two courts may have the same data.
+opciones:
+- texto:
+    es: Un tipo de datos
+    en: A data type
+  porque:
+    es: Sus valores no tienen identidad ni cambian.
+    en: Its values have no identity and do not change.
+- texto:
+    es: Una enumeración
+    en: An enumeration
+  porque:
+    es: Es una lista cerrada de valores.
+    en: It is a closed list of values.
+- texto:
+    es: Una clase
+    en: A class
+  correcta: true
+  porque:
+    es: Siguen siendo dos pistas.
+    en: They are still two courts.
+pistas:
+- es: ¿Tienen identidad sus ejemplares? ¿Es una lista cerrada?
+  en: Do its instances have identity? Is it a closed list?
+explicacion:
+  es: Los valores de un [[tipo-de-datos|tipo de datos]] no tienen identidad ni cambian; una [[enumeracion-en-el-dominio|enumeración]]
+    es un tipo de datos con una lista cerrada de valores.
+  en: A [[tipo-de-datos|data type]]'s values have no identity and do not change; an [[enumeracion-en-el-dominio|enumeration]]
+    is a data type with a closed list of values.

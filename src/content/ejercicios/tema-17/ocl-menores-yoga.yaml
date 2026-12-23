@@ -1,0 +1,119 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- navegacion-en-ocl
+- colecciones-en-ocl
+enunciado:
+  es: En el modelo, Socio 1 —— * Inscripcion * —— 1 Curso, con los roles socio, inscripciones y curso.
+    Este diagrama de objetos es el estado del sistema. Si self es yoga, ¿qué número da self.inscripciones.socio->select(s
+    | s.edad < 18)->size()?
+  en: In the model, Member 1 —— * Enrolment * —— 1 Course, with roles member, enrolments and course. This
+    object diagram is the system state. If self is yoga, what number does self.inscripciones.socio->select(s
+    | s.edad < 18)->size() give?
+figura:
+  diagrama:
+    entidades:
+      ana:
+        nombre: 'ana: Socio|ana: Member'
+        en:
+        - 0
+        - 0
+        objeto: true
+        atributos:
+        - edad = 20|age = 20
+      luis:
+        nombre: 'luis: Socio|luis: Member'
+        en:
+        - 0
+        - 1
+        objeto: true
+        atributos:
+        - edad = 15|age = 15
+      eva:
+        nombre: 'eva: Socio|eva: Member'
+        en:
+        - 0
+        - 2
+        objeto: true
+        atributos:
+        - edad = 34|age = 34
+      i1:
+        nombre: 'i1: Inscripcion|i1: Enrolment'
+        en:
+        - 1
+        - 0
+        objeto: true
+        atributos:
+        - pagada = true|paid = true
+      i2:
+        nombre: 'i2: Inscripcion|i2: Enrolment'
+        en:
+        - 1
+        - 1
+        objeto: true
+        atributos:
+        - pagada = false|paid = false
+      i3:
+        nombre: 'i3: Inscripcion|i3: Enrolment'
+        en:
+        - 1
+        - 2
+        objeto: true
+        atributos:
+        - pagada = false|paid = false
+      i4:
+        nombre: 'i4: Inscripcion|i4: Enrolment'
+        en:
+        - 1
+        - 3
+        objeto: true
+        atributos:
+        - pagada = false|paid = false
+      yoga:
+        nombre: 'yoga: Curso|yoga: Course'
+        en:
+        - 2
+        - 1
+        objeto: true
+        atributos:
+        - plazas = 3|places = 3
+        - edadMinima = 18|minimumAge = 18
+      pilates:
+        nombre: 'pilates: Curso|pilates: Course'
+        en:
+        - 2
+        - 3
+        objeto: true
+        atributos:
+        - plazas = 2|places = 2
+    relaciones:
+    - de: ana
+      a: i1
+    - de: i1
+      a: yoga
+    - de: luis
+      a: i2
+    - de: i2
+      a: yoga
+    - de: eva
+      a: i3
+    - de: i3
+      a: yoga
+    - de: eva
+      a: i4
+      codo: v
+    - de: i4
+      a: pilates
+respuestas:
+  es:
+  - '1'
+  en:
+  - '1'
+pistas:
+- es: 'Sigue las líneas desde self: el punto navega, la flecha opera sobre la colección.'
+  en: 'Follow the lines from self: the dot navigates, the arrow operates on the collection.'
+explicacion:
+  es: 'Los socios de yoga son ana (20), luis (15) y eva (34): solo luis es menor. Ver [[colecciones-en-ocl|colecciones
+    en OCL]].'
+  en: 'Yoga''s members are ana (20), luis (15) and eva (34): only luis is under age. See [[colecciones-en-ocl|collections
+    in OCL]].'

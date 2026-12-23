@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- restriccion-de-integridad
+enunciado:
+  es: ¿Se ve en el diagrama o hay que escribirla? No hay dos polideportivos con el mismo nombre.
+  en: Does it show in the diagram or must it be written? No two sports centres have the same name.
+opciones:
+- texto:
+    es: Hay que escribirla aparte
+    en: It must be written apart
+  porque:
+    es: Ningún dibujo la expresa.
+    en: No drawing expresses it.
+- texto:
+    es: Se ve en el diagrama
+    en: It shows in the diagram
+  correcta: true
+  porque:
+    es: Se marca nombre con {id}.
+    en: The name is marked {id}.
+pistas:
+- es: ¿Hay algún símbolo del diagrama que lo diga?
+  en: Is there a diagram symbol saying it?
+explicacion:
+  es: Algunas [[restriccion-de-integridad|restricciones de integridad]] se ven en el diagrama (multiplicidades,
+    {ordered}, {disjoint}, {id}); las demás se escriben aparte, en español o en OCL.
+  en: Some [[restriccion-de-integridad|integrity constraints]] show in the diagram (multiplicities, {ordered},
+    {disjoint}, {id}); the rest are written apart, in Spanish or OCL.

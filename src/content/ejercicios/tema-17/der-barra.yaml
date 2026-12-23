@@ -1,0 +1,63 @@
+tipo: test
+dificultad: baja
+conceptos:
+- informacion-derivada
+enunciado:
+  es: En ese mismo diagrama, ¿qué indica la barra de /edad y /libres?
+  en: In that same diagram, what does the slash in /age and /free mean?
+figura:
+  diagrama:
+    entidades:
+      socio:
+        nombre: Socio|Member
+        en:
+        - 0
+        - 0
+        atributos:
+        - 'dni: Dni {id}|idCard: IdCard {id}'
+        - 'nombre: String|name: String'
+        - 'nacimiento: Fecha|birth: Date'
+        - '/edad: Nat|/age: Nat'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'codigo: String {id}|code: String {id}'
+        - 'plazas: Nat|places: Nat'
+        - '/libres: Nat|/free: Nat'
+opciones:
+- texto:
+    es: Que se calculan a partir de otros datos
+    en: That they are computed from other data
+  correcta: true
+  porque:
+    es: Son información derivada.
+    en: They are derived information.
+- texto:
+    es: Que son atributos privados de la clase
+    en: That they are private class attributes
+  porque:
+    es: La visibilidad no va en el dominio.
+    en: Visibility does not go in the domain.
+- texto:
+    es: Que son identificadores de la clase
+    en: That they are class identifiers
+  porque:
+    es: Eso es {id}.
+    en: That is {id}.
+- texto:
+    es: Que son atributos opcionales, [0..1]
+    en: That they are optional attributes, [0..1]
+  porque:
+    es: Eso sería [0..1].
+    en: That would be [0..1].
+pistas:
+- es: Edad sale de la fecha de nacimiento…
+  en: Age comes from the date of birth…
+explicacion:
+  es: La [[informacion-derivada|información derivada]] se marca con una barra delante del nombre, y va
+    acompañada de su regla de derivación.
+  en: '[[informacion-derivada|Derived information]] is marked with a slash before the name, and comes
+    with its derivation rule.'

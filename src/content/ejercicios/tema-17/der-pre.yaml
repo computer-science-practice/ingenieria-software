@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- derivacion-en-ocl
+enunciado:
+  es: 'En post: c.inscripciones->size() = c.inscripciones@pre->size() + 1, ¿qué es c.inscripciones@pre?'
+  en: 'In post: c.inscripciones->size() = c.inscripciones@pre->size() + 1, what is c.inscripciones@pre?'
+opciones:
+- texto:
+    es: La precondición de la operación inscribir
+    en: The enrol operation's precondition
+  porque:
+    es: Eso es pre:.
+    en: That is pre:.
+- texto:
+    es: Las inscripciones de antes de la operación
+    en: The enrolments before the operation
+  correcta: true
+  porque:
+    es: '@pre da el valor de antes.'
+    en: '@pre gives the earlier value.'
+- texto:
+    es: Las inscripciones después de la operación
+    en: The enrolments after the operation
+  porque:
+    es: Eso es sin @pre.
+    en: That is without @pre.
+- texto:
+    es: Lo que devuelve la operación al terminar
+    en: What the operation returns at the end
+  porque:
+    es: Eso es result.
+    en: That is result.
+pistas:
+- es: ¿Antes o después?
+  en: Before or after?
+explicacion:
+  es: En una postcondición, @pre da el valor que algo tenía antes de llamar a la operación, y result,
+    lo que devuelve. Ver [[derivacion-en-ocl|derivación en OCL]].
+  en: In a postcondition, @pre gives the value something had before calling the operation, and result,
+    what it returns. See [[derivacion-en-ocl|derivation in OCL]].
