@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- falsa-herencia
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Es correcta esta generalización? Monitor subclase de Polideportivo.
+  en: Is this generalisation right? Instructor as a subclass of Sports centre.
+opciones:
+- texto:
+    es: Sí, es correcta
+    en: Yes, it is right
+  porque:
+    es: La frase "todo X es un Y" es cierta.
+    en: The sentence "every X is a Y" is true.
+- texto:
+    es: 'No: es falsa herencia'
+    en: 'No: false inheritance'
+  correcta: true
+  porque:
+    es: Un monitor no es un polideportivo.
+    en: An instructor is not a sports centre.
+pistas:
+- es: Prueba la frase "todo X es un Y".
+  en: Try the sentence "every X is a Y".
+explicacion:
+  es: 'La prueba de una [[generalizacion-en-el-dominio|generalización]] es la frase "todo X es un Y":
+    si es falsa para algún X, o algo de Y no vale para X, es [[falsa-herencia|falsa herencia]].'
+  en: 'The test for a [[generalizacion-en-el-dominio|generalisation]] is the sentence "every X is a Y":
+    if it is false for some X, or something about Y does not hold for X, it is [[falsa-herencia|false
+    inheritance]].'

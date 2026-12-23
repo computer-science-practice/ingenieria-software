@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- falsa-herencia
+- generalizacion-en-el-dominio
+enunciado:
+  es: Actividad tiene la regla "toda actividad tiene al menos una plaza". Se propone ReservaDePista como
+    subclase de Actividad, porque también tiene precio. ¿Es correcto?
+  en: Activity has the rule "every activity has at least one place". CourtBooking is proposed as a subclass
+    of Activity, since it also has a price. Is it right?
+opciones:
+- texto:
+    es: 'No: una reserva no es una actividad'
+    en: 'No: a booking is not an activity'
+  correcta: true
+  porque:
+    es: Es falsa herencia.
+    en: It is false inheritance.
+- texto:
+    es: Solo si la jerarquía de Actividad es {overlapping}
+    en: Only if Activity's hierarchy is {overlapping}
+  porque:
+    es: No arregla nada.
+    en: It fixes nothing.
+- texto:
+    es: 'Sí: comparten el precio, que es lo que importa'
+    en: 'Yes: they share the price, which is what matters'
+  porque:
+    es: Compartir atributos no basta.
+    en: Sharing attributes is not enough.
+- texto:
+    es: Sí, siempre que Actividad sea una clase abstracta
+    en: Yes, as long as Activity is an abstract class
+  porque:
+    es: Sigue sin ser una actividad.
+    en: It is still not an activity.
+pistas:
+- es: ¿Vale para ella todo lo de Actividad?
+  en: Does everything about Activity hold for it?
+explicacion:
+  es: 'La [[falsa-herencia|falsa herencia]] usa la generalización solo para aprovechar atributos: si algo
+    de la superclase no vale para la subclase, está mal.'
+  en: '[[falsa-herencia|False inheritance]] uses generalisation just to reuse attributes: if something
+    about the superclass does not hold for the subclass, it is wrong.'

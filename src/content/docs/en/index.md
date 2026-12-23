@@ -60,5 +60,5 @@ order.
 
 14. [From the problem statement to the classes](temario/tema-14/) · [summary](resumen/tema-14/) · [exercises](ejercicios/tema-14/) · [exam](ejercicios/tema-14/examen/)
 15. [Associations](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
-16. [Inheritance in the domain](temario/tema-16/) · [summary](resumen/tema-16/)
+16. [Inheritance in the domain](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
 17. [Constraints and derived information](temario/tema-17/) · [summary](resumen/tema-17/)

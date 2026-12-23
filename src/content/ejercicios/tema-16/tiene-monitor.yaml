@@ -1,0 +1,86 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Qué atributos tiene cada ejemplar de Monitor?
+  en: Which attributes does each instance of Instructor have?
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+        - 'alta: Fecha|hired: Date'
+        abstracta: true
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'titulacion: String|qualification: String'
+      conserje:
+        nombre: Conserje|Caretaker
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'turno: String|shift: String'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 0
+        - 2
+        atributos:
+        - 'nombre: String|name: String'
+    jerarquias:
+    - general: empleado
+      especificas:
+      - monitor
+      - conserje
+      restriccion: '{overlapping, complete}'
+    relaciones:
+    - de: monitor
+      a: curso
+      m:
+      - '1'
+      - '*'
+opciones:
+- texto:
+    es: dni, alta, titulacion
+    en: idCard, hired, qualification
+  correcta: true
+  porque:
+    es: Los suyos y los que hereda.
+    en: Its own and those it inherits.
+- texto:
+    es: dni, alta
+    en: idCard, hired
+  porque:
+    es: Le faltan los suyos.
+    en: Its own are missing.
+- texto:
+    es: titulacion
+    en: qualification
+  porque:
+    es: También hereda los de la superclase.
+    en: It also inherits the superclass ones.
+- texto:
+    es: dni, alta, titulacion, turno
+    en: idCard, hired, qualification, shift
+  porque:
+    es: Los de la otra subclase no son suyos.
+    en: The other subclass's are not its own.
+pistas:
+- es: Todo lo que se dice de la superclase vale para la subclase.
+  en: All that is said of the superclass holds for the subclass.
+explicacion:
+  es: En una [[generalizacion-en-el-dominio|generalización]], la subclase tiene sus atributos y todos
+    los de su superclase, pero no los de las otras subclases.
+  en: In a [[generalizacion-en-el-dominio|generalisation]], the subclass has its attributes and all its
+    superclass's, but not those of other subclasses.

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- falsa-herencia
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Es correcta esta generalización? Excursion subclase de Actividad, si las actividades tienen nombre,
+    precio y plazas.
+  en: Is this generalisation right? Trip as a subclass of Activity, if activities have a name, price and
+    places.
+opciones:
+- texto:
+    es: Sí, es correcta
+    en: Yes, it is right
+  correcta: true
+  porque:
+    es: Una excursión es una actividad, con todo lo suyo.
+    en: A trip is an activity, with all of it.
+- texto:
+    es: 'No: es falsa herencia'
+    en: 'No: false inheritance'
+  porque:
+    es: La frase "todo X es un Y" es falsa.
+    en: The sentence "every X is a Y" is false.
+pistas:
+- es: Prueba la frase "todo X es un Y".
+  en: Try the sentence "every X is a Y".
+explicacion:
+  es: 'La prueba de una [[generalizacion-en-el-dominio|generalización]] es la frase "todo X es un Y":
+    si es falsa para algún X, o algo de Y no vale para X, es [[falsa-herencia|falsa herencia]].'
+  en: 'The test for a [[generalizacion-en-el-dominio|generalisation]] is the sentence "every X is a Y":
+    if it is false for some X, or something about Y does not hold for X, it is [[falsa-herencia|false
+    inheritance]].'

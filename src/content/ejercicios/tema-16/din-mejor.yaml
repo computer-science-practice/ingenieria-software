@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- herencia-dinamica
+enunciado:
+  es: Un curso puede estar abierto, lleno o cancelado, con el motivo si se cancela. ¿Cuál es el mejor
+    modelo?
+  en: A course can be open, full or cancelled, with the reason if cancelled. Which is the best model?
+opciones:
+- texto:
+    es: Tres subclases de Curso, una por estado
+    en: Three subclasses of Course, one per state
+  porque:
+    es: Es herencia dinámica.
+    en: It is dynamic inheritance.
+- texto:
+    es: Tres clases sueltas, sin generalización
+    en: Three separate classes, no generalisation
+  porque:
+    es: Un curso cambiaría de clase.
+    en: A course would change class.
+- texto:
+    es: Curso, con un atributo estado y motivo [0..1]
+    en: Course, with a state attribute and reason [0..1]
+  correcta: true
+  porque:
+    es: Sin cambiar de clase.
+    en: With no change of class.
+- texto:
+    es: Curso con una subclase CursoCancelado
+    en: Course with a CancelledCourse subclass
+  porque:
+    es: Seguiría cambiando de clase.
+    en: It would still change class.
+pistas:
+- es: ¿Cuántas clases hacen falta, si el estado cambia?
+  en: How many classes are needed, if the state changes?
+explicacion:
+  es: En lugar de [[herencia-dinamica|herencia dinámica]], una sola clase con atributos opcionales que
+    se rellenan según el estado, y un atributo estado si hay más de dos.
+  en: Instead of [[herencia-dinamica|dynamic inheritance]], one class with optional attributes filled
+    in by state, and a state attribute if there are more than two.

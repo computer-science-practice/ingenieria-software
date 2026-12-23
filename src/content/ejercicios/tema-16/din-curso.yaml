@@ -1,0 +1,72 @@
+tipo: test
+dificultad: media
+conceptos:
+- herencia-dinamica
+enunciado:
+  es: Un curso puede estar abierto o cancelado (con el motivo). ¿Qué problema tiene este modelo?
+  en: A course can be open or cancelled (with the reason). What is wrong with this model?
+figura:
+  diagrama:
+    entidades:
+      curso:
+        nombre: Curso|Course
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'nombre: String|name: String'
+        abstracta: true
+      abierto:
+        nombre: CursoAbierto|OpenCourse
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'libres: Nat|free: Nat'
+      cancelado:
+        nombre: CursoCancelado|CancelledCourse
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'motivo: String|reason: String'
+    jerarquias:
+    - general: curso
+      especificas:
+      - abierto
+      - cancelado
+      restriccion: '{disjoint, complete}'
+opciones:
+- texto:
+    es: Al cancelarse, el curso tendría que cambiar de clase
+    en: On cancellation, the course would have to change class
+  correcta: true
+  porque:
+    es: Es herencia dinámica.
+    en: It is dynamic inheritance.
+- texto:
+    es: Curso tendría que ser una clase concreta
+    en: Course should be a concrete class
+  porque:
+    es: El problema es otro.
+    en: The problem is another.
+- texto:
+    es: El motivo debería ser una clase con sus atributos
+    en: The reason should be a class with its attributes
+  porque:
+    es: Es solo un valor.
+    en: It is just a value.
+- texto:
+    es: Le faltan las flechas de navegabilidad hacia Curso
+    en: It lacks navigability arrows towards Course
+  porque:
+    es: No van en el dominio.
+    en: They do not go in the domain.
+pistas:
+- es: ¿Qué pasa con un ejemplar cuando el curso se cancela?
+  en: What happens to an instance when the course is cancelled?
+explicacion:
+  es: 'Usar subclases para los estados obliga a que un objeto cambie de clase: es [[herencia-dinamica|herencia
+    dinámica]], poco natural y propensa a errores.'
+  en: 'Using subclasses for states forces an object to change class: it is [[herencia-dinamica|dynamic
+    inheritance]], unnatural and error-prone.'

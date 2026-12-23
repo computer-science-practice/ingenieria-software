@@ -1,0 +1,73 @@
+tipo: test
+dificultad: media
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Verdadero o falso? Según este diagrama, todo conserje da al menos un curso.
+  en: True or false? According to this diagram, every caretaker teaches at least one course.
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+        - 'alta: Fecha|hired: Date'
+        abstracta: true
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'titulacion: String|qualification: String'
+      conserje:
+        nombre: Conserje|Caretaker
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'turno: String|shift: String'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 0
+        - 2
+        atributos:
+        - 'nombre: String|name: String'
+    jerarquias:
+    - general: empleado
+      especificas:
+      - monitor
+      - conserje
+      restriccion: '{overlapping, complete}'
+    relaciones:
+    - de: monitor
+      a: curso
+      m:
+      - '1'
+      - '*'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De qué clase es la asociación con Curso?
+  en: Which class is the association with Course from?
+explicacion:
+  es: 'La asociación con Curso es de Monitor: lo propio de una subclase no vale para las demás. Ver [[generalizacion-en-el-dominio|generalización]].'
+  en: 'The association with Course is Instructor''s: what belongs to one subclass does not hold for the
+    others. See [[generalizacion-en-el-dominio|generalisation]].'

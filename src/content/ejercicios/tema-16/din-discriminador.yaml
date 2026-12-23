@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- herencia-dinamica
+enunciado:
+  es: 'Reserva tiene fechaLimite: Momento [0..1] y fechaPago: Momento [0..1]. ¿Cómo se sabe si una reserva
+    está pagada?'
+  en: 'Booking has deadline: DateTime [0..1] and paidAt: DateTime [0..1]. How is it known whether a booking
+    is paid?'
+opciones:
+- texto:
+    es: Si tiene fecha límite
+    en: If it has a deadline
+  porque:
+    es: La fecha límite no dice si se ha pagado.
+    en: The deadline does not say whether it is paid.
+- texto:
+    es: Si tiene fecha de pago
+    en: If it has a payment date
+  correcta: true
+  porque:
+    es: La fecha de pago hace de discriminador.
+    en: The payment date acts as discriminator.
+- texto:
+    es: Por la clase del objeto
+    en: By the object's class
+  porque:
+    es: No hay subclases.
+    en: There are no subclasses.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Sí se puede.
+    en: It can.
+pistas:
+- es: ¿Qué atributo solo tienen las pagadas?
+  en: Which attribute do only paid ones have?
+explicacion:
+  es: 'La fecha de pago hace de discriminador: la reserva está pagada si la tiene. Así no hace falta [[herencia-dinamica|herencia
+    dinámica]].'
+  en: 'The payment date acts as discriminator: the booking is paid if it has one. So no [[herencia-dinamica|dynamic
+    inheritance]] is needed.'

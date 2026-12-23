@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- falsa-herencia
+enunciado:
+  es: ¿Con qué idea de la programación coincide la prueba "todo X es un Y"?
+  en: Which programming idea does the "every X is a Y" test match?
+opciones:
+- texto:
+    es: La composición de objetos
+    en: Object composition
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: El principio de sustitución
+    en: The substitution principle
+  correcta: true
+  porque:
+    es: Donde va un Y, vale un X.
+    en: Where a Y goes, an X will do.
+- texto:
+    es: La sobrecarga de operaciones
+    en: Operation overloading
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: El principio de encapsulación
+    en: The encapsulation principle
+  porque:
+    es: No es eso.
+    en: It is not that.
+pistas:
+- es: Un X tiene que poder usarse donde se espera un Y.
+  en: An X must be usable where a Y is expected.
+explicacion:
+  es: La prueba de la [[falsa-herencia|falsa herencia]] es la misma idea que el principio de sustitución
+    de la programación.
+  en: The [[falsa-herencia|false inheritance]] test is the same idea as programming's substitution principle.

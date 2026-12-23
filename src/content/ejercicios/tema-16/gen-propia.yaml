@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Verdadero o falso? Si Curso, subclase de Actividad, tiene una asociación con Monitor, todo torneo
+    tiene también un monitor.
+  en: True or false? If Course, a subclass of Activity, has an association with Instructor, every tournament
+    also has an instructor.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Lo propio de una subclase vale para las demás?
+  en: Does what belongs to one subclass hold for the others?
+explicacion:
+  es: Lo propio de una subclase solo vale para ella, no para la superclase ni para las otras subclases.
+    Ver [[generalizacion-en-el-dominio|generalización]].
+  en: What belongs to a subclass holds only for it, not for the superclass or the other subclasses. See
+    [[generalizacion-en-el-dominio|generalisation]].

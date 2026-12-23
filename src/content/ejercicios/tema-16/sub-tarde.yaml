@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-especializar
+enunciado:
+  es: ¿Merece una subclase? Los cursos de tarde, si se sabe por la hora de inicio de sus sesiones.
+  en: Does it deserve a subclass? Afternoon courses, if the start time of their sessions tells it.
+opciones:
+- texto:
+    es: 'Sí: una subclase'
+    en: 'Yes: a subclass'
+  porque:
+    es: Tiene atributos, asociaciones o un trato propios.
+    en: It has attributes, associations or treatment of its own.
+- texto:
+    es: 'No: un atributo'
+    en: 'No: an attribute'
+  porque:
+    es: Solo cambia un valor.
+    en: Only a value changes.
+- texto:
+    es: 'No: nada nuevo'
+    en: 'No: nothing new'
+  correcta: true
+  porque:
+    es: La hora ya lo dice.
+    en: The time already tells it.
+pistas:
+- es: ¿Tiene algo propio o solo cambia un valor?
+  en: Does it have something of its own, or does only a value change?
+explicacion:
+  es: Una subclase se merece si sus ejemplares tienen atributos, asociaciones o un comportamiento propios;
+    si solo cambia un valor, basta un atributo. Ver [[cuando-especializar|cuándo especializar]].
+  en: A subclass is deserved if its instances have attributes, associations or behaviour of their own;
+    if only a value changes, an attribute is enough. See [[cuando-especializar|when to specialise]].

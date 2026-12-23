@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- papeles-en-lugar-de-herencia
+- restricciones-de-una-jerarquia
+enunciado:
+  es: ¿Por qué se recomienda evitar las jerarquías solapadas, como Persona con Socio y Monitor {overlapping}?
+  en: Why is it advised to avoid overlapping hierarchies, like Person with Member and Instructor {overlapping}?
+opciones:
+- texto:
+    es: Porque una superclase solapada no puede tener atributos
+    en: Because an overlapping superclass cannot have attributes
+  porque:
+    es: Sí puede.
+    en: It can.
+- texto:
+    es: Porque UML no las permite en el modelo del dominio
+    en: Because UML does not allow them in the domain model
+  porque:
+    es: Sí las permite.
+    en: It does.
+- texto:
+    es: Porque obligan a que la superclase sea concreta
+    en: Because they force the superclass to be concrete
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Son difíciles de entender y de llevar al programa
+    en: They are hard to understand and to carry into the program
+  correcta: true
+  porque:
+    es: Mejor una clase por papel.
+    en: One class per role is better.
+pistas:
+- es: ¿Pueden la mayoría de los lenguajes hacer que un objeto sea de dos clases a la vez?
+  en: Can most languages make an object be of two classes at once?
+explicacion:
+  es: 'Las jerarquías solapadas y las dinámicas son difíciles de entender y de programar: mejor modelar
+    cada papel como clase propia. Ver [[papeles-en-lugar-de-herencia|papeles en lugar de herencia]].'
+  en: 'Overlapping and dynamic hierarchies are hard to understand and program: better model each role
+    as its own class. See [[papeles-en-lugar-de-herencia|roles instead of inheritance]].'

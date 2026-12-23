@@ -1,0 +1,74 @@
+tipo: test
+dificultad: media
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Verdadero o falso? Según este diagrama, todo monitor tiene un DNI y una fecha de alta.
+  en: True or false? According to this diagram, every instructor has an ID card and a hiring date.
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+        - 'alta: Fecha|hired: Date'
+        abstracta: true
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'titulacion: String|qualification: String'
+      conserje:
+        nombre: Conserje|Caretaker
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'turno: String|shift: String'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 0
+        - 2
+        atributos:
+        - 'nombre: String|name: String'
+    jerarquias:
+    - general: empleado
+      especificas:
+      - monitor
+      - conserje
+      restriccion: '{overlapping, complete}'
+    relaciones:
+    - de: monitor
+      a: curso
+      m:
+      - '1'
+      - '*'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué hereda Monitor de Empleado?
+  en: What does Instructor inherit from Employee?
+explicacion:
+  es: 'Todo lo de la superclase vale para sus subclases: Monitor tiene dni y alta, que son de Empleado.
+    Ver [[generalizacion-en-el-dominio|generalización]].'
+  en: 'All of the superclass holds for its subclasses: Instructor has idCard and hired, which are Employee''s.
+    See [[generalizacion-en-el-dominio|generalisation]].'

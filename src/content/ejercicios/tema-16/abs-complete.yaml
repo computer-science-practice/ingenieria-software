@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-abstracta-en-el-dominio
+enunciado:
+  es: ¿La superclase es abstracta o concreta? Pista, con las subclases PistaCubierta y PistaDescubierta
+    y la restricción {disjoint, complete}.
+  en: Is the superclass abstract or concrete? Court, with subclasses IndoorCourt and OutdoorCourt and
+    the constraint {disjoint, complete}.
+opciones:
+- texto:
+    es: Abstracta, en cursiva
+    en: Abstract, in italics
+  correcta: true
+  porque:
+    es: '{complete} equivale a que la superclase sea abstracta.'
+    en: '{complete} amounts to the superclass being abstract.'
+- texto:
+    es: Concreta
+    en: Concrete
+  porque:
+    es: Puede haber ejemplares que no estén en ninguna subclase.
+    en: There can be instances in no subclass.
+pistas:
+- es: ¿Puede haber ejemplares que no sean de ninguna subclase?
+  en: Can there be instances of no subclass?
+explicacion:
+  es: Una superclase es [[clase-abstracta-en-el-dominio|abstracta]] si todo ejemplar suyo lo es de alguna
+    subclase; se escribe en cursiva.
+  en: A superclass is [[clase-abstracta-en-el-dominio|abstract]] if every instance of it is in some subclass;
+    it is written in italics.

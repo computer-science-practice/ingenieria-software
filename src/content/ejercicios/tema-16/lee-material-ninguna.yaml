@@ -1,0 +1,63 @@
+tipo: test
+dificultad: alta
+conceptos:
+- restricciones-de-una-jerarquia
+enunciado:
+  es: '¿Verdadero o falso? Según este diagrama: Puede haber un ejemplar de Material que no sea Raqueta
+    ni Balon.'
+  en: 'True or false? According to this diagram: There can be an instance of Equipment that is neither
+    Racket nor Ball.'
+figura:
+  diagrama:
+    entidades:
+      material:
+        nombre: Material|Equipment
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'codigo: String|code: String'
+        - 'compra: Fecha|purchase: Date'
+        abstracta: true
+      raqueta:
+        nombre: Raqueta|Racket
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'peso: Nat|weight: Nat'
+      balon:
+        nombre: Balon|Ball
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'talla: Nat|size: Nat'
+    jerarquias:
+    - general: material
+      especificas:
+      - raqueta
+      - balon
+      restriccion: '{disjoint, complete}'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Mira las llaves junto al triángulo y la cursiva.
+  en: Look at the braces next to the triangle and the italics.
+explicacion:
+  es: '{complete}: todo ejemplar está en alguna subclase; por eso Material es abstracta, en cursiva. Ver
+    [[restricciones-de-una-jerarquia|restricciones de una jerarquía]].'
+  en: '{complete}: every instance is in some subclass; so Equipment is abstract, in italics. See [[restricciones-de-una-jerarquia|hierarchy
+    constraints]].'

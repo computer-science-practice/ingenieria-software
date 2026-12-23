@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-abstracta-en-el-dominio
+enunciado:
+  es: ¿La superclase es abstracta o concreta? Actividad, si toda actividad es un curso o un torneo.
+  en: Is the superclass abstract or concrete? Activity, if every activity is a course or a tournament.
+opciones:
+- texto:
+    es: Abstracta, en cursiva
+    en: Abstract, in italics
+  correcta: true
+  porque:
+    es: No hay actividades a secas.
+    en: There are no plain activities.
+- texto:
+    es: Concreta
+    en: Concrete
+  porque:
+    es: Puede haber ejemplares que no estén en ninguna subclase.
+    en: There can be instances in no subclass.
+pistas:
+- es: ¿Puede haber ejemplares que no sean de ninguna subclase?
+  en: Can there be instances of no subclass?
+explicacion:
+  es: Una superclase es [[clase-abstracta-en-el-dominio|abstracta]] si todo ejemplar suyo lo es de alguna
+    subclase; se escribe en cursiva.
+  en: A superclass is [[clase-abstracta-en-el-dominio|abstract]] if every instance of it is in some subclass;
+    it is written in italics.

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Verdadero o falso? Si Actividad tiene una asociación con Polideportivo, esa asociación vale también
+    para cada curso y cada torneo.
+  en: True or false? If Activity has an association with Sports centre, that association also holds for
+    each course and each tournament.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué parte de lo que se dice de la superclase vale para la subclase?
+  en: How much of what is said of the superclass holds for the subclass?
+explicacion:
+  es: Todo lo que se diga de la superclase, atributos, asociaciones y reglas, vale al cien por cien para
+    sus subclases. Ver [[generalizacion-en-el-dominio|generalización]].
+  en: All that is said of the superclass, attributes, associations and rules, holds one hundred per cent
+    for its subclasses. See [[generalizacion-en-el-dominio|generalisation]].

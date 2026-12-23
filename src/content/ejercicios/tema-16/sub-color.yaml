@@ -1,0 +1,35 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-especializar
+enunciado:
+  es: ¿Merece una subclase? Las raquetas rojas, si solo cambia el color.
+  en: Does it deserve a subclass? Red rackets, if only the colour changes.
+opciones:
+- texto:
+    es: 'No: un atributo'
+    en: 'No: an attribute'
+  correcta: true
+  porque:
+    es: El color es un valor de cada raqueta.
+    en: The colour is a value of each racket.
+- texto:
+    es: 'No: nada nuevo'
+    en: 'No: nothing new'
+  porque:
+    es: Ya se sabe con lo que hay.
+    en: It is already known from what there is.
+- texto:
+    es: 'Sí: una subclase'
+    en: 'Yes: a subclass'
+  porque:
+    es: Tiene atributos, asociaciones o un trato propios.
+    en: It has attributes, associations or treatment of its own.
+pistas:
+- es: ¿Tiene algo propio o solo cambia un valor?
+  en: Does it have something of its own, or does only a value change?
+explicacion:
+  es: Una subclase se merece si sus ejemplares tienen atributos, asociaciones o un comportamiento propios;
+    si solo cambia un valor, basta un atributo. Ver [[cuando-especializar|cuándo especializar]].
+  en: A subclass is deserved if its instances have attributes, associations or behaviour of their own;
+    if only a value changes, an attribute is enough. See [[cuando-especializar|when to specialise]].

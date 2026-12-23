@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- restricciones-de-una-jerarquia
+enunciado:
+  es: ¿Qué restricciones tiene la jerarquía? Hay colaboradores voluntarios y en prácticas, nadie es las
+    dos cosas, y algunos colaboradores no son de ninguno de los dos tipos.
+  en: What constraints does the hierarchy have? There are volunteer and intern helpers, nobody is both,
+    and some helpers are neither.
+opciones:
+- texto:
+    es: '{overlapping, incomplete}'
+    en: '{overlapping, incomplete}'
+  porque:
+    es: Puede estar en dos, y puede haber en ninguna.
+    en: It can be in two, and some may be in none.
+- texto:
+    es: '{disjoint, incomplete}'
+    en: '{disjoint, incomplete}'
+  correcta: true
+  porque:
+    es: Nunca en dos, y puede haber en ninguna.
+    en: Never in two, and some may be in none.
+- texto:
+    es: '{overlapping, complete}'
+    en: '{overlapping, complete}'
+  porque:
+    es: Puede estar en dos, y todos en alguna.
+    en: It can be in two, and all in some.
+- texto:
+    es: '{disjoint, complete}'
+    en: '{disjoint, complete}'
+  porque:
+    es: Nunca en dos a la vez, y todos en alguna.
+    en: Never in two at once, and all in some.
+pistas:
+- es: ¿Puede uno estar en dos subclases? ¿Está cada uno en alguna?
+  en: Can one be in two subclasses? Is each in some?
+explicacion:
+  es: 'Hay que hacerse dos preguntas: si un ejemplar puede estar en dos subclases ({overlapping} o {disjoint})
+    y si todo ejemplar está en alguna ({complete} o {incomplete}). Ver [[restricciones-de-una-jerarquia|restricciones
+    de una jerarquía]].'
+  en: 'Two questions: can an instance be in two subclasses ({overlapping} or {disjoint}), and is every
+    instance in some subclass ({complete} or {incomplete})? See [[restricciones-de-una-jerarquia|hierarchy
+    constraints]].'

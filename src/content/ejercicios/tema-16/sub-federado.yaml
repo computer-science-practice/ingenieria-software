@@ -1,0 +1,37 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-especializar
+enunciado:
+  es: ¿Merece una subclase? Los socios federados, que tienen una licencia con su número y su fecha de
+    caducidad, y pueden jugar las ligas.
+  en: Does it deserve a subclass? Federated members, who have a licence with its number and expiry date,
+    and can play leagues.
+opciones:
+- texto:
+    es: 'Sí: una subclase'
+    en: 'Yes: a subclass'
+  correcta: true
+  porque:
+    es: Atributos y asociaciones propios.
+    en: Attributes and associations of their own.
+- texto:
+    es: 'No: nada nuevo'
+    en: 'No: nothing new'
+  porque:
+    es: Ya se sabe con lo que hay.
+    en: It is already known from what there is.
+- texto:
+    es: 'No: un atributo'
+    en: 'No: an attribute'
+  porque:
+    es: Solo cambia un valor.
+    en: Only a value changes.
+pistas:
+- es: ¿Tiene algo propio o solo cambia un valor?
+  en: Does it have something of its own, or does only a value change?
+explicacion:
+  es: Una subclase se merece si sus ejemplares tienen atributos, asociaciones o un comportamiento propios;
+    si solo cambia un valor, basta un atributo. Ver [[cuando-especializar|cuándo especializar]].
+  en: A subclass is deserved if its instances have attributes, associations or behaviour of their own;
+    if only a value changes, an attribute is enough. See [[cuando-especializar|when to specialise]].

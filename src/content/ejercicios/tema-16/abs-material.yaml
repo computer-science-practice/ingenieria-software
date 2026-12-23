@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-abstracta-en-el-dominio
+enunciado:
+  es: ¿La superclase es abstracta o concreta? Material, si todo el material es raqueta o balón.
+  en: Is the superclass abstract or concrete? Equipment, if all equipment is a racket or a ball.
+opciones:
+- texto:
+    es: Abstracta, en cursiva
+    en: Abstract, in italics
+  correcta: true
+  porque:
+    es: No hay material a secas.
+    en: There is no plain equipment.
+- texto:
+    es: Concreta
+    en: Concrete
+  porque:
+    es: Puede haber ejemplares que no estén en ninguna subclase.
+    en: There can be instances in no subclass.
+pistas:
+- es: ¿Puede haber ejemplares que no sean de ninguna subclase?
+  en: Can there be instances of no subclass?
+explicacion:
+  es: Una superclase es [[clase-abstracta-en-el-dominio|abstracta]] si todo ejemplar suyo lo es de alguna
+    subclase; se escribe en cursiva.
+  en: A superclass is [[clase-abstracta-en-el-dominio|abstract]] if every instance of it is in some subclass;
+    it is written in italics.

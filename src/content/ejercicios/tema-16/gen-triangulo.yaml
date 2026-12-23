@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Cómo se dibuja una generalización en UML?
+  en: How is a generalisation drawn in UML?
+opciones:
+- texto:
+    es: Una línea de la subclase a la superclase, con un triángulo hueco
+    en: A line from subclass to superclass, with a hollow triangle
+  correcta: true
+  porque:
+    es: El triángulo va junto a la superclase.
+    en: The triangle goes next to the superclass.
+- texto:
+    es: Una línea discontinua entre las dos clases, sin nada
+    en: A dashed line between the two classes, with nothing
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Una línea de la superclase a la subclase, con un triángulo hueco
+    en: A line from superclass to subclass, with a hollow triangle
+  porque:
+    es: El triángulo va junto a la superclase.
+    en: The triangle goes next to the superclass.
+- texto:
+    es: Una línea con un rombo negro junto a la superclase
+    en: A line with a black diamond next to the superclass
+  porque:
+    es: Eso es una composición.
+    en: That is a composition.
+pistas:
+- es: ¿Dónde va la punta?
+  en: Where does the tip go?
+explicacion:
+  es: Una [[generalizacion-en-el-dominio|generalización]] se dibuja con una línea de la subclase a la
+    superclase terminada en un triángulo hueco.
+  en: A [[generalizacion-en-el-dominio|generalisation]] is drawn with a line from subclass to superclass
+    ending in a hollow triangle.

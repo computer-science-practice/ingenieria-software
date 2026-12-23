@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- herencia-dinamica
+enunciado:
+  es: Con las subclases ReservaRetenida (con fechaLimite) y ReservaPagada (con fechaPago), ¿qué se pierde
+    al pagar?
+  en: With subclasses HeldBooking (with deadline) and PaidBooking (with paidAt), what is lost on payment?
+opciones:
+- texto:
+    es: La fecha límite, que quizá interese para saber cuánto tardó en pagar
+    en: The deadline, which may matter to know how long payment took
+  correcta: true
+  porque:
+    es: Al cambiar de clase, se pierde.
+    en: On changing class, it is lost.
+- texto:
+    es: Nada, porque la reserva sigue siendo la misma en las dos clases
+    en: Nothing, because the booking is the same in both classes
+  porque:
+    es: Algo se pierde.
+    en: Something is lost.
+- texto:
+    es: La fecha de pago, que solo tenían las reservas retenidas
+    en: The payment date, which only held bookings had
+  porque:
+    es: Es de las pagadas.
+    en: It belongs to paid ones.
+- texto:
+    es: El día y la hora de inicio de la reserva, que eran de la superclase
+    en: The booking's day and start time, from the superclass
+  porque:
+    es: Siguen, porque son de la superclase.
+    en: They remain, as they are the superclass's.
+pistas:
+- es: ¿Qué atributo tenía solo la reserva retenida?
+  en: Which attribute did only the held booking have?
+explicacion:
+  es: 'La [[herencia-dinamica|herencia dinámica]] propicia errores: al cambiar de clase, se pierde lo
+    propio de la clase anterior.'
+  en: '[[herencia-dinamica|Dynamic inheritance]] invites errors: on changing class, what belonged to the
+    previous class is lost.'

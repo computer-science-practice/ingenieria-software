@@ -1,0 +1,73 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: ¿Qué atributos tiene cada ejemplar de Raqueta?
+  en: Which attributes does each instance of Racket have?
+figura:
+  diagrama:
+    entidades:
+      material:
+        nombre: Material|Equipment
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'codigo: String|code: String'
+        - 'compra: Fecha|purchase: Date'
+        abstracta: true
+      raqueta:
+        nombre: Raqueta|Racket
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'peso: Nat|weight: Nat'
+      balon:
+        nombre: Balon|Ball
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'talla: Nat|size: Nat'
+    jerarquias:
+    - general: material
+      especificas:
+      - raqueta
+      - balon
+      restriccion: '{disjoint, complete}'
+opciones:
+- texto:
+    es: peso
+    en: weight
+  porque:
+    es: También hereda los de la superclase.
+    en: It also inherits the superclass ones.
+- texto:
+    es: codigo, compra, peso, talla
+    en: code, purchase, weight, size
+  porque:
+    es: Los de la otra subclase no son suyos.
+    en: The other subclass's are not its own.
+- texto:
+    es: codigo, compra, peso
+    en: code, purchase, weight
+  correcta: true
+  porque:
+    es: Los suyos y los que hereda.
+    en: Its own and those it inherits.
+- texto:
+    es: codigo, compra
+    en: code, purchase
+  porque:
+    es: Le faltan los suyos.
+    en: Its own are missing.
+pistas:
+- es: Todo lo que se dice de la superclase vale para la subclase.
+  en: All that is said of the superclass holds for the subclass.
+explicacion:
+  es: En una [[generalizacion-en-el-dominio|generalización]], la subclase tiene sus atributos y todos
+    los de su superclase, pero no los de las otras subclases.
+  en: In a [[generalizacion-en-el-dominio|generalisation]], the subclass has its attributes and all its
+    superclass's, but not those of other subclasses.

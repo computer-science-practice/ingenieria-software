@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- restricciones-de-una-jerarquia
+enunciado:
+  es: ¿Verdadero o falso? Si la jerarquía de Actividad es {complete}, nunca se podrá añadir una subclase
+    nueva.
+  en: True or false? If Activity's hierarchy is {complete}, no new subclass can ever be added.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Habla de las subclases de hoy o de las de siempre?
+  en: Does it speak of today's subclasses or forever?
+explicacion:
+  es: '{complete} dice que, con las subclases que hay hoy, todo ejemplar está en alguna; no prohíbe añadir
+    otras. Ver [[restricciones-de-una-jerarquia|restricciones de una jerarquía]].'
+  en: '{complete} says that, with today''s subclasses, every instance is in some; it does not forbid adding
+    others. See [[restricciones-de-una-jerarquia|hierarchy constraints]].'

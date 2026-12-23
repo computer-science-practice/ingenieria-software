@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-abstracta-en-el-dominio
+enunciado:
+  es: ¿La superclase es abstracta o concreta? Empleado, con las subclases Monitor y Conserje, si hay empleados
+    de administración que no son ni lo uno ni lo otro.
+  en: Is the superclass abstract or concrete? Employee, with subclasses Instructor and Caretaker, if there
+    are office employees who are neither.
+opciones:
+- texto:
+    es: Concreta
+    en: Concrete
+  correcta: true
+  porque:
+    es: Hay empleados a secas.
+    en: There are plain employees.
+- texto:
+    es: Abstracta, en cursiva
+    en: Abstract, in italics
+  porque:
+    es: No hay ejemplares "a secas".
+    en: There are no plain instances.
+pistas:
+- es: ¿Puede haber ejemplares que no sean de ninguna subclase?
+  en: Can there be instances of no subclass?
+explicacion:
+  es: Una superclase es [[clase-abstracta-en-el-dominio|abstracta]] si todo ejemplar suyo lo es de alguna
+    subclase; se escribe en cursiva.
+  en: A superclass is [[clase-abstracta-en-el-dominio|abstract]] if every instance of it is in some subclass;
+    it is written in italics.

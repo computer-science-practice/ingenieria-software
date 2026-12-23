@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-abstracta-en-el-dominio
+enunciado:
+  es: ¿Cómo se indica en el diagrama que una clase es abstracta?
+  en: How does the diagram show that a class is abstract?
+opciones:
+- texto:
+    es: Con su nombre en cursiva
+    en: With its name in italics
+  correcta: true
+  porque:
+    es: Como Actividad.
+    en: Like Activity.
+- texto:
+    es: Con un rombo junto a la clase
+    en: With a diamond next to the class
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Con su nombre en mayúsculas
+    en: With its name in capitals
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Con su nombre subrayado
+    en: With its name underlined
+  porque:
+    es: Eso es un objeto.
+    en: That is an object.
+pistas:
+- es: Una forma de escribir el nombre.
+  en: A way of writing the name.
+explicacion:
+  es: Una [[clase-abstracta-en-el-dominio|clase abstracta]] se escribe con su nombre en cursiva.
+  en: An [[clase-abstracta-en-el-dominio|abstract class]] is written with its name in italics.

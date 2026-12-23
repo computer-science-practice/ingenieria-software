@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-especializar
+enunciado:
+  es: ¿Merece una subclase? Los cursos infantiles, que además guardan un tutor para cada niño inscrito.
+  en: Does it deserve a subclass? Children's courses, which also keep a guardian for each enrolled child.
+opciones:
+- texto:
+    es: 'No: nada nuevo'
+    en: 'No: nothing new'
+  porque:
+    es: Ya se sabe con lo que hay.
+    en: It is already known from what there is.
+- texto:
+    es: 'Sí: una subclase'
+    en: 'Yes: a subclass'
+  correcta: true
+  porque:
+    es: Tienen una asociación propia.
+    en: They have an association of their own.
+- texto:
+    es: 'No: un atributo'
+    en: 'No: an attribute'
+  porque:
+    es: Solo cambia un valor.
+    en: Only a value changes.
+pistas:
+- es: ¿Tiene algo propio o solo cambia un valor?
+  en: Does it have something of its own, or does only a value change?
+explicacion:
+  es: Una subclase se merece si sus ejemplares tienen atributos, asociaciones o un comportamiento propios;
+    si solo cambia un valor, basta un atributo. Ver [[cuando-especializar|cuándo especializar]].
+  en: A subclass is deserved if its instances have attributes, associations or behaviour of their own;
+    if only a value changes, an attribute is enough. See [[cuando-especializar|when to specialise]].

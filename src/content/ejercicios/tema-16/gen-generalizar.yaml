@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generalizacion-en-el-dominio
+enunciado:
+  es: Se descubre que Curso y Torneo tienen nombre, precio y plazas, y se crea Actividad con lo común.
+    ¿Qué se ha hecho?
+  en: One finds that Course and Tournament have name, price and places, and creates Activity with what
+    is common. What has been done?
+opciones:
+- texto:
+    es: Asociar
+    en: Associate
+  porque:
+    es: No se ha creado ninguna asociación.
+    en: No association was created.
+- texto:
+    es: Especializar
+    en: Specialise
+  porque:
+    es: Eso es crear subclases de una clase que ya había.
+    en: That is creating subclasses of an existing class.
+- texto:
+    es: Generalizar
+    en: Generalise
+  correcta: true
+  porque:
+    es: Se saca lo común a una superclase.
+    en: What is common goes to a superclass.
+- texto:
+    es: Componer
+    en: Compose
+  porque:
+    es: No hay todo y parte.
+    en: There is no whole and part.
+pistas:
+- es: ¿Se ha ido hacia arriba o hacia abajo?
+  en: Did it go up or down?
+explicacion:
+  es: Generalizar es sacar a una superclase lo que dos clases tienen en común; especializar, descubrir
+    que algunos ejemplares merecen una subclase. Ver [[generalizacion-en-el-dominio|generalización]].
+  en: Generalising is moving to a superclass what two classes share; specialising, finding that some instances
+    deserve a subclass. See [[generalizacion-en-el-dominio|generalisation]].

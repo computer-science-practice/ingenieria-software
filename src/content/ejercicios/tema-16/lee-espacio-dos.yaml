@@ -1,0 +1,60 @@
+tipo: test
+dificultad: baja
+conceptos:
+- restricciones-de-una-jerarquia
+enunciado:
+  es: '¿Verdadero o falso? Según este diagrama: Un mismo ejemplar puede ser a la vez Sala y Piscina.'
+  en: 'True or false? According to this diagram: The same instance can be both Room and Pool.'
+figura:
+  diagrama:
+    entidades:
+      espacio:
+        nombre: Espacio|Space
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'nombre: String|name: String'
+        - 'aforo: Nat|capacity: Nat'
+      sala:
+        nombre: Sala|Room
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'espejos: Boolean|mirrors: Boolean'
+      piscina:
+        nombre: Piscina|Pool
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'calles: Nat|lanes: Nat'
+    jerarquias:
+    - general: espacio
+      especificas:
+      - sala
+      - piscina
+      restriccion: '{disjoint, incomplete}'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Mira las llaves junto al triángulo.
+  en: Look at the braces next to the triangle.
+explicacion:
+  es: '{disjoint}: un espacio no puede ser sala y piscina a la vez. Ver [[restricciones-de-una-jerarquia|restricciones
+    de una jerarquía]].'
+  en: '{disjoint}: a space cannot be a room and a pool at once. See [[restricciones-de-una-jerarquia|hierarchy
+    constraints]].'

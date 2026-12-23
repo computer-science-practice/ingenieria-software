@@ -1,0 +1,37 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-especializar
+enunciado:
+  es: ¿Merece una subclase? Los torneos frente a los cursos, si los torneos se cobran al empezar y los
+    cursos al inscribirse.
+  en: Does it deserve a subclass? Tournaments versus courses, if tournaments are charged at the start
+    and courses on enrolment.
+opciones:
+- texto:
+    es: 'No: nada nuevo'
+    en: 'No: nothing new'
+  porque:
+    es: Ya se sabe con lo que hay.
+    en: It is already known from what there is.
+- texto:
+    es: 'No: un atributo'
+    en: 'No: an attribute'
+  porque:
+    es: Solo cambia un valor.
+    en: Only a value changes.
+- texto:
+    es: 'Sí: una subclase'
+    en: 'Yes: a subclass'
+  correcta: true
+  porque:
+    es: Se tratan de forma distinta en algo que importa.
+    en: They are treated differently in something that matters.
+pistas:
+- es: ¿Tiene algo propio o solo cambia un valor?
+  en: Does it have something of its own, or does only a value change?
+explicacion:
+  es: Una subclase se merece si sus ejemplares tienen atributos, asociaciones o un comportamiento propios;
+    si solo cambia un valor, basta un atributo. Ver [[cuando-especializar|cuándo especializar]].
+  en: A subclass is deserved if its instances have attributes, associations or behaviour of their own;
+    if only a value changes, an attribute is enough. See [[cuando-especializar|when to specialise]].

@@ -1,0 +1,73 @@
+tipo: test
+dificultad: media
+conceptos:
+- papeles-en-lugar-de-herencia
+- herencia-dinamica
+enunciado:
+  es: Una persona puede pasar de recepcionista a monitor. ¿Qué problema tiene este modelo?
+  en: A person can move from receptionist to instructor. What is wrong with this model?
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+        abstracta: true
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'titulo: String|degree: String'
+      recepcionista:
+        nombre: Recepcionista|Receptionist
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'turno: String|shift: String'
+    jerarquias:
+    - general: empleado
+      especificas:
+      - monitor
+      - recepcionista
+      restriccion: '{disjoint, complete}'
+opciones:
+- texto:
+    es: Empleado tendría que ser una clase concreta
+    en: Employee should be a concrete class
+  porque:
+    es: El problema es el cambio de clase.
+    en: The problem is the change of class.
+- texto:
+    es: Recepcionista no debería tener un turno propio
+    en: Receptionist should not have a shift of its own
+  porque:
+    es: Es un dato suyo.
+    en: It is its own data.
+- texto:
+    es: Falta un rombo de composición junto a Empleado
+    en: A composition diamond is missing next to Employee
+  porque:
+    es: No es de todo y parte.
+    en: It is not whole and part.
+- texto:
+    es: Al cambiar de puesto, cambiaría de clase
+    en: On changing job, it would change class
+  correcta: true
+  porque:
+    es: Los papeles van mejor como clases propias.
+    en: Roles work better as classes of their own.
+pistas:
+- es: ¿Qué le pasa al ejemplar cuando cambia de puesto?
+  en: What happens to the instance when it changes job?
+explicacion:
+  es: Usar herencia para los papeles da jerarquías dinámicas o solapadas; es mejor una clase por papel,
+    asociada a la persona. Ver [[papeles-en-lugar-de-herencia|papeles en lugar de herencia]].
+  en: Using inheritance for roles gives dynamic or overlapping hierarchies; one class per role, associated
+    with the person, is better. See [[papeles-en-lugar-de-herencia|roles instead of inheritance]].

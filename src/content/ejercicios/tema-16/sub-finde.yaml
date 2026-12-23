@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-especializar
+enunciado:
+  es: ¿Merece una subclase? Las reservas de los fines de semana, si no tienen nada propio.
+  en: Does it deserve a subclass? Weekend bookings, if they have nothing of their own.
+opciones:
+- texto:
+    es: 'No: nada nuevo'
+    en: 'No: nothing new'
+  correcta: true
+  porque:
+    es: El día de la reserva ya dice si es fin de semana.
+    en: The booking day already tells whether it is a weekend.
+- texto:
+    es: 'No: un atributo'
+    en: 'No: an attribute'
+  porque:
+    es: Solo cambia un valor.
+    en: Only a value changes.
+- texto:
+    es: 'Sí: una subclase'
+    en: 'Yes: a subclass'
+  porque:
+    es: Tiene atributos, asociaciones o un trato propios.
+    en: It has attributes, associations or treatment of its own.
+pistas:
+- es: ¿Tiene algo propio o solo cambia un valor?
+  en: Does it have something of its own, or does only a value change?
+explicacion:
+  es: Una subclase se merece si sus ejemplares tienen atributos, asociaciones o un comportamiento propios;
+    si solo cambia un valor, basta un atributo. Ver [[cuando-especializar|cuándo especializar]].
+  en: A subclass is deserved if its instances have attributes, associations or behaviour of their own;
+    if only a value changes, an attribute is enough. See [[cuando-especializar|when to specialise]].

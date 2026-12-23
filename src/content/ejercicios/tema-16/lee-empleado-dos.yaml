@@ -1,0 +1,74 @@
+tipo: test
+dificultad: alta
+conceptos:
+- restricciones-de-una-jerarquia
+enunciado:
+  es: '¿Verdadero o falso? Según este diagrama: Un mismo ejemplar puede ser a la vez Monitor y Conserje.'
+  en: 'True or false? According to this diagram: The same instance can be both Instructor and Caretaker.'
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+        - 'alta: Fecha|hired: Date'
+        abstracta: true
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'titulacion: String|qualification: String'
+      conserje:
+        nombre: Conserje|Caretaker
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'turno: String|shift: String'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 0
+        - 2
+        atributos:
+        - 'nombre: String|name: String'
+    jerarquias:
+    - general: empleado
+      especificas:
+      - monitor
+      - conserje
+      restriccion: '{overlapping, complete}'
+    relaciones:
+    - de: monitor
+      a: curso
+      m:
+      - '1'
+      - '*'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Mira las llaves junto al triángulo.
+  en: Look at the braces next to the triangle.
+explicacion:
+  es: '{overlapping}: un ejemplar puede estar en las dos subclases a la vez. Ver [[restricciones-de-una-jerarquia|restricciones
+    de una jerarquía]].'
+  en: '{overlapping}: an instance can be in both subclasses at once. See [[restricciones-de-una-jerarquia|hierarchy
+    constraints]].'

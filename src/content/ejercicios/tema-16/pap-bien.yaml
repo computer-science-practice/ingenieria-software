@@ -1,0 +1,77 @@
+tipo: test
+dificultad: alta
+conceptos:
+- papeles-en-lugar-de-herencia
+enunciado:
+  es: En este modelo, ¿qué puede pasar con una persona?
+  en: In this model, what can happen to a person?
+figura:
+  diagrama:
+    entidades:
+      persona:
+        nombre: Persona|Person
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+      socio:
+        nombre: Socio|Member
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'fechaAlta: Fecha|joinDate: Date'
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'titulo: String|degree: String'
+    relaciones:
+    - de: persona
+      a: socio
+      m:
+      - '1'
+      - 0..1
+    - de: persona
+      a: monitor
+      m:
+      - '1'
+      - 0..1
+opciones:
+- texto:
+    es: Ser socio o monitor, pero nunca las dos cosas a la vez
+    en: Be member or instructor, but never both at once
+  porque:
+    es: Las dos 0..1 son independientes.
+    en: Both 0..1 are independent.
+- texto:
+    es: Ser socio solo si antes ha sido monitor en algún curso
+    en: Be a member only if previously an instructor on some course
+  porque:
+    es: No dice eso.
+    en: It does not say that.
+- texto:
+    es: Tener varios socios distintos a la vez, según cada polideportivo
+    en: Have several different members at once, per sports centre
+  porque:
+    es: Es 0..1.
+    en: It is 0..1.
+- texto:
+    es: Ser socio y monitor a la vez, o dejar de ser monitor sin cambiar de clase
+    en: Be member and instructor at once, or stop being instructor without changing class
+  correcta: true
+  porque:
+    es: Cada papel es una clase asociada.
+    en: Each role is an associated class.
+pistas:
+- es: ¿Qué dicen los dos 0..1?
+  en: What do the two 0..1 say?
+explicacion:
+  es: Con cada papel como clase propia asociada a la persona, una persona puede tener los dos papeles,
+    uno o ninguno, y cambiarlos sin cambiar de clase. Ver [[papeles-en-lugar-de-herencia|papeles en lugar
+    de herencia]].
+  en: With each role as a class associated with the person, a person can have both roles, one or none,
+    and change them without changing class. See [[papeles-en-lugar-de-herencia|roles instead of inheritance]].

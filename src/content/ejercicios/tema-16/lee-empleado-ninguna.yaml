@@ -1,0 +1,76 @@
+tipo: test
+dificultad: alta
+conceptos:
+- restricciones-de-una-jerarquia
+enunciado:
+  es: '¿Verdadero o falso? Según este diagrama: Puede haber un ejemplar de Empleado que no sea Monitor
+    ni Conserje.'
+  en: 'True or false? According to this diagram: There can be an instance of Employee that is neither
+    Instructor nor Caretaker.'
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+        - 'alta: Fecha|hired: Date'
+        abstracta: true
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 1
+        atributos:
+        - 'titulacion: String|qualification: String'
+      conserje:
+        nombre: Conserje|Caretaker
+        en:
+        - 2
+        - 1
+        atributos:
+        - 'turno: String|shift: String'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 0
+        - 2
+        atributos:
+        - 'nombre: String|name: String'
+    jerarquias:
+    - general: empleado
+      especificas:
+      - monitor
+      - conserje
+      restriccion: '{overlapping, complete}'
+    relaciones:
+    - de: monitor
+      a: curso
+      m:
+      - '1'
+      - '*'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Mira las llaves junto al triángulo y la cursiva.
+  en: Look at the braces next to the triangle and the italics.
+explicacion:
+  es: '{complete}: todo empleado es monitor o conserje, aunque pueda ser las dos cosas. Ver [[restricciones-de-una-jerarquia|restricciones
+    de una jerarquía]].'
+  en: '{complete}: every employee is an instructor or caretaker, though they may be both. See [[restricciones-de-una-jerarquia|hierarchy
+    constraints]].'
