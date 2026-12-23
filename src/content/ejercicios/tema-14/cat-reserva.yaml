@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿De qué categoría es esta clase? Reserva
+  en: Which category is this class? Booking
+opciones:
+- texto:
+    es: Cosas
+    en: Things
+  porque:
+    es: Una cosa es un objeto físico.
+    en: A thing is a physical object.
+- texto:
+    es: Lugares
+    en: Places
+  porque:
+    es: Un lugar es donde pasan las cosas.
+    en: A place is where things happen.
+- texto:
+    es: Hechos
+    en: Events
+  correcta: true
+  porque:
+    es: Ocurre para un día y una hora.
+    en: It happens for a day and time.
+- texto:
+    es: Descripciones
+    en: Descriptions
+  porque:
+    es: Una descripción la comparten muchas cosas concretas.
+    en: A description is shared by many concrete things.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

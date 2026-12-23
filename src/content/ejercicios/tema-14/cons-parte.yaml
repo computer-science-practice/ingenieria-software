@@ -1,0 +1,51 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- regla-del-cartografo
+- atributo-de-una-clase
+enunciado:
+  es: 'En la empresa llaman "parte" a la hoja que rellena el técnico tras cada reparación: lleva la fecha,
+    las horas trabajadas y las piezas cambiadas, si se cambió alguna. De cada técnico se guarda el nombre.
+    Las nóminas no las lleva este sistema, así que el sueldo no interesa. Decide qué es cada palabra y,
+    de cada atributo, su tipo y cuántos valores tiene. Lo que el sistema no necesita recordar, sobra;
+    las asociaciones entre clases no se piden todavía.'
+  en: 'At the company, the sheet the technician fills in after each repair is called a "report": it has
+    the date, the hours worked and the parts replaced, if any. For each technician the name is kept. Payroll
+    is not handled by this system, so the salary does not matter. Decide what each word is and, for each
+    attribute, its type and how many values it has. Whatever the system does not need to remember is left
+    out; associations between classes are not asked yet.'
+modelo: clases
+palabras:
+  empresa: empresa|company
+  fecha: fecha|date
+  horas: horas|hours
+  nombre: nombre|name
+  parte: parte|report
+  pieza: pieza|part
+  sueldo: sueldo|salary
+  tecnico: tecnico|technician
+solucion:
+  entidades:
+    parte:
+    - fecha:Fecha
+    - horas:Duracion
+    - pieza:String [*]
+    tecnico:
+    - nombre:String
+tipos:
+  Duracion: Duracion|Duration
+  Fecha: Fecha|Date
+  Importe: Importe|Amount
+  Momento: Momento|DateTime
+  Nat: Nat
+  String: String
+multiplicidadAtributos: true
+pistas:
+- es: ¿Cómo lo llaman en la empresa? ¿Qué no gestiona el sistema?
+  en: What does the company call it? What does the system not handle?
+explicacion:
+  es: 'Por la [[regla-del-cartografo|regla del cartógrafo]], la clase se llama Parte, como en la empresa,
+    y el sueldo se deja fuera. Las horas trabajadas son una Duracion; las piezas, de ninguna a varias:
+    [*]. Ver [[atributo-de-una-clase|atributos]].'
+  en: 'By the [[regla-del-cartografo|mapmaker''s rule]], the class is called Report, as at the company,
+    and the salary is left out. Hours worked are a Duration; parts, from none to several: [*]. See [[atributo-de-una-clase|attributes]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- atributo-de-una-clase
+enunciado:
+  es: '¿Qué multiplicidad lleva este atributo? Los idiomas que habla un monitor: al menos uno.'
+  en: 'What multiplicity does this attribute have? The languages an instructor speaks: at least one.'
+opciones:
+- texto:
+    es: 'Ninguna: exactamente uno'
+    en: 'None: exactly one'
+  porque:
+    es: Sin corchetes, todos tienen uno, siempre.
+    en: With no brackets, all always have one.
+- texto:
+    es: '[0..1]'
+    en: '[0..1]'
+  porque:
+    es: '[0..1] es uno o ninguno.'
+    en: '[0..1] is one or none.'
+- texto:
+    es: '[1..*]'
+    en: '[1..*]'
+  correcta: true
+  porque:
+    es: Uno o más.
+    en: One or more.
+- texto:
+    es: '[*]'
+    en: '[*]'
+  porque:
+    es: '[*] es cualquier número, también ninguno.'
+    en: '[*] is any number, including none.'
+pistas:
+- es: ¿Todos lo tienen siempre? ¿Puede haber varios?
+  en: Do all always have it? Can there be several?
+explicacion:
+  es: 'La multiplicidad de un [[atributo-de-una-clase|atributo]] va entre corchetes si no es exactamente
+    uno: hay que preguntarse si todos los ejemplares lo tienen siempre y si puede haber varios.'
+  en: 'An [[atributo-de-una-clase|attribute]]''s multiplicity goes in brackets if it is not exactly one:
+    ask whether all instances always have it and whether there can be several.'

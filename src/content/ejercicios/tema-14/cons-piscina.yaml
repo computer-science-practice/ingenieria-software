@@ -1,0 +1,43 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- tipos-de-los-atributos
+enunciado:
+  es: De cada piscina interesa su longitud y la temperatura del agua. De cada curso de natación, su nombre
+    y cuánto dura cada clase. Decide qué es cada palabra y elige el tipo de cada atributo. Lo que el sistema
+    no necesita recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: For each pool its length and the water temperature matter. For each swimming course, its name and
+    how long each class lasts. Decide what each word is and choose each attribute's type. Whatever the
+    system does not need to remember is left out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  curso: curso|course
+  duracion: duracion|duration
+  longitud: longitud|length
+  nombre: nombre|name
+  piscina: piscina|pool
+  temperatura: temperatura|temperature
+solucion:
+  entidades:
+    piscina:
+    - longitud:Longitud
+    - temperatura:Temperatura
+    curso:
+    - nombre:String
+    - duracion:Duracion
+tipos:
+  Duracion: Duracion|Duration
+  Hora: Hora|Time
+  Longitud: Longitud|Length
+  Nat: Nat
+  Real: Real
+  String: String
+  Temperatura: Temperatura|Temperature
+pistas:
+- es: ¿25 qué? ¿Metros, pies?
+  en: 25 what? Metres, feet?
+explicacion:
+  es: 'Conviene el [[tipos-de-los-atributos|tipo]] más preciso: Real no dice si 25 son metros, y una Duracion
+    (45 min) no es una Hora (18:00).'
+  en: 'The most precise [[tipos-de-los-atributos|type]] is best: Real does not say whether 25 is metres,
+    and a Duration (45 min) is not a Time (18:00).'

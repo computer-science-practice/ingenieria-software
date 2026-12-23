@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: '¿De qué categoría es esta clase? Tarifa: el precio de la hora de pádel por la tarde'
+  en: 'Which category is this class? Rate: the price per hour of padel in the afternoon'
+opciones:
+- texto:
+    es: Hechos
+    en: Events
+  porque:
+    es: Un hecho ocurre en un momento o dura un tiempo.
+    en: An event happens at a moment or lasts a while.
+- texto:
+    es: Registros
+    en: Records
+  porque:
+    es: Un registro deja constancia de algo.
+    en: A record documents something.
+- texto:
+    es: Lugares
+    en: Places
+  porque:
+    es: Un lugar es donde pasan las cosas.
+    en: A place is where things happen.
+- texto:
+    es: Descripciones
+    en: Descriptions
+  correcta: true
+  porque:
+    es: La comparten muchas reservas.
+    en: Many bookings share it.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

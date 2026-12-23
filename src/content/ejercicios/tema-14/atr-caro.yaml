@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- atributo-de-una-clase
+enunciado:
+  es: 'El modelo dice "correo: Correo", sin corchetes, y hay socios sin correo. ¿Qué pasará?'
+  en: 'The model says "email: Email", with no brackets, and some members have no email. What will happen?'
+opciones:
+- texto:
+    es: 'Nada: el programa ya lo arreglará cuando haga falta'
+    en: 'Nothing: the program will fix it when needed'
+  porque:
+    es: El programa sigue al modelo.
+    en: The program follows the model.
+- texto:
+    es: El correo pasará a ser una clase del modelo
+    en: Email will become a model class
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: El programa no dejará dar de alta a quien no tenga correo
+    en: The program will not register anyone without email
+  correcta: true
+  porque:
+    es: El modelo lo hace obligatorio.
+    en: The model makes it compulsory.
+- texto:
+    es: Se guardarán dos correos para cada socio
+    en: Two emails will be kept for each member
+  porque:
+    es: No es eso.
+    en: It is not that.
+pistas:
+- es: Sin corchetes es exactamente uno.
+  en: No brackets means exactly one.
+explicacion:
+  es: Para cada [[atributo-de-una-clase|atributo]] hay que preguntarse si todos los ejemplares lo tienen
+    siempre; equivocarse sale caro, porque el programa seguirá al modelo.
+  en: For each [[atributo-de-una-clase|attribute]] ask whether all instances always have it; a mistake
+    is costly, because the program will follow the model.

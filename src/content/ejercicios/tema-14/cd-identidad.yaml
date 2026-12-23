@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-del-dominio
+enunciado:
+  es: ¿Verdadero o falso? Dos pistas del mismo deporte y en el mismo polideportivo siguen siendo dos pistas
+    distintas.
+  en: True or false? Two courts for the same sport and at the same sports centre are still two different
+    courts.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué tiene cada ejemplar?
+  en: What does each instance have?
+explicacion:
+  es: Cada ejemplar de una [[clase-del-dominio|clase del dominio]] tiene su propia identidad, aunque sus
+    datos coincidan.
+  en: Each instance of a [[clase-del-dominio|domain class]] has its own identity, even if their data coincide.

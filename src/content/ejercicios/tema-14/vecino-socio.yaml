@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- clase-del-dominio
+enunciado:
+  es: En el enunciado de las reservas salen "vecino" y "socio". ¿Son dos palabras para lo mismo?
+  en: In the bookings statement "resident" and "member" both appear. Are they two words for the same thing?
+opciones:
+- texto:
+    es: 'Sí: basta una clase Persona'
+    en: 'Yes: one Person class is enough'
+  porque:
+    es: Se perdería la diferencia.
+    en: The difference would be lost.
+- texto:
+    es: No hace falta ninguna de las dos
+    en: Neither is needed
+  porque:
+    es: Las dos hacen falta.
+    en: Both are needed.
+- texto:
+    es: 'No: un vecino que no es socio no reserva'
+    en: 'No: a resident who is not a member cannot book'
+  correcta: true
+  porque:
+    es: Son conceptos distintos.
+    en: They are different concepts.
+- texto:
+    es: 'Sí: todo vecino es socio'
+    en: 'Yes: every resident is a member'
+  porque:
+    es: No todos lo son.
+    en: Not all are.
+pistas:
+- es: ¿Puede reservar cualquier vecino?
+  en: Can any resident book?
+explicacion:
+  es: 'Al buscar [[clase-del-dominio|clases]], hay que decidir si dos palabras son lo mismo; aquí no:
+    no todos los vecinos son socios.'
+  en: 'When looking for [[clase-del-dominio|classes]], one must decide whether two words are the same
+    thing; here they are not: not all residents are members.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nombres-en-el-modelo
+enunciado:
+  es: ¿Qué nombre sigue la convención de la asignatura para el atributo del año de alta?
+  en: Which name follows the subject's convention for the year-joined attribute?
+opciones:
+- texto:
+    es: añoAlta
+    en: year-joined
+  porque:
+    es: Sin eñes ni guiones.
+    en: No ñ or hyphens.
+- texto:
+    es: anioAlta
+    en: yearJoined
+  correcta: true
+  porque:
+    es: Sin eñe.
+    en: No ñ.
+- texto:
+    es: AnioDeAlta
+    en: YearOfJoining
+  porque:
+    es: Un atributo empieza en minúscula.
+    en: An attribute starts in lower case.
+- texto:
+    es: anio_alta
+    en: year_joined
+  porque:
+    es: Las palabras van juntas, sin guion bajo.
+    en: Words go together, with no underscore.
+pistas:
+- es: Clases en singular y con mayúscula; atributos en minúscula; sin espacios, tildes ni eñes.
+  en: Classes singular and capitalised; attributes lower case; no spaces or accents.
+explicacion:
+  es: Clases en singular con mayúscula, atributos en minúscula, palabras juntas con mayúscula a partir
+    de la segunda, sin tildes ni eñes. Ver [[nombres-en-el-modelo|nombres en el modelo]].
+  en: Classes singular and capitalised, attributes lower case, words joined with a capital from the second
+    on, no accents. See [[nombres-en-el-modelo|names in the model]].

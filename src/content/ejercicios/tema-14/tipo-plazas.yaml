@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tipos-de-los-atributos
+enunciado:
+  es: ¿Qué tipo es el más preciso para este atributo? plazas libres de un curso
+  en: Which type is the most precise for this attribute? a course's free places
+opciones:
+- texto:
+    es: Momento
+    en: DateTime
+  porque:
+    es: Un Momento lleva día y hora.
+    en: A DateTime has a day and a time.
+- texto:
+    es: Hora
+    en: Time
+  porque:
+    es: 'Una Hora es la de un reloj: 18:00.'
+    en: 'A Time is a clock time: 18:00.'
+- texto:
+    es: Nat
+    en: Nat
+  correcta: true
+  porque:
+    es: Pueden ser cero, pero no negativas.
+    en: They can be zero, not negative.
+- texto:
+    es: String
+    en: String
+  porque:
+    es: String es un texto cualquiera.
+    en: String is any text.
+pistas:
+- es: ¿Qué valores puede tomar? ¿Con qué unidad?
+  en: What values can it take? With what unit?
+explicacion:
+  es: 'Conviene elegir el [[tipos-de-los-atributos|tipo]] más preciso: Real no dice si 15 son euros o
+    céntimos, y Nat dice que no hay números negativos.'
+  en: 'It is best to choose the most precise [[tipos-de-los-atributos|type]]: Real does not say whether
+    15 is euros or cents, and Nat says there are no negative numbers.'

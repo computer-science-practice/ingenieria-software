@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modelo-del-dominio
+enunciado:
+  es: ¿Qué describe el modelo del dominio?
+  en: What does the domain model describe?
+opciones:
+- texto:
+    es: Las tablas de la base de datos
+    en: The database tables
+  porque:
+    es: Es un modelo del problema.
+    en: It is a model of the problem.
+- texto:
+    es: Las clases del programa y sus métodos
+    en: The program's classes and methods
+  porque:
+    es: Eso es el diseño.
+    en: That is design.
+- texto:
+    es: Las pantallas y cómo se navega
+    en: The screens and how to navigate
+  porque:
+    es: Eso es el mapa navegacional.
+    en: That is the navigation map.
+- texto:
+    es: Los conceptos del mundo que importan al sistema
+    en: The world concepts that matter to the system
+  correcta: true
+  porque:
+    es: Con sus datos, relaciones y reglas.
+    en: With their data, relationships and rules.
+pistas:
+- es: ¿Del problema o del programa?
+  en: The problem or the program?
+explicacion:
+  es: El [[modelo-del-dominio|modelo del dominio]] es un diagrama de clases que describe los conceptos
+    del dominio que importan, sus datos, cómo se relacionan y sus reglas.
+  en: The [[modelo-del-dominio|domain model]] is a class diagram describing the domain concepts that matter,
+    their data, how they relate and their rules.

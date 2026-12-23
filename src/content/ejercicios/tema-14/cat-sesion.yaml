@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿De qué categoría es esta clase? Cada sesión de un curso de yoga
+  en: Which category is this class? Each session of a yoga course
+opciones:
+- texto:
+    es: Líneas de hechos
+    en: Event lines
+  correcta: true
+  porque:
+    es: Es una parte del curso.
+    en: It is part of the course.
+- texto:
+    es: Lugares
+    en: Places
+  porque:
+    es: Un lugar es donde pasan las cosas.
+    en: A place is where things happen.
+- texto:
+    es: Hechos
+    en: Events
+  porque:
+    es: Un hecho ocurre en un momento o dura un tiempo.
+    en: An event happens at a moment or lasts a while.
+- texto:
+    es: Personas
+    en: People
+  porque:
+    es: Una persona o una organización existe por sí misma.
+    en: A person or organisation exists in itself.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

@@ -1,0 +1,52 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- atributo-de-una-clase
+- tipos-de-los-atributos
+enunciado:
+  es: De cada socio se guarda el DNI, el nombre, al menos un teléfono y, si quiere darlo, un correo. De
+    cada actividad, el precio y el número de plazas. Decide qué es cada palabra y, de cada atributo, su
+    tipo y cuántos valores tiene. Lo que el sistema no necesita recordar, sobra; las asociaciones entre
+    clases no se piden todavía.
+  en: For each member the ID card, the name, at least one phone and, if they wish to give it, an email
+    are kept. For each activity, the price and the number of places. Decide what each word is and, for
+    each attribute, its type and how many values it has. Whatever the system does not need to remember
+    is left out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  actividad: actividad|activity
+  correo: correo|email
+  dni: dni|idCard
+  nombre: nombre|name
+  plazas: plazas|places
+  precio: precio|price
+  socio: socio|member
+  telefono: telefono|phone
+solucion:
+  entidades:
+    socio:
+    - dni:Dni
+    - nombre:String
+    - telefono:Telefono [1..*]
+    - correo:Correo [0..1]
+    actividad:
+    - precio:Importe
+    - plazas:Nat
+tipos:
+  Correo: Correo|Email
+  Dni: Dni|IdCard
+  Importe: Importe|Amount
+  Int: Int
+  Nat: Nat
+  Real: Real
+  String: String
+  Telefono: Telefono|Phone
+multiplicidadAtributos: true
+pistas:
+- es: ¿Lo tienen todos los socios, siempre? ¿Puede haber más de uno?
+  en: Do all members always have it? Can there be more than one?
+explicacion:
+  es: '"Al menos un teléfono" es [1..*]; "si quiere darlo", [0..1]. El precio es un Importe: Real no dice
+    si son euros o céntimos. Ver [[atributo-de-una-clase|atributos]] y [[tipos-de-los-atributos|tipos]].'
+  en: '"At least one phone" is [1..*]; "if they wish to give it", [0..1]. The price is an Amount: Real
+    does not say whether it is euros or cents. See [[atributo-de-una-clase|attributes]] and [[tipos-de-los-atributos|types]].'

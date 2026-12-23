@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-los-atributos
+enunciado:
+  es: ¿Qué tipo es el más preciso para este atributo? lo que dura una clase de yoga
+  en: Which type is the most precise for this attribute? how long a yoga class lasts
+opciones:
+- texto:
+    es: Nat
+    en: Nat
+  porque:
+    es: 'Nat son los naturales: 0, 1, 2…'
+    en: 'Nat are the natural numbers: 0, 1, 2…'
+- texto:
+    es: Importe
+    en: Amount
+  porque:
+    es: Importe es una cantidad de dinero con su unidad.
+    en: Amount is a sum of money with its unit.
+- texto:
+    es: Duracion
+    en: Duration
+  correcta: true
+  porque:
+    es: Es cuánto dura, no a qué hora.
+    en: It is how long, not at what time.
+- texto:
+    es: String
+    en: String
+  porque:
+    es: String es un texto cualquiera.
+    en: String is any text.
+pistas:
+- es: ¿Qué valores puede tomar? ¿Con qué unidad?
+  en: What values can it take? With what unit?
+explicacion:
+  es: 'Conviene elegir el [[tipos-de-los-atributos|tipo]] más preciso: Real no dice si 15 son euros o
+    céntimos, y Nat dice que no hay números negativos.'
+  en: 'It is best to choose the most precise [[tipos-de-los-atributos|type]]: Real does not say whether
+    15 is euros or cents, and Nat says there are no negative numbers.'

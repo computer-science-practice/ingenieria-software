@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- atributo-de-una-clase
+enunciado:
+  es: ¿Cómo se escribe un atributo con su tipo?
+  en: How is an attribute written with its type?
+opciones:
+- texto:
+    es: 'nombre: String'
+    en: 'name: String'
+  correcta: true
+  porque:
+    es: Nombre, dos puntos y tipo.
+    en: Name, colon and type.
+- texto:
+    es: nombre(String)
+    en: name(String)
+  porque:
+    es: Parece una operación.
+    en: It looks like an operation.
+- texto:
+    es: nombre = String
+    en: name = String
+  porque:
+    es: El igual es para un valor.
+    en: The equals sign is for a value.
+- texto:
+    es: String nombre
+    en: String name
+  porque:
+    es: Así se escribe en Java, no en UML.
+    en: That is Java, not UML.
+pistas:
+- es: Nombre, dos puntos…
+  en: Name, colon…
+explicacion:
+  es: Un [[atributo-de-una-clase|atributo]] se escribe con su nombre, dos puntos y su tipo, y la multiplicidad
+    entre corchetes si no es exactamente uno.
+  en: An [[atributo-de-una-clase|attribute]] is written with its name, a colon and its type, and the multiplicity
+    in brackets if it is not exactly one.

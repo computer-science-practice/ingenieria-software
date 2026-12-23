@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-los-atributos
+enunciado:
+  es: ¿Qué tipo es el más preciso para este atributo? numero de una pista
+  en: Which type is the most precise for this attribute? a court's number
+opciones:
+- texto:
+    es: Nat
+    en: Nat
+  correcta: true
+  porque:
+    es: No hay pistas con número −2.
+    en: There are no courts numbered −2.
+- texto:
+    es: Duracion
+    en: Duration
+  porque:
+    es: 'Una Duracion es cuánto dura: 90 min.'
+    en: 'A Duration is how long: 90 min.'
+- texto:
+    es: Real
+    en: Real
+  porque:
+    es: Real no dice la unidad.
+    en: Real does not say the unit.
+- texto:
+    es: Importe
+    en: Amount
+  porque:
+    es: Importe es una cantidad de dinero con su unidad.
+    en: Amount is a sum of money with its unit.
+pistas:
+- es: ¿Qué valores puede tomar? ¿Con qué unidad?
+  en: What values can it take? With what unit?
+explicacion:
+  es: 'Conviene elegir el [[tipos-de-los-atributos|tipo]] más preciso: Real no dice si 15 son euros o
+    céntimos, y Nat dice que no hay números negativos.'
+  en: 'It is best to choose the most precise [[tipos-de-los-atributos|type]]: Real does not say whether
+    15 is euros or cents, and Nat says there are no negative numbers.'

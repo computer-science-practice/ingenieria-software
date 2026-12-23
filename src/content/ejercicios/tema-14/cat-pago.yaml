@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿De qué categoría es esta clase? Justificante de pago
+  en: Which category is this class? Payment slip
+opciones:
+- texto:
+    es: Papeles
+    en: Roles
+  porque:
+    es: Un papel es lo que alguien es para el sistema.
+    en: A role is what someone is to the system.
+- texto:
+    es: Cosas
+    en: Things
+  porque:
+    es: Una cosa es un objeto físico.
+    en: A thing is a physical object.
+- texto:
+    es: Hechos
+    en: Events
+  porque:
+    es: Un hecho ocurre en un momento o dura un tiempo.
+    en: An event happens at a moment or lasts a while.
+- texto:
+    es: Registros
+    en: Records
+  correcta: true
+  porque:
+    es: Deja constancia de un pago.
+    en: It documents a payment.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-del-cartografo
+enunciado:
+  es: En los polideportivos lo llaman "bono", pero al programador le gusta más "TarjetaPrepago". ¿Cómo
+    se llama la clase?
+  en: At the sports centres it is called a "pass", but the programmer prefers "PrepaidCard". What is the
+    class called?
+opciones:
+- texto:
+    es: Da igual mientras se entienda
+    en: It does not matter as long as it is clear
+  porque:
+    es: Importa usar el nombre del dominio.
+    en: Using the domain name matters.
+- texto:
+    es: Bono
+    en: Pass
+  correcta: true
+  porque:
+    es: El nombre del lugar.
+    en: The local name.
+- texto:
+    es: BonoTarjetaPrepago
+    en: PassPrepaidCard
+  porque:
+    es: No se mezclan.
+    en: They are not mixed.
+- texto:
+    es: TarjetaPrepago
+    en: PrepaidCard
+  porque:
+    es: No es como lo llaman allí.
+    en: It is not what they call it there.
+pistas:
+- es: Un buen mapa usa los nombres del lugar.
+  en: A good map uses local names.
+explicacion:
+  es: 'La [[regla-del-cartografo|regla del cartógrafo]]: el modelo usa los nombres del lugar, deja fuera
+    lo que no interesa y no inventa nada.'
+  en: 'The [[regla-del-cartografo|mapmaker''s rule]]: the model uses local names, leaves out what does
+    not matter and invents nothing.'

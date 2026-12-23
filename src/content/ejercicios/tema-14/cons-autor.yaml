@@ -1,0 +1,48 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- atributo-de-una-clase
+enunciado:
+  es: La biblioteca guarda de cada libro el título y los idiomas en que está, al menos uno. De cada autor,
+    el nombre, la fecha de nacimiento, la de su muerte si ha muerto y los seudónimos que haya usado, si
+    alguno. Decide qué es cada palabra y, de cada atributo, su tipo y cuántos valores tiene. Lo que el
+    sistema no necesita recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: The library keeps for each book the title and the languages it is in, at least one. For each author,
+    the name, the date of birth, the date of death if they have died, and any pen names they have used.
+    Decide what each word is and, for each attribute, its type and how many values it has. Whatever the
+    system does not need to remember is left out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  autor: autor|author
+  biblioteca: biblioteca|library
+  idioma: idioma|language
+  libro: libro|book
+  muerte: muerte|death
+  nacimiento: nacimiento|birth
+  nombre: nombre|name
+  seudonimo: seudonimo|penName
+  titulo: titulo|title
+solucion:
+  entidades:
+    libro:
+    - titulo:String
+    - idioma:String [1..*]
+    autor:
+    - nombre:String
+    - nacimiento:Fecha
+    - muerte:Fecha [0..1]
+    - seudonimo:String [*]
+tipos:
+  Fecha: Fecha|Date
+  Momento: Momento|DateTime
+  Nat: Nat
+  String: String
+multiplicidadAtributos: true
+pistas:
+- es: '"Al menos uno", "si ha muerto", "si alguno": ¿qué multiplicidad es cada uno?'
+  en: '"At least one", "if they have died", "any": which multiplicity is each?'
+explicacion:
+  es: '"Al menos uno" es [1..*]; "si ha muerto", [0..1], y "si alguno", [*], que admite ninguno. La biblioteca
+    es una sola: sobra. Ver [[atributo-de-una-clase|atributos de una clase]].'
+  en: '"At least one" is [1..*]; "if they have died", [0..1]; and "any", [*], which allows none. The library
+    is just one: it is left out. See [[atributo-de-una-clase|class attributes]].'

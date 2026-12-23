@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿Qué categoría de clases es la que más se olvida?
+  en: Which class category is most often forgotten?
+opciones:
+- texto:
+    es: Las personas y organizaciones
+    en: People and organisations
+  porque:
+    es: Suelen salir enseguida.
+    en: They usually come up at once.
+- texto:
+    es: Los hechos que ocurren en un momento
+    en: Events that happen at a moment
+  porque:
+    es: Suelen ser los verbos del enunciado.
+    en: They are usually the statement's verbs.
+- texto:
+    es: Las descripciones de catálogo
+    en: Catalogue descriptions
+  correcta: true
+  porque:
+    es: Como Tarifa, compartida por muchas reservas.
+    en: Like Rate, shared by many bookings.
+- texto:
+    es: Los lugares donde pasan las cosas
+    en: Places where things happen
+  porque:
+    es: Suelen salir enseguida.
+    en: They usually come up at once.
+pistas:
+- es: No es la pista 3, sino el precio de la hora de pádel.
+  en: Not court 3, but the price of an hour of padel.
+explicacion:
+  es: 'De las [[categorias-de-clases|categorías de clases]], la de las descripciones es la que más se
+    olvida: no es lo mismo una cosa concreta que la descripción que comparten muchas.'
+  en: 'Of the [[categorias-de-clases|class categories]], descriptions are most often forgotten: a concrete
+    thing is not the same as the description many share.'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-o-atributo
+enunciado:
+  es: ¿Clase o atributo? El teléfono de un socio.
+  en: Class or attribute? A member's phone.
+opciones:
+- texto:
+    es: Un atributo
+    en: An attribute
+  correcta: true
+  porque:
+    es: Es solo un valor.
+    en: It is just a value.
+- texto:
+    es: Una clase
+    en: A class
+  porque:
+    es: Tiene identidad y datos o relaciones propias.
+    en: It has identity and data or relationships of its own.
+pistas:
+- es: ¿Tiene identidad y vida propia?
+  en: Does it have identity and a life of its own?
+explicacion:
+  es: 'La pregunta clave para decidir entre [[clase-o-atributo|clase o atributo]] es si tiene identidad
+    y vida propia en el dominio: datos propios o relaciones con otras clases.'
+  en: 'The key question when deciding between [[clase-o-atributo|class or attribute]] is whether it has
+    identity and a life of its own in the domain: data of its own or relationships with other classes.'

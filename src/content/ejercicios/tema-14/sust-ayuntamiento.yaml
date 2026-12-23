@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-del-dominio
+- clase-del-dominio
+enunciado:
+  es: En "El ayuntamiento tiene diez polideportivos…", ¿por qué el ayuntamiento no es una clase?
+  en: In "The council has ten sports centres…", why is the council not a class?
+opciones:
+- texto:
+    es: Porque es un actor del sistema, no una clase
+    en: Because it is a system actor, not a class
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Porque en el enunciado no es un sustantivo
+    en: Because it is not a noun in the statement
+  porque:
+    es: Sí lo es.
+    en: It is.
+- texto:
+    es: Porque es una organización, y no son clases
+    en: Because it is an organisation, and those are not classes
+  porque:
+    es: Las organizaciones pueden ser clases.
+    en: Organisations can be classes.
+- texto:
+    es: Es uno solo y no hay nada que recordar de él
+    en: It is just one and there is nothing to remember about it
+  correcta: true
+  porque:
+    es: No interesa al sistema.
+    en: It does not matter to the system.
+pistas:
+- es: ¿Hay algo que recordar de él?
+  en: Is there anything to remember about it?
+explicacion:
+  es: Cada sustantivo es una candidata; una [[clase-del-dominio|clase]] es un concepto del que el sistema
+    necesita recordar ejemplares. Ver [[modelo-del-dominio|modelo del dominio]].
+  en: Each noun is a candidate; a [[clase-del-dominio|class]] is a concept of which the system needs to
+    remember instances. See [[modelo-del-dominio|domain model]].

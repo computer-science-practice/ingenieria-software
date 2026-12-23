@@ -1,0 +1,46 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- clase-del-dominio
+- tipos-de-los-atributos
+enunciado:
+  es: En un taller, de cada coche se guarda la matrícula, el color y si es eléctrico. De cada mecánico,
+    su nombre y la fecha en que lo contrataron. Decide qué es cada palabra y elige el tipo de cada atributo.
+    Lo que el sistema no necesita recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: In a garage, for each car the number plate, the colour and whether it is electric are kept. For
+    each mechanic, their name and the date they were hired. Decide what each word is and choose each attribute's
+    type. Whatever the system does not need to remember is left out; associations between classes are
+    not asked yet.
+modelo: clases
+palabras:
+  coche: coche|car
+  color: color|colour
+  electrico: electrico|electric
+  fechaContrato: fechaContrato|hireDate
+  matricula: matricula|plate
+  mecanico: mecanico|mechanic
+  nombre: nombre|name
+solucion:
+  entidades:
+    coche:
+    - matricula:String
+    - color:Color
+    - electrico:Boolean
+    mecanico:
+    - nombre:String
+    - fechaContrato:Fecha
+tipos:
+  Boolean: Boolean
+  Color: Color|Colour
+  Fecha: Fecha|Date
+  Momento: Momento|DateTime
+  Nat: Nat
+  String: String
+pistas:
+- es: ¿Qué tipo responde "sí" o "no"?
+  en: Which type answers "yes" or "no"?
+explicacion:
+  es: '"Si es eléctrico" es un Boolean; el color, un Color, y la fecha de contrato, una Fecha. Ver [[tipos-de-los-atributos|tipos
+    de los atributos]] y [[clase-del-dominio|clases del dominio]].'
+  en: '"Whether it is electric" is a Boolean; the colour, a Colour; and the hire date, a Date. See [[tipos-de-los-atributos|attribute
+    types]] and [[clase-del-dominio|domain classes]].'

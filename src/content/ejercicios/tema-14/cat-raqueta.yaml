@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿De qué categoría es esta clase? Raqueta que se presta
+  en: Which category is this class? Racket lent out
+opciones:
+- texto:
+    es: Registros
+    en: Records
+  porque:
+    es: Un registro deja constancia de algo.
+    en: A record documents something.
+- texto:
+    es: Personas
+    en: People
+  porque:
+    es: Una persona o una organización existe por sí misma.
+    en: A person or organisation exists in itself.
+- texto:
+    es: Cosas
+    en: Things
+  correcta: true
+  porque:
+    es: Es un objeto físico.
+    en: It is a physical object.
+- texto:
+    es: Papeles
+    en: Roles
+  porque:
+    es: Un papel es lo que alguien es para el sistema.
+    en: A role is what someone is to the system.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

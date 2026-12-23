@@ -1,0 +1,56 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-objetos
+- atributo-de-una-clase
+enunciado:
+  es: 'En el modelo, Socio tiene "correo: Correo [0..1]". ¿Qué dice este diagrama de objetos?'
+  en: 'In the model, Member has "email: Email [0..1]". What does this object diagram say?'
+figura:
+  diagrama:
+    entidades:
+      ana:
+        nombre: 'ana: Socio|ana: Member'
+        en:
+        - 0
+        - 0
+        objeto: true
+        atributos:
+        - dni = 12345678Z|idCard = 12345678Z
+        - telefono = 600111222|phone = 600111222
+        - correo = ana@a.es|email = ana@a.es
+        - correo = ana@b.es|email = ana@b.es
+opciones:
+- texto:
+    es: Que el correo debería ser una clase
+    en: That email should be a class
+  porque:
+    es: No tiene vida propia.
+    en: It has no life of its own.
+- texto:
+    es: Que el modelo está bien y Ana también
+    en: That model and Ana are both fine
+  porque:
+    es: Ana no cabe en el modelo.
+    en: Ana does not fit the model.
+- texto:
+    es: Que el modelo no admite a Ana con dos correos
+    en: That the model does not allow Ana with two emails
+  correcta: true
+  porque:
+    es: '[0..1] es uno o ninguno.'
+    en: '[0..1] is one or none.'
+- texto:
+    es: Que Ana debería tener al menos un correo
+    en: That Ana should have at least one email
+  porque:
+    es: Ya tiene dos.
+    en: She already has two.
+pistas:
+- es: ¿Cuántos correos permite [0..1]?
+  en: How many emails does [0..1] allow?
+explicacion:
+  es: 'Si al dibujar un caso real en un [[diagrama-de-objetos|diagrama de objetos]] algo no cabe, el modelo
+    está mal: si los socios pueden dar dos correos, el atributo debería ser [*].'
+  en: 'If a real case does not fit when drawn in an [[diagrama-de-objetos|object diagram]], the model
+    is wrong: if members can give two emails, the attribute should be [*].'

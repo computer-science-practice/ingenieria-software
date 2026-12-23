@@ -1,0 +1,42 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- clase-o-atributo
+enunciado:
+  es: Cada pista tiene un número y es de un deporte. De cada deporte interesa su nombre, cuánto dura una
+    franja y el precio de la hora. Decide qué es cada palabra y elige el tipo de cada atributo. Lo que
+    el sistema no necesita recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: Each court has a number and is for one sport. For each sport its name, how long a slot lasts and
+    the price per hour matter. Decide what each word is and choose each attribute's type. Whatever the
+    system does not need to remember is left out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  deporte: deporte|sport
+  franja: franja|slot
+  nombre: nombre|name
+  numero: numero|number
+  pista: pista|court
+  precioHora: precioHora|hourlyPrice
+solucion:
+  entidades:
+    pista:
+    - numero:Nat
+    deporte:
+    - nombre:String
+    - franja:Duracion
+    - precioHora:Importe
+tipos:
+  Duracion: Duracion|Duration
+  Hora: Hora|Time
+  Importe: Importe|Amount
+  Nat: Nat
+  Real: Real
+  String: String
+pistas:
+- es: ¿Interesa del deporte algo más que su nombre?
+  en: Does anything about the sport matter beyond its name?
+explicacion:
+  es: Como de cada deporte interesan datos propios, es una [[clase-o-atributo|clase]], no un atributo
+    de Pista; la unión entre las dos es una asociación, que llega en el tema 15.
+  en: Since each sport has data of its own, it is a [[clase-o-atributo|class]], not an attribute of Court;
+    the link between them is an association, coming in topic 15.

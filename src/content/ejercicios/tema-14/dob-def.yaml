@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-objetos
+enunciado:
+  es: ¿Para qué sirve dibujar un diagrama de objetos?
+  en: What is drawing an object diagram for?
+opciones:
+- texto:
+    es: Para probar el modelo con un caso real
+    en: To test the model with a real case
+  correcta: true
+  porque:
+    es: Si algo no cabe, el modelo está mal.
+    en: If something does not fit, the model is wrong.
+- texto:
+    es: Para sustituir al diagrama de clases
+    en: To replace the class diagram
+  porque:
+    es: Lo prueba, no lo sustituye.
+    en: It tests it, not replaces it.
+- texto:
+    es: Para decidir los tipos de los atributos
+    en: To decide the attribute types
+  porque:
+    es: Muestra valores concretos.
+    en: It shows concrete values.
+- texto:
+    es: Para dibujar las pantallas
+    en: To draw the screens
+  porque:
+    es: Eso es un boceto.
+    en: That is a sketch.
+pistas:
+- es: Ejemplares concretos.
+  en: Concrete instances.
+explicacion:
+  es: Un [[diagrama-de-objetos|diagrama de objetos]] dibuja ejemplares concretos, con el nombre subrayado
+    y sus valores, para probar el modelo con un caso real.
+  en: An [[diagrama-de-objetos|object diagram]] draws concrete instances, with the name underlined and
+    their values, to test the model with a real case.

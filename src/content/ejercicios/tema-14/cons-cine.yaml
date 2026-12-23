@@ -1,0 +1,44 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- clase-del-dominio
+- regla-del-cartografo
+enunciado:
+  es: El cine tiene varias salas; de cada una interesa su número y cuántas butacas tiene. De cada película,
+    el título y lo que dura. Decide qué es cada palabra y elige el tipo de cada atributo. Lo que el sistema
+    no necesita recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: The cinema has several screens; for each one its number and how many seats it has matter. For each
+    film, the title and how long it lasts. Decide what each word is and choose each attribute's type.
+    Whatever the system does not need to remember is left out; associations between classes are not asked
+    yet.
+modelo: clases
+palabras:
+  butacas: butacas|seats
+  cine: cine|cinema
+  duracion: duracion|duration
+  numero: numero|number
+  pelicula: pelicula|film
+  sala: sala|screen
+  titulo: titulo|title
+solucion:
+  entidades:
+    sala:
+    - numero:Nat
+    - butacas:Nat
+    pelicula:
+    - titulo:String
+    - duracion:Duracion
+tipos:
+  Duracion: Duracion|Duration
+  Hora: Hora|Time
+  Int: Int
+  Nat: Nat
+  String: String
+pistas:
+- es: ¿Cuántos cines hay? ¿Hay algo que recordar de él?
+  en: How many cinemas are there? Is there anything to remember about it?
+explicacion:
+  es: 'El cine es uno solo y no hay nada que recordar de él: no es una clase. Salas y películas sí lo
+    son. Ver [[clase-del-dominio|clases del dominio]].'
+  en: 'The cinema is just one and there is nothing to remember about it: it is not a class. Screens and
+    films are. See [[clase-del-dominio|domain classes]].'

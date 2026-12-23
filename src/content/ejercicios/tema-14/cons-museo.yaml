@@ -1,0 +1,43 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- categorias-de-clases
+- clase-o-atributo
+enunciado:
+  es: El museo vende entradas para un día. Hay varios tipos de entrada (general, reducida, familiar…),
+    y de cada tipo interesa su nombre y su precio. Decide qué es cada palabra y elige el tipo de cada
+    atributo. Lo que el sistema no necesita recordar, sobra; las asociaciones entre clases no se piden
+    todavía.
+  en: The museum sells tickets for a day. There are several ticket types (standard, reduced, family…),
+    and for each type its name and price matter. Decide what each word is and choose each attribute's
+    type. Whatever the system does not need to remember is left out; associations between classes are
+    not asked yet.
+modelo: clases
+palabras:
+  dia: dia|day
+  entrada: entrada|ticket
+  museo: museo|museum
+  nombre: nombre|name
+  precio: precio|price
+  tipoEntrada: tipoEntrada|ticketType
+solucion:
+  entidades:
+    entrada:
+    - dia:Fecha
+    tipoEntrada:
+    - nombre:String
+    - precio:Importe
+tipos:
+  Fecha: Fecha|Date
+  Importe: Importe|Amount
+  Momento: Momento|DateTime
+  Real: Real
+  String: String
+pistas:
+- es: ¿El precio es de cada entrada vendida o del tipo, que comparten muchas?
+  en: Is the price of each ticket sold, or of the type, shared by many?
+explicacion:
+  es: 'TipoEntrada es una descripción que comparten muchas entradas: la [[categorias-de-clases|categoría]]
+    que más se olvida. El precio es suyo, no de cada entrada. Ver [[clase-o-atributo|clase o atributo]].'
+  en: 'TicketType is a description shared by many tickets: the [[categorias-de-clases|category]] most
+    often forgotten. The price is its, not each ticket''s. See [[clase-o-atributo|class or attribute]].'

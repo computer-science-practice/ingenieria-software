@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿De qué categoría es esta clase? Pista
+  en: Which category is this class? Court
+opciones:
+- texto:
+    es: Personas
+    en: People
+  porque:
+    es: Una persona o una organización existe por sí misma.
+    en: A person or organisation exists in itself.
+- texto:
+    es: Lugares
+    en: Places
+  correcta: true
+  porque:
+    es: Es donde se juega.
+    en: It is where people play.
+- texto:
+    es: Descripciones
+    en: Descriptions
+  porque:
+    es: Una descripción la comparten muchas cosas concretas.
+    en: A description is shared by many concrete things.
+- texto:
+    es: Líneas de hechos
+    en: Event lines
+  porque:
+    es: Una línea es una parte de un hecho.
+    en: A line is part of an event.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

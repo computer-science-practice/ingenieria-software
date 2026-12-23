@@ -1,0 +1,53 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- atributo-de-una-clase
+- tipos-de-los-atributos
+enunciado:
+  es: La clínica guarda de cada paciente el DNI, la fecha de nacimiento, al menos un teléfono y sus alergias,
+    si tiene alguna. De cada visita, el momento en que empieza y el motivo. Decide qué es cada palabra
+    y, de cada atributo, su tipo y cuántos valores tiene. Lo que el sistema no necesita recordar, sobra;
+    las asociaciones entre clases no se piden todavía.
+  en: The clinic keeps for each patient the ID card, the date of birth, at least one phone and their allergies,
+    if any. For each visit, the moment it starts and the reason. Decide what each word is and, for each
+    attribute, its type and how many values it has. Whatever the system does not need to remember is left
+    out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  alergia: alergia|allergy
+  clinica: clinica|clinic
+  dni: dni|idCard
+  inicio: inicio|start
+  motivo: motivo|reason
+  nacimiento: nacimiento|birth
+  paciente: paciente|patient
+  telefono: telefono|phone
+  visita: visita|visit
+solucion:
+  entidades:
+    paciente:
+    - dni:Dni
+    - nacimiento:Fecha
+    - telefono:Telefono [1..*]
+    - alergia:String [*]
+    visita:
+    - inicio:Momento
+    - motivo:String
+tipos:
+  Dni: Dni|IdCard
+  Fecha: Fecha|Date
+  Hora: Hora|Time
+  Momento: Momento|DateTime
+  String: String
+  Telefono: Telefono|Phone
+multiplicidadAtributos: true
+pistas:
+- es: ¿Todos los pacientes tienen alguna alergia?
+  en: Do all patients have some allergy?
+explicacion:
+  es: 'Las alergias pueden ser varias o ninguna: [*]. El teléfono, al menos uno: [1..*]. Equivocarse sale
+    caro: si fuera obligatorio, no se podría dar de alta a quien no tiene alergias. Ver [[atributo-de-una-clase|atributos
+    de una clase]].'
+  en: 'Allergies can be several or none: [*]. Phone, at least one: [1..*]. Getting it wrong is costly:
+    if it were compulsory, nobody without allergies could be registered. See [[atributo-de-una-clase|class
+    attributes]].'

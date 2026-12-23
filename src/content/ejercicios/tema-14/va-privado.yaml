@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-del-dominio
+enunciado:
+  es: ¿Va en el modelo del dominio de las reservas? El atributo privado -dni en Socio
+  en: Does it go in the bookings domain model? The private attribute -idCard in Member
+opciones:
+- texto:
+    es: No, es del diseño o del programa
+    en: No, it belongs to design or the program
+  correcta: true
+  porque:
+    es: El dni sí, pero la visibilidad es de diseño.
+    en: The ID card yes, but visibility is design.
+- texto:
+    es: Sí, es un concepto del dominio
+    en: Yes, it is a domain concept
+  porque:
+    es: Es un concepto del problema que el sistema recuerda.
+    en: It is a problem concept the system remembers.
+pistas:
+- es: ¿Existe en el polideportivo o solo en el programa?
+  en: Does it exist at the sports centre or only in the program?
+explicacion:
+  es: 'El [[modelo-del-dominio|modelo del dominio]] tiene perspectiva conceptual: deja fuera clases de
+    software (pantallas, bases de datos, gestores), operaciones y visibilidad.'
+  en: 'The [[modelo-del-dominio|domain model]] has a conceptual perspective: it leaves out software classes
+    (screens, databases, managers), operations and visibility.'

@@ -1,0 +1,53 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- tipos-de-los-atributos
+- atributo-de-una-clase
+enunciado:
+  es: De cada evento de la agenda cultural se guarda el título, el día y la hora en que empieza, lo que
+    dura y, si es de pago, el precio. De cada sala, el aforo y la dirección. Decide qué es cada palabra
+    y, de cada atributo, su tipo y cuántos valores tiene. Lo que el sistema no necesita recordar, sobra;
+    las asociaciones entre clases no se piden todavía.
+  en: For each event in the cultural calendar the title, the day and time it starts, how long it lasts
+    and, if it is not free, the price are kept. For each venue, the capacity and the address. Decide what
+    each word is and, for each attribute, its type and how many values it has. Whatever the system does
+    not need to remember is left out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  aforo: aforo|capacity
+  direccion: direccion|address
+  duracion: duracion|duration
+  evento: evento|event
+  inicio: inicio|start
+  precio: precio|price
+  sala: sala|venue
+  titulo: titulo|title
+solucion:
+  entidades:
+    evento:
+    - titulo:String
+    - inicio:Momento
+    - duracion:Duracion
+    - precio:Importe [0..1]
+    sala:
+    - aforo:Nat
+    - direccion:Direccion
+tipos:
+  Direccion: Direccion|Address
+  Duracion: Duracion|Duration
+  Fecha: Fecha|Date
+  Hora: Hora|Time
+  Importe: Importe|Amount
+  Momento: Momento|DateTime
+  Nat: Nat
+  Real: Real
+  String: String
+multiplicidadAtributos: true
+pistas:
+- es: El inicio lleva día y hora a la vez.
+  en: The start has a day and a time together.
+explicacion:
+  es: El día y la hora juntos son un Momento; lo que dura, una Duracion, y el precio, que solo tienen
+    los de pago, es un Importe [0..1]. Ver [[tipos-de-los-atributos|tipos]] y [[atributo-de-una-clase|atributos]].
+  en: Day and time together are a DateTime; how long it lasts, a Duration; and the price, which only paid
+    events have, is an Amount [0..1]. See [[tipos-de-los-atributos|types]] and [[atributo-de-una-clase|attributes]].

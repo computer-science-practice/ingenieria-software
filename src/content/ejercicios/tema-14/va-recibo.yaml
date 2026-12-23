@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modelo-del-dominio
+enunciado:
+  es: ¿Va en el modelo del dominio de las reservas? La clase Recibo, el papel que se da al pagar
+  en: Does it go in the bookings domain model? The Receipt class, the paper given on paying
+opciones:
+- texto:
+    es: Sí, es un concepto del dominio
+    en: Yes, it is a domain concept
+  correcta: true
+  porque:
+    es: Es un documento del dominio.
+    en: It is a domain document.
+- texto:
+    es: No, es del diseño o del programa
+    en: No, it belongs to design or the program
+  porque:
+    es: El modelo del dominio habla del problema, no del programa.
+    en: The domain model is about the problem, not the program.
+pistas:
+- es: ¿Existe en el polideportivo o solo en el programa?
+  en: Does it exist at the sports centre or only in the program?
+explicacion:
+  es: 'El [[modelo-del-dominio|modelo del dominio]] tiene perspectiva conceptual: deja fuera clases de
+    software (pantallas, bases de datos, gestores), operaciones y visibilidad.'
+  en: 'The [[modelo-del-dominio|domain model]] has a conceptual perspective: it leaves out software classes
+    (screens, databases, managers), operations and visibility.'

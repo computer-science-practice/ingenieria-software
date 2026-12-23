@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombres-en-el-modelo
+enunciado:
+  es: ¿Qué nombre sigue la convención de la asignatura para el atributo de la hora de inicio?
+  en: Which name follows the subject's convention for the start time attribute?
+opciones:
+- texto:
+    es: horaInicio
+    en: startTime
+  correcta: true
+  porque:
+    es: Así se escriben los atributos.
+    en: That is how attributes are written.
+- texto:
+    es: horaInicio()
+    en: startTime()
+  porque:
+    es: Con paréntesis parece una operación.
+    en: With brackets it looks like an operation.
+- texto:
+    es: hora_inicio
+    en: start_time
+  porque:
+    es: Las palabras van juntas, sin guion bajo.
+    en: Words go together, with no underscore.
+- texto:
+    es: Hora de inicio
+    en: Start time
+  porque:
+    es: Lleva espacios.
+    en: It has spaces.
+pistas:
+- es: Clases en singular y con mayúscula; atributos en minúscula; sin espacios, tildes ni eñes.
+  en: Classes singular and capitalised; attributes lower case; no spaces or accents.
+explicacion:
+  es: Clases en singular con mayúscula, atributos en minúscula, palabras juntas con mayúscula a partir
+    de la segunda, sin tildes ni eñes. Ver [[nombres-en-el-modelo|nombres en el modelo]].
+  en: Classes singular and capitalised, attributes lower case, words joined with a capital from the second
+    on, no accents. See [[nombres-en-el-modelo|names in the model]].

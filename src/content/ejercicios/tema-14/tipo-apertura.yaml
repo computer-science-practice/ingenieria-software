@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tipos-de-los-atributos
+enunciado:
+  es: ¿Qué tipo es el más preciso para este atributo? horaApertura de un polideportivo
+  en: Which type is the most precise for this attribute? a sports centre's openingTime
+opciones:
+- texto:
+    es: Hora
+    en: Time
+  correcta: true
+  porque:
+    es: Es una hora del día, sin fecha.
+    en: It is a time of day, with no date.
+- texto:
+    es: Real
+    en: Real
+  porque:
+    es: Real no dice la unidad.
+    en: Real does not say the unit.
+- texto:
+    es: Nat
+    en: Nat
+  porque:
+    es: 'Nat son los naturales: 0, 1, 2…'
+    en: 'Nat are the natural numbers: 0, 1, 2…'
+- texto:
+    es: Importe
+    en: Amount
+  porque:
+    es: Importe es una cantidad de dinero con su unidad.
+    en: Amount is a sum of money with its unit.
+pistas:
+- es: ¿Qué valores puede tomar? ¿Con qué unidad?
+  en: What values can it take? With what unit?
+explicacion:
+  es: 'Conviene elegir el [[tipos-de-los-atributos|tipo]] más preciso: Real no dice si 15 son euros o
+    céntimos, y Nat dice que no hay números negativos.'
+  en: 'It is best to choose the most precise [[tipos-de-los-atributos|type]]: Real does not say whether
+    15 is euros or cents, and Nat says there are no negative numbers.'

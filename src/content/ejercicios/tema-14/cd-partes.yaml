@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- clase-del-dominio
+- modelo-del-dominio
+enunciado:
+  es: En el modelo del dominio, ¿qué partes tiene la caja de una clase?
+  en: In the domain model, what parts does a class box have?
+opciones:
+- texto:
+    es: El nombre y los atributos
+    en: The name and the attributes
+  correcta: true
+  porque:
+    es: Las operaciones no se usan.
+    en: Operations are not used.
+- texto:
+    es: El nombre y la visibilidad
+    en: The name and the visibility
+  porque:
+    es: La visibilidad es de diseño.
+    en: Visibility is design.
+- texto:
+    es: El nombre, los atributos y las operaciones
+    en: Name, attributes and operations
+  porque:
+    es: Las operaciones no van aquí.
+    en: Operations do not go here.
+- texto:
+    es: Solo el nombre
+    en: Only the name
+  porque:
+    es: Los atributos sí van.
+    en: Attributes do go.
+pistas:
+- es: ¿Qué describe ya el comportamiento?
+  en: What already describes behaviour?
+explicacion:
+  es: Una [[clase-del-dominio|clase del dominio]] se dibuja con el nombre y los atributos; la parte de
+    las operaciones no se usa en el [[modelo-del-dominio|modelo del dominio]].
+  en: A [[clase-del-dominio|domain class]] is drawn with its name and attributes; the operations part
+    is not used in the [[modelo-del-dominio|domain model]].

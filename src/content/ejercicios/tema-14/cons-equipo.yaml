@@ -1,0 +1,44 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- clase-o-atributo
+- atributo-de-una-clase
+enunciado:
+  es: De cada equipo de la liga interesa su nombre y el color de la camiseta. De cada jugador, el dorsal
+    y, si tiene, el apodo. Decide qué es cada palabra y, de cada atributo, su tipo y cuántos valores tiene.
+    Lo que el sistema no necesita recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: For each team in the league its name and shirt colour matter. For each player, the shirt number
+    and, if they have one, the nickname. Decide what each word is and, for each attribute, its type and
+    how many values it has. Whatever the system does not need to remember is left out; associations between
+    classes are not asked yet.
+modelo: clases
+palabras:
+  apodo: apodo|nickname
+  color: color|colour
+  dorsal: dorsal|shirtNumber
+  equipo: equipo|team
+  jugador: jugador|player
+  liga: liga|league
+  nombre: nombre|name
+solucion:
+  entidades:
+    equipo:
+    - nombre:String
+    - color:Color
+    jugador:
+    - dorsal:Nat
+    - apodo:String [0..1]
+tipos:
+  Color: Color|Colour
+  Int: Int
+  Nat: Nat
+  String: String
+multiplicidadAtributos: true
+pistas:
+- es: ¿Tiene el color vida propia?
+  en: Does the colour have a life of its own?
+explicacion:
+  es: 'El color es solo un valor, sin identidad ni datos propios: es un [[clase-o-atributo|atributo]].
+    El apodo, solo si lo tiene: [0..1]. La liga es una sola: sobra. Ver [[atributo-de-una-clase|atributos]].'
+  en: 'The colour is just a value, with no identity or data of its own: it is an [[clase-o-atributo|attribute]].
+    The nickname, only if they have one: [0..1]. The league is only one: it is left out. See [[atributo-de-una-clase|attributes]].'

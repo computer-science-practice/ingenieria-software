@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-del-cartografo
+enunciado:
+  es: El sistema de reservas no gestiona nóminas. ¿Qué pasa con el sueldo de los monitores?
+  en: The bookings system does not handle payroll. What about the instructors' salary?
+opciones:
+- texto:
+    es: Es un atributo de Monitor
+    en: It is an attribute of Instructor
+  porque:
+    es: No le sirve al sistema.
+    en: It is no use to the system.
+- texto:
+    es: Se deja fuera, aunque exista
+    en: It is left out, even though it exists
+  correcta: true
+  porque:
+    es: No interesa para el propósito.
+    en: It does not matter for the purpose.
+- texto:
+    es: Se pone por si acaso
+    en: It goes in just in case
+  porque:
+    es: El mapa no lleva lo que no sirve.
+    en: The map leaves out what is no use.
+- texto:
+    es: Es una clase propia
+    en: It is a class of its own
+  porque:
+    es: No interesa.
+    en: It does not matter.
+pistas:
+- es: ¿Para qué es este mapa?
+  en: What is this map for?
+explicacion:
+  es: Por la [[regla-del-cartografo|regla del cartógrafo]], el modelo deja fuera lo que no interesa para
+    su propósito.
+  en: By the [[regla-del-cartografo|mapmaker's rule]], the model leaves out what does not matter for its
+    purpose.

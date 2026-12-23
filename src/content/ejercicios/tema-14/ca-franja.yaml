@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-o-atributo
+enunciado:
+  es: ¿Clase o atributo? La franja horaria de una tarifa, si solo interesa su hora de inicio y de fin.
+  en: Class or attribute? A rate's time slot, if only its start and end times matter.
+opciones:
+- texto:
+    es: Un atributo
+    en: An attribute
+  correcta: true
+  porque:
+    es: Dos valores de la tarifa, sin vida propia.
+    en: Two values of the rate, with no life of its own.
+- texto:
+    es: Una clase
+    en: A class
+  porque:
+    es: Tiene identidad y datos o relaciones propias.
+    en: It has identity and data or relationships of its own.
+pistas:
+- es: ¿Tiene identidad y vida propia?
+  en: Does it have identity and a life of its own?
+explicacion:
+  es: 'La pregunta clave para decidir entre [[clase-o-atributo|clase o atributo]] es si tiene identidad
+    y vida propia en el dominio: datos propios o relaciones con otras clases.'
+  en: 'The key question when deciding between [[clase-o-atributo|class or attribute]] is whether it has
+    identity and a life of its own in the domain: data of its own or relationships with other classes.'

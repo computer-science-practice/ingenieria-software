@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tipos-de-los-atributos
+enunciado:
+  es: ¿Qué tipo es el más preciso para este atributo? importe de una reserva
+  en: Which type is the most precise for this attribute? a booking's amount
+opciones:
+- texto:
+    es: Real
+    en: Real
+  porque:
+    es: Real no dice la unidad.
+    en: Real does not say the unit.
+- texto:
+    es: String
+    en: String
+  porque:
+    es: String es un texto cualquiera.
+    en: String is any text.
+- texto:
+    es: Importe
+    en: Amount
+  correcta: true
+  porque:
+    es: Dice que son euros.
+    en: It says it is euros.
+- texto:
+    es: Duracion
+    en: Duration
+  porque:
+    es: 'Una Duracion es cuánto dura: 90 min.'
+    en: 'A Duration is how long: 90 min.'
+pistas:
+- es: ¿Qué valores puede tomar? ¿Con qué unidad?
+  en: What values can it take? With what unit?
+explicacion:
+  es: 'Conviene elegir el [[tipos-de-los-atributos|tipo]] más preciso: Real no dice si 15 son euros o
+    céntimos, y Nat dice que no hay números negativos.'
+  en: 'It is best to choose the most precise [[tipos-de-los-atributos|type]]: Real does not say whether
+    15 is euros or cents, and Nat says there are no negative numbers.'

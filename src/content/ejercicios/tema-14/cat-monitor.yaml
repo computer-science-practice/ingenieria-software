@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- categorias-de-clases
+enunciado:
+  es: ¿De qué categoría es esta clase? Monitor, en un polideportivo
+  en: Which category is this class? Instructor, at a sports centre
+opciones:
+- texto:
+    es: Líneas de hechos
+    en: Event lines
+  porque:
+    es: Una línea es una parte de un hecho.
+    en: A line is part of an event.
+- texto:
+    es: Descripciones
+    en: Descriptions
+  porque:
+    es: Una descripción la comparten muchas cosas concretas.
+    en: A description is shared by many concrete things.
+- texto:
+    es: Papeles
+    en: Roles
+  correcta: true
+  porque:
+    es: Es lo que una persona es para el polideportivo.
+    en: It is what a person is to the sports centre.
+- texto:
+    es: Hechos
+    en: Events
+  porque:
+    es: Un hecho ocurre en un momento o dura un tiempo.
+    en: An event happens at a moment or lasts a while.
+pistas:
+- es: ¿Es alguien, un sitio, un objeto, algo que pasa…?
+  en: Is it someone, a place, an object, something that happens…?
+explicacion:
+  es: Repasar las [[categorias-de-clases|categorías de clases]] ayuda a no olvidar clases que no aparecen
+    con un nombre claro en el enunciado.
+  en: Going through the [[categorias-de-clases|class categories]] helps not to forget classes that do
+    not appear with a clear name in the statement.

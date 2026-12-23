@@ -1,0 +1,45 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- clase-del-dominio
+- tipos-de-los-atributos
+enunciado:
+  es: De cada biblioteca interesa su nombre y su hora de cierre. De cada libro, su título y su número
+    de páginas. Decide qué es cada palabra y elige el tipo de cada atributo. Lo que el sistema no necesita
+    recordar, sobra; las asociaciones entre clases no se piden todavía.
+  en: For each library its name and closing time matter. For each book, its title and number of pages.
+    Decide what each word is and choose each attribute's type. Whatever the system does not need to remember
+    is left out; associations between classes are not asked yet.
+modelo: clases
+palabras:
+  biblioteca: biblioteca|library
+  horaCierre: horaCierre|closingTime
+  libro: libro|book
+  nombre: nombre|name
+  paginas: paginas|pages
+  titulo: titulo|title
+solucion:
+  entidades:
+    biblioteca:
+    - nombre:String
+    - horaCierre:Hora
+    libro:
+    - titulo:String
+    - paginas:Nat
+tipos:
+  Fecha: Fecha|Date
+  Hora: Hora|Time
+  Momento: Momento|DateTime
+  Nat: Nat
+  Real: Real
+  String: String
+pistas:
+- es: ¿Puede un libro tener −3 páginas? ¿Y 2,5?
+  en: Can a book have −3 pages? Or 2.5?
+explicacion:
+  es: 'Dos [[clase-del-dominio|clases]] con sus atributos. Las páginas se cuentan con Nat (0, 1, 2…),
+    y la hora de cierre es una Hora, no un Momento: no lleva día. Ver [[tipos-de-los-atributos|tipos de
+    los atributos]].'
+  en: 'Two [[clase-del-dominio|classes]] with their attributes. Pages are counted with Nat (0, 1, 2…),
+    and the closing time is a Time, not a DateTime: it has no day. See [[tipos-de-los-atributos|attribute
+    types]].'

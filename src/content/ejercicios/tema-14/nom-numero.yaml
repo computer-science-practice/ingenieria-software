@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombres-en-el-modelo
+enunciado:
+  es: ¿Qué nombre sigue la convención de la asignatura para el atributo del número de pista?
+  en: Which name follows the subject's convention for the court number attribute?
+opciones:
+- texto:
+    es: Números de pista
+    en: Court numbers
+  porque:
+    es: Lleva espacios.
+    en: It has spaces.
+- texto:
+    es: numeroPista
+    en: courtNumber
+  correcta: true
+  porque:
+    es: Minúscula, sin tildes.
+    en: Lower case, no accents.
+- texto:
+    es: numero_pista
+    en: court_number
+  porque:
+    es: Las palabras van juntas, sin guion bajo.
+    en: Words go together, with no underscore.
+- texto:
+    es: númeroPista
+    en: courtNúmber
+  porque:
+    es: Sin tildes ni eñes.
+    en: No accents or ñ.
+pistas:
+- es: Clases en singular y con mayúscula; atributos en minúscula; sin espacios, tildes ni eñes.
+  en: Classes singular and capitalised; attributes lower case; no spaces or accents.
+explicacion:
+  es: Clases en singular con mayúscula, atributos en minúscula, palabras juntas con mayúscula a partir
+    de la segunda, sin tildes ni eñes. Ver [[nombres-en-el-modelo|nombres en el modelo]].
+  en: Classes singular and capitalised, attributes lower case, words joined with a capital from the second
+    on, no accents. See [[nombres-en-el-modelo|names in the model]].
