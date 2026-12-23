@@ -15,10 +15,13 @@ Web: https://computer-science-practice.github.io/ingenieria-software/
 | Temario | Explicación completa de cada tema, con ejemplos propios. |
 | Conceptos | Una ficha por concepto: definiciones, técnicas, métodos… |
 | Resumen | Versión condensada de cada tema, para repasar. |
+| Ejercicios | Práctica interactiva con pistas y explicación, y un examen por tema. En los temas 14 y 15, diagramas de clases que se construyen en la página. |
+| Práctica rápida | Ejercicios al azar de uno en uno, de los temas y niveles que elijas. |
+| Examen final | Diez preguntas al azar de los temas que elijas. |
+| Recursos | Guías abiertas, un libro y herramientas externas para dibujar diagramas UML y comprobar restricciones. |
 | Referencias | De dónde sale el material, con la bibliografía de la asignatura. |
 
-Todo está en español y en inglés. El español es la versión de referencia. Los temas se publican uno a
-uno.
+Todo está en español y en inglés. El español es la versión de referencia.
 
 ## Temario
 
@@ -26,32 +29,32 @@ Diecisiete temas en cuatro bloques:
 
 **La ingeniería del software**
 
-1. Qué es la ingeniería del software
-2. Actividades y roles de un proyecto
-3. Ciclos de vida: cascada, iterativo e incremental, ágil
-4. Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3
-5. Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares
+1. [Qué es la ingeniería del software](https://computer-science-practice.github.io/ingenieria-software/temario/tema-1/)
+2. [Actividades y roles de un proyecto](https://computer-science-practice.github.io/ingenieria-software/temario/tema-2/)
+3. [Ciclos de vida: cascada, iterativo e incremental, ágil](https://computer-science-practice.github.io/ingenieria-software/temario/tema-3/)
+4. [Métodos de desarrollo: Proceso Unificado, Scrum y Métrica 3](https://computer-science-practice.github.io/ingenieria-software/temario/tema-4/)
+5. [Reutilizar y abstraer: patrones, componentes, servicios, modelos, herramientas y estándares](https://computer-science-practice.github.io/ingenieria-software/temario/tema-5/)
 
 **Requisitos**
 
-6. Requisitos y partes interesadas
-7. Cómo se obtienen los requisitos
-8. Valorar, priorizar y elegir
-9. Escribir requisitos e historias de usuario
-10. Casos de uso escritos
+6. [Requisitos y partes interesadas](https://computer-science-practice.github.io/ingenieria-software/temario/tema-6/)
+7. [Cómo se obtienen los requisitos](https://computer-science-practice.github.io/ingenieria-software/temario/tema-7/)
+8. [Valorar, priorizar y elegir](https://computer-science-practice.github.io/ingenieria-software/temario/tema-8/)
+9. [Escribir requisitos e historias de usuario](https://computer-science-practice.github.io/ingenieria-software/temario/tema-9/)
+10. [Casos de uso escritos](https://computer-science-practice.github.io/ingenieria-software/temario/tema-10/)
 
 **Modelar el comportamiento**
 
-11. Diagramas de casos de uso
-12. Diagramas de actividades
-13. Modelar la interfaz: pantallas, navegación y contratos
+11. [Diagramas de casos de uso](https://computer-science-practice.github.io/ingenieria-software/temario/tema-11/)
+12. [Diagramas de actividades](https://computer-science-practice.github.io/ingenieria-software/temario/tema-12/)
+13. [Modelar la interfaz: pantallas, navegación y contratos](https://computer-science-practice.github.io/ingenieria-software/temario/tema-13/)
 
 **Modelo del dominio**
 
-14. Del enunciado a las clases
-15. Asociaciones
-16. Herencia en el dominio
-17. Restricciones e información derivada
+14. [Del enunciado a las clases](https://computer-science-practice.github.io/ingenieria-software/temario/tema-14/)
+15. [Asociaciones](https://computer-science-practice.github.io/ingenieria-software/temario/tema-15/)
+16. [Herencia en el dominio](https://computer-science-practice.github.io/ingenieria-software/temario/tema-16/)
+17. [Restricciones e información derivada](https://computer-science-practice.github.io/ingenieria-software/temario/tema-17/)
 
 ## Estructura
 

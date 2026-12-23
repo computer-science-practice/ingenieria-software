@@ -14,10 +14,13 @@ Website: https://computer-science-practice.github.io/ingenieria-software/en/
 | Lessons | A full explanation of each topic, with original examples. |
 | Concepts | One card per concept: definitions, techniques, methods… |
 | Summary | A condensed version of each topic, for revision. |
+| Exercises | Interactive practice with hints and explanations, and one exam per topic. In topics 14 and 15, class diagrams built on the page. |
+| Quick practice | Random exercises one at a time, from the topics and levels you choose. |
+| Final exam | Ten random questions from the topics you choose. |
+| Resources | Open guides, a book and external tools to draw UML diagrams and check constraints. |
 | References | Where the material comes from, with the subject bibliography. |
 
-Everything is in Spanish and English. Spanish is the reference version. Topics are published one at a
-time.
+Everything is in Spanish and English. Spanish is the reference version.
 
 ## Syllabus
 
@@ -25,32 +28,32 @@ Seventeen topics in four blocks:
 
 **Software engineering**
 
-1. What software engineering is
-2. Activities and roles in a project
-3. Life cycles: waterfall, iterative and incremental, agile
-4. Development methods: the Unified Process, Scrum and Métrica 3
-5. Reuse and abstraction: patterns, components, services, models, tools and standards
+1. [What software engineering is](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-1/)
+2. [Activities and roles in a project](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-2/)
+3. [Life cycles: waterfall, iterative and incremental, agile](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-3/)
+4. [Development methods: the Unified Process, Scrum and Métrica 3](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-4/)
+5. [Reuse and abstraction: patterns, components, services, models, tools and standards](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-5/)
 
 **Requirements**
 
-6. Requirements and stakeholders
-7. Eliciting requirements
-8. Estimating, prioritising and selecting
-9. Writing requirements and user stories
-10. Written use cases
+6. [Requirements and stakeholders](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-6/)
+7. [Eliciting requirements](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-7/)
+8. [Estimating, prioritising and selecting](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-8/)
+9. [Writing requirements and user stories](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-9/)
+10. [Written use cases](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-10/)
 
 **Modelling behaviour**
 
-11. Use case diagrams
-12. Activity diagrams
-13. Modelling the interface: screens, navigation and contracts
+11. [Use case diagrams](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-11/)
+12. [Activity diagrams](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-12/)
+13. [Modelling the interface: screens, navigation and contracts](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-13/)
 
 **Domain model**
 
-14. From the problem statement to the classes
-15. Associations
-16. Inheritance in the domain
-17. Constraints and derived information
+14. [From the problem statement to the classes](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-14/)
+15. [Associations](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-15/)
+16. [Inheritance in the domain](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-16/)
+17. [Constraints and derived information](https://computer-science-practice.github.io/ingenieria-software/en/temario/tema-17/)
 
 ## Structure
 
