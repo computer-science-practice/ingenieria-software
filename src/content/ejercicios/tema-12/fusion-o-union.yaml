@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+- bifurcacion-y-union
+enunciado:
+  es: Tras una decisión, el camino de "Pagar con bono" y el de "Pagar con tarjeta" llevan a "Imprimir
+    el tique". ¿Qué nodo los junta?
+  en: After a decision, the "Pay with a pass" path and the "Pay by card" path lead to "Print the receipt".
+    Which node joins them?
+opciones:
+- texto:
+    es: Una unión
+    en: A join
+  porque:
+    es: Esperaría a los dos y solo llega uno.
+    en: It would wait for both and only one arrives.
+- texto:
+    es: 'Ninguno: dos flechas a la acción'
+    en: 'None: two arrows into the action'
+  porque:
+    es: La acción esperaría a las dos.
+    en: The action would wait for both.
+- texto:
+    es: Una fusión
+    en: A merge
+  correcta: true
+  porque:
+    es: Sigue en cuanto llega uno.
+    en: It goes on as soon as one arrives.
+- texto:
+    es: Una bifurcación
+    en: A fork
+  porque:
+    es: Abre caminos, no los junta.
+    en: It opens paths, it does not join them.
+pistas:
+- es: ¿Cuántos de los dos caminos llegan?
+  en: How many of the two paths arrive?
+explicacion:
+  es: Los caminos alternativos de una [[decision-y-fusion|decisión]] se juntan con una fusión; una [[bifurcacion-y-union|unión]]
+    o una acción con dos entradas esperarían a los dos y el proceso se bloquearía.
+  en: A [[decision-y-fusion|decision]]'s alternative paths are joined with a merge; a [[bifurcacion-y-union|join]]
+    or an action with two inputs would wait for both and the process would get stuck.

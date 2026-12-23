@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nodos-inicial-y-finales
+enunciado:
+  es: ¿Cómo se dibuja el final de actividad?
+  en: How is the activity final drawn?
+opciones:
+- texto:
+    es: Como un círculo negro dentro de otro
+    en: As a black circle inside another
+  correcta: true
+  porque:
+    es: Termina todo el proceso.
+    en: It ends the whole process.
+- texto:
+    es: Como un círculo con una cruz
+    en: As a circle with a cross
+  porque:
+    es: Es el final de flujo.
+    en: That is the flow final.
+- texto:
+    es: Como un círculo negro
+    en: As a black circle
+  porque:
+    es: Es el nodo inicial.
+    en: That is the initial node.
+- texto:
+    es: Como una barra gruesa
+    en: As a thick bar
+  porque:
+    es: Es una bifurcación o una unión.
+    en: That is a fork or a join.
+pistas:
+- es: Como una diana.
+  en: Like a target.
+explicacion:
+  es: El final de actividad es un círculo negro dentro de otro. Ver [[nodos-inicial-y-finales|nodos inicial
+    y finales]].
+  en: The activity final is a black circle inside another. See [[nodos-inicial-y-finales|initial and final
+    nodes]].

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-usar-un-diagrama-de-actividades
+enunciado:
+  es: '"Anular una reserva" tiene cuatro pasos y una extensión. ¿Merece la pena dibujar su diagrama de
+    actividades?'
+  en: '"Cancel a booking" has four steps and one extension. Is it worth drawing its activity diagram?'
+opciones:
+- texto:
+    es: 'Sí: todo caso de uso necesita uno'
+    en: 'Yes: every use case needs one'
+  porque:
+    es: La mayoría no.
+    en: Most do not.
+- texto:
+    es: 'No: el texto basta'
+    en: 'No: the text is enough'
+  correcta: true
+  porque:
+    es: El dibujo no aclararía nada.
+    en: The drawing would clarify nothing.
+- texto:
+    es: Solo si tiene carriles
+    en: Only if it has swimlanes
+  porque:
+    es: No depende de eso.
+    en: It does not depend on that.
+- texto:
+    es: 'Sí: sustituye a la descripción'
+    en: 'Yes: it replaces the description'
+  porque:
+    es: Nunca la sustituye.
+    en: It never replaces it.
+pistas:
+- es: ¿Tiene muchos caminos, paralelo o varios participantes?
+  en: Does it have many paths, parallel work or several participants?
+explicacion:
+  es: Un diagrama de actividades [[cuando-usar-un-diagrama-de-actividades|merece la pena]] con muchos
+    caminos, trabajo en paralelo o varios participantes; un caso sencillo se entiende con el texto.
+  en: An activity diagram [[cuando-usar-un-diagrama-de-actividades|is worth it]] with many paths, parallel
+    work or several participants; a simple case is understood from the text.

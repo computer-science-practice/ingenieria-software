@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nodos-inicial-y-finales
+- bifurcacion-y-union
+enunciado:
+  es: Al dar de alta una tienda, se publica su ficha y, en paralelo, se manda un regalo de bienvenida.
+    El proceso acaba con la ficha publicada. ¿Cómo debe acabar cada camino?
+  en: When registering a shop, its page is published and, in parallel, a welcome gift is sent. The process
+    ends with the page published. How should each path end?
+opciones:
+- texto:
+    es: Los dos en finales de actividad
+    en: Both in activity finals
+  porque:
+    es: El regalo podría cortar la ficha.
+    en: The gift could cut off the page.
+- texto:
+    es: La ficha en uno de flujo y el regalo en uno de actividad
+    en: The page in a flow final and the gift in an activity final
+  porque:
+    es: El regalo podría cortar la ficha.
+    en: The gift could cut off the page.
+- texto:
+    es: La ficha en un final de actividad y el regalo en uno de flujo
+    en: The page in an activity final and the gift in a flow final
+  correcta: true
+  porque:
+    es: El regalo no corta nada.
+    en: The gift cuts nothing.
+- texto:
+    es: 'Ninguno: basta con que acabe la última acción'
+    en: 'Neither: the last action ending is enough'
+  porque:
+    es: El diagrama tiene que mostrar dónde acaba.
+    en: The diagram must show where it ends.
+pistas:
+- es: ¿Qué camino no debe terminar con todo?
+  en: Which path must not end everything?
+explicacion:
+  es: El final de actividad termina todo el proceso; el de flujo, solo su camino. El camino secundario
+    acaba en un final de flujo para no cortar al otro. Ver [[nodos-inicial-y-finales|nodos inicial y finales]].
+  en: The activity final ends the whole process; the flow final, only its path. The secondary path ends
+    in a flow final so as not to cut off the other. See [[nodos-inicial-y-finales|initial and final nodes]].

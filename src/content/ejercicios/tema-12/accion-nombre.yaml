@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- acciones-y-flujos
+enunciado:
+  es: ¿Cuál es el mejor nombre para una acción?
+  en: Which is the best name for an action?
+opciones:
+- texto:
+    es: Saldo
+    en: Balance
+  porque:
+    es: Es un dato, no algo que se hace.
+    en: It is data, not something done.
+- texto:
+    es: Comprobación
+    en: Checking
+  porque:
+    es: Mejor con un verbo.
+    en: Better with a verb.
+- texto:
+    es: ¿Hay saldo?
+    en: Is there a balance?
+  porque:
+    es: 'Es una pregunta: va en las guardas.'
+    en: 'It is a question: it goes in the guards.'
+- texto:
+    es: Comprobar el saldo
+    en: Check the balance
+  correcta: true
+  porque:
+    es: 'Un verbo: algo que se hace.'
+    en: 'A verb: something done.'
+pistas:
+- es: Algo que alguien hace.
+  en: Something someone does.
+explicacion:
+  es: Una [[acciones-y-flujos|acción]] es algo que alguien hace, y se nombra con un verbo; las preguntas
+    van en las guardas de una decisión.
+  en: An [[acciones-y-flujos|action]] is something someone does, named with a verb; questions go in a
+    decision's guards.

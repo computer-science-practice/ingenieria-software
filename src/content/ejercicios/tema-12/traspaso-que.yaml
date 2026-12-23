@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- carril
+enunciado:
+  es: ¿Por qué conviene fijarse en las flechas que cruzan de un carril a otro?
+  en: Why look at the arrows that cross from one swimlane to another?
+opciones:
+- texto:
+    es: Son las acciones que más tiempo llevan
+    en: They are the actions that take longest
+  porque:
+    es: Son flujos, no acciones.
+    en: They are flows, not actions.
+- texto:
+    es: Son traspasos, donde más fácil se pierden cosas
+    en: They are handovers, where things get lost most easily
+  correcta: true
+  porque:
+    es: El trabajo cambia de manos.
+    en: The work changes hands.
+- texto:
+    es: Marcan dónde empiezan los caminos en paralelo
+    en: They mark where parallel paths start
+  porque:
+    es: Eso lo hacen las barras.
+    en: The bars do that.
+- texto:
+    es: Indican siempre un error del diagrama
+    en: They always show a diagram error
+  porque:
+    es: Son normales.
+    en: They are normal.
+pistas:
+- es: El trabajo cambia de manos.
+  en: The work changes hands.
+explicacion:
+  es: Cada flecha que cruza de un [[carril|carril]] a otro es un traspaso, y los traspasos son donde más
+    fácilmente se pierden cosas.
+  en: Each arrow crossing from one [[carril|swimlane]] to another is a handover, and handovers are where
+    things get lost most easily.

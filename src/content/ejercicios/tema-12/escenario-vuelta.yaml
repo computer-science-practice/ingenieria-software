@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+- escenario
+enunciado:
+  es: 'Una extensión dice: "4a. El cobro se rechaza: el sistema avisa y se vuelve al paso 3". ¿Cómo se
+    dibuja la vuelta?'
+  en: 'An extension says: "4a. The charge is rejected: the system warns and goes back to step 3". How
+    is the return drawn?'
+opciones:
+- texto:
+    es: Una bifurcación justo después del paso 4
+    en: A fork right after step 4
+  porque:
+    es: Seguiría los dos caminos a la vez.
+    en: It would follow both paths at once.
+- texto:
+    es: Una unión justo antes del paso 3
+    en: A join right before step 3
+  porque:
+    es: Esperaría a los dos caminos.
+    en: It would wait for both paths.
+- texto:
+    es: Una flecha directa del paso 4 al paso 3
+    en: A direct arrow from step 4 to step 3
+  porque:
+    es: El paso 3 esperaría las dos entradas.
+    en: Step 3 would wait for both inputs.
+- texto:
+    es: Una decisión tras el paso 4 y una fusión antes del 3
+    en: A decision after step 4 and a merge before step 3
+  correcta: true
+  porque:
+    es: La flecha de vuelta entra en la fusión.
+    en: The return arrow enters the merge.
+pistas:
+- es: ¿Qué nodo junta caminos sin esperar a todos?
+  en: Which node joins paths without waiting for all?
+explicacion:
+  es: Un bucle sale de una [[decision-y-fusion|decisión]] y vuelve a una fusión colocada antes de la acción,
+    porque una acción con dos entradas esperaría a las dos.
+  en: A loop leaves a [[decision-y-fusion|decision]] and returns to a merge placed before the action,
+    because an action with two inputs would wait for both.

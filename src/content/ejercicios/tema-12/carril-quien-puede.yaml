@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- carril
+enunciado:
+  es: ¿Verdadero o falso? Un carril tiene que ser siempre una persona concreta.
+  en: True or false? A swimlane must always be a specific person.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Un departamento, el propio sistema…
+  en: A department, the system itself…
+explicacion:
+  es: Los [[carril|carriles]] pueden ser actores, departamentos o el propio sistema, y se pueden dibujar
+    en columnas o en filas.
+  en: '[[carril|Swimlanes]] can be actors, departments or the system itself, and can be drawn as columns
+    or rows.'

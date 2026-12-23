@@ -1,0 +1,67 @@
+tipo: test
+dificultad: baja
+conceptos:
+- acciones-y-flujos
+enunciado:
+  es: Según el diagrama, ¿qué acciones pueden ir justo después de "Pedir el préstamo"?
+  en: According to the diagram, which actions can come right after "Ask for the loan"?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      buscar:
+        texto: Buscar el libro|Find the book
+        en:
+        - 0
+        - 1
+      pedir:
+        texto: Pedir el préstamo|Ask for the loan
+        en:
+        - 0
+        - 2
+      anotar:
+        texto: Anotar la fecha de vuelta|Record the return date
+        en:
+        - 0
+        - 3
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 4
+    flujos:
+    - - inicio
+      - buscar
+    - - buscar
+      - pedir
+    - - pedir
+      - anotar
+    - - anotar
+      - fin
+opciones:
+- texto:
+    es: Buscar el libro
+    en: Find the book
+  porque:
+    es: Siempre va antes.
+    en: It always comes before.
+- texto:
+    es: Anotar la fecha de vuelta
+    en: Record the return date
+  correcta: true
+  porque:
+    es: En algún recorrido va justo detrás.
+    en: In some run it comes right after.
+pistas:
+- es: Sigue la flecha que sale de esa acción.
+  en: Follow the arrow leaving that action.
+explicacion:
+  es: 'Un [[acciones-y-flujos|flujo]] lleva de una acción a la siguiente: cuando termina la primera, empieza
+    la segunda.'
+  en: 'A [[acciones-y-flujos|flow]] leads from one action to the next: when the first ends, the second
+    starts.'

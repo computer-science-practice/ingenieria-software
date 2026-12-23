@@ -1,0 +1,96 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Verdadero o falso? Según el diagrama, la misma petición se puede revisar tres veces.
+  en: True or false? According to the diagram, the same request can be reviewed three times.
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Empleado|Employee
+    - Jefa|Manager
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedir:
+        texto: Pedir los días|Request the days
+        en:
+        - 0
+        - 1
+      junta:
+        tipo: decision
+        en:
+        - 0
+        - 2
+      revisar:
+        texto: Revisar la petición|Review the request
+        en:
+        - 1
+        - 3
+      ok:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      cambiar:
+        texto: Cambiar las fechas|Change the dates
+        en:
+        - 0
+        - 5
+      anotar:
+        texto: Anotar las vacaciones|Record the holiday
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - pedir
+    - - pedir
+      - junta
+    - - junta
+      - revisar
+    - - revisar
+      - ok
+    - de: ok
+      a: cambiar
+      guarda: rechazada|rejected
+    - de: ok
+      a: anotar
+      guarda: aprobada|approved
+    - de: cambiar
+      a: junta
+      por: izquierda
+    - - anotar
+      - fin
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuántas veces se puede dar la vuelta?
+  en: How many times can the loop go round?
+explicacion:
+  es: 'El bucle de la [[decision-y-fusion|decisión]] no tiene límite: cada vez que se rechaza, se cambian
+    las fechas y se vuelve a revisar.'
+  en: 'The [[decision-y-fusion|decision]] loop has no limit: each rejection means changing the dates and
+    reviewing again.'

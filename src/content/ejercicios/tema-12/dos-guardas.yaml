@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: A la salida de una decisión hay [socio] y [mayor de 65]. Llega un socio de 70 años. ¿Qué pasa?
+  en: A decision's outputs are [member] and [over 65]. A 70-year-old member arrives. What happens?
+opciones:
+- texto:
+    es: Se sigue el primero que se dibujó
+    en: The one drawn first is followed
+  porque:
+    es: El dibujo no da prioridad.
+    en: The drawing gives no priority.
+- texto:
+    es: 'Es ambiguo: las guardas se solapan'
+    en: 'It is ambiguous: the guards overlap'
+  correcta: true
+  porque:
+    es: Se cumplen las dos.
+    en: Both hold.
+- texto:
+    es: El proceso termina
+    en: The process ends
+  porque:
+    es: No hay ningún final ahí.
+    en: There is no final there.
+- texto:
+    es: Se siguen los dos caminos
+    en: Both paths are followed
+  porque:
+    es: Eso haría una bifurcación.
+    en: A fork would do that.
+pistas:
+- es: ¿Cuántas guardas se cumplen?
+  en: How many guards hold?
+explicacion:
+  es: Se sigue la única salida cuya guarda se cumple; si se cumplen dos, el diagrama es ambiguo. Las guardas
+    de una [[decision-y-fusion|decisión]] tienen que excluirse.
+  en: The only output whose guard holds is followed; if two hold, the diagram is ambiguous. A [[decision-y-fusion|decision]]'s
+    guards must exclude each other.

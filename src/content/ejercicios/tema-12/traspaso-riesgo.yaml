@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- carril
+enunciado:
+  es: En el alta de un socio, la recepción comprueba los datos y la aplicación activa la cuenta. Las quejas
+    dicen que hay socios que pagan y nunca se activan. ¿Dónde mirarías primero en el diagrama?
+  en: In a membership sign-up, reception checks the details and the app activates the account. Complaints
+    say some members pay and are never activated. Where in the diagram would you look first?
+opciones:
+- texto:
+    es: En la flecha de la recepción a la aplicación
+    en: At the arrow from reception to the app
+  correcta: true
+  porque:
+    es: Es un traspaso.
+    en: It is a handover.
+- texto:
+    es: En las acciones que hace el vecino
+    en: At the actions the resident does
+  porque:
+    es: El pago sí se hace.
+    en: Payment is made.
+- texto:
+    es: En los nombres de los carriles
+    en: At the names of the swimlanes
+  porque:
+    es: Solo dicen quién.
+    en: They only say who.
+- texto:
+    es: En el nodo inicial del diagrama
+    en: At the diagram's initial node
+  porque:
+    es: Ahí no cambia de manos.
+    en: Nothing changes hands there.
+pistas:
+- es: ¿Dónde cambia de manos el trabajo?
+  en: Where does the work change hands?
+explicacion:
+  es: 'Los [[carril|carriles]] muestran dónde pasa el trabajo de uno a otro: cada flecha que cruza es
+    un traspaso, y ahí es donde más fácilmente se pierden cosas.'
+  en: '[[carril|Swimlanes]] show where work passes from one to another: each crossing arrow is a handover,
+    and that is where things get lost most easily.'

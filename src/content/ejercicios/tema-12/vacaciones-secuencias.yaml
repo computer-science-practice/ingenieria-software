@@ -1,0 +1,116 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+- carril
+enunciado:
+  es: Según el diagrama, ¿qué secuencias de acciones son posibles de principio a fin?
+  en: According to the diagram, which sequences of actions are possible from start to end?
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Empleado|Employee
+    - Jefa|Manager
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedir:
+        texto: Pedir los días|Request the days
+        en:
+        - 0
+        - 1
+      junta:
+        tipo: decision
+        en:
+        - 0
+        - 2
+      revisar:
+        texto: Revisar la petición|Review the request
+        en:
+        - 1
+        - 3
+      ok:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      cambiar:
+        texto: Cambiar las fechas|Change the dates
+        en:
+        - 0
+        - 5
+      anotar:
+        texto: Anotar las vacaciones|Record the holiday
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - pedir
+    - - pedir
+      - junta
+    - - junta
+      - revisar
+    - - revisar
+      - ok
+    - de: ok
+      a: cambiar
+      guarda: rechazada|rejected
+    - de: ok
+      a: anotar
+      guarda: aprobada|approved
+    - de: cambiar
+      a: junta
+      por: izquierda
+    - - anotar
+      - fin
+opciones:
+- texto:
+    es: Pedir los días → Revisar la petición → Cambiar las fechas → Revisar la petición → Anotar las vacaciones
+    en: Request the days → Review the request → Change the dates → Review the request → Record the holiday
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Pedir los días → Revisar la petición → Anotar las vacaciones
+    en: Request the days → Review the request → Record the holiday
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Pedir los días → Cambiar las fechas → Revisar la petición → Anotar las vacaciones
+    en: Request the days → Change the dates → Review the request → Record the holiday
+  porque:
+    es: Antes de "Cambiar las fechas" falta "Revisar la petición".
+    en: '"Review the request" is missing before "Change the dates".'
+- texto:
+    es: Pedir los días → Revisar la petición → Cambiar las fechas → Anotar las vacaciones
+    en: Request the days → Review the request → Change the dates → Record the holiday
+  porque:
+    es: Antes de "Anotar las vacaciones" falta "Revisar la petición".
+    en: '"Review the request" is missing before "Record the holiday".'
+- texto:
+    es: Pedir los días → Revisar la petición → Cambiar las fechas → Revisar la petición
+    en: Request the days → Review the request → Change the dates → Review the request
+  porque:
+    es: 'Se queda a medias: falta "Anotar las vacaciones".'
+    en: 'It stops halfway: "Record the holiday" is missing.'
+pistas:
+- es: Tras cambiar las fechas, ¿adónde vuelve la flecha?
+  en: After changing the dates, where does the arrow go back to?
+explicacion:
+  es: 'La flecha de "Cambiar las fechas" vuelve a la [[decision-y-fusion|fusión]] de antes de "Revisar
+    la petición": cada rechazo obliga a revisar otra vez.'
+  en: 'The arrow from "Change the dates" goes back to the [[decision-y-fusion|merge]] before "Review the
+    request": each rejection forces another review.'

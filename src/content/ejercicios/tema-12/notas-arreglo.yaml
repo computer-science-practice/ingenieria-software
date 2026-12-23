@@ -1,0 +1,104 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Qué cambio arregla las guardas de esta decisión?
+  en: Which change fixes this decision's guards?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      corregir:
+        texto: Corregir el examen|Mark the exam
+        en:
+        - 1
+        - 1
+      nota:
+        tipo: decision
+        en:
+        - 1
+        - 2
+      apto:
+        texto: Poner apto|Record a pass
+        en:
+        - 0
+        - 3
+      noapto:
+        texto: Poner no apto|Record a fail
+        en:
+        - 2
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      publicar:
+        texto: Publicar la nota|Publish the mark
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - corregir
+    - - corregir
+      - nota
+    - de: nota
+      a: apto
+      guarda: nota ≥ 5|mark ≥ 5
+    - de: nota
+      a: noapto
+      guarda: nota < 4|mark < 4
+    - - apto
+      - junta
+    - - noapto
+      - junta
+    - - junta
+      - publicar
+    - - publicar
+      - fin
+opciones:
+- texto:
+    es: Añadir una tercera salida sin guarda
+    en: Add a third output with no guard
+  porque:
+    es: Cada salida lleva su guarda.
+    en: Each output needs its guard.
+- texto:
+    es: Cambiar [nota < 4] por [nota ≤ 5]
+    en: Change [mark < 4] to [mark ≤ 5]
+  porque:
+    es: Un 5 cumpliría las dos.
+    en: A 5 would meet both.
+- texto:
+    es: Cambiar [nota < 4] por [else]
+    en: Change [mark < 4] to [else]
+  correcta: true
+  porque:
+    es: Cubre lo que falta sin solaparse.
+    en: It covers the gap without overlapping.
+- texto:
+    es: Cambiar [nota ≥ 5] por [nota ≥ 4]
+    en: Change [mark ≥ 5] to [mark ≥ 4]
+  porque:
+    es: Un 4,5 aprobaría.
+    en: A 4.5 would pass.
+pistas:
+- es: Lo que no es apto es…
+  en: Whatever is not a pass is…
+explicacion:
+  es: Las guardas de una [[decision-y-fusion|decisión]] tienen que excluirse y cubrir todos los casos;
+    [else] vale justo cuando no se cumple la otra. También valdría [nota < 5].
+  en: A [[decision-y-fusion|decision]]'s guards must exclude each other and cover every case; [else] holds
+    exactly when the other does not. [mark < 5] would also do.

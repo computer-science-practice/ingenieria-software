@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nodos-inicial-y-finales
+enunciado:
+  es: ¿Cómo se dibuja el nodo inicial?
+  en: How is the initial node drawn?
+opciones:
+- texto:
+    es: Como un círculo negro dentro de otro
+    en: As a black circle inside another
+  porque:
+    es: Es el final de actividad.
+    en: That is the activity final.
+- texto:
+    es: Como un círculo con una cruz
+    en: As a circle with a cross
+  porque:
+    es: Es el final de flujo.
+    en: That is the flow final.
+- texto:
+    es: Como un círculo negro
+    en: As a black circle
+  correcta: true
+  porque:
+    es: Por ahí se empieza a leer.
+    en: Reading starts there.
+- texto:
+    es: Como un rombo vacío
+    en: As an empty diamond
+  porque:
+    es: Es una decisión.
+    en: That is a decision.
+pistas:
+- es: Un punto gordo.
+  en: A big dot.
+explicacion:
+  es: El [[nodos-inicial-y-finales|nodo inicial]] es un círculo negro; el final de actividad, un círculo
+    negro dentro de otro, y el final de flujo, un círculo con una cruz.
+  en: The [[nodos-inicial-y-finales|initial node]] is a black circle; the activity final, a black circle
+    inside another, and the flow final, a circle with a cross.

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cuando-usar-un-diagrama-de-actividades
+- nivel-de-objetivo
+enunciado:
+  es: '"Hacer una mudanza con la empresa" es de nivel de usuario, pero el embalaje, el transporte y el
+    alta de los suministros van en paralelo, a cargo de equipos distintos. ¿Merece un diagrama de actividades?'
+  en: '"Move house with the company" is user level, but packing, transport and setting up the utilities
+    run in parallel, handled by different teams. Is an activity diagram worth it?'
+opciones:
+- texto:
+    es: 'Sí: hay paralelo y varios participantes'
+    en: 'Yes: there is parallel work and several participants'
+  correcta: true
+  porque:
+    es: El texto lo cuenta mal.
+    en: The text tells it badly.
+- texto:
+    es: Sí, pero solo si tiene más de diez pasos
+    en: Yes, but only with over ten steps
+  porque:
+    es: No depende del número de pasos.
+    en: It does not depend on the number of steps.
+- texto:
+    es: 'No: solo sirve con ámbito de organización'
+    en: 'No: only with organisation scope'
+  porque:
+    es: Allí aporta más, pero no solo allí.
+    en: It adds most there, but not only there.
+- texto:
+    es: 'No: los de nivel de usuario nunca lo necesitan'
+    en: 'No: user-level ones never need one'
+  porque:
+    es: La mayoría no, pero este sí.
+    en: Most do not, but this one does.
+pistas:
+- es: ¿Cuenta bien el texto lo que pasa a la vez?
+  en: Does the text tell well what happens at once?
+explicacion:
+  es: '[[cuando-usar-un-diagrama-de-actividades|Merece la pena]] cuando hay muchos caminos, trabajo en
+    paralelo (que el texto, siempre en secuencia, cuenta mal) o varios participantes, sea cual sea el
+    nivel.'
+  en: It [[cuando-usar-un-diagrama-de-actividades|is worth it]] with many paths, parallel work (which
+    the always-sequential text tells badly) or several participants, whatever the level.

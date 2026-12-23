@@ -28,3 +28,4 @@ checked instantly. Many are about a short case, a requirement or a UML diagram.
 ## Modelling behaviour
 
 11. [Use case diagrams](tema-11/) · [exam](tema-11/examen/)
+12. [Activity diagrams](tema-12/) · [exam](tema-12/examen/)

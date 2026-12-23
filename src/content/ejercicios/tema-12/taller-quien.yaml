@@ -1,0 +1,81 @@
+tipo: test
+dificultad: baja
+conceptos:
+- carril
+enunciado:
+  es: Según el diagrama, ¿quién hace "Avisar al cliente"?
+  en: According to the diagram, who does "Tell the customer"?
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Cliente|Customer
+    - Taller|Workshop
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      dejar:
+        texto: Dejar la bici|Drop off the bike
+        en:
+        - 0
+        - 1
+      reparar:
+        texto: Reparar la bici|Repair the bike
+        en:
+        - 1
+        - 2
+      avisar:
+        texto: Avisar al cliente|Tell the customer
+        en:
+        - 1
+        - 3
+      recoger:
+        texto: Recoger la bici|Collect the bike
+        en:
+        - 0
+        - 4
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 5
+    flujos:
+    - - inicio
+      - dejar
+    - - dejar
+      - reparar
+    - - reparar
+      - avisar
+    - - avisar
+      - recoger
+    - - recoger
+      - fin
+opciones:
+- texto:
+    es: 'Nadie: no se dice'
+    en: 'Nobody: it is not said'
+  porque:
+    es: Lo dicen los carriles.
+    en: The swimlanes say it.
+- texto:
+    es: Taller
+    en: Workshop
+  correcta: true
+  porque:
+    es: La acción está en su carril.
+    en: The action is in its swimlane.
+- texto:
+    es: Cliente
+    en: Customer
+  porque:
+    es: No está en su columna.
+    en: It is not in its column.
+pistas:
+- es: Mira en qué columna está la acción.
+  en: Look at which column the action is in.
+explicacion:
+  es: Cada [[carril|carril]] lleva el nombre de quien hace las acciones que hay en él.
+  en: Each [[carril|swimlane]] carries the name of whoever does the actions in it.

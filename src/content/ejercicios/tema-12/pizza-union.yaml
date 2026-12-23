@@ -1,0 +1,105 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+enunciado:
+  es: ¿Qué pasa con este diagrama después de dar la dirección?
+  en: What happens with this diagram after giving the address?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      elegir:
+        texto: Elegir las pizzas|Choose the pizzas
+        en:
+        - 1
+        - 1
+      como:
+        tipo: decision
+        en:
+        - 1
+        - 2
+      dir:
+        texto: Dar la dirección|Give the address
+        en:
+        - 0
+        - 3
+      hora:
+        texto: Elegir la hora|Choose the time
+        en:
+        - 2
+        - 3
+      junta:
+        tipo: paralelo
+        en:
+        - 1
+        - 4
+      pagar:
+        texto: Pagar el pedido|Pay for the order
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - elegir
+    - - elegir
+      - como
+    - de: como
+      a: dir
+      guarda: a domicilio|delivery
+    - de: como
+      a: hora
+      guarda: recoger|collect
+    - - dir
+      - junta
+    - - hora
+      - junta
+    - - junta
+      - pagar
+    - - pagar
+      - fin
+opciones:
+- texto:
+    es: Se paga el pedido
+    en: The order is paid
+  porque:
+    es: La barra no deja pasar.
+    en: The bar does not let it through.
+- texto:
+    es: El pedido no llega a pagarse nunca
+    en: The order never gets paid
+  correcta: true
+  porque:
+    es: La barra espera también la hora.
+    en: The bar also waits for the time.
+- texto:
+    es: Se elige también la hora y se paga
+    en: The time is also chosen and paid
+  porque:
+    es: La decisión ya eligió un camino.
+    en: The decision already chose one path.
+- texto:
+    es: Se paga dos veces
+    en: It is paid twice
+  porque:
+    es: No se paga ni una.
+    en: It is not paid even once.
+pistas:
+- es: ¿Qué espera una barra con dos entradas?
+  en: What does a bar with two inputs wait for?
+explicacion:
+  es: 'Una [[bifurcacion-y-union|unión]] espera a que lleguen todos sus caminos, pero tras una decisión
+    solo llega uno: el proceso se bloquea. Los caminos de una decisión se juntan con una [[decision-y-fusion|fusión]].'
+  en: 'A [[bifurcacion-y-union|join]] waits for all its paths, but after a decision only one arrives:
+    the process gets stuck. A decision''s paths are joined with a [[decision-y-fusion|merge]].'

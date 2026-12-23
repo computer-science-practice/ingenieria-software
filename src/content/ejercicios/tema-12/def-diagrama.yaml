@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-actividades
+enunciado:
+  es: ¿Qué muestra un diagrama de actividades?
+  en: What does an activity diagram show?
+opciones:
+- texto:
+    es: En qué máquinas va cada pieza
+    en: Which machines each piece runs on
+  porque:
+    es: Eso es el de despliegue.
+    en: That is the deployment diagram.
+- texto:
+    es: Un proceso como una secuencia de pasos
+    en: A process as a sequence of steps
+  correcta: true
+  porque:
+    es: Con su orden y su coordinación.
+    en: With their order and coordination.
+- texto:
+    es: Qué casos de uso ofrece el sistema
+    en: Which use cases the system offers
+  porque:
+    es: Eso es el de casos de uso.
+    en: That is the use case diagram.
+- texto:
+    es: Las clases del dominio y sus relaciones
+    en: The domain classes and their relationships
+  porque:
+    es: Eso es un diagrama de clases.
+    en: That is a class diagram.
+pistas:
+- es: Paso a paso.
+  en: Step by step.
+explicacion:
+  es: 'Un [[diagrama-de-actividades|diagrama de actividades]] dibuja un proceso paso a paso: un caso de
+    uso, varios o el funcionamiento de una organización.'
+  en: 'An [[diagrama-de-actividades|activity diagram]] draws a process step by step: a use case, several,
+    or how an organisation works.'

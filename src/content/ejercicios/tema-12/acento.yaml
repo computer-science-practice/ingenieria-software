@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-actividades
+enunciado:
+  es: ¿Verdadero o falso? Un diagrama de actividades pone el acento en los datos que se guardan en cada
+    paso.
+  en: True or false? An activity diagram focuses on the data stored at each step.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Orden o datos?
+  en: Order or data?
+explicacion:
+  es: El [[diagrama-de-actividades|diagrama de actividades]] pone el acento en el orden y la coordinación
+    de lo que se hace, más que en los datos.
+  en: The [[diagrama-de-actividades|activity diagram]] focuses on the order and coordination of what is
+    done, rather than on data.

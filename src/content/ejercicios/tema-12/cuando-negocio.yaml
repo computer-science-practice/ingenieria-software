@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-usar-un-diagrama-de-actividades
+enunciado:
+  es: ¿Dónde aporta más un diagrama de actividades?
+  en: Where does an activity diagram add most?
+opciones:
+- texto:
+    es: En un proceso de negocio con muchos participantes
+    en: In a business process with many participants
+  correcta: true
+  porque:
+    es: Muchos participantes y traspasos.
+    en: Many participants and handovers.
+- texto:
+    es: En la lista de actores del sistema
+    en: In the system's list of actors
+  porque:
+    es: No es un proceso.
+    en: It is not a process.
+- texto:
+    es: En una consulta que no tiene ningún camino
+    en: In a query that has no paths at all
+  porque:
+    es: No hay nada que dibujar.
+    en: There is nothing to draw.
+- texto:
+    es: En un caso de uso sencillo de cuatro pasos
+    en: In a simple four-step use case
+  porque:
+    es: El texto basta.
+    en: The text is enough.
+pistas:
+- es: Ámbito de organización.
+  en: Organisation scope.
+explicacion:
+  es: 'Se usa mucho para los procesos de negocio, con ámbito de organización: participan personas, departamentos
+    y sistemas. Ver [[cuando-usar-un-diagrama-de-actividades|cuándo usarlo]].'
+  en: 'It is widely used for business processes, with organisation scope: people, departments and systems
+    take part. See [[cuando-usar-un-diagrama-de-actividades|when to use it]].'

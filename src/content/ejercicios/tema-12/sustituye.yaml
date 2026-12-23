@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cuando-usar-un-diagrama-de-actividades
+enunciado:
+  es: ¿Verdadero o falso? Si un caso de uso tiene diagrama de actividades, ya no hace falta su descripción
+    escrita.
+  en: True or false? If a use case has an activity diagram, its written description is no longer needed.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Complementa o sustituye?
+  en: Does it complement or replace?
+explicacion:
+  es: El diagrama de actividades complementa la descripción escrita, igual que el de casos de uso; no
+    la sustituye. Ver [[cuando-usar-un-diagrama-de-actividades|cuándo usarlo]].
+  en: The activity diagram complements the written description, like the use case diagram; it does not
+    replace it. See [[cuando-usar-un-diagrama-de-actividades|when to use it]].

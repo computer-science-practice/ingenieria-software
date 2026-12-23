@@ -1,0 +1,105 @@
+tipo: test
+dificultad: media
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: Según el diagrama, ¿qué secuencias de acciones son posibles de principio a fin?
+  en: According to the diagram, which sequences of actions are possible from start to end?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      elegir:
+        texto: Elegir las pizzas|Choose the pizzas
+        en:
+        - 1
+        - 1
+      como:
+        tipo: decision
+        en:
+        - 1
+        - 2
+      dir:
+        texto: Dar la dirección|Give the address
+        en:
+        - 0
+        - 3
+      hora:
+        texto: Elegir la hora|Choose the time
+        en:
+        - 2
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      pagar:
+        texto: Pagar el pedido|Pay for the order
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - elegir
+    - - elegir
+      - como
+    - de: como
+      a: dir
+      guarda: a domicilio|delivery
+    - de: como
+      a: hora
+      guarda: recoger|collect
+    - - dir
+      - junta
+    - - hora
+      - junta
+    - - junta
+      - pagar
+    - - pagar
+      - fin
+opciones:
+- texto:
+    es: Elegir las pizzas → Dar la dirección → Elegir la hora → Pagar el pedido
+    en: Choose the pizzas → Give the address → Choose the time → Pay for the order
+  porque:
+    es: Después de "Dar la dirección" ya no se puede llegar a "Elegir la hora".
+    en: After "Give the address", "Choose the time" can no longer be reached.
+- texto:
+    es: Elegir las pizzas → Elegir la hora → Pagar el pedido
+    en: Choose the pizzas → Choose the time → Pay for the order
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Elegir las pizzas → Dar la dirección → Pagar el pedido
+    en: Choose the pizzas → Give the address → Pay for the order
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Elegir las pizzas → Pagar el pedido
+    en: Choose the pizzas → Pay for the order
+  porque:
+    es: Antes de "Pagar el pedido" falta "Dar la dirección" o "Elegir la hora".
+    en: '"Give the address" or "Choose the time" is missing before "Pay for the order".'
+pistas:
+- es: En la decisión se sigue un solo camino.
+  en: At the decision only one path is followed.
+explicacion:
+  es: En una [[decision-y-fusion|decisión]] se sigue la única salida cuya guarda se cumple, y la fusión
+    deja pasar el camino que llegue.
+  en: At a [[decision-y-fusion|decision]] the only output whose guard holds is followed, and the merge
+    lets through whichever path arrives.

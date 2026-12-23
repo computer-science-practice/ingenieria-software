@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- acciones-y-flujos
+enunciado:
+  es: ¿Cómo se dibuja una acción?
+  en: How is an action drawn?
+opciones:
+- texto:
+    es: Como un rectángulo de esquinas redondeadas
+    en: As a rounded rectangle
+  correcta: true
+  porque:
+    es: Con un verbo dentro.
+    en: With a verb inside.
+- texto:
+    es: Como un rombo con su nombre dentro
+    en: As a diamond with its name inside
+  porque:
+    es: Así van la decisión y la fusión.
+    en: That is decision and merge.
+- texto:
+    es: Como una barra gruesa horizontal
+    en: As a thick horizontal bar
+  porque:
+    es: Así van la bifurcación y la unión.
+    en: That is fork and join.
+- texto:
+    es: Como un círculo negro pequeño
+    en: As a small black circle
+  porque:
+    es: Es el nodo inicial.
+    en: That is the initial node.
+pistas:
+- es: Esquinas suaves.
+  en: Soft corners.
+explicacion:
+  es: 'Una [[acciones-y-flujos|acción]] es un rectángulo de esquinas redondeadas con un verbo: "Elegir
+    una franja".'
+  en: 'An [[acciones-y-flujos|action]] is a rounded rectangle with a verb: "Choose a slot".'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-actividades
+- cuando-usar-un-diagrama-de-actividades
+enunciado:
+  es: UML tiene más elementos para los diagramas de actividades, como señales y subactividades. ¿Por qué
+    no se usan aquí?
+  en: UML has more elements for activity diagrams, such as signals and subactivities. Why are they not
+    used here?
+opciones:
+- texto:
+    es: Están prohibidos en la versión 2 de UML
+    en: They are forbidden in version 2 of UML
+  porque:
+    es: Son parte de UML.
+    en: They are part of UML.
+- texto:
+    es: Son propios de los diagramas de clases
+    en: They belong to class diagrams
+  porque:
+    es: Son de actividades.
+    en: They are activity elements.
+- texto:
+    es: No se pueden dibujar a mano en papel
+    en: They cannot be drawn by hand on paper
+  porque:
+    es: Sí se pueden.
+    en: They can.
+- texto:
+    es: Son para comportamientos más complejos
+    en: They are for more complex behaviour
+  correcta: true
+  porque:
+    es: No hacen falta aquí.
+    en: They are not needed here.
+pistas:
+- es: ¿Qué se modela en el análisis?
+  en: What is modelled in analysis?
+explicacion:
+  es: Señales, subactividades u objetos que pasan de una acción a otra sirven para comportamientos más
+    complejos que los de un caso de uso. Ver [[diagrama-de-actividades|diagrama de actividades]].
+  en: Signals, subactivities or objects passed between actions are for behaviour more complex than a use
+    case's. See [[diagrama-de-actividades|activity diagram]].

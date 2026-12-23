@@ -1,0 +1,61 @@
+tipo: respuesta-corta
+dificultad: baja
+conceptos:
+- acciones-y-flujos
+- nodos-inicial-y-finales
+enunciado:
+  es: ¿Cuántas acciones se hacen en este proceso, del nodo inicial al final? Escribe el número.
+  en: How many actions are done in this process, from the initial node to the final one? Write the number.
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      buscar:
+        texto: Buscar el libro|Find the book
+        en:
+        - 0
+        - 1
+      pedir:
+        texto: Pedir el préstamo|Ask for the loan
+        en:
+        - 0
+        - 2
+      anotar:
+        texto: Anotar la fecha de vuelta|Record the return date
+        en:
+        - 0
+        - 3
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 4
+    flujos:
+    - - inicio
+      - buscar
+    - - buscar
+      - pedir
+    - - pedir
+      - anotar
+    - - anotar
+      - fin
+respuestas:
+  es:
+  - '3'
+  - tres
+  en:
+  - '3'
+  - three
+pistas:
+- es: Cuenta los rectángulos redondeados.
+  en: Count the rounded rectangles.
+explicacion:
+  es: Las [[acciones-y-flujos|acciones]] son los rectángulos redondeados; los círculos del principio y
+    del final son los [[nodos-inicial-y-finales|nodos inicial y final]], que no son acciones.
+  en: '[[acciones-y-flujos|Actions]] are the rounded rectangles; the circles at the start and end are
+    the [[nodos-inicial-y-finales|initial and final nodes]], which are not actions.'

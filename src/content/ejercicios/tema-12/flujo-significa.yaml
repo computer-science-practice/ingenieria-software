@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- acciones-y-flujos
+enunciado:
+  es: ¿Qué significa una flecha de una acción a otra?
+  en: What does an arrow from one action to another mean?
+opciones:
+- texto:
+    es: Que la primera usa los datos de la segunda
+    en: The first uses the second's data
+  porque:
+    es: No habla de datos.
+    en: It is not about data.
+- texto:
+    es: Que la segunda es opcional
+    en: The second is optional
+  porque:
+    es: Eso lo diría una decisión.
+    en: A decision would say that.
+- texto:
+    es: Que las dos se hacen a la vez
+    en: Both are done at once
+  porque:
+    es: Eso lo dice una bifurcación.
+    en: A fork says that.
+- texto:
+    es: Que la segunda empieza cuando termina la primera
+    en: The second starts when the first ends
+  correcta: true
+  porque:
+    es: Da el orden.
+    en: It gives the order.
+pistas:
+- es: Una después de otra.
+  en: One after another.
+explicacion:
+  es: 'Un [[acciones-y-flujos|flujo]] es una flecha de una acción a la siguiente: cuando termina la primera,
+    empieza la segunda.'
+  en: 'A [[acciones-y-flujos|flow]] is an arrow from one action to the next: when the first ends, the
+    second starts.'

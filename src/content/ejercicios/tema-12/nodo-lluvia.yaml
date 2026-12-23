@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- bifurcacion-y-union
+enunciado:
+  es: ¿Qué nodo describe mejor esta situación? Al suspender un partido por lluvia, se avisa a los jugadores
+    y, a la vez, se reserva otra fecha.
+  en: When a match is called off for rain, the players are told and, at the same time, another date is
+    booked.
+opciones:
+- texto:
+    es: Bifurcación
+    en: Fork
+  correcta: true
+  porque:
+    es: Las dos cosas se hacen, en cualquier orden.
+    en: Both things are done, in any order.
+- texto:
+    es: Unión
+    en: Join
+  porque:
+    es: Una unión espera a que lleguen todos.
+    en: A join waits for all to arrive.
+- texto:
+    es: Fusión
+    en: Merge
+  porque:
+    es: Una fusión sigue en cuanto llega un camino.
+    en: A merge goes on as soon as one path arrives.
+- texto:
+    es: Decisión
+    en: Decision
+  porque:
+    es: Una decisión sigue un camino de varios.
+    en: A decision follows one path of several.
+pistas:
+- es: ¿Se sigue un camino o todos? ¿Se abren o se juntan?
+  en: Is one path followed, or all? Are they opened or joined?
+explicacion:
+  es: 'Rombos: la [[decision-y-fusion|decisión]] sigue una salida y la fusión sigue en cuanto llega una
+    entrada. Barras: la [[bifurcacion-y-union|bifurcación]] sigue todas y la unión espera a todas.'
+  en: 'Diamonds: the [[decision-y-fusion|decision]] follows one output and the merge goes on when one
+    input arrives. Bars: the [[bifurcacion-y-union|fork]] follows all and the join waits for all.'

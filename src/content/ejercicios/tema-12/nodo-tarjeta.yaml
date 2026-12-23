@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Qué nodo describe mejor esta situación? Se pague con tarjeta o en efectivo, después se imprime
+    el tique.
+  en: Whether paid by card or in cash, the receipt is printed afterwards.
+opciones:
+- texto:
+    es: Decisión
+    en: Decision
+  porque:
+    es: Una decisión sigue un camino de varios.
+    en: A decision follows one path of several.
+- texto:
+    es: Unión
+    en: Join
+  porque:
+    es: Una unión espera a que lleguen todos.
+    en: A join waits for all to arrive.
+- texto:
+    es: Bifurcación
+    en: Fork
+  porque:
+    es: Una bifurcación sigue todos los caminos a la vez.
+    en: A fork follows all paths at once.
+- texto:
+    es: Fusión
+    en: Merge
+  correcta: true
+  porque:
+    es: Junta dos caminos que se excluyen.
+    en: It joins two paths that exclude each other.
+pistas:
+- es: ¿Se sigue un camino o todos? ¿Se abren o se juntan?
+  en: Is one path followed, or all? Are they opened or joined?
+explicacion:
+  es: 'Rombos: la [[decision-y-fusion|decisión]] sigue una salida y la fusión sigue en cuanto llega una
+    entrada. Barras: la [[bifurcacion-y-union|bifurcación]] sigue todas y la unión espera a todas.'
+  en: 'Diamonds: the [[decision-y-fusion|decision]] follows one output and the merge goes on when one
+    input arrives. Bars: the [[bifurcacion-y-union|fork]] follows all and the join waits for all.'

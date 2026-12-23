@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Qué nodos se dibujan con un rombo?
+  en: Which nodes are drawn as a diamond?
+opciones:
+- texto:
+    es: La bifurcación y la unión
+    en: Fork and join
+  porque:
+    es: Son barras gruesas.
+    en: They are thick bars.
+- texto:
+    es: Las acciones importantes
+    en: Important actions
+  porque:
+    es: Las acciones son rectángulos redondeados.
+    en: Actions are rounded rectangles.
+- texto:
+    es: La decisión y la fusión
+    en: Decision and merge
+  correcta: true
+  porque:
+    es: El mismo rombo, al revés.
+    en: The same diamond, reversed.
+- texto:
+    es: El inicial y el final
+    en: Initial and final
+  porque:
+    es: Son círculos.
+    en: They are circles.
+pistas:
+- es: Uno abre caminos y otro los junta.
+  en: One opens paths and the other joins them.
+explicacion:
+  es: La [[decision-y-fusion|decisión]] es un rombo con una entrada y varias salidas; la fusión, el mismo
+    rombo con varias entradas y una salida.
+  en: The [[decision-y-fusion|decision]] is a diamond with one input and several outputs; the merge, the
+    same diamond with several inputs and one output.

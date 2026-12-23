@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Cuándo se sigue una salida con la guarda [else]?
+  en: When is an output with the [else] guard followed?
+opciones:
+- texto:
+    es: Siempre, además de la otra
+    en: Always, as well as the other
+  porque:
+    es: Solo se sigue una salida.
+    en: Only one output is followed.
+- texto:
+    es: Cuando hay un error en el sistema
+    en: When there is a system error
+  porque:
+    es: No tiene que ver con errores.
+    en: It has nothing to do with errors.
+- texto:
+    es: Cuando no se cumple ninguna otra
+    en: When no other one holds
+  correcta: true
+  porque:
+    es: Así se cubren todos los casos.
+    en: That covers every case.
+- texto:
+    es: 'Nunca: es un comentario'
+    en: 'Never: it is a comment'
+  porque:
+    es: Es una guarda de verdad.
+    en: It is a real guard.
+pistas:
+- es: En inglés, "si no".
+  en: In English, "otherwise".
+explicacion:
+  es: En una [[decision-y-fusion|decisión]], las guardas tienen que cubrir todos los casos; [else] vale
+    cuando ninguna otra se cumple.
+  en: In a [[decision-y-fusion|decision]], the guards must cover every case; [else] holds when no other
+    does.

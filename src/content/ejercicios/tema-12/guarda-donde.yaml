@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: En una decisión, ¿dónde se escribe la condición de cada camino?
+  en: In a decision, where is each path's condition written?
+opciones:
+- texto:
+    es: En el nombre del carril de encima
+    en: In the name of the swimlane above
+  porque:
+    es: El carril dice quién.
+    en: The swimlane says who.
+- texto:
+    es: Dentro del rombo de la decisión
+    en: Inside the decision diamond
+  porque:
+    es: Las condiciones van en las salidas.
+    en: Conditions go on the outputs.
+- texto:
+    es: Entre corchetes, en cada flujo de salida
+    en: In brackets, on each outgoing flow
+  correcta: true
+  porque:
+    es: Es la guarda.
+    en: That is the guard.
+- texto:
+    es: En la acción que va a continuación
+    en: In the action that comes next
+  porque:
+    es: La acción lleva un verbo.
+    en: The action carries a verb.
+pistas:
+- es: '[hay franjas]'
+  en: '[slots available]'
+explicacion:
+  es: Cada salida de una [[decision-y-fusion|decisión]] lleva su condición de guarda entre corchetes,
+    y se sigue la única que se cumple.
+  en: Each output of a [[decision-y-fusion|decision]] carries its guard condition in brackets, and the
+    only one that holds is followed.

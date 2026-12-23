@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-actividades
+enunciado:
+  es: ¿A qué se parece mucho un diagrama de actividades?
+  en: What does an activity diagram closely resemble?
+opciones:
+- texto:
+    es: A un diagrama de clases
+    en: A class diagram
+  porque:
+    es: Ese dice qué hay, no qué pasa.
+    en: That says what there is, not what happens.
+- texto:
+    es: A un diagrama de casos de uso
+    en: A use case diagram
+  porque:
+    es: Ese no dice el orden.
+    en: That one does not show order.
+- texto:
+    es: A una tabla de decisión
+    en: A decision table
+  porque:
+    es: No dibuja pasos en orden.
+    en: It does not draw steps in order.
+- texto:
+    es: A un diagrama de flujo
+    en: A flowchart
+  correcta: true
+  porque:
+    es: Pero añade paralelo y carriles.
+    en: But it adds parallel paths and swimlanes.
+pistas:
+- es: Los de explicar algoritmos.
+  en: The ones for explaining algorithms.
+explicacion:
+  es: El [[diagrama-de-actividades|diagrama de actividades]] se parece a un [[fundamentos-programacion/diagrama-de-flujo|diagrama
+    de flujo]], pero añade caminos en paralelo y quién hace cada paso.
+  en: The [[diagrama-de-actividades|activity diagram]] resembles a [[fundamentos-programacion/diagrama-de-flujo|flowchart]],
+    but adds parallel paths and who does each step.

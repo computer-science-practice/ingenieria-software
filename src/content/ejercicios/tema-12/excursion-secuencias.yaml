@@ -1,0 +1,144 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+enunciado:
+  es: Según el diagrama, ¿qué secuencias de acciones son posibles de principio a fin?
+  en: According to the diagram, which sequences of actions are possible from start to end?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      fecha:
+        texto: Fijar la fecha|Set the date
+        en:
+        - 0
+        - 1
+      bif:
+        tipo: paralelo
+        en:
+        - 0
+        - 2
+      bus:
+        texto: Reservar el bus|Book the coach
+        en:
+        - 0
+        - 3
+      avisar:
+        texto: Pedir las firmas|Ask for consent
+        en:
+        - 1
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      firmas:
+        tipo: decision
+        en:
+        - 1
+        - 5
+      recordar:
+        texto: Insistir|Remind them
+        en:
+        - 2
+        - 6
+      une:
+        tipo: paralelo
+        en:
+        - 0
+        - 7
+      salir:
+        texto: Salir de excursión|Go on the trip
+        en:
+        - 0
+        - 8
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 9
+    flujos:
+    - - inicio
+      - fecha
+    - - fecha
+      - bif
+    - - bif
+      - bus
+    - - bif
+      - avisar
+    - - avisar
+      - junta
+    - - junta
+      - firmas
+    - de: firmas
+      a: recordar
+      guarda: falta alguna|some missing
+    - - recordar
+      - junta
+    - de: firmas
+      a: une
+      guarda: todas firmadas|all signed
+    - - bus
+      - une
+    - - une
+      - salir
+    - - salir
+      - fin
+opciones:
+- texto:
+    es: Fijar la fecha → Reservar el bus → Pedir las firmas → Salir de excursión
+    en: Set the date → Book the coach → Ask for consent → Go on the trip
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Fijar la fecha → Reservar el bus → Salir de excursión
+    en: Set the date → Book the coach → Go on the trip
+  porque:
+    es: Antes de "Salir de excursión" falta "Pedir las firmas".
+    en: '"Ask for consent" is missing before "Go on the trip".'
+- texto:
+    es: Fijar la fecha → Pedir las firmas → Insistir → Reservar el bus → Insistir → Salir de excursión
+    en: Set the date → Ask for consent → Remind them → Book the coach → Remind them → Go on the trip
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Fijar la fecha → Insistir → Pedir las firmas → Reservar el bus → Salir de excursión
+    en: Set the date → Remind them → Ask for consent → Book the coach → Go on the trip
+  porque:
+    es: Antes de "Insistir" falta "Pedir las firmas".
+    en: '"Ask for consent" is missing before "Remind them".'
+- texto:
+    es: Fijar la fecha → Pedir las firmas → Reservar el bus → Salir de excursión → Insistir
+    en: Set the date → Ask for consent → Book the coach → Go on the trip → Remind them
+  porque:
+    es: El proceso ya ha terminado antes de "Insistir".
+    en: The process has already ended before "Remind them".
+- texto:
+    es: Fijar la fecha → Pedir las firmas → Reservar el bus → Insistir → Salir de excursión
+    en: Set the date → Ask for consent → Book the coach → Remind them → Go on the trip
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+pistas:
+- es: Un camino puede dar vueltas mientras el otro ya ha terminado.
+  en: One path can loop while the other has already finished.
+explicacion:
+  es: Tras la [[bifurcacion-y-union|bifurcación]], el autobús y las firmas van en paralelo; el camino
+    de las firmas puede dar vueltas por la [[decision-y-fusion|decisión]] y la unión no deja salir hasta
+    que han llegado los dos.
+  en: After the [[bifurcacion-y-union|fork]], the coach and the signatures run in parallel; the signatures
+    path can loop through the [[decision-y-fusion|decision]], and the join does not allow leaving until
+    both arrive.

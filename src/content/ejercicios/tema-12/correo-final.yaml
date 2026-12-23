@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- nodos-inicial-y-finales
+- bifurcacion-y-union
+enunciado:
+  es: Al reservar, se envía en paralelo un correo de cortesía. ¿Por qué ese camino no debe acabar en un
+    final de actividad?
+  en: When booking, a courtesy email is sent in parallel. Why must that path not end in an activity final?
+opciones:
+- texto:
+    es: Porque el correo no llegaría
+    en: Because the email would not arrive
+  porque:
+    es: El correo sí se envía.
+    en: The email is sent.
+- texto:
+    es: Porque el correo no es una acción
+    en: Because the email is not an action
+  porque:
+    es: Sí lo es.
+    en: It is.
+- texto:
+    es: Porque solo puede haber uno
+    en: Because there can only be one
+  porque:
+    es: Puede haber varios.
+    en: There can be several.
+- texto:
+    es: Podría cortar la reserva a medias
+    en: It could cut the booking off halfway
+  correcta: true
+  porque:
+    es: Termina todo el proceso.
+    en: It ends the whole process.
+pistas:
+- es: ¿Qué termina el final de actividad?
+  en: What does the activity final end?
+explicacion:
+  es: El final de actividad termina todo, aunque otros caminos sigan en marcha; un camino en paralelo
+    que acaba solo debe terminar en un final de flujo. Ver [[nodos-inicial-y-finales|nodos inicial y finales]].
+  en: The activity final ends everything, even if other paths are still running; a parallel path that
+    ends alone should end in a flow final. See [[nodos-inicial-y-finales|initial and final nodes]].

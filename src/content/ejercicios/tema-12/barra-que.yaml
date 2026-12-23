@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bifurcacion-y-union
+enunciado:
+  es: ¿Qué nodos se dibujan con una barra gruesa?
+  en: Which nodes are drawn as a thick bar?
+opciones:
+- texto:
+    es: Los carriles
+    en: Swimlanes
+  porque:
+    es: Son columnas con nombre.
+    en: They are named columns.
+- texto:
+    es: La decisión y la fusión
+    en: Decision and merge
+  porque:
+    es: Son rombos.
+    en: They are diamonds.
+- texto:
+    es: El final de flujo
+    en: The flow final
+  porque:
+    es: Es un círculo con una cruz.
+    en: It is a circle with a cross.
+- texto:
+    es: La bifurcación y la unión
+    en: Fork and join
+  correcta: true
+  porque:
+    es: Para los caminos en paralelo.
+    en: For parallel paths.
+pistas:
+- es: Caminos a la vez.
+  en: Paths at once.
+explicacion:
+  es: 'La [[bifurcacion-y-union|bifurcación]] y la unión son barras gruesas: una abre caminos en paralelo
+    y la otra los espera.'
+  en: 'The [[bifurcacion-y-union|fork]] and the join are thick bars: one opens parallel paths and the
+    other waits for them.'

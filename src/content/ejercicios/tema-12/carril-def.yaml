@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- carril
+enunciado:
+  es: ¿Qué es un carril en un diagrama de actividades?
+  en: What is a swimlane in an activity diagram?
+opciones:
+- texto:
+    es: Una secuencia de acciones sin decisiones
+    en: A sequence of actions without decisions
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Una columna con el nombre de quien hace sus acciones
+    en: A column named after whoever does its actions
+  correcta: true
+  porque:
+    es: Dice quién hace cada paso.
+    en: It says who does each step.
+- texto:
+    es: Un camino en paralelo
+    en: A parallel path
+  porque:
+    es: Eso lo abre una bifurcación.
+    en: A fork opens that.
+- texto:
+    es: Un tipo de flecha
+    en: A kind of arrow
+  porque:
+    es: Es una zona del dibujo.
+    en: It is an area of the drawing.
+pistas:
+- es: Como las calles de una piscina.
+  en: Like a pool's lanes.
+explicacion:
+  es: Un [[carril|carril]] es una columna (o fila) con el nombre de quien hace las acciones que hay en
+    ella.
+  en: A [[carril|swimlane]] is a column (or row) named after whoever does the actions in it.

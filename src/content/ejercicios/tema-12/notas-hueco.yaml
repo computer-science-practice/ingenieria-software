@@ -1,0 +1,104 @@
+tipo: test
+dificultad: media
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: Con estas guardas, ¿qué nota se queda sin camino?
+  en: With these guards, which mark is left without a path?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      corregir:
+        texto: Corregir el examen|Mark the exam
+        en:
+        - 1
+        - 1
+      nota:
+        tipo: decision
+        en:
+        - 1
+        - 2
+      apto:
+        texto: Poner apto|Record a pass
+        en:
+        - 0
+        - 3
+      noapto:
+        texto: Poner no apto|Record a fail
+        en:
+        - 2
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      publicar:
+        texto: Publicar la nota|Publish the mark
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - corregir
+    - - corregir
+      - nota
+    - de: nota
+      a: apto
+      guarda: nota ≥ 5|mark ≥ 5
+    - de: nota
+      a: noapto
+      guarda: nota < 4|mark < 4
+    - - apto
+      - junta
+    - - noapto
+      - junta
+    - - junta
+      - publicar
+    - - publicar
+      - fin
+opciones:
+- texto:
+    es: Un 3
+    en: A 3
+  porque:
+    es: 'Es < 4: no apto.'
+    en: 'It is < 4: fail.'
+- texto:
+    es: Un 4,5
+    en: A 4.5
+  correcta: true
+  porque:
+    es: No es ≥ 5 ni < 4.
+    en: It is neither ≥ 5 nor < 4.
+- texto:
+    es: Un 5
+    en: A 5
+  porque:
+    es: 'Es ≥ 5: apto.'
+    en: 'It is ≥ 5: pass.'
+- texto:
+    es: Un 7
+    en: A 7
+  porque:
+    es: 'Es ≥ 5: apto.'
+    en: 'It is ≥ 5: pass.'
+pistas:
+- es: ¿Qué hay entre 4 y 5?
+  en: What lies between 4 and 5?
+explicacion:
+  es: 'Las guardas de una [[decision-y-fusion|decisión]] tienen que cubrir todos los casos: de 4 a 5 no
+    se cumple ninguna y el proceso no sabría seguir.'
+  en: 'A [[decision-y-fusion|decision]]''s guards must cover every case: from 4 to 5 none holds and the
+    process would not know how to go on.'

@@ -28,3 +28,4 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 ## Modelar el comportamiento
 
 11. [Diagramas de casos de uso](tema-11/) · [examen](tema-11/examen/)
+12. [Diagramas de actividades](tema-12/) · [examen](tema-12/examen/)

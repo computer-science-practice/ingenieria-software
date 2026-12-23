@@ -1,0 +1,70 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- carril
+enunciado:
+  es: ¿Cuántas veces pasa el trabajo de un carril a otro? Escribe el número.
+  en: How many times does the work pass from one swimlane to another? Write the number.
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Cliente|Customer
+    - Taller|Workshop
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      dejar:
+        texto: Dejar la bici|Drop off the bike
+        en:
+        - 0
+        - 1
+      reparar:
+        texto: Reparar la bici|Repair the bike
+        en:
+        - 1
+        - 2
+      avisar:
+        texto: Avisar al cliente|Tell the customer
+        en:
+        - 1
+        - 3
+      recoger:
+        texto: Recoger la bici|Collect the bike
+        en:
+        - 0
+        - 4
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 5
+    flujos:
+    - - inicio
+      - dejar
+    - - dejar
+      - reparar
+    - - reparar
+      - avisar
+    - - avisar
+      - recoger
+    - - recoger
+      - fin
+respuestas:
+  es:
+  - '2'
+  - dos
+  en:
+  - '2'
+  - two
+pistas:
+- es: Cuenta las flechas que cruzan la línea del centro.
+  en: Count the arrows crossing the middle line.
+explicacion:
+  es: 'Cada flecha que cruza de un [[carril|carril]] a otro es un traspaso: del cliente al taller al dejar
+    la bici, y del taller al cliente al avisarle.'
+  en: 'Each arrow crossing from one [[carril|swimlane]] to another is a handover: from customer to workshop
+    when dropping off the bike, and back when telling the customer.'

@@ -1,0 +1,34 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+enunciado:
+  es: '¿Verdadero o falso? Los caminos que abre una bifurcación se pueden juntar con una fusión (un rombo)
+    o con una unión (una barra): el proceso hace lo mismo.'
+  en: 'True or false? The paths opened by a fork can be joined with a merge (a diamond) or a join (a bar):
+    the process does the same.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Espera la fusión a que lleguen todos?
+  en: Does the merge wait for all to arrive?
+explicacion:
+  es: Una fusión sigue en cuanto llega cualquier camino, así que lo que va detrás se haría una vez por
+    cada camino; tras una [[bifurcacion-y-union|bifurcación]] hace falta una unión, que espera a todos.
+    Ver [[decision-y-fusion|decisión y fusión]].
+  en: A merge goes on as soon as any path arrives, so what follows would be done once per path; after
+    a [[bifurcacion-y-union|fork]] a join is needed, which waits for all. See [[decision-y-fusion|decision
+    and merge]].

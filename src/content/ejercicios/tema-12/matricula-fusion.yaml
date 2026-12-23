@@ -1,0 +1,115 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+enunciado:
+  es: Este diagrama cierra la bifurcación con un rombo. ¿Qué secuencias de acciones permite, de principio
+    a fin?
+  en: This diagram closes the fork with a diamond. Which sequences of actions does it allow, from start
+    to end?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      rellenar:
+        texto: Rellenar el formulario|Fill in the form
+        en:
+        - 0
+        - 1
+      bif:
+        tipo: paralelo
+        en:
+        - 0
+        - 2
+      tasa:
+        texto: Pagar la tasa|Pay the fee
+        en:
+        - 0
+        - 3
+      foto:
+        texto: Subir la foto|Upload the photo
+        en:
+        - 1
+        - 3
+      une:
+        tipo: decision
+        en:
+        - 0
+        - 4
+      confirmar:
+        texto: Confirmar la matrícula|Confirm the enrolment
+        en:
+        - 0
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 6
+    flujos:
+    - - inicio
+      - rellenar
+    - - rellenar
+      - bif
+    - - bif
+      - tasa
+    - - bif
+      - foto
+    - - tasa
+      - une
+    - - foto
+      - une
+    - - une
+      - confirmar
+    - - confirmar
+      - fin
+opciones:
+- texto:
+    es: Rellenar el formulario → Pagar la tasa → Subir la foto → Confirmar la matrícula
+    en: Fill in the form → Pay the fee → Upload the photo → Confirm the enrolment
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Rellenar el formulario → Confirmar la matrícula
+    en: Fill in the form → Confirm the enrolment
+  porque:
+    es: Antes de "Confirmar la matrícula" falta "Pagar la tasa" o "Subir la foto".
+    en: '"Pay the fee" or "Upload the photo" is missing before "Confirm the enrolment".'
+- texto:
+    es: Rellenar el formulario → Subir la foto → Pagar la tasa → Confirmar la matrícula → Confirmar la
+      matrícula
+    en: Fill in the form → Upload the photo → Pay the fee → Confirm the enrolment → Confirm the enrolment
+  porque:
+    es: El proceso ya ha terminado antes de "Confirmar la matrícula".
+    en: The process has already ended before "Confirm the enrolment".
+- texto:
+    es: Rellenar el formulario → Pagar la tasa → Confirmar la matrícula
+    en: Fill in the form → Pay the fee → Confirm the enrolment
+  correcta: true
+  porque:
+    es: La fusión deja pasar la tasa sola, y el final lo corta todo.
+    en: The merge lets the fee through alone, and the final ends everything.
+- texto:
+    es: Rellenar el formulario → Pagar la tasa → Subir la foto
+    en: Fill in the form → Pay the fee → Upload the photo
+  porque:
+    es: 'Se queda a medias: falta "Confirmar la matrícula".'
+    en: 'It stops halfway: "Confirm the enrolment" is missing.'
+pistas:
+- es: El rombo de abajo no espera a nadie.
+  en: The lower diamond waits for nobody.
+explicacion:
+  es: 'Una bifurcación se cierra con una unión, no con una [[decision-y-fusion|fusión]]: la fusión deja
+    pasar cada camino en cuanto llega, así que se confirma con el primero que llegue, sin esperar al otro,
+    y el final lo corta. Ver [[bifurcacion-y-union|bifurcación y unión]].'
+  en: 'A fork is closed with a join, not a [[decision-y-fusion|merge]]: the merge lets each path through
+    as soon as it arrives, so enrolment is confirmed with whichever arrives first, without waiting for
+    the other, and the final cuts it off. See [[bifurcacion-y-union|fork and join]].'

@@ -1,0 +1,111 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nodos-inicial-y-finales
+- bifurcacion-y-union
+enunciado:
+  es: Según el diagrama, ¿qué secuencias de acciones son posibles de principio a fin?
+  en: According to the diagram, which sequences of actions are possible from start to end?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedido:
+        texto: Hacer el pedido|Place the order
+        en:
+        - 0
+        - 1
+      bif:
+        tipo: paralelo
+        en:
+        - 0
+        - 2
+      preparar:
+        texto: Preparar el pedido|Prepare the order
+        en:
+        - 0
+        - 3
+      encuesta:
+        texto: Enviar una encuesta|Send a survey
+        en:
+        - 1
+        - 3
+      entregar:
+        texto: Entregar el pedido|Deliver the order
+        en:
+        - 0
+        - 4
+      finf:
+        tipo: fin
+        en:
+        - 1
+        - 4
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 5
+    flujos:
+    - - inicio
+      - pedido
+    - - pedido
+      - bif
+    - - bif
+      - preparar
+    - - bif
+      - encuesta
+    - - preparar
+      - entregar
+    - - encuesta
+      - finf
+    - - entregar
+      - fin
+opciones:
+- texto:
+    es: Hacer el pedido → Preparar el pedido → Entregar el pedido → Enviar una encuesta
+    en: Place the order → Prepare the order → Deliver the order → Send a survey
+  porque:
+    es: El proceso ya ha terminado antes de "Enviar una encuesta".
+    en: The process has already ended before "Send a survey".
+- texto:
+    es: Hacer el pedido → Preparar el pedido → Entregar el pedido
+    en: Place the order → Prepare the order → Deliver the order
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Hacer el pedido → Enviar una encuesta
+    en: Place the order → Send a survey
+  correcta: true
+  porque:
+    es: El final de la encuesta lo corta todo.
+    en: The survey final cuts everything off.
+- texto:
+    es: Hacer el pedido → Entregar el pedido → Enviar una encuesta
+    en: Place the order → Deliver the order → Send a survey
+  porque:
+    es: Antes de "Entregar el pedido" falta "Preparar el pedido".
+    en: '"Prepare the order" is missing before "Deliver the order".'
+- texto:
+    es: Hacer el pedido → Preparar el pedido → Enviar una encuesta
+    en: Place the order → Prepare the order → Send a survey
+  correcta: true
+  porque:
+    es: El final de la encuesta corta la entrega.
+    en: The survey final cuts off the delivery.
+pistas:
+- es: Los dos caminos acaban en un final de actividad.
+  en: Both paths end in an activity final.
+explicacion:
+  es: 'El camino de la encuesta acaba en un final de actividad, que lo termina todo: si la encuesta llega
+    antes, el pedido se queda sin entregar. Ese camino debería acabar en un final de flujo. Ver [[nodos-inicial-y-finales|nodos
+    inicial y finales]].'
+  en: 'The survey path ends in an activity final, which ends everything: if the survey gets there first,
+    the order is never delivered. That path should end in a flow final. See [[nodos-inicial-y-finales|initial
+    and final nodes]].'

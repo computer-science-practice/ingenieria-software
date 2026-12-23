@@ -1,0 +1,118 @@
+tipo: respuesta-corta
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+enunciado:
+  es: ¿Cuántas secuencias distintas de acciones permite el diagrama, de principio a fin? Escribe el número.
+  en: How many different sequences of actions does the diagram allow, from start to end? Write the number.
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Cliente|Customer
+    - nombre: Tienda|Shop
+      columnas: 2
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedir:
+        texto: Devolver el producto|Return the item
+        en:
+        - 0
+        - 1
+      revisar:
+        texto: Revisarlo|Inspect it
+        en:
+        - 1
+        - 2
+      estado:
+        tipo: decision
+        en:
+        - 1
+        - 3
+      rechazar:
+        texto: Rechazarlo|Reject it
+        en:
+        - 2
+        - 4
+      fin1:
+        tipo: fin
+        en:
+        - 2
+        - 5
+      bif:
+        tipo: paralelo
+        en:
+        - 1
+        - 6
+      dinero:
+        texto: Reembolsarlo|Refund it
+        en:
+        - 1
+        - 7
+      reponer:
+        texto: Reponerlo|Restock it
+        en:
+        - 2
+        - 7
+      une:
+        tipo: paralelo
+        en:
+        - 1
+        - 8
+      firmar:
+        texto: Firmar el recibo|Sign the receipt
+        en:
+        - 0
+        - 9
+      fin2:
+        tipo: fin
+        en:
+        - 0
+        - 10
+    flujos:
+    - - inicio
+      - pedir
+    - - pedir
+      - revisar
+    - - revisar
+      - estado
+    - de: estado
+      a: rechazar
+      guarda: dañado|damaged
+    - - rechazar
+      - fin1
+    - de: estado
+      a: bif
+      guarda: en buen estado|in good condition
+    - - bif
+      - dinero
+    - - bif
+      - reponer
+    - - dinero
+      - une
+    - - reponer
+      - une
+    - - une
+      - firmar
+    - - firmar
+      - fin2
+respuestas:
+  es:
+  - '3'
+  - tres
+  en:
+  - '3'
+  - three
+pistas:
+- es: Una si se rechaza; ¿cuántas si se acepta?
+  en: One if rejected; how many if accepted?
+explicacion:
+  es: Si se rechaza, una; si se acepta, las dos acciones en paralelo pueden ir en dos órdenes. En total,
+    tres. Ver [[bifurcacion-y-union|bifurcación y unión]] y [[decision-y-fusion|decisión]].
+  en: If rejected, one; if accepted, the two parallel actions can go in two orders. Three in total. See
+    [[bifurcacion-y-union|fork and join]] and [[decision-y-fusion|decision]].

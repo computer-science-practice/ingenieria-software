@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-usar-un-diagrama-de-actividades
+enunciado:
+  es: ¿Merece la pena un diagrama de actividades para organizar un torneo, desde la inscripción de los
+    equipos hasta la entrega de premios?
+  en: Is an activity diagram worth it for organising a tournament, from team registration to the prize-giving?
+opciones:
+- texto:
+    es: 'Sí: muchos pasos, participantes y trabajo en paralelo'
+    en: 'Yes: many steps, participants and parallel work'
+  correcta: true
+  porque:
+    es: Ahí el dibujo aclara.
+    en: There the drawing clarifies.
+- texto:
+    es: Sí, pero mejor sin carriles para simplificar
+    en: Yes, but better without swimlanes, for simplicity
+  porque:
+    es: Los carriles ayudarían.
+    en: Swimlanes would help.
+- texto:
+    es: 'No: solo sirve para un único caso de uso'
+    en: 'No: it only works for a single use case'
+  porque:
+    es: Sirve para cualquier proceso.
+    en: It works for any process.
+- texto:
+    es: 'No: nunca para procesos tan largos como este'
+    en: 'No: never for processes as long as this'
+  porque:
+    es: Justo ahí es útil.
+    en: That is just where it helps.
+pistas:
+- es: ¿Cuánta gente hace cosas?
+  en: How many people do things?
+explicacion:
+  es: '[[cuando-usar-un-diagrama-de-actividades|Merece la pena]] cuando hay muchos caminos, trabajo en
+    paralelo o varios participantes, como en un proceso de toda una organización.'
+  en: It [[cuando-usar-un-diagrama-de-actividades|is worth it]] with many paths, parallel work or several
+    participants, as in a process of a whole organisation.

@@ -1,0 +1,90 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- decision-y-fusion
+- carril
+enunciado:
+  es: ¿Cuántas acciones se hacen, como mínimo, de principio a fin? Escribe el número.
+  en: What is the smallest number of actions done from start to end? Write the number.
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Empleado|Employee
+    - Jefa|Manager
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedir:
+        texto: Pedir los días|Request the days
+        en:
+        - 0
+        - 1
+      junta:
+        tipo: decision
+        en:
+        - 0
+        - 2
+      revisar:
+        texto: Revisar la petición|Review the request
+        en:
+        - 1
+        - 3
+      ok:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      cambiar:
+        texto: Cambiar las fechas|Change the dates
+        en:
+        - 0
+        - 5
+      anotar:
+        texto: Anotar las vacaciones|Record the holiday
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - pedir
+    - - pedir
+      - junta
+    - - junta
+      - revisar
+    - - revisar
+      - ok
+    - de: ok
+      a: cambiar
+      guarda: rechazada|rejected
+    - de: ok
+      a: anotar
+      guarda: aprobada|approved
+    - de: cambiar
+      a: junta
+      por: izquierda
+    - - anotar
+      - fin
+respuestas:
+  es:
+  - '3'
+  - tres
+  en:
+  - '3'
+  - three
+pistas:
+- es: ¿Qué pasa si la jefa la aprueba a la primera?
+  en: What if the manager approves it the first time?
+explicacion:
+  es: 'Si se aprueba a la primera, se pide, se revisa y se anota: tres acciones. Cada rechazo añade dos
+    más por el bucle de la [[decision-y-fusion|decisión]].'
+  en: 'If approved the first time, it is requested, reviewed and recorded: three actions. Each rejection
+    adds two more through the [[decision-y-fusion|decision]] loop.'

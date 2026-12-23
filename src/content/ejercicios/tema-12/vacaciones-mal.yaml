@@ -1,0 +1,103 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decision-y-fusion
+- acciones-y-flujos
+enunciado:
+  es: ¿Qué pasa con este diagrama después de pedir los días?
+  en: What happens with this diagram after requesting the days?
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Empleado|Employee
+    - Jefa|Manager
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedir:
+        texto: Pedir los días|Request the days
+        en:
+        - 0
+        - 1
+      revisar:
+        texto: Revisar la petición|Review the request
+        en:
+        - 1
+        - 3
+      ok:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      cambiar:
+        texto: Cambiar las fechas|Change the dates
+        en:
+        - 0
+        - 5
+      anotar:
+        texto: Anotar las vacaciones|Record the holiday
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - pedir
+    - - pedir
+      - revisar
+    - - revisar
+      - ok
+    - de: ok
+      a: cambiar
+      guarda: rechazada|rejected
+    - de: ok
+      a: anotar
+      guarda: aprobada|approved
+    - de: cambiar
+      a: revisar
+      por: izquierda
+    - - anotar
+      - fin
+opciones:
+- texto:
+    es: Se revisa dos veces
+    en: It is reviewed twice
+  porque:
+    es: No llega a empezar ni una.
+    en: It never starts even once.
+- texto:
+    es: Se revisa y se aprueba
+    en: It is reviewed and approved
+  porque:
+    es: La revisión no llega a empezar.
+    en: The review never starts.
+- texto:
+    es: La revisión no empieza nunca
+    en: The review never starts
+  correcta: true
+  porque:
+    es: Espera también la flecha de la vuelta.
+    en: It also waits for the loop arrow.
+- texto:
+    es: Se cambian las fechas
+    en: The dates are changed
+  porque:
+    es: Va después de revisar.
+    en: That comes after reviewing.
+pistas:
+- es: ¿Cuántas flechas llegan a "Revisar la petición"?
+  en: How many arrows reach "Review the request"?
+explicacion:
+  es: En UML 2 una acción con varias entradas espera a que lleguen todas; la de la vuelta solo llegaría
+    después de revisar, así que el proceso se queda bloqueado. Hace falta una [[decision-y-fusion|fusión]]
+    antes.
+  en: In UML 2 an action with several inputs waits for all of them; the loop one would only arrive after
+    reviewing, so the process gets stuck. A [[decision-y-fusion|merge]] is needed first.

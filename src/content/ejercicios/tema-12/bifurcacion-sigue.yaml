@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bifurcacion-y-union
+enunciado:
+  es: Una bifurcación tiene tres flujos de salida. ¿Cuántos se siguen?
+  en: A fork has three outgoing flows. How many are followed?
+opciones:
+- texto:
+    es: Los tres
+    en: All three
+  correcta: true
+  porque:
+    es: Todos a la vez.
+    en: All at once.
+- texto:
+    es: Ninguno hasta que se una
+    en: None until joined
+  porque:
+    es: La espera es en la unión.
+    en: The waiting is at the join.
+- texto:
+    es: El primero que se pueda
+    en: The first one possible
+  porque:
+    es: Se siguen todos.
+    en: All are followed.
+- texto:
+    es: Uno, según las guardas
+    en: One, by the guards
+  porque:
+    es: Eso hace una decisión.
+    en: A decision does that.
+pistas:
+- es: Barra, no rombo.
+  en: Bar, not diamond.
+explicacion:
+  es: La [[bifurcacion-y-union|bifurcación]] tiene una entrada y varias salidas, y se siguen todas a la
+    vez.
+  en: The [[bifurcacion-y-union|fork]] has one input and several outputs, and all are followed at once.

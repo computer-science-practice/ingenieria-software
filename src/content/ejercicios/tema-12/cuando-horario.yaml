@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cuando-usar-un-diagrama-de-actividades
+enunciado:
+  es: ¿Merece la pena dibujar el diagrama de actividades de "Consultar el horario"?
+  en: Is it worth drawing the activity diagram of "View the timetable"?
+opciones:
+- texto:
+    es: 'No: no tiene caminos ni paralelo'
+    en: 'No: it has no paths or parallel work'
+  correcta: true
+  porque:
+    es: El texto basta.
+    en: The text is enough.
+- texto:
+    es: 'Sí: todo caso de uso lo necesita'
+    en: 'Yes: every use case needs one'
+  porque:
+    es: La mayoría no.
+    en: Most do not.
+- texto:
+    es: Sí, con un carril por usuario
+    en: Yes, with a lane per user
+  porque:
+    es: Solo participa uno.
+    en: Only one takes part.
+- texto:
+    es: Solo si el horario cambia mucho
+    en: Only if the timetable changes a lot
+  porque:
+    es: No depende de eso.
+    en: It does not depend on that.
+pistas:
+- es: ¿Qué aclararía el dibujo?
+  en: What would the drawing clarify?
+explicacion:
+  es: La mayoría de los casos de uso son tan sencillos que el texto basta. Ver [[cuando-usar-un-diagrama-de-actividades|cuándo
+    usarlo]].
+  en: Most use cases are so simple that the text is enough. See [[cuando-usar-un-diagrama-de-actividades|when
+    to use it]].

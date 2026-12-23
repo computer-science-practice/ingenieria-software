@@ -1,0 +1,147 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+- carril
+enunciado:
+  es: Según el diagrama, ¿qué secuencias de acciones son posibles de principio a fin?
+  en: According to the diagram, which sequences of actions are possible from start to end?
+figura:
+  diagrama:
+    tipo: actividades
+    carriles:
+    - Cliente|Customer
+    - nombre: Tienda|Shop
+      columnas: 2
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pedir:
+        texto: Devolver el producto|Return the item
+        en:
+        - 0
+        - 1
+      revisar:
+        texto: Revisarlo|Inspect it
+        en:
+        - 1
+        - 2
+      estado:
+        tipo: decision
+        en:
+        - 1
+        - 3
+      rechazar:
+        texto: Rechazarlo|Reject it
+        en:
+        - 2
+        - 4
+      fin1:
+        tipo: fin
+        en:
+        - 2
+        - 5
+      bif:
+        tipo: paralelo
+        en:
+        - 1
+        - 6
+      dinero:
+        texto: Reembolsarlo|Refund it
+        en:
+        - 1
+        - 7
+      reponer:
+        texto: Reponerlo|Restock it
+        en:
+        - 2
+        - 7
+      une:
+        tipo: paralelo
+        en:
+        - 1
+        - 8
+      firmar:
+        texto: Firmar el recibo|Sign the receipt
+        en:
+        - 0
+        - 9
+      fin2:
+        tipo: fin
+        en:
+        - 0
+        - 10
+    flujos:
+    - - inicio
+      - pedir
+    - - pedir
+      - revisar
+    - - revisar
+      - estado
+    - de: estado
+      a: rechazar
+      guarda: dañado|damaged
+    - - rechazar
+      - fin1
+    - de: estado
+      a: bif
+      guarda: en buen estado|in good condition
+    - - bif
+      - dinero
+    - - bif
+      - reponer
+    - - dinero
+      - une
+    - - reponer
+      - une
+    - - une
+      - firmar
+    - - firmar
+      - fin2
+opciones:
+- texto:
+    es: Devolver el producto → Revisarlo → Reembolsarlo → Reponerlo → Firmar el recibo
+    en: Return the item → Inspect it → Refund it → Restock it → Sign the receipt
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Devolver el producto → Revisarlo → Rechazarlo → Firmar el recibo
+    en: Return the item → Inspect it → Reject it → Sign the receipt
+  porque:
+    es: El proceso ya ha terminado antes de "Firmar el recibo".
+    en: The process has already ended before "Sign the receipt".
+- texto:
+    es: Devolver el producto → Revisarlo → Reembolsarlo → Firmar el recibo
+    en: Return the item → Inspect it → Refund it → Sign the receipt
+  porque:
+    es: Antes de "Firmar el recibo" falta "Reponerlo".
+    en: '"Restock it" is missing before "Sign the receipt".'
+- texto:
+    es: Devolver el producto → Revisarlo → Reponerlo → Reembolsarlo → Firmar el recibo
+    en: Return the item → Inspect it → Restock it → Refund it → Sign the receipt
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+- texto:
+    es: Devolver el producto → Revisarlo → Rechazarlo
+    en: Return the item → Inspect it → Reject it
+  correcta: true
+  porque:
+    es: El diagrama la permite de principio a fin.
+    en: The diagram allows it from start to end.
+pistas:
+- es: Mira qué hace cada barra y adónde va el camino de "Rechazarlo".
+  en: Look at what each bar does and where the "Reject it" path goes.
+explicacion:
+  es: La [[decision-y-fusion|decisión]] separa el rechazo, que acaba en su propio final. Si se acepta,
+    la [[bifurcacion-y-union|bifurcación]] abre dos caminos en cualquier orden y la unión espera a los
+    dos antes de firmar.
+  en: The [[decision-y-fusion|decision]] separates the rejection, which ends at its own final. If accepted,
+    the [[bifurcacion-y-union|fork]] opens two paths in any order and the join waits for both before signing.

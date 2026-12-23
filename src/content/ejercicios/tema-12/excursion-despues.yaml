@@ -1,0 +1,130 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bifurcacion-y-union
+- decision-y-fusion
+enunciado:
+  es: Según el diagrama, ¿qué acciones pueden ir justo después de "Reservar el bus"?
+  en: According to the diagram, which actions can come right after "Book the coach"?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      fecha:
+        texto: Fijar la fecha|Set the date
+        en:
+        - 0
+        - 1
+      bif:
+        tipo: paralelo
+        en:
+        - 0
+        - 2
+      bus:
+        texto: Reservar el bus|Book the coach
+        en:
+        - 0
+        - 3
+      avisar:
+        texto: Pedir las firmas|Ask for consent
+        en:
+        - 1
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      firmas:
+        tipo: decision
+        en:
+        - 1
+        - 5
+      recordar:
+        texto: Insistir|Remind them
+        en:
+        - 2
+        - 6
+      une:
+        tipo: paralelo
+        en:
+        - 0
+        - 7
+      salir:
+        texto: Salir de excursión|Go on the trip
+        en:
+        - 0
+        - 8
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 9
+    flujos:
+    - - inicio
+      - fecha
+    - - fecha
+      - bif
+    - - bif
+      - bus
+    - - bif
+      - avisar
+    - - avisar
+      - junta
+    - - junta
+      - firmas
+    - de: firmas
+      a: recordar
+      guarda: falta alguna|some missing
+    - - recordar
+      - junta
+    - de: firmas
+      a: une
+      guarda: todas firmadas|all signed
+    - - bus
+      - une
+    - - une
+      - salir
+    - - salir
+      - fin
+opciones:
+- texto:
+    es: Insistir
+    en: Remind them
+  correcta: true
+  porque:
+    es: En algún recorrido va justo detrás.
+    en: In some run it comes right after.
+- texto:
+    es: Pedir las firmas
+    en: Ask for consent
+  correcta: true
+  porque:
+    es: En algún recorrido va justo detrás.
+    en: In some run it comes right after.
+- texto:
+    es: Salir de excursión
+    en: Go on the trip
+  correcta: true
+  porque:
+    es: En algún recorrido va justo detrás.
+    en: In some run it comes right after.
+- texto:
+    es: Fijar la fecha
+    en: Set the date
+  porque:
+    es: Siempre va antes.
+    en: It always comes before.
+pistas:
+- es: ¿En qué punto puede estar el otro camino cuando se reserva el autobús?
+  en: Where can the other path be when the coach is booked?
+explicacion:
+  es: 'Reservar el autobús va en paralelo con las firmas: después puede venir el otro camino en cualquier
+    punto, o salir si las firmas ya estaban. Ver [[bifurcacion-y-union|bifurcación y unión]].'
+  en: 'Booking the coach runs in parallel with the signatures: next can come the other path at any point,
+    or leaving if the signatures were already done. See [[bifurcacion-y-union|fork and join]].'

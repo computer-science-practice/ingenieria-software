@@ -1,0 +1,85 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Cuántas secuencias distintas de acciones permite el diagrama, de principio a fin? Escribe el número.
+  en: How many different sequences of actions does the diagram allow, from start to end? Write the number.
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      elegir:
+        texto: Elegir las pizzas|Choose the pizzas
+        en:
+        - 1
+        - 1
+      como:
+        tipo: decision
+        en:
+        - 1
+        - 2
+      dir:
+        texto: Dar la dirección|Give the address
+        en:
+        - 0
+        - 3
+      hora:
+        texto: Elegir la hora|Choose the time
+        en:
+        - 2
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      pagar:
+        texto: Pagar el pedido|Pay for the order
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - elegir
+    - - elegir
+      - como
+    - de: como
+      a: dir
+      guarda: a domicilio|delivery
+    - de: como
+      a: hora
+      guarda: recoger|collect
+    - - dir
+      - junta
+    - - hora
+      - junta
+    - - junta
+      - pagar
+    - - pagar
+      - fin
+respuestas:
+  es:
+  - '2'
+  - dos
+  en:
+  - '2'
+  - two
+pistas:
+- es: Cuenta los caminos que salen de la decisión.
+  en: Count the paths leaving the decision.
+explicacion:
+  es: 'La [[decision-y-fusion|decisión]] abre dos caminos que se excluyen y la fusión los junta: a domicilio
+    o recoger, dos secuencias.'
+  en: 'The [[decision-y-fusion|decision]] opens two paths that exclude each other and the merge joins
+    them: delivery or collect, two sequences.'

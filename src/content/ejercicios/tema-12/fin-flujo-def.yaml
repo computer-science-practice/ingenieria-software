@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nodos-inicial-y-finales
+enunciado:
+  es: ¿Qué termina un final de flujo, el círculo con una cruz?
+  en: What does a flow final, the circle with a cross, end?
+opciones:
+- texto:
+    es: Solo el camino que llega a él
+    en: Only the path reaching it
+  correcta: true
+  porque:
+    es: Los demás siguen.
+    en: The others go on.
+- texto:
+    es: El carril en que está
+    en: The swimlane it is in
+  porque:
+    es: Los carriles no terminan.
+    en: Swimlanes do not end.
+- texto:
+    es: Todo el proceso
+    en: The whole process
+  porque:
+    es: Eso lo hace el final de actividad.
+    en: The activity final does that.
+- texto:
+    es: La acción anterior, que se deshace
+    en: The previous action, which is undone
+  porque:
+    es: No deshace nada.
+    en: It undoes nothing.
+pistas:
+- es: ¿Y los otros caminos en paralelo?
+  en: And the other parallel paths?
+explicacion:
+  es: El final de flujo termina solo el camino que llega a él; el final de actividad lo termina todo.
+    Ver [[nodos-inicial-y-finales|nodos inicial y finales]].
+  en: The flow final ends only the path reaching it; the activity final ends everything. See [[nodos-inicial-y-finales|initial
+    and final nodes]].

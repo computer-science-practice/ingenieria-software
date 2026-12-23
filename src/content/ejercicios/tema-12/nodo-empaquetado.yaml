@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- bifurcacion-y-union
+enunciado:
+  es: ¿Qué nodo describe mejor esta situación? El pedido no se envía hasta que está pagado y empaquetado,
+    se haga antes lo que se haga.
+  en: The order is not shipped until it is paid for and packed, whichever is done first.
+opciones:
+- texto:
+    es: Bifurcación
+    en: Fork
+  porque:
+    es: Una bifurcación sigue todos los caminos a la vez.
+    en: A fork follows all paths at once.
+- texto:
+    es: Unión
+    en: Join
+  correcta: true
+  porque:
+    es: Espera a los dos caminos.
+    en: It waits for both paths.
+- texto:
+    es: Fusión
+    en: Merge
+  porque:
+    es: Una fusión sigue en cuanto llega un camino.
+    en: A merge goes on as soon as one path arrives.
+- texto:
+    es: Decisión
+    en: Decision
+  porque:
+    es: Una decisión sigue un camino de varios.
+    en: A decision follows one path of several.
+pistas:
+- es: ¿Se sigue un camino o todos? ¿Se abren o se juntan?
+  en: Is one path followed, or all? Are they opened or joined?
+explicacion:
+  es: 'Rombos: la [[decision-y-fusion|decisión]] sigue una salida y la fusión sigue en cuanto llega una
+    entrada. Barras: la [[bifurcacion-y-union|bifurcación]] sigue todas y la unión espera a todas.'
+  en: 'Diamonds: the [[decision-y-fusion|decision]] follows one output and the merge goes on when one
+    input arrives. Bars: the [[bifurcacion-y-union|fork]] follows all and the join waits for all.'

@@ -1,0 +1,104 @@
+tipo: test
+dificultad: media
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: ¿Qué falla en las guardas de esta decisión?
+  en: What is wrong with this decision's guards?
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      cesta:
+        texto: Revisar la cesta|Check the basket
+        en:
+        - 1
+        - 1
+      importe:
+        tipo: decision
+        en:
+        - 1
+        - 2
+      gratis:
+        texto: Quitar el envío|Waive shipping
+        en:
+        - 0
+        - 3
+      regalo:
+        texto: Añadir un regalo|Add a gift
+        en:
+        - 2
+        - 3
+      junta:
+        tipo: decision
+        en:
+        - 1
+        - 4
+      pagar:
+        texto: Pagar la compra|Pay
+        en:
+        - 1
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 6
+    flujos:
+    - - inicio
+      - cesta
+    - - cesta
+      - importe
+    - de: importe
+      a: gratis
+      guarda: importe > 30 €|total > €30
+    - de: importe
+      a: regalo
+      guarda: importe > 60 €|total > €60
+    - - gratis
+      - junta
+    - - regalo
+      - junta
+    - - junta
+      - pagar
+    - - pagar
+      - fin
+opciones:
+- texto:
+    es: No se solapan, pero falta un caso
+    en: They do not overlap, but a case is missing
+  porque:
+    es: También se solapan.
+    en: They also overlap.
+- texto:
+    es: Se solapan, pero cubren todos los casos
+    en: They overlap, but cover every case
+  porque:
+    es: También falta un caso.
+    en: A case is missing too.
+- texto:
+    es: 'Nada: las dos guardas están bien'
+    en: 'Nothing: both guards are fine'
+  porque:
+    es: Prueba con 80 € y con 20 €.
+    en: Try €80 and €20.
+- texto:
+    es: Se solapan y no cubren todos los casos
+    en: They overlap and do not cover every case
+  correcta: true
+  porque:
+    es: 80 € cumple las dos; 20 €, ninguna.
+    en: €80 meets both; €20, neither.
+pistas:
+- es: Prueba con una compra de 80 € y otra de 20 €.
+  en: Try a €80 purchase and a €20 one.
+explicacion:
+  es: Las guardas de una [[decision-y-fusion|decisión]] deben excluirse (80 € cumple las dos) y cubrir
+    todos los casos (con 20 € no hay salida).
+  en: A [[decision-y-fusion|decision]]'s guards must exclude each other (€80 meets both) and cover every
+    case (with €20 there is no output).

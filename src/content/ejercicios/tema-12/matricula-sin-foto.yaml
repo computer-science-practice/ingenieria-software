@@ -1,0 +1,92 @@
+tipo: test
+dificultad: media
+conceptos:
+- bifurcacion-y-union
+enunciado:
+  es: ¿Verdadero o falso? Según el diagrama, la matrícula se puede confirmar antes de subir la foto si
+    ya se ha pagado la tasa.
+  en: True or false? According to the diagram, enrolment can be confirmed before uploading the photo if
+    the fee is already paid.
+figura:
+  diagrama:
+    tipo: actividades
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      rellenar:
+        texto: Rellenar el formulario|Fill in the form
+        en:
+        - 0
+        - 1
+      bif:
+        tipo: paralelo
+        en:
+        - 0
+        - 2
+      tasa:
+        texto: Pagar la tasa|Pay the fee
+        en:
+        - 0
+        - 3
+      foto:
+        texto: Subir la foto|Upload the photo
+        en:
+        - 1
+        - 3
+      une:
+        tipo: paralelo
+        en:
+        - 0
+        - 4
+      confirmar:
+        texto: Confirmar la matrícula|Confirm the enrolment
+        en:
+        - 0
+        - 5
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 6
+    flujos:
+    - - inicio
+      - rellenar
+    - - rellenar
+      - bif
+    - - bif
+      - tasa
+    - - bif
+      - foto
+    - - tasa
+      - une
+    - - foto
+      - une
+    - - une
+      - confirmar
+    - - confirmar
+      - fin
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué hace la segunda barra?
+  en: What does the second bar do?
+explicacion:
+  es: 'La unión no sigue hasta que han llegado todos sus caminos: hace falta la tasa y la foto. Ver [[bifurcacion-y-union|bifurcación
+    y unión]].'
+  en: 'The join does not go on until all its paths arrive: both fee and photo are needed. See [[bifurcacion-y-union|fork
+    and join]].'

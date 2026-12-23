@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- bifurcacion-y-union
+enunciado:
+  es: Tras una bifurcación, "Pagar la cuota" y "Hacer la foto" van en paralelo. ¿Qué quiere decir?
+  en: After a fork, "Pay the fee" and "Take the photo" run in parallel. What does it mean?
+opciones:
+- texto:
+    es: Que solo se hace una de las dos
+    en: That only one is done
+  porque:
+    es: Eso sería una decisión.
+    en: That would be a decision.
+- texto:
+    es: Que se hacen en el mismo segundo
+    en: That they happen at the same second
+  porque:
+    es: No hace falta.
+    en: That is not needed.
+- texto:
+    es: Que la foto va siempre primero
+    en: That the photo always goes first
+  porque:
+    es: No hay orden.
+    en: There is no order.
+- texto:
+    es: Que el orden entre ellas no importa
+    en: That their order does not matter
+  correcta: true
+  porque:
+    es: Ninguna espera a la otra.
+    en: Neither waits for the other.
+pistas:
+- es: ¿Espera una a la otra?
+  en: Does one wait for the other?
+explicacion:
+  es: '"En paralelo" no quiere decir "al mismo tiempo exacto": quiere decir que el orden entre ellas no
+    importa. Ver [[bifurcacion-y-union|bifurcación y unión]].'
+  en: '"In parallel" does not mean "at exactly the same time": it means their order does not matter. See
+    [[bifurcacion-y-union|fork and join]].'

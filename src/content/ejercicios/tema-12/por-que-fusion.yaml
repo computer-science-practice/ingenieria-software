@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- decision-y-fusion
+enunciado:
+  es: Dos caminos alternativos llevan a "Pagar". ¿Por qué no se dibujan las dos flechas directas a la
+    acción?
+  en: Two alternative paths lead to "Pay". Why are the two arrows not drawn straight into the action?
+opciones:
+- texto:
+    es: Porque pagaría dos veces
+    en: It would pay twice
+  porque:
+    es: 'Al revés: no pagaría nunca.'
+    en: 'The opposite: it would never pay.'
+- texto:
+    es: Porque UML no deja dos flechas juntas
+    en: UML does not allow two arrows together
+  porque:
+    es: Sí las deja, pero significan otra cosa.
+    en: It does, but they mean something else.
+- texto:
+    es: Porque quedaría feo
+    en: It would look untidy
+  porque:
+    es: Es por el significado.
+    en: It is about meaning.
+- texto:
+    es: La acción esperaría a las dos, y solo llega una
+    en: The action would wait for both, and only one arrives
+  correcta: true
+  porque:
+    es: Por eso se juntan antes con una fusión.
+    en: That is why a merge joins them first.
+pistas:
+- es: ¿Qué espera una acción con dos entradas?
+  en: What does an action with two inputs wait for?
+explicacion:
+  es: En UML 2, una acción con varias entradas espera a que lleguen todas; los caminos alternativos se
+    juntan antes con una [[decision-y-fusion|fusión]].
+  en: In UML 2, an action with several inputs waits for all of them; alternative paths are joined first
+    with a [[decision-y-fusion|merge]].
