@@ -27,11 +27,17 @@ docente de tu asignatura.
 - **Resumen**: cada tema en una página, para repasar.
 - **Ejercicios**: de nivel fácil, medio y difícil, con pistas y corrección al momento: de tipo test y de
   respuesta corta, muchos sobre un caso corto, un requisito o un diagrama UML. Cada tema tiene además un
-  examen, sorteado del banco de ejercicios.
+  examen, sorteado del banco de ejercicios. En los temas 14 y 15 se construyen diagramas de clases
+  eligiendo qué es cada palabra del enunciado, su tipo y las asociaciones.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Recursos](recursos/)**: guías abiertas, como la de Scrum, y herramientas para dibujar diagramas
+  UML y comprobar restricciones.
 - **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
 
-Los temas se publican uno a uno. Cada uno se apoya en los anteriores, así que lo mejor es seguir el
-orden.
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ## Los temas
 

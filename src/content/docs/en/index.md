@@ -26,11 +26,17 @@ the syllabus of your own course.
 - **Summary**: each topic on one page, for revision.
 - **Exercises**: easy, medium and hard, with hints and instant feedback: multiple-choice and short-answer,
   many about a short case, a requirement or a UML diagram. Each topic also has an exam, drawn from the
-  exercise bank.
+  exercise bank. In topics 14 and 15 you build class diagrams by choosing what each word of the
+  statement is, its type and the associations.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for a spare moment. You
+  choose the topics and the level, and stop whenever you like.
+- **[Final exam](examen-final/)**: ten medium and hard questions from the topics you choose,
+  without knowing which topic each one is from.
+- **[Resources](recursos/)**: open guides, such as the Scrum Guide, and tools to draw UML diagrams
+  and check constraints.
 - **[References](referencias/)**: where the material comes from, with the subject's bibliography.
 
-Topics are published one at a time. Each one builds on the previous ones, so it is best to follow the
-order.
+Each topic builds on the previous ones, so it is best to follow the order.
 
 ## Topics
 
