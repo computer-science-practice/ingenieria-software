@@ -34,3 +34,4 @@ checked instantly. Many are about a short case, a requirement or a UML diagram.
 ## Domain model
 
 14. [From the problem statement to the classes](tema-14/) · [exam](tema-14/examen/)
+15. [Associations](tema-15/) · [exam](tema-15/examen/)

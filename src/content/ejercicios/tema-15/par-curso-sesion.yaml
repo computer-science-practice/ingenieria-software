@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-asociaciones
+enunciado:
+  es: ¿Qué pareja típica es esta asociación? Curso y Sesion
+  en: Which typical pair is this association? Course and Session
+opciones:
+- texto:
+    es: Una persona y sus papeles
+    en: A person and their roles
+  porque:
+    es: Un papel es lo que alguien es para el sistema.
+    en: A role is what someone is to the system.
+- texto:
+    es: Un contenedor y su contenido
+    en: A container and its contents
+  porque:
+    es: Uno contiene al otro.
+    en: One contains the other.
+- texto:
+    es: Dos hechos relacionados
+    en: Two related events
+  porque:
+    es: Uno sigue a otro.
+    en: One follows another.
+- texto:
+    es: Un hecho y sus líneas
+    en: An event and its lines
+  correcta: true
+  porque:
+    es: Cada sesión es una parte del curso.
+    en: Each session is part of the course.
+pistas:
+- es: ¿Qué es cada una de las dos clases?
+  en: What is each of the two classes?
+explicacion:
+  es: Repasar las [[categorias-de-asociaciones|parejas típicas]] ayuda a encontrar asociaciones; solo
+    se dibujan las que el sistema necesita recordar.
+  en: Going through the [[categorias-de-asociaciones|typical pairs]] helps find associations; only those
+    the system needs to remember are drawn.

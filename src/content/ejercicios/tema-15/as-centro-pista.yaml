@@ -1,0 +1,33 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: De cada polideportivo interesa el nombre y de cada pista, el número. Cada pista está en un polideportivo,
+    y cada polideportivo tiene al menos una pista. Decide qué es cada palabra y une las clases con sus
+    asociaciones. Lo que el sistema no necesita recordar, sobra.
+  en: For each sports centre the name matters and for each court, the number. Each court is at one sports
+    centre, and each sports centre has at least one court. Decide what each word is and join the classes
+    with their associations. Whatever the system does not need to remember is left out.
+modelo: clases
+palabras:
+  nombre: nombre|name
+  numero: numero|number
+  pista: pista|court
+  polideportivo: polideportivo|sportsCentre
+solucion:
+  entidades:
+    polideportivo:
+    - nombre
+    pista:
+    - numero
+  relaciones:
+  - polideportivo 1 - 1..* pista
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+explicacion:
+  es: '"Al menos una pista" es 1..*, junto a Pista; "está en un polideportivo" es 1, junto a Polideportivo.
+    Ver [[multiplicidad-de-una-asociacion|multiplicidad de una asociación]].'
+  en: '"At least one court" is 1..*, next to Court; "is at one sports centre" is 1, next to Sports centre.
+    See [[multiplicidad-de-una-asociacion|association multiplicity]].'

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asociacion-en-el-dominio
+enunciado:
+  es: ¿Verdadero o falso? En el modelo del dominio, cada asociación lleva una flecha que dice desde qué
+    lado se recorre.
+  en: True or false? In the domain model, each association has an arrow saying from which side it is traversed.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Es eso del polideportivo o del programa?
+  en: Is that about the sports centre or the program?
+explicacion:
+  es: La navegabilidad es una decisión de diseño; en el modelo del dominio no se dibuja. Ver [[asociacion-en-el-dominio|asociaciones]].
+  en: Navigability is a design decision; it is not drawn in the domain model. See [[asociacion-en-el-dominio|associations]].

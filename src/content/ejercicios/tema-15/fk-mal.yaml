@@ -1,0 +1,65 @@
+tipo: test
+dificultad: media
+conceptos:
+- asociacion-o-atributo
+enunciado:
+  es: ¿Qué tiene de malo este modelo del dominio?
+  en: What is wrong with this domain model?
+figura:
+  diagrama:
+    entidades:
+      socio:
+        nombre: Socio|Member
+        en:
+        - 0
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+      reserva:
+        nombre: Reserva|Booking
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'dia: Fecha|day: Date'
+        - 'dniSocio: Dni|memberIdCard: IdCard'
+    relaciones:
+    - de: socio
+      a: reserva
+      m:
+      - '1'
+      - '*'
+opciones:
+- texto:
+    es: dniSocio es una clave foránea, y sobra
+    en: memberIdCard is a foreign key, and is not needed
+  correcta: true
+  porque:
+    es: En el dominio, solo la línea.
+    en: In the domain, just the line.
+- texto:
+    es: Le falta una flecha de navegabilidad de Reserva a Socio
+    en: It lacks a navigability arrow from Booking to Member
+  porque:
+    es: La navegabilidad no va.
+    en: Navigability does not go.
+- texto:
+    es: 'Falta que Reserva tenga un atributo socio: Socio'
+    en: 'Booking lacks an attribute member: Member'
+  porque:
+    es: 'Tampoco: se usa la asociación.'
+    en: 'Neither: the association is used.'
+- texto:
+    es: 'Nada: con dniSocio se sabe de quién es cada reserva'
+    en: 'Nothing: memberIdCard tells whose each booking is'
+  porque:
+    es: Eso ya lo dice la línea.
+    en: The line already says that.
+pistas:
+- es: ¿Cómo se guarda una asociación en una tabla?
+  en: How is an association stored in a table?
+explicacion:
+  es: 'Las clases del dominio se relacionan con asociaciones, nunca con atributos: dniSocio es una clave
+    foránea, que no pertenece al dominio. Ver [[asociacion-o-atributo|asociación o atributo]].'
+  en: 'Domain classes are related with associations, never attributes: memberIdCard is a foreign key,
+    which does not belong in the domain. See [[asociacion-o-atributo|association or attribute]].'

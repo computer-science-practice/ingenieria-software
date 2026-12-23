@@ -1,0 +1,55 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- clase-asociativa-en-el-dominio
+- asociacion-o-atributo
+enunciado:
+  es: 'Los socios, de los que se guarda el DNI, valoran a los monitores, de los que se guarda el nombre,
+    con una puntuación y, si quieren, un comentario. Un socio puede valorar a muchos monitores y un monitor
+    tener muchas valoraciones, o ninguna. El constructor no dibuja clases asociativas: haz la valoración
+    una clase normal. Decide qué es cada palabra, el tipo de cada atributo y cuántos valores tiene y une
+    las clases con sus asociaciones. Lo que el sistema no necesita recordar, sobra.'
+  en: 'Members, whose ID card is kept, rate instructors, whose name is kept, with a score and, if they
+    wish, a comment. A member can rate many instructors and an instructor can have many ratings, or none.
+    The builder does not draw association classes: make the rating an ordinary class. Decide what each
+    word is, each attribute''s type and how many values it has and join the classes with their associations.
+    Whatever the system does not need to remember is left out.'
+modelo: clases
+palabras:
+  comentario: comentario|comment
+  dni: dni|idCard
+  dniSocio: dniSocio|memberIdCard
+  monitor: monitor|instructor
+  nombre: nombre|name
+  puntuacion: puntuacion|score
+  socio: socio|member
+  valoracion: valoracion|rating
+solucion:
+  entidades:
+    socio:
+    - dni:Dni
+    monitor:
+    - nombre:String
+    valoracion:
+    - puntuacion:Nat
+    - comentario:String [0..1]
+  relaciones:
+  - socio 1 - 0..* valoracion
+  - monitor 1 - 0..* valoracion
+tipos:
+  Boolean: Boolean
+  Dni: Dni|IdCard
+  Nat: Nat
+  Real: Real
+  String: String
+multiplicidadAtributos: true
+pistas:
+- es: ¿Hace falta guardar el DNI del socio en la valoración?
+  en: Does the rating need to keep the member's ID card?
+explicacion:
+  es: 'La valoración es de cada pareja socio-monitor: una [[clase-asociativa-en-el-dominio|clase asociativa]],
+    aquí como clase normal. El dniSocio sobra: la asociación ya dice de quién es. Ver [[asociacion-o-atributo|asociación
+    o atributo]].'
+  en: 'The rating belongs to each member-instructor pair: an [[clase-asociativa-en-el-dominio|association
+    class]], here as an ordinary class. memberIdCard is left out: the association already says whose it
+    is. See [[asociacion-o-atributo|association or attribute]].'

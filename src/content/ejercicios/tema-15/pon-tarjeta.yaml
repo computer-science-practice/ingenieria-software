@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: ¿Qué multiplicidad va? Junto a Tarjeta, en Socio —— Tarjeta, si cada socio tiene una tarjeta, o
+    ninguna si aún no se la han hecho.
+  en: Which multiplicity goes there? Next to Card, in Member —— Card, if each member has one card, or
+    none if it has not been made yet.
+opciones:
+- texto:
+    es: 0..1
+    en: 0..1
+  correcta: true
+  porque:
+    es: Una o ninguna.
+    en: One or none.
+- texto:
+    es: '*'
+    en: '*'
+  porque:
+    es: Cualquier número, también ninguno.
+    en: Any number, including none.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Exactamente uno.
+    en: Exactly one.
+- texto:
+    es: 1..*
+    en: 1..*
+  porque:
+    es: Uno o más.
+    en: One or more.
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+explicacion:
+  es: Cada extremo de la asociación lleva su [[multiplicidad-de-una-asociacion|multiplicidad]], que se
+    lee desde el extremo contrario y se escribe siempre en el modelo del dominio.
+  en: Each association end has its [[multiplicidad-de-una-asociacion|multiplicity]], read from the opposite
+    end and always written in the domain model.

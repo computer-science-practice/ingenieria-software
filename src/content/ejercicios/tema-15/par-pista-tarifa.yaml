@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- categorias-de-asociaciones
+enunciado:
+  es: ¿Qué pareja típica es esta asociación? Pista y Tarifa
+  en: Which typical pair is this association? Court and Rate
+opciones:
+- texto:
+    es: Un hecho y quienes participan
+    en: An event and its participants
+  porque:
+    es: Alguien o algo toma parte en un hecho.
+    en: Someone or something takes part in an event.
+- texto:
+    es: Una persona y sus papeles
+    en: A person and their roles
+  porque:
+    es: Un papel es lo que alguien es para el sistema.
+    en: A role is what someone is to the system.
+- texto:
+    es: Una cosa y su descripción
+    en: A thing and its description
+  correcta: true
+  porque:
+    es: La tarifa la comparten muchas pistas.
+    en: Many courts share the rate.
+- texto:
+    es: Un hecho y sus líneas
+    en: An event and its lines
+  porque:
+    es: Las líneas son partes del hecho.
+    en: Lines are parts of the event.
+pistas:
+- es: ¿Qué es cada una de las dos clases?
+  en: What is each of the two classes?
+explicacion:
+  es: Repasar las [[categorias-de-asociaciones|parejas típicas]] ayuda a encontrar asociaciones; solo
+    se dibujan las que el sistema necesita recordar.
+  en: Going through the [[categorias-de-asociaciones|typical pairs]] helps find associations; only those
+    the system needs to remember are drawn.

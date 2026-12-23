@@ -1,0 +1,77 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asociacion-ternaria-en-el-dominio
+enunciado:
+  es: En esta asociación ternaria, ¿qué dice el 1 junto a Monitor?
+  en: In this ternary association, what does the 1 next to Instructor say?
+figura:
+  diagrama:
+    entidades:
+      monitor:
+        nombre: Monitor|Instructor
+        en:
+        - 0
+        - 0
+        atributos:
+        - 'nombre: String|name: String'
+      curso:
+        nombre: Curso|Course
+        en:
+        - 2
+        - 0
+        atributos:
+        - 'nombre: String|name: String'
+      temporada:
+        nombre: Temporada|Season
+        en:
+        - 1
+        - 1
+        atributos:
+        - 'anio: Nat|year: Nat'
+    relaciones:
+    - entre:
+      - entidad: monitor
+        m: '1'
+      - entidad: curso
+        m: '*'
+      - entidad: temporada
+        m: '*'
+      en:
+      - 1
+      - 0
+      nombre: da|teaches
+opciones:
+- texto:
+    es: Que, en cada temporada, cada curso lo da exactamente un monitor
+    en: That, in each season, each course is taught by exactly one instructor
+  correcta: true
+  porque:
+    es: Se cuenta para cada pareja curso-temporada.
+    en: It is counted for each course-season pair.
+- texto:
+    es: Que un curso lo da siempre el mismo monitor, todas las temporadas
+    en: That a course is always taught by the same instructor, every season
+  porque:
+    es: Es en cada temporada.
+    en: It is in each season.
+- texto:
+    es: Que un monitor da exactamente un curso
+    en: That an instructor teaches exactly one course
+  porque:
+    es: Se lee para cada curso y temporada.
+    en: It is read for each course and season.
+- texto:
+    es: Que cada temporada tiene un solo monitor
+    en: That each season has a single instructor
+  porque:
+    es: No es así.
+    en: It is not so.
+pistas:
+- es: ¿Para qué pareja de ejemplares se cuenta?
+  en: For which pair of instances is it counted?
+explicacion:
+  es: En una [[asociacion-ternaria-en-el-dominio|asociación ternaria]], la multiplicidad de un extremo
+    dice cuántos ejemplares hay para cada pareja de las otras dos.
+  en: In a [[asociacion-ternaria-en-el-dominio|ternary association]], an end's multiplicity says how many
+    instances there are for each pair of the other two.

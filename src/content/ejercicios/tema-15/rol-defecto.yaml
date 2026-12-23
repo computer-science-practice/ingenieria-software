@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nombre-de-rol
+enunciado:
+  es: Desde Socio, en Socio 1 —— * Reserva sin roles, ¿cómo se llaman sus reservas?
+  en: From Member, in Member 1 —— * Booking with no roles, what are its bookings called?
+opciones:
+- texto:
+    es: reserva
+    en: booking
+  porque:
+    es: Son varias.
+    en: There are several.
+- texto:
+    es: No tienen nombre
+    en: They have no name
+  porque:
+    es: Se entiende uno.
+    en: One is understood.
+- texto:
+    es: reservas
+    en: bookings
+  correcta: true
+  porque:
+    es: El nombre de la clase en minúscula, en plural porque son varias.
+    en: The class name in lower case, plural as there are several.
+- texto:
+    es: reservasDelSocio
+    en: membersBookings
+  porque:
+    es: Se entiende el nombre de la clase, sin más.
+    en: The class name is understood, nothing more.
+pistas:
+- es: Sin rol, se entiende el nombre de la clase…
+  en: With no role, the class name is understood…
+explicacion:
+  es: Si no se pone [[nombre-de-rol|nombre de rol]], se entiende el de la clase en minúscula, en plural
+    si son varios.
+  en: If no [[nombre-de-rol|role name]] is given, the class name in lower case is understood, plural if
+    there are several.

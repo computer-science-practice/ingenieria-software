@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-asociaciones
+enunciado:
+  es: ¿Qué pareja típica es esta asociación? Reserva y Pago
+  en: Which typical pair is this association? Booking and Payment
+opciones:
+- texto:
+    es: Una cosa y su descripción
+    en: A thing and its description
+  porque:
+    es: La descripción la comparten muchas cosas.
+    en: Many things share the description.
+- texto:
+    es: Una persona y sus papeles
+    en: A person and their roles
+  porque:
+    es: Un papel es lo que alguien es para el sistema.
+    en: A role is what someone is to the system.
+- texto:
+    es: Dos hechos relacionados
+    en: Two related events
+  correcta: true
+  porque:
+    es: El pago sigue a la reserva.
+    en: The payment follows the booking.
+- texto:
+    es: Un hecho y sus líneas
+    en: An event and its lines
+  porque:
+    es: Las líneas son partes del hecho.
+    en: Lines are parts of the event.
+pistas:
+- es: ¿Qué es cada una de las dos clases?
+  en: What is each of the two classes?
+explicacion:
+  es: Repasar las [[categorias-de-asociaciones|parejas típicas]] ayuda a encontrar asociaciones; solo
+    se dibujan las que el sistema necesita recordar.
+  en: Going through the [[categorias-de-asociaciones|typical pairs]] helps find associations; only those
+    the system needs to remember are drawn.

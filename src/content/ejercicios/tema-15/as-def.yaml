@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asociacion-en-el-dominio
+enunciado:
+  es: ¿Qué dice una asociación entre dos clases del dominio?
+  en: What does an association between two domain classes say?
+opciones:
+- texto:
+    es: Que sus ejemplares pueden estar relacionados y al sistema le interesa recordarlo
+    en: That their instances can be related and the system wants to remember it
+  correcta: true
+  porque:
+    es: Es una línea entre las dos.
+    en: It is a line between the two.
+- texto:
+    es: Que una clase llama a las operaciones de la otra en el programa
+    en: That one class calls the other's operations in the program
+  porque:
+    es: El modelo no tiene operaciones.
+    en: The model has no operations.
+- texto:
+    es: Que las dos clases tienen los mismos atributos y el mismo tipo
+    en: That both classes have the same attributes and type
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Que una clase hereda los atributos de la otra
+    en: That one class inherits the other's attributes
+  porque:
+    es: Eso no es una asociación.
+    en: That is not an association.
+pistas:
+- es: Una línea…
+  en: A line…
+explicacion:
+  es: Una [[asociacion-en-el-dominio|asociación]] dice que los ejemplares de las dos clases pueden estar
+    relacionados y que el sistema quiere recordarlo.
+  en: An [[asociacion-en-el-dominio|association]] says the instances of both classes can be related and
+    the system wants to remember it.

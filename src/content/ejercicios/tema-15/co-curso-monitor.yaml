@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- composicion-en-el-dominio
+enunciado:
+  es: ¿Composición o asociación normal? Curso y el monitor que lo da.
+  en: Composition or ordinary association? Course and the instructor teaching it.
+opciones:
+- texto:
+    es: Composición
+    en: Composition
+  porque:
+    es: Las partes son de un solo todo y no existen sin él.
+    en: Parts belong to one whole and do not exist without it.
+- texto:
+    es: Asociación normal
+    en: Ordinary association
+  correcta: true
+  porque:
+    es: El monitor no es parte del curso.
+    en: The instructor is not part of the course.
+pistas:
+- es: ¿Es una parte que no existe sin su todo?
+  en: Is it a part that does not exist without its whole?
+explicacion:
+  es: Una [[composicion-en-el-dominio|composición]] exige que cada parte pertenezca a un solo todo y no
+    exista sin él. No todo "tiene" lo es.
+  en: A [[composicion-en-el-dominio|composition]] requires each part to belong to one whole and not exist
+    without it. Not every "has" is one.

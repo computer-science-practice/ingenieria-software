@@ -1,0 +1,38 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- composicion-en-el-dominio
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: Cada socio está dado de alta en un solo polideportivo, del que se guarda el nombre, y un polideportivo
+    puede tener muchos socios o ninguno. De cada socio se guarda el DNI. Si un polideportivo cierra, sus
+    socios siguen siendo socios y pueden pasar a otro. Decide qué es cada palabra y une las clases con
+    sus asociaciones, marcando las que sean composiciones. Lo que el sistema no necesita recordar, sobra.
+  en: Each member is registered at a single sports centre, whose name is kept, and a sports centre can
+    have many members or none. For each member the ID card is kept. If a sports centre closes, its members
+    are still members and can move to another. Decide what each word is and join the classes with their
+    associations, marking those that are compositions. Whatever the system does not need to remember is
+    left out.
+modelo: clases
+palabras:
+  dni: dni|idCard
+  nombre: nombre|name
+  polideportivo: polideportivo|sportsCentre
+  socio: socio|member
+solucion:
+  entidades:
+    polideportivo:
+    - nombre
+    socio:
+    - dni
+  relaciones:
+  - polideportivo 1 - 0..* socio
+composicion: true
+pistas:
+- es: ¿Desaparecen los socios si el polideportivo cierra?
+  en: Do the members disappear if the sports centre closes?
+explicacion:
+  es: 'No todo "tiene" es una [[composicion-en-el-dominio|composición]]: los socios no son partes del
+    polideportivo ni desaparecen si cierra. Es una asociación normal.'
+  en: 'Not every "has" is a [[composicion-en-el-dominio|composition]]: members are not parts of the sports
+    centre and do not disappear if it closes. It is an ordinary association.'

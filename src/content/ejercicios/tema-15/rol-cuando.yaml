@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nombre-de-rol
+enunciado:
+  es: ¿En cuál de estos casos son obligatorios los nombres de rol?
+  en: In which of these cases are role names compulsory?
+opciones:
+- texto:
+    es: Una composición entre Curso y Sesion
+    en: A composition between Course and Session
+  porque:
+    es: Se entienden curso y sesiones.
+    en: Course and sessions are understood.
+- texto:
+    es: Una asociación entre Socio y Reserva
+    en: One association between Member and Booking
+  porque:
+    es: Se entienden socio y reservas.
+    en: Member and bookings are understood.
+- texto:
+    es: Dos entre Empleado y Polideportivo
+    en: Two between Employee and Sports centre
+  correcta: true
+  porque:
+    es: Sin roles no se sabe cuál es cuál.
+    en: Without roles one cannot tell which is which.
+- texto:
+    es: Una asociación entre Pista y Tarifa
+    en: An association between Court and Rate
+  porque:
+    es: Se entienden pista y tarifa.
+    en: Court and rate are understood.
+pistas:
+- es: ¿Cuándo puede haber confusión?
+  en: When can there be confusion?
+explicacion:
+  es: Los [[nombre-de-rol|nombres de rol]] casi siempre se omiten, pero son obligatorios con dos asociaciones
+    entre las mismas clases y en las reflexivas.
+  en: '[[nombre-de-rol|Role names]] are almost always omitted, but are compulsory with two associations
+    between the same classes and in reflexive ones.'

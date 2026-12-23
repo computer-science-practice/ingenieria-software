@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- composicion-en-el-dominio
+enunciado:
+  es: ¿Composición o asociación normal? Polideportivo y sus pistas.
+  en: Composition or ordinary association? Sports centre and its courts.
+opciones:
+- texto:
+    es: Composición
+    en: Composition
+  correcta: true
+  porque:
+    es: Una pista es de un polideportivo y no existe sin él.
+    en: A court belongs to one sports centre and does not exist without it.
+- texto:
+    es: Asociación normal
+    en: Ordinary association
+  porque:
+    es: No es de todo y parte, o la parte vive por su cuenta.
+    en: It is not whole and part, or the part lives on its own.
+pistas:
+- es: ¿Es una parte que no existe sin su todo?
+  en: Is it a part that does not exist without its whole?
+explicacion:
+  es: Una [[composicion-en-el-dominio|composición]] exige que cada parte pertenezca a un solo todo y no
+    exista sin él. No todo "tiene" lo es.
+  en: A [[composicion-en-el-dominio|composition]] requires each part to belong to one whole and not exist
+    without it. Not every "has" is one.

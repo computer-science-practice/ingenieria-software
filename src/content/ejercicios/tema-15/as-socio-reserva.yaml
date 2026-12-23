@@ -1,0 +1,34 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- asociacion-en-el-dominio
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: De cada socio se guarda el DNI y de cada reserva, el día. Cada reserva la hace un socio; un socio
+    puede no haber reservado nunca o haber hecho muchas reservas. Decide qué es cada palabra y une las
+    clases con sus asociaciones. Lo que el sistema no necesita recordar, sobra.
+  en: For each member the ID card is kept, and for each booking, the day. Each booking is made by one
+    member; a member may never have booked or may have made many bookings. Decide what each word is and
+    join the classes with their associations. Whatever the system does not need to remember is left out.
+modelo: clases
+palabras:
+  dia: dia|day
+  dni: dni|idCard
+  reserva: reserva|booking
+  socio: socio|member
+solucion:
+  entidades:
+    socio:
+    - dni
+    reserva:
+    - dia
+  relaciones:
+  - socio 1 - 0..* reserva
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+explicacion:
+  es: Junto a Socio va 1 (cada reserva es de un socio) y junto a Reserva, * (un socio puede tener cualquier
+    número, también ninguna). Ver [[multiplicidad-de-una-asociacion|multiplicidad de una asociación]].
+  en: Next to Member goes 1 (each booking is by one member) and next to Booking, * (a member can have
+    any number, including none). See [[multiplicidad-de-una-asociacion|association multiplicity]].

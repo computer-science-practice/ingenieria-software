@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asociacion-reflexiva
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: En la asociación reflexiva padrino 0..1 —— * apadrinados de Socio, ¿qué es cierto?
+  en: In Member's reflexive association sponsor 0..1 —— * sponsored, what is true?
+opciones:
+- texto:
+    es: Un socio puede tener muchos padrinos a la vez
+    en: A member can have many sponsors at once
+  porque:
+    es: Como mucho uno.
+    en: At most one.
+- texto:
+    es: Un socio tiene un padrino o ninguno, y apadrina a varios
+    en: A member has one sponsor or none, and sponsors several
+  correcta: true
+  porque:
+    es: Se lee desde el extremo contrario.
+    en: It is read from the opposite end.
+- texto:
+    es: Un socio puede apadrinar como mucho a otro socio
+    en: A member can sponsor at most one other member
+  porque:
+    es: Puede a muchos.
+    en: They can sponsor many.
+- texto:
+    es: Un socio tiene siempre exactamente un padrino
+    en: A member always has exactly one sponsor
+  porque:
+    es: Es 0..1.
+    en: It is 0..1.
+pistas:
+- es: ¿Cuántos padrinos tiene un socio?
+  en: How many sponsors does a member have?
+explicacion:
+  es: En una [[asociacion-reflexiva|asociación reflexiva]], los [[nombre-de-rol|roles]] dicen qué extremo
+    es cuál, y cada multiplicidad se lee desde el otro.
+  en: In a [[asociacion-reflexiva|reflexive association]], the [[nombre-de-rol|roles]] say which end is
+    which, and each multiplicity is read from the other.

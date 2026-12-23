@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: En la asociación Monitor * —— 1..* Polideportivo, ¿en cuántos polideportivos trabaja un monitor?
+  en: In the association Instructor * —— 1..* Sports centre, at how many sports centres does an instructor
+    work?
+opciones:
+- texto:
+    es: Ninguno o más
+    en: None or more
+  porque:
+    es: Esa sería *.
+    en: That would be *.
+- texto:
+    es: Exactamente uno
+    en: Exactly one
+  porque:
+    es: Esa sería 1.
+    en: That would be 1.
+- texto:
+    es: Uno o ninguno
+    en: One or none
+  porque:
+    es: Esa sería 0..1.
+    en: That would be 0..1.
+- texto:
+    es: Uno o más
+    en: One or more
+  correcta: true
+  porque:
+    es: Es la multiplicidad junto a la clase por la que se pregunta.
+    en: It is the multiplicity next to the class asked about.
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+explicacion:
+  es: La [[multiplicidad-de-una-asociacion|multiplicidad]] de un extremo dice cuántos ejemplares de esa
+    clase puede tener asociados uno de la otra.
+  en: The [[multiplicidad-de-una-asociacion|multiplicity]] at an end says how many instances of that class
+    one of the other can have.

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- composicion-en-el-dominio
+enunciado:
+  es: ¿Cómo se dibuja una composición?
+  en: How is a composition drawn?
+opciones:
+- texto:
+    es: Con un rombo negro junto al todo
+    en: With a black diamond next to the whole
+  correcta: true
+  porque:
+    es: El rombo va en el lado del todo.
+    en: The diamond goes on the whole's side.
+- texto:
+    es: Con un rombo blanco junto al todo
+    en: With a white diamond next to the whole
+  porque:
+    es: Esa es la agregación.
+    en: That is aggregation.
+- texto:
+    es: Con una flecha hacia el todo
+    en: With an arrow to the whole
+  porque:
+    es: No es una flecha.
+    en: It is not an arrow.
+- texto:
+    es: Con un rombo negro junto a la parte
+    en: With a black diamond next to the part
+  porque:
+    es: Va junto al todo.
+    en: It goes next to the whole.
+pistas:
+- es: Negro, y en el lado del todo.
+  en: Black, on the whole's side.
+explicacion:
+  es: La [[composicion-en-el-dominio|composición]] se dibuja con un rombo negro junto al todo.
+  en: '[[composicion-en-el-dominio|Composition]] is drawn with a black diamond next to the whole.'

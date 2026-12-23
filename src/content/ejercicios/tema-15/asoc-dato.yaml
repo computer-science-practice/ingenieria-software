@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- clase-asociativa-en-el-dominio
+enunciado:
+  es: Un socio se inscribe en muchos cursos, y un curso tiene muchos socios. ¿De quién es la fecha de
+    inscripción?
+  en: A member enrols on many courses, and a course has many members. Whose is the enrolment date?
+opciones:
+- texto:
+    es: Del socio, que es quien se inscribe
+    en: The member's, who enrols
+  porque:
+    es: Tiene muchas inscripciones.
+    en: They have many enrolments.
+- texto:
+    es: Del curso, que es en el que se inscribe
+    en: The course's, which is enrolled on
+  porque:
+    es: Tiene muchos inscritos.
+    en: It has many enrolled.
+- texto:
+    es: 'De los dos: se pone en ambas clases'
+    en: 'Both: it is put in both classes'
+  porque:
+    es: Se repetiría.
+    en: It would be repeated.
+- texto:
+    es: De cada pareja socio-curso
+    en: Each member-course pair's
+  correcta: true
+  porque:
+    es: El socio tiene muchas y el curso muchas.
+    en: The member has many and the course many.
+pistas:
+- es: ¿Cuántas fechas tiene un socio?
+  en: How many dates does a member have?
+explicacion:
+  es: Si la relación misma tiene datos, van en una [[clase-asociativa-en-el-dominio|clase asociativa]],
+    unida a la asociación con una línea discontinua.
+  en: If the relationship itself has data, they go in an [[clase-asociativa-en-el-dominio|association
+    class]], joined to the association with a dashed line.

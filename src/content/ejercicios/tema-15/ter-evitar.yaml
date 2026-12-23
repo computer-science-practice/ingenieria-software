@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asociacion-ternaria-en-el-dominio
+enunciado:
+  es: ¿Por qué conviene evitar las asociaciones ternarias en el modelo del dominio?
+  en: Why is it best to avoid ternary associations in the domain model?
+opciones:
+- texto:
+    es: Se entienden mal, y el modelo es para que todos lo entiendan
+    en: They are poorly understood, and the model is for everyone to understand
+  correcta: true
+  porque:
+    es: Se sustituyen por una clase con tres asociaciones.
+    en: They are replaced by a class with three associations.
+- texto:
+    es: Porque solo pueden unir una clase consigo misma
+    en: Because they can only join a class with itself
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Porque no se les pueden poner multiplicidades en los extremos
+    en: Because their ends cannot be given multiplicities
+  porque:
+    es: Sí se pueden.
+    en: They can.
+- texto:
+    es: Porque UML no las admite en los diagramas de clases
+    en: Because UML does not allow them in class diagrams
+  porque:
+    es: Sí las admite.
+    en: It does.
+pistas:
+- es: ¿Qué quiere decir el * junto a Socio? ¿Lo sabe todo el mundo?
+  en: What does the * next to Member mean? Does everyone know?
+explicacion:
+  es: 'Las [[asociacion-ternaria-en-el-dominio|ternarias]] se entienden mal: es mejor una clase con tres
+    asociaciones y una restricción escrita.'
+  en: '[[asociacion-ternaria-en-el-dominio|Ternary associations]] are poorly understood: a class with
+    three associations and a written constraint is better.'

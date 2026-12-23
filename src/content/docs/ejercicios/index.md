@@ -34,3 +34,4 @@ corta, con corrección al momento. Muchas tratan de un caso corto, de un requisi
 ## Modelo del dominio
 
 14. [Del enunciado a las clases](tema-14/) · [examen](tema-14/examen/)
+15. [Asociaciones](tema-15/) · [examen](tema-15/examen/)

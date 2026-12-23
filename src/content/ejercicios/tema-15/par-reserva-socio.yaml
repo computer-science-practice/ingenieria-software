@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- categorias-de-asociaciones
+enunciado:
+  es: ¿Qué pareja típica es esta asociación? Reserva y Socio
+  en: Which typical pair is this association? Booking and Member
+opciones:
+- texto:
+    es: Una cosa y su descripción
+    en: A thing and its description
+  porque:
+    es: La descripción la comparten muchas cosas.
+    en: Many things share the description.
+- texto:
+    es: Un hecho y quienes participan
+    en: An event and its participants
+  correcta: true
+  porque:
+    es: El socio participa en la reserva.
+    en: The member takes part in the booking.
+- texto:
+    es: Un contenedor y su contenido
+    en: A container and its contents
+  porque:
+    es: Uno contiene al otro.
+    en: One contains the other.
+- texto:
+    es: Un hecho y sus líneas
+    en: An event and its lines
+  porque:
+    es: Las líneas son partes del hecho.
+    en: Lines are parts of the event.
+pistas:
+- es: ¿Qué es cada una de las dos clases?
+  en: What is each of the two classes?
+explicacion:
+  es: Repasar las [[categorias-de-asociaciones|parejas típicas]] ayuda a encontrar asociaciones; solo
+    se dibujan las que el sistema necesita recordar.
+  en: Going through the [[categorias-de-asociaciones|typical pairs]] helps find associations; only those
+    the system needs to remember are drawn.

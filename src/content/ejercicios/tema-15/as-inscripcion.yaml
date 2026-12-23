@@ -1,0 +1,55 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- clase-asociativa-en-el-dominio
+enunciado:
+  es: 'Un socio, del que se guarda el DNI, puede inscribirse en muchos cursos, y un curso, con su nombre,
+    puede tener muchos socios inscritos; puede haber cursos sin inscritos y socios sin cursos. De cada
+    inscripción interesa la fecha y si está pagada. El constructor no dibuja clases asociativas: haz la
+    inscripción una clase normal con dos asociaciones. Decide qué es cada palabra, el tipo de cada atributo
+    y une las clases con sus asociaciones. Lo que el sistema no necesita recordar, sobra.'
+  en: 'A member, whose ID card is kept, can enrol on many courses, and a course, with its name, can have
+    many enrolled members; there may be courses with nobody enrolled and members on no course. For each
+    enrolment the date and whether it is paid matter. The builder does not draw association classes: make
+    the enrolment an ordinary class with two associations. Decide what each word is, each attribute''s
+    type and join the classes with their associations. Whatever the system does not need to remember is
+    left out.'
+modelo: clases
+palabras:
+  curso: curso|course
+  dni: dni|idCard
+  fecha: fecha|date
+  inscripcion: inscripcion|enrolment
+  nombre: nombre|name
+  pagada: pagada|paid
+  socio: socio|member
+solucion:
+  entidades:
+    socio:
+    - dni:Dni
+    curso:
+    - nombre:String
+    inscripcion:
+    - fecha:Fecha
+    - pagada:Boolean
+  relaciones:
+  - socio 1 - 0..* inscripcion
+  - curso 1 - 0..* inscripcion
+tipos:
+  Boolean: Boolean
+  Dni: Dni|IdCard
+  Fecha: Fecha|Date
+  Momento: Momento|DateTime
+  String: String
+pistas:
+- es: ¿La fecha es del socio, del curso o de cada pareja?
+  en: Is the date the member's, the course's or each pair's?
+- es: Cada inscripción es de un socio y de un curso.
+  en: Each enrolment is by one member on one course.
+explicacion:
+  es: 'La fecha y el pago son de cada pareja socio-curso: una [[clase-asociativa-en-el-dominio|clase asociativa]].
+    Escrita como clase normal, lleva 1 junto a Socio y a Curso, y junto a Inscripcion las multiplicidades
+    de la asociación original.'
+  en: 'The date and payment belong to each member-course pair: an [[clase-asociativa-en-el-dominio|association
+    class]]. Written as an ordinary class, it has 1 next to Member and Course, and next to Enrolment the
+    multiplicities of the original association.'

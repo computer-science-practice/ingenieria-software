@@ -1,0 +1,45 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- asociacion-o-atributo
+enunciado:
+  es: De cada monitor se guarda el DNI y el nombre; de cada curso, el nombre y el DNI del monitor que
+    lo da. Cada curso lo da un monitor, y un monitor da cursos, o ninguno. Decide qué es cada palabra,
+    el tipo de cada atributo y une las clases con sus asociaciones. Lo que el sistema no necesita recordar,
+    sobra.
+  en: For each instructor the ID card and name are kept; for each course, the name and the ID card of
+    the instructor teaching it. Each course is taught by one instructor, and an instructor teaches courses,
+    or none. Decide what each word is, each attribute's type and join the classes with their associations.
+    Whatever the system does not need to remember is left out.
+modelo: clases
+palabras:
+  curso: curso|course
+  dni: dni|idCard
+  dniMonitor: dniMonitor|instructorIdCard
+  monitor: monitor|instructor
+  nombre: nombre|name
+  titulo: titulo|title
+solucion:
+  entidades:
+    monitor:
+    - dni:Dni
+    - nombre:String
+    curso:
+    - titulo:String
+  relaciones:
+  - monitor 1 - 0..* curso
+tipos:
+  Dni: Dni|IdCard
+  Fecha: Fecha|Date
+  Nat: Nat
+  String: String
+pistas:
+- es: '¿Cómo se relacionan dos clases del dominio: con un atributo o con una línea?'
+  en: 'How are two domain classes related: with an attribute or a line?'
+explicacion:
+  es: 'El DNI del monitor en Curso sería una clave foránea: la forma de guardar la asociación en una tabla.
+    En el modelo del dominio, solo la asociación; dniMonitor sobra. Ver [[asociacion-o-atributo|asociación
+    o atributo]].'
+  en: 'The instructor''s ID card in Course would be a foreign key: the way to store the association in
+    a table. In the domain model, only the association; instructorIdCard is left out. See [[asociacion-o-atributo|association
+    or attribute]].'

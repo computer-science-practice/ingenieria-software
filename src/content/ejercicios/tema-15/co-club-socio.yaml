@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- composicion-en-el-dominio
+enunciado:
+  es: ¿Composición o asociación normal? Club y sus socios, si un socio puede serlo de varios clubes.
+  en: Composition or ordinary association? Club and its members, if a member can belong to several clubs.
+opciones:
+- texto:
+    es: Asociación normal
+    en: Ordinary association
+  correcta: true
+  porque:
+    es: Una parte de composición es de un solo todo.
+    en: A composition part belongs to a single whole.
+- texto:
+    es: Composición
+    en: Composition
+  porque:
+    es: Las partes son de un solo todo y no existen sin él.
+    en: Parts belong to one whole and do not exist without it.
+pistas:
+- es: ¿Es una parte que no existe sin su todo?
+  en: Is it a part that does not exist without its whole?
+explicacion:
+  es: Una [[composicion-en-el-dominio|composición]] exige que cada parte pertenezca a un solo todo y no
+    exista sin él. No todo "tiene" lo es.
+  en: A [[composicion-en-el-dominio|composition]] requires each part to belong to one whole and not exist
+    without it. Not every "has" is one.

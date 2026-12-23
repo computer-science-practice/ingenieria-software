@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- categorias-de-asociaciones
+enunciado:
+  es: 'Un monitor y una pista "tienen que ver": el monitor a veces da clase en ella. Nadie necesita saber
+    en qué pistas ha dado clase. ¿Se dibuja la asociación?'
+  en: 'An instructor and a court are "related": the instructor sometimes teaches on it. Nobody needs to
+    know which courts they have taught on. Is the association drawn?'
+opciones:
+- texto:
+    es: 'No: el sistema no necesita recordarlo'
+    en: 'No: the system does not need to remember it'
+  correcta: true
+  porque:
+    es: Tener algo que ver no basta.
+    en: Being related is not enough.
+- texto:
+    es: 'Sí: todo lo que tiene que ver se une con una línea'
+    en: 'Yes: everything related is joined with a line'
+  porque:
+    es: Haría el modelo enorme.
+    en: It would make the model huge.
+- texto:
+    es: Sí, pero con un atributo pista en la clase Monitor
+    en: Yes, but with an attribute court in the Instructor class
+  porque:
+    es: Ni asociación ni atributo.
+    en: Neither association nor attribute.
+- texto:
+    es: Sí, como una composición entre la pista y el monitor
+    en: Yes, as a composition between court and instructor
+  porque:
+    es: No es de todo y parte.
+    en: It is not whole and part.
+pistas:
+- es: ¿Qué necesita saber el sistema?
+  en: What does the system need to know?
+explicacion:
+  es: 'Solo se dibujan las [[categorias-de-asociaciones|asociaciones]] que interesa recordar: hace falta
+    que el sistema necesite saber qué ejemplar va con cuál.'
+  en: 'Only the [[categorias-de-asociaciones|associations]] worth remembering are drawn: the system must
+    need to know which instance goes with which.'

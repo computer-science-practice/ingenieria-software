@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-asociativa-en-el-dominio
+enunciado:
+  es: Cada sesión es de un solo curso. ¿Dónde va la hora de la sesión?
+  en: Each session belongs to a single course. Where does the session's time go?
+opciones:
+- texto:
+    es: 'En Curso: hora: Hora [*]'
+    en: 'In Course: time: Time [*]'
+  porque:
+    es: No se sabría de qué sesión es cada hora.
+    en: One could not tell which session each time is.
+- texto:
+    es: En una clase asociativa entre Sesion y Curso
+    en: In an association class between Session and Course
+  porque:
+    es: Con un 1 en un extremo, el dato es de la otra clase.
+    en: With a 1 at one end, the data belongs to the other class.
+- texto:
+    es: En una clase nueva Horario
+    en: In a new Timetable class
+  porque:
+    es: No hace falta.
+    en: It is not needed.
+- texto:
+    es: 'En Sesion: es un dato de cada sesión'
+    en: 'In Session: it is data of each session'
+  correcta: true
+  porque:
+    es: Cada sesión tiene una.
+    en: Each session has one.
+pistas:
+- es: ¿Puede una sesión tener dos cursos?
+  en: Can a session have two courses?
+explicacion:
+  es: 'Hay que vigilar que el dato sea de verdad de la pareja: si un extremo tiene multiplicidad 1, sobra
+    la [[clase-asociativa-en-el-dominio|clase asociativa]].'
+  en: 'One must check the data really belongs to the pair: if one end has multiplicity 1, the [[clase-asociativa-en-el-dominio|association
+    class]] is not needed.'

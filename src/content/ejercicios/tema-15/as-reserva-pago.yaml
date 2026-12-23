@@ -1,0 +1,49 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- categorias-de-asociaciones
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: De cada reserva se guarda el día y la hora de inicio. Una reserva se paga una vez, pero puede no
+    estar pagada todavía; cada pago es de una reserva, y de él interesa el importe y el momento en que
+    se hizo. Decide qué es cada palabra, el tipo de cada atributo y une las clases con sus asociaciones.
+    Lo que el sistema no necesita recordar, sobra.
+  en: For each booking the day and start time are kept. A booking is paid once, but may not be paid yet;
+    each payment is for one booking, and its amount and the moment it was made matter. Decide what each
+    word is, each attribute's type and join the classes with their associations. Whatever the system does
+    not need to remember is left out.
+modelo: clases
+palabras:
+  dia: dia|day
+  horaInicio: horaInicio|startTime
+  importe: importe|amount
+  momento: momento|moment
+  pago: pago|payment
+  reserva: reserva|booking
+solucion:
+  entidades:
+    reserva:
+    - dia:Fecha
+    - horaInicio:Hora
+    pago:
+    - importe:Importe
+    - momento:Momento
+  relaciones:
+  - reserva 1 - 0..1 pago
+tipos:
+  Duracion: Duracion|Duration
+  Fecha: Fecha|Date
+  Hora: Hora|Time
+  Importe: Importe|Amount
+  Momento: Momento|DateTime
+  Real: Real
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+- es: '"Puede no estar pagada todavía": ¿qué multiplicidad tiene el pago?'
+  en: '"May not be paid yet": what multiplicity does the payment have?'
+explicacion:
+  es: 'Dos hechos relacionados: junto a Pago, 0..1 (una reserva tiene uno o ninguno), y junto a Reserva,
+    1. Ver [[categorias-de-asociaciones|categorías de asociaciones]].'
+  en: 'Two related events: next to Payment, 0..1 (a booking has one or none), and next to Booking, 1.
+    See [[categorias-de-asociaciones|association categories]].'

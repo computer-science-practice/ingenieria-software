@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asociacion-en-el-dominio
+enunciado:
+  es: ¿Cómo conviene nombrar una asociación, si se le pone nombre?
+  en: How is it best to name an association, if it is given a name?
+opciones:
+- texto:
+    es: Con un número que la identifique en el diagrama
+    en: With a number identifying it in the diagram
+  porque:
+    es: No dice nada.
+    en: It says nothing.
+- texto:
+    es: Con los nombres de las dos clases juntos, sin espacios
+    en: With both class names together, no spaces
+  porque:
+    es: Mejor un verbo.
+    en: A verb is better.
+- texto:
+    es: Con un verbo que forme una frase con las dos clases
+    en: With a verb making a sentence with both classes
+  correcta: true
+  porque:
+    es: '"Socio hace ▸ Reserva".'
+    en: '"Member makes ▸ Booking".'
+- texto:
+    es: Con un nombre obligatorio y escrito en mayúsculas
+    en: With a compulsory name in capitals
+  porque:
+    es: Es opcional.
+    en: It is optional.
+pistas:
+- es: Se lee como una frase.
+  en: It reads like a sentence.
+explicacion:
+  es: El nombre de una [[asociacion-en-el-dominio|asociación]] es opcional; si se pone, mejor un verbo,
+    con un triángulo que indica el sentido de lectura.
+  en: An [[asociacion-en-el-dominio|association]]'s name is optional; if used, a verb is best, with a
+    triangle giving the reading direction.

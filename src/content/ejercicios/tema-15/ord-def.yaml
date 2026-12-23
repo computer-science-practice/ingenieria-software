@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-y-repeticion
+enunciado:
+  es: ¿Verdadero o falso? Ana puede estar inscrita dos veces en el mismo curso, si la asociación entre
+    Socio y Curso no dice nada.
+  en: True or false? Ana can be enrolled twice on the same course, if the Member-Course association says
+    nothing.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué forman, por defecto, los ejemplares asociados?
+  en: What do the associated instances form by default?
+explicacion:
+  es: Por defecto, los ejemplares asociados forman un conjunto, sin orden ni repetidos; para repetidos
+    haría falta {nonunique}. Ver [[orden-y-repeticion|orden y repetición]].
+  en: By default, the associated instances form a set, with no order or repeats; repeats would need {nonunique}.
+    See [[orden-y-repeticion|order and repetition]].

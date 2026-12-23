@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: ¿Qué multiplicidad va? Junto a Polideportivo, en la asociación Polideportivo —— Monitor, si cada
+    monitor trabaja en uno o varios polideportivos.
+  en: Which multiplicity goes there? Next to Sports centre, in Sports centre —— Instructor, if each instructor
+    works at one or several sports centres.
+opciones:
+- texto:
+    es: 0..1
+    en: 0..1
+  porque:
+    es: Uno o ninguno.
+    en: One or none.
+- texto:
+    es: 1..*
+    en: 1..*
+  correcta: true
+  porque:
+    es: Uno o varios.
+    en: One or several.
+- texto:
+    es: '*'
+    en: '*'
+  porque:
+    es: Cualquier número, también ninguno.
+    en: Any number, including none.
+- texto:
+    es: '1'
+    en: '1'
+  porque:
+    es: Exactamente uno.
+    en: Exactly one.
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+explicacion:
+  es: Cada extremo de la asociación lleva su [[multiplicidad-de-una-asociacion|multiplicidad]], que se
+    lee desde el extremo contrario y se escribe siempre en el modelo del dominio.
+  en: Each association end has its [[multiplicidad-de-una-asociacion|multiplicity]], read from the opposite
+    end and always written in the domain model.

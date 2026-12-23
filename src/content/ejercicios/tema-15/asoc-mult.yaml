@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- clase-asociativa-en-el-dominio
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: Socio * —— * Curso con la clase asociativa Inscripcion se reescribe con Inscripcion como clase normal.
+    ¿Qué multiplicidad va junto a Socio?
+  en: Member * —— * Course with the association class Enrolment is rewritten with Enrolment as an ordinary
+    class. Which multiplicity goes next to Member?
+opciones:
+- texto:
+    es: '*: como en la asociación original'
+    en: '*: as in the original association'
+  porque:
+    es: Esa va junto a Inscripcion.
+    en: That goes next to Enrolment.
+- texto:
+    es: '0..1: puede no tener socio'
+    en: '0..1: it may have no member'
+  porque:
+    es: Siempre tiene uno.
+    en: It always has one.
+- texto:
+    es: '1: cada inscripción es de un socio'
+    en: '1: each enrolment is by one member'
+  correcta: true
+  porque:
+    es: Igual junto a Curso.
+    en: Same next to Course.
+- texto:
+    es: '1..*: al menos un socio'
+    en: '1..*: at least one member'
+  porque:
+    es: Solo uno.
+    en: Only one.
+pistas:
+- es: ¿De cuántos socios es una inscripción?
+  en: How many members is one enrolment by?
+explicacion:
+  es: Al pasar una [[clase-asociativa-en-el-dominio|clase asociativa]] a clase normal, junto a las dos
+    clases va 1, y junto a la nueva, las multiplicidades de la asociación original.
+  en: When an [[clase-asociativa-en-el-dominio|association class]] becomes an ordinary class, 1 goes next
+    to both classes and the original association's multiplicities next to the new one.

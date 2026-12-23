@@ -1,0 +1,58 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- composicion-en-el-dominio
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: Un taller hace facturas, cada una con su fecha. Cada factura tiene al menos una línea, con la cantidad;
+    las líneas son partes de la factura y no existen sin ella. Cada línea es de un servicio del catálogo,
+    con su nombre y su precio; un servicio puede salir en muchas líneas o en ninguna, y sigue existiendo
+    aunque se borre una factura. Decide qué es cada palabra, el tipo de cada atributo y une las clases
+    con sus asociaciones, marcando las que sean composiciones. Lo que el sistema no necesita recordar,
+    sobra.
+  en: A garage issues invoices, each with its date. Each invoice has at least one line, with the quantity;
+    lines are parts of the invoice and do not exist without it. Each line is for one service from the
+    catalogue, with its name and price; a service can appear in many lines or none, and goes on existing
+    even if an invoice is deleted. Decide what each word is, each attribute's type and join the classes
+    with their associations, marking those that are compositions. Whatever the system does not need to
+    remember is left out.
+modelo: clases
+palabras:
+  cantidad: cantidad|quantity
+  factura: factura|invoice
+  fecha: fecha|date
+  linea: linea|line
+  nombre: nombre|name
+  precio: precio|price
+  servicio: servicio|service
+  taller: taller|garage
+solucion:
+  entidades:
+    factura:
+    - fecha:Fecha
+    linea:
+    - cantidad:Nat
+    servicio:
+    - nombre:String
+    - precio:Importe
+  relaciones:
+  - factura 1 <>- 1..* linea
+  - servicio 1 - 0..* linea
+tipos:
+  Fecha: Fecha|Date
+  Importe: Importe|Amount
+  Momento: Momento|DateTime
+  Nat: Nat
+  Real: Real
+  String: String
+composicion: true
+pistas:
+- es: ¿Cuál de las dos asociaciones de la línea es de todo y parte?
+  en: Which of the line's two associations is whole and part?
+explicacion:
+  es: 'Las líneas son partes de la factura y no existen sin ella: [[composicion-en-el-dominio|composición]],
+    con el rombo junto a la factura. El servicio es una descripción que existe por sí misma: asociación
+    normal. Ver [[multiplicidad-de-una-asociacion|multiplicidades]].'
+  en: 'The lines are parts of the invoice and do not exist without it: [[composicion-en-el-dominio|composition]],
+    with the diamond next to the invoice. The service is a description existing in itself: an ordinary
+    association. See [[multiplicidad-de-una-asociacion|multiplicities]].'

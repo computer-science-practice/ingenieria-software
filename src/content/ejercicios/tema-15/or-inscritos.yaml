@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- orden-y-repeticion
+enunciado:
+  es: ¿Cómo se marca el extremo de la asociación? Los inscritos en un curso.
+  en: How is the association end marked? Those enrolled on a course.
+opciones:
+- texto:
+    es: '{ordered}'
+    en: '{ordered}'
+  porque:
+    es: El orden importa.
+    en: Order matters.
+- texto:
+    es: Un conjunto, sin nada
+    en: A set, with nothing added
+  correcta: true
+  porque:
+    es: Da igual el orden.
+    en: Order does not matter.
+pistas:
+- es: ¿Importa en qué orden van?
+  en: Does the order they come in matter?
+explicacion:
+  es: Por defecto, los ejemplares asociados forman un conjunto; si el orden importa, se añade {ordered}.
+    Ver [[orden-y-repeticion|orden y repetición]].
+  en: By default, associated instances form a set; if order matters, {ordered} is added. See [[orden-y-repeticion|order
+    and repetition]].

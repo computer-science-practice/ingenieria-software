@@ -1,0 +1,44 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- asociacion-en-el-dominio
+- categorias-de-asociaciones
+enunciado:
+  es: El polideportivo presta raquetas, cada una con su código. De cada préstamo se guarda el día; cada
+    préstamo es de una raqueta y lo pide un socio, del que se guarda el DNI. Una raqueta o un socio pueden
+    tener muchos préstamos, o ninguno. Decide qué es cada palabra y une las clases con sus asociaciones.
+    Lo que el sistema no necesita recordar, sobra.
+  en: The sports centre lends rackets, each with its code. For each loan the day is kept; each loan is
+    of one racket and is requested by one member, whose ID card is kept. A racket or a member can have
+    many loans, or none. Decide what each word is and join the classes with their associations. Whatever
+    the system does not need to remember is left out.
+modelo: clases
+palabras:
+  codigo: codigo|code
+  dia: dia|day
+  dni: dni|idCard
+  polideportivo: polideportivo|sportsCentre
+  prestamo: prestamo|loan
+  raqueta: raqueta|racket
+  socio: socio|member
+solucion:
+  entidades:
+    raqueta:
+    - codigo
+    prestamo:
+    - dia
+    socio:
+    - dni
+  relaciones:
+  - raqueta 1 - 0..* prestamo
+  - socio 1 - 0..* prestamo
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+- es: 'El préstamo es un hecho: ¿quiénes participan en él?'
+  en: 'The loan is an event: who takes part in it?'
+explicacion:
+  es: 'El préstamo es un hecho y se asocia a quienes participan en él: la raqueta y el socio. Ver [[categorias-de-asociaciones|categorías
+    de asociaciones]].'
+  en: 'The loan is an event and is associated with those taking part: the racket and the member. See [[categorias-de-asociaciones|association
+    categories]].'

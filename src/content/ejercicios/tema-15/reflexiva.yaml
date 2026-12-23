@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- asociacion-reflexiva
+- nombre-de-rol
+enunciado:
+  es: Un socio puede haber entrado recomendado por otro socio. ¿Cómo se modela?
+  en: A member may have joined recommended by another member. How is it modelled?
+opciones:
+- texto:
+    es: Socio asociado consigo mismo, sin nombres de rol
+    en: Member associated with itself, with no role names
+  porque:
+    es: No diría quién recomienda a quién.
+    en: It would not say who recommends whom.
+- texto:
+    es: Una clase nueva Padrino, asociada con Socio
+    en: A new Sponsor class, associated with Member
+  porque:
+    es: Un padrino es también un socio.
+    en: A sponsor is also a member.
+- texto:
+    es: Socio asociado consigo mismo, con roles padrino y apadrinados
+    en: Member associated with itself, with roles sponsor and sponsored
+  correcta: true
+  porque:
+    es: Sin roles no se sabría quién recomienda a quién.
+    en: Without roles one could not tell who recommends whom.
+- texto:
+    es: 'Un atributo padrino: Socio en la clase Socio'
+    en: 'An attribute sponsor: Member in the Member class'
+  porque:
+    es: Las clases se relacionan con asociaciones.
+    en: Classes are related with associations.
+pistas:
+- es: ¿Cuántas clases intervienen?
+  en: How many classes take part?
+explicacion:
+  es: Una [[asociacion-reflexiva|asociación reflexiva]] une una clase consigo misma, y necesita [[nombre-de-rol|nombres
+    de rol]] para que se entienda.
+  en: A [[asociacion-reflexiva|reflexive association]] joins a class with itself, and needs [[nombre-de-rol|role
+    names]] to be understood.

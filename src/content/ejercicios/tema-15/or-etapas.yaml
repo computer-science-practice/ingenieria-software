@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- orden-y-repeticion
+enunciado:
+  es: ¿Cómo se marca el extremo de la asociación? Las etapas de una ruta en bici.
+  en: How is the association end marked? The stages of a cycling route.
+opciones:
+- texto:
+    es: Un conjunto, sin nada
+    en: A set, with nothing added
+  porque:
+    es: 'Sin orden ni repetidos: lo que se supone.'
+    en: 'No order or repeats: the default.'
+- texto:
+    es: '{ordered}'
+    en: '{ordered}'
+  correcta: true
+  porque:
+    es: Una va después de otra.
+    en: One comes after another.
+pistas:
+- es: ¿Importa en qué orden van?
+  en: Does the order they come in matter?
+explicacion:
+  es: Por defecto, los ejemplares asociados forman un conjunto; si el orden importa, se añade {ordered}.
+    Ver [[orden-y-repeticion|orden y repetición]].
+  en: By default, associated instances form a set; if order matters, {ordered} is added. See [[orden-y-repeticion|order
+    and repetition]].

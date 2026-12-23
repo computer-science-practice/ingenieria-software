@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- asociacion-o-atributo
+enunciado:
+  es: En UML, ¿qué propiedades da a Socio la asociación Socio 1 —— * Reserva?
+  en: In UML, what property does the association Member 1 —— * Booking give Member?
+opciones:
+- texto:
+    es: dniReserva
+    en: bookingIdCard
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: reservas, con las reservas del socio
+    en: bookings, with the member's bookings
+  correcta: true
+  porque:
+    es: Cada extremo es una propiedad de la otra clase.
+    en: Each end is a property of the other class.
+- texto:
+    es: socio, con el socio de la reserva
+    en: member, with the booking's member
+  porque:
+    es: Esa es de Reserva.
+    en: That is Booking's.
+- texto:
+    es: 'Ninguna: solo los atributos son propiedades'
+    en: 'None: only attributes are properties'
+  porque:
+    es: Los extremos también.
+    en: Ends are too.
+pistas:
+- es: Una clase tiene atributos y extremos de asociación.
+  en: A class has attributes and association ends.
+explicacion:
+  es: En UML, las propiedades de una clase son sus atributos y los extremos de sus asociaciones; aun así,
+    se dibuja la asociación. Ver [[asociacion-o-atributo|asociación o atributo]].
+  en: In UML, a class's properties are its attributes and association ends; even so, the association is
+    drawn. See [[asociacion-o-atributo|association or attribute]].

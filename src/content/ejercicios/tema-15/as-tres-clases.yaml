@@ -1,0 +1,50 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- asociacion-en-el-dominio
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: 'Cada polideportivo, del que interesa el nombre, tiene al menos una pista, con su número, y cada
+    pista está en un polideportivo. Los socios, de los que se guarda el DNI, reservan pistas: cada reserva,
+    con su día, es de un socio y de una pista, y un socio o una pista pueden tener muchas reservas, o
+    ninguna. Decide qué es cada palabra y une las clases con sus asociaciones. Lo que el sistema no necesita
+    recordar, sobra.'
+  en: 'Each sports centre, whose name matters, has at least one court, with its number, and each court
+    is at one sports centre. Members, whose ID card is kept, book courts: each booking, with its day,
+    is by one member and for one court, and a member or a court can have many bookings, or none. Decide
+    what each word is and join the classes with their associations. Whatever the system does not need
+    to remember is left out.'
+modelo: clases
+palabras:
+  dia: dia|day
+  dni: dni|idCard
+  nombre: nombre|name
+  numero: numero|number
+  pista: pista|court
+  polideportivo: polideportivo|sportsCentre
+  reserva: reserva|booking
+  socio: socio|member
+solucion:
+  entidades:
+    polideportivo:
+    - nombre
+    pista:
+    - numero
+    socio:
+    - dni
+    reserva:
+    - dia
+  relaciones:
+  - polideportivo 1 - 1..* pista
+  - socio 1 - 0..* reserva
+  - pista 1 - 0..* reserva
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+- es: 'El socio no se asocia con la pista directamente: lo hace a través de sus reservas.'
+  en: 'The member is not associated with the court directly: it is through their bookings.'
+explicacion:
+  es: 'Tres asociaciones. El socio no va unido a la pista: lo que se recuerda es cada reserva, que es
+    de un socio y de una pista. Ver [[asociacion-en-el-dominio|asociaciones]].'
+  en: 'Three associations. The member is not joined to the court: what is remembered is each booking,
+    which is by a member and for a court. See [[asociacion-en-el-dominio|associations]].'

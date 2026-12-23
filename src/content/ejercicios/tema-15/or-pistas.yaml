@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-y-repeticion
+enunciado:
+  es: ¿Cómo se marca el extremo de la asociación? Las pistas de un polideportivo, aunque estén numeradas.
+  en: How is the association end marked? A sports centre's courts, even though they are numbered.
+opciones:
+- texto:
+    es: Un conjunto, sin nada
+    en: A set, with nothing added
+  correcta: true
+  porque:
+    es: El número es un atributo; la asociación no tiene orden propio.
+    en: The number is an attribute; the association has no order of its own.
+- texto:
+    es: '{ordered}'
+    en: '{ordered}'
+  porque:
+    es: El orden importa.
+    en: Order matters.
+pistas:
+- es: ¿Importa en qué orden van?
+  en: Does the order they come in matter?
+explicacion:
+  es: Por defecto, los ejemplares asociados forman un conjunto; si el orden importa, se añade {ordered}.
+    Ver [[orden-y-repeticion|orden y repetición]].
+  en: By default, associated instances form a set; if order matters, {ordered} is added. See [[orden-y-repeticion|order
+    and repetition]].

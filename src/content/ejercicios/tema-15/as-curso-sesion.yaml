@@ -1,0 +1,43 @@
+tipo: diagrama
+dificultad: media
+conceptos:
+- composicion-en-el-dominio
+enunciado:
+  es: 'Cada curso tiene un nombre y al menos una sesión, de la que interesa el día y la hora. Las sesiones
+    son partes del curso: cada una es de un solo curso y, si el curso se borra, sus sesiones también.
+    Decide qué es cada palabra, el tipo de cada atributo y une las clases con sus asociaciones, marcando
+    las que sean composiciones. Lo que el sistema no necesita recordar, sobra.'
+  en: 'Each course has a name and at least one session, whose day and time matter. Sessions are parts
+    of the course: each belongs to a single course and, if the course is deleted, its sessions are too.
+    Decide what each word is, each attribute''s type and join the classes with their associations, marking
+    those that are compositions. Whatever the system does not need to remember is left out.'
+modelo: clases
+palabras:
+  curso: curso|course
+  dia: dia|day
+  hora: hora|time
+  nombre: nombre|name
+  sesion: sesion|session
+solucion:
+  entidades:
+    curso:
+    - nombre:String
+    sesion:
+    - dia:Fecha
+    - hora:Hora
+  relaciones:
+  - curso 1 <>- 1..* sesion
+tipos:
+  Fecha: Fecha|Date
+  Hora: Hora|Time
+  Momento: Momento|DateTime
+  String: String
+composicion: true
+pistas:
+- es: ¿Pueden existir las sesiones sin su curso?
+  en: Can sessions exist without their course?
+explicacion:
+  es: 'Las sesiones pertenecen a un solo curso y no existen sin él: es una [[composicion-en-el-dominio|composición]],
+    con el rombo negro junto al curso.'
+  en: 'Sessions belong to a single course and do not exist without it: it is a [[composicion-en-el-dominio|composition]],
+    with the black diamond next to the course.'

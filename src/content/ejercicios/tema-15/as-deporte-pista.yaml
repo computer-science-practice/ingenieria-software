@@ -1,0 +1,52 @@
+tipo: diagrama
+dificultad: alta
+conceptos:
+- categorias-de-asociaciones
+- clase-o-atributo
+enunciado:
+  es: Cada pista, con su número, es de un deporte, y cada deporte que se ofrece tiene al menos una pista.
+    De cada deporte interesa el nombre y el precio de la hora. Cada reserva, con su día, es de una pista,
+    y una pista puede tener muchas reservas o ninguna. Decide qué es cada palabra, el tipo de cada atributo
+    y une las clases con sus asociaciones. Lo que el sistema no necesita recordar, sobra.
+  en: Each court, with its number, is for one sport, and each sport offered has at least one court. For
+    each sport the name and the hourly price matter. Each booking, with its day, is for one court, and
+    a court can have many bookings or none. Decide what each word is, each attribute's type and join the
+    classes with their associations. Whatever the system does not need to remember is left out.
+modelo: clases
+palabras:
+  deporte: deporte|sport
+  dia: dia|day
+  nombre: nombre|name
+  numero: numero|number
+  pista: pista|court
+  precioHora: precioHora|hourlyPrice
+  reserva: reserva|booking
+solucion:
+  entidades:
+    deporte:
+    - nombre:String
+    - precioHora:Importe
+    pista:
+    - numero:Nat
+    reserva:
+    - dia:Fecha
+  relaciones:
+  - deporte 1 - 1..* pista
+  - pista 1 - 0..* reserva
+tipos:
+  Fecha: Fecha|Date
+  Importe: Importe|Amount
+  Int: Int
+  Nat: Nat
+  Real: Real
+  String: String
+pistas:
+- es: ¿Es el deporte solo un nombre o tiene datos propios?
+  en: Is the sport just a name, or does it have data of its own?
+explicacion:
+  es: 'Como el deporte tiene datos propios, es una clase, y la pista se asocia con ella: una cosa y su
+    descripción. Ver [[categorias-de-asociaciones|categorías de asociaciones]] y [[clase-o-atributo|clase
+    o atributo]].'
+  en: 'Since the sport has data of its own, it is a class, and the court is associated with it: a thing
+    and its description. See [[categorias-de-asociaciones|association categories]] and [[clase-o-atributo|class
+    or attribute]].'

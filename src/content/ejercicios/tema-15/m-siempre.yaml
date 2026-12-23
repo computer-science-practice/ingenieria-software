@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: ¿Verdadero o falso? En el modelo del dominio se escriben siempre las multiplicidades de los dos
+    extremos, aunque sean 1.
+  en: True or false? In the domain model, both ends' multiplicities are always written, even if they are
+    1.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué supone UML si falta? ¿Queda claro?
+  en: What does UML assume if it is missing? Is it clear?
+explicacion:
+  es: UML supone 1 si un extremo no lleva [[multiplicidad-de-una-asociacion|multiplicidad]], pero en el
+    modelo del dominio se escriben siempre, para que no haya dudas.
+  en: UML assumes 1 if an end has no [[multiplicidad-de-una-asociacion|multiplicity]], but in the domain
+    model they are always written, to avoid doubt.

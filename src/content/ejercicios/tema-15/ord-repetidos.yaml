@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- orden-y-repeticion
+enunciado:
+  es: En la lista de espera de un curso, ordenada, un socio podría apuntarse dos veces. ¿Qué habría que
+    añadir?
+  en: In a course's ordered waiting list, a member could sign up twice. What would have to be added?
+opciones:
+- texto:
+    es: Una multiplicidad 2 junto a Socio
+    en: A multiplicity 2 next to Member
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Una segunda asociación igual
+    en: A second identical association
+  porque:
+    es: Repetiría la relación.
+    en: It would repeat the relationship.
+- texto:
+    es: '{nonunique}, que permite repetidos'
+    en: '{nonunique}, which allows repeats'
+  correcta: true
+  porque:
+    es: '{ordered} solo da el orden.'
+    en: '{ordered} only gives order.'
+- texto:
+    es: 'Nada: {ordered} ya permite repetidos'
+    en: 'Nothing: {ordered} already allows repeats'
+  porque:
+    es: Sin {nonunique}, no hay repetidos.
+    en: Without {nonunique}, there are no repeats.
+pistas:
+- es: ¿Qué dice {ordered}? ¿Y qué permite repetidos?
+  en: What does {ordered} say? And what allows repeats?
+explicacion:
+  es: Por defecto no hay repetidos; {nonunique} los permite, aunque en el análisis casi nunca hace falta.
+    Ver [[orden-y-repeticion|orden y repetición]].
+  en: By default there are no repeats; {nonunique} allows them, though it is rarely needed in analysis.
+    See [[orden-y-repeticion|order and repetition]].

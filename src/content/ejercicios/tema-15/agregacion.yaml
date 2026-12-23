@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- composicion-en-el-dominio
+enunciado:
+  es: ¿Por qué se recomienda no usar la agregación, el rombo blanco?
+  en: Why is it advised not to use aggregation, the white diamond?
+opciones:
+- texto:
+    es: Porque solo vale en las asociaciones de tres clases
+    en: Because it only works in three-class associations
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: No dice más que una asociación normal
+    en: It says no more than an ordinary association
+  correcta: true
+  porque:
+    es: Lo dicen los propios autores de UML.
+    en: UML's own authors say so.
+- texto:
+    es: Porque está prohibida en las últimas versiones de UML
+    en: Because the latest UML versions forbid it
+  porque:
+    es: Existe en UML.
+    en: It exists in UML.
+- texto:
+    es: Porque significa exactamente lo mismo que la composición
+    en: Because it means exactly the same as composition
+  porque:
+    es: La composición sí tiene reglas.
+    en: Composition does have rules.
+pistas:
+- es: ¿Qué añade a una asociación normal?
+  en: What does it add to an ordinary association?
+explicacion:
+  es: La agregación es de todo y parte, pero sin reglas, así que no dice nada que no diga una asociación
+    normal. Ver [[composicion-en-el-dominio|composición]].
+  en: Aggregation is whole and part, but with no rules, so it says nothing an ordinary association does
+    not. See [[composicion-en-el-dominio|composition]].

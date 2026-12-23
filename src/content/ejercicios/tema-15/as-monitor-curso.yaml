@@ -1,0 +1,36 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- multiplicidad-de-una-asociacion
+enunciado:
+  es: De cada monitor se guarda el nombre y de cada curso, el nombre y las plazas. Cada curso lo da un
+    único monitor; un monitor puede dar varios cursos o, si acaba de llegar, ninguno. Decide qué es cada
+    palabra y une las clases con sus asociaciones. Lo que el sistema no necesita recordar, sobra.
+  en: For each instructor the name is kept, and for each course, the name and places. Each course is taught
+    by a single instructor; an instructor may teach several courses or, if just arrived, none. Decide
+    what each word is and join the classes with their associations. Whatever the system does not need
+    to remember is left out.
+modelo: clases
+palabras:
+  curso: curso|course
+  monitor: monitor|instructor
+  nombre: nombre|name
+  plazas: plazas|places
+  titulo: titulo|title
+solucion:
+  entidades:
+    monitor:
+    - nombre
+    curso:
+    - titulo
+    - plazas
+  relaciones:
+  - monitor 1 - 0..* curso
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+explicacion:
+  es: 'Junto a Monitor, 1: cada curso tiene uno. Junto a Curso, *: un monitor puede tener ninguno o muchos.
+    Ver [[multiplicidad-de-una-asociacion|multiplicidad de una asociación]].'
+  en: 'Next to Instructor, 1: each course has one. Next to Course, *: an instructor can have none or many.
+    See [[multiplicidad-de-una-asociacion|association multiplicity]].'

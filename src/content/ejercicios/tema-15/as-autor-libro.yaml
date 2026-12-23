@@ -1,0 +1,37 @@
+tipo: diagrama
+dificultad: baja
+conceptos:
+- multiplicidad-de-una-asociacion
+- asociacion-en-el-dominio
+enunciado:
+  es: El catálogo guarda de cada libro el título y de cada autor, el nombre. Cada libro tiene al menos
+    un autor, y de un autor puede haber muchos libros o ninguno todavía. Decide qué es cada palabra y
+    une las clases con sus asociaciones. Lo que el sistema no necesita recordar, sobra.
+  en: The catalogue keeps for each book the title and for each author, the name. Each book has at least
+    one author, and there may be many books by an author, or none yet. Decide what each word is and join
+    the classes with their associations. Whatever the system does not need to remember is left out.
+modelo: clases
+palabras:
+  autor: autor|author
+  catalogo: catalogo|catalogue
+  libro: libro|book
+  nombre: nombre|name
+  titulo: titulo|title
+solucion:
+  entidades:
+    libro:
+    - titulo
+    autor:
+    - nombre
+  relaciones:
+  - autor 1..* - 0..* libro
+pistas:
+- es: ¿Cuántos ejemplares de esta clase puede tener uno de la otra? Se lee desde el extremo contrario.
+  en: How many instances of this class can one of the other have? It is read from the opposite end.
+- es: ¿Cuántos autores tiene un libro? ¿Y cuántos libros un autor?
+  en: How many authors does a book have? And how many books an author?
+explicacion:
+  es: 'Una asociación de muchos a muchos: 1..* junto a Autor y * junto a Libro. El catálogo es uno solo:
+    sobra. Ver [[multiplicidad-de-una-asociacion|multiplicidad de una asociación]].'
+  en: 'A many-to-many association: 1..* next to Author and * next to Book. The catalogue is only one:
+    it is left out. See [[multiplicidad-de-una-asociacion|association multiplicity]].'

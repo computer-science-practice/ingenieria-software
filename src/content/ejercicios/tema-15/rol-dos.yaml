@@ -1,0 +1,71 @@
+tipo: test
+dificultad: media
+conceptos:
+- nombre-de-rol
+enunciado:
+  es: 'Empleado y Polideportivo tienen dos asociaciones: dónde trabaja cada empleado y quién es el responsable
+    de cada polideportivo. ¿Qué le falta a este diagrama?'
+  en: 'Employee and Sports centre have two associations: where each employee works and who manages each
+    sports centre. What is this diagram missing?'
+figura:
+  diagrama:
+    entidades:
+      empleado:
+        nombre: Empleado|Employee
+        en:
+        - 0
+        - 0
+        atributos:
+        - 'dni: Dni|idCard: IdCard'
+      centro:
+        nombre: Polideportivo|SportsCentre
+        en:
+        - 1
+        - 0
+        atributos:
+        - 'nombre: String|name: String'
+    relaciones:
+    - de: empleado
+      a: centro
+      m:
+      - '*'
+      - '1'
+    - de: empleado
+      a: centro
+      m:
+      - '1'
+      - 0..1
+opciones:
+- texto:
+    es: 'Nada: con las multiplicidades basta'
+    en: 'Nothing: multiplicities are enough'
+  porque:
+    es: No se sabe cuál es cuál.
+    en: One cannot tell which is which.
+- texto:
+    es: Los nombres de rol, para saber qué asociación es cuál
+    en: Role names, to tell which association is which
+  correcta: true
+  porque:
+    es: Con dos asociaciones entre las mismas clases son obligatorios.
+    en: With two associations between the same classes they are compulsory.
+- texto:
+    es: Las flechas de navegabilidad
+    en: Navigability arrows
+  porque:
+    es: No van en el dominio.
+    en: They do not go in the domain.
+- texto:
+    es: Un rombo de composición en una de las dos
+    en: A composition diamond on one of the two
+  porque:
+    es: No son de todo y parte.
+    en: They are not whole and part.
+pistas:
+- es: ¿Se sabe cuál de las dos líneas es la del responsable?
+  en: Can one tell which line is the manager's?
+explicacion:
+  es: Los [[nombre-de-rol|nombres de rol]] son obligatorios cuando hay dos asociaciones entre las mismas
+    clases, como lugarDeTrabajo y responsable.
+  en: '[[nombre-de-rol|Role names]] are compulsory when there are two associations between the same classes,
+    like workplace and manager.'
