@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: Una transición dice "termina la franja [no vino]". ¿Qué es "[no vino]"?
+  en: A transition reads "slot ends [did not come]". What is "[did not come]"?
+opciones:
+- texto:
+    es: El evento
+    en: The event
+  porque:
+    es: El evento es "termina la franja".
+    en: The event is "slot ends".
+- texto:
+    es: El estado siguiente
+    en: The next state
+  porque:
+    es: Ese va en la caja.
+    en: That is in the box.
+- texto:
+    es: Una acción
+    en: An action
+  porque:
+    es: Es una condición.
+    en: It is a condition.
+- texto:
+    es: Una guarda
+    en: A guard
+  correcta: true
+  porque:
+    es: Como en las decisiones.
+    en: As in decisions.
+pistas:
+- es: Va entre corchetes.
+  en: It is in brackets.
+explicacion:
+  es: En un [[diagrama-de-estados|diagrama de estados]], la transición lleva el evento y, si hace falta,
+    una guarda entre corchetes, como en las decisiones del tema 12.
+  en: In a [[diagrama-de-estados|state diagram]], the transition carries the event and, if needed, a guard
+    in brackets, as in topic 12's decisions.

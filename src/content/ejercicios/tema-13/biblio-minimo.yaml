@@ -1,0 +1,93 @@
+tipo: respuesta-corta
+dificultad: media
+conceptos:
+- mapa-navegacional
+enunciado:
+  es: Según el mapa, ¿cuántos eventos del usuario hacen falta como mínimo para ir de "Inicio" a "Reserva
+    hecha"? Escribe el número.
+  en: According to the map, what is the smallest number of user events needed to go from "Home" to "Hold
+    placed"? Write the number.
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      portada:
+        texto: Inicio|Home
+        en:
+        - 1
+        - 1
+      catalogo:
+        texto: Catálogo|Catalogue
+        en:
+        - 0
+        - 2
+      prestamos:
+        texto: Mis préstamos|My loans
+        en:
+        - 2
+        - 2
+      ficha:
+        texto: Ficha del libro|Book page
+        en:
+        - 0
+        - 3
+      hecha:
+        texto: Reserva hecha|Hold placed
+        en:
+        - 0
+        - 4
+      detalle:
+        texto: Detalle|Details
+        en:
+        - 2
+        - 3
+      renovado:
+        texto: Préstamo renovado|Loan renewed
+        en:
+        - 2
+        - 4
+    flujos:
+    - - inicio
+      - portada
+    - de: portada
+      a: catalogo
+      evento: buscar(título)|search(title)
+    - de: portada
+      a: prestamos
+      evento: verPrestamos()|seeLoans()
+    - de: catalogo
+      a: ficha
+      evento: elegirLibro(libro)|chooseBook(book)
+    - de: ficha
+      a: catalogo
+      evento: volver()|goBack()
+      por: izquierda
+    - de: ficha
+      a: hecha
+      evento: reservar()|placeHold()
+    - de: prestamos
+      a: detalle
+      evento: elegirPrestamo(p)|chooseLoan(l)
+    - de: detalle
+      a: renovado
+      evento: renovar()|renew()
+respuestas:
+  es:
+  - '3'
+  - tres
+  en:
+  - '3'
+  - three
+pistas:
+- es: Cuenta las flechas del camino más corto.
+  en: Count the arrows on the shortest path.
+explicacion:
+  es: 'Buscar, elegir el libro y reservar: tres eventos. El [[mapa-navegacional|mapa navegacional]] sirve
+    para comprobar que nada importante queda a demasiados pasos.'
+  en: 'Search, choose the book and place the hold: three events. The [[mapa-navegacional|navigation map]]
+    is used to check that nothing important is too many steps away.'

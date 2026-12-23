@@ -1,0 +1,98 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: Un ejemplar disponible se presta, se devuelve dañado y se arregla. Según el diagrama, ¿en qué estado
+    queda?
+  en: An available copy is lent, returned damaged and fixed. According to the diagram, what state is it
+    in?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      disponible:
+        texto: Disponible|Available
+        en:
+        - 0
+        - 1
+      prestado:
+        texto: Prestado|On loan
+        en:
+        - 1
+        - 1
+      reparacion:
+        texto: En reparación|Being repaired
+        en:
+        - 1
+        - 2
+      baja:
+        texto: Dado de baja|Withdrawn
+        en:
+        - 1
+        - 3
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 4
+    flujos:
+    - - inicio
+      - disponible
+    - de: disponible
+      a: prestado
+      evento: prestar|lend
+    - de: prestado
+      a: disponible
+      evento: devolver [sin daños]|return [undamaged]
+    - de: prestado
+      a: reparacion
+      evento: devolver [dañado]|return [damaged]
+    - de: reparacion
+      a: disponible
+      evento: arreglar|fix
+      por: izquierda
+    - de: reparacion
+      a: baja
+      evento: no tiene arreglo|beyond repair
+    - - baja
+      - fin
+opciones:
+- texto:
+    es: Prestado
+    en: On loan
+  porque:
+    es: Por ahí ha pasado, o no se llega.
+    en: It passed through it, or does not reach it.
+- texto:
+    es: Dado de baja
+    en: Withdrawn
+  porque:
+    es: Por ahí ha pasado, o no se llega.
+    en: It passed through it, or does not reach it.
+- texto:
+    es: Disponible
+    en: Available
+  correcta: true
+  porque:
+    es: '"arreglar" vuelve a él.'
+    en: '"fix" goes back to it.'
+- texto:
+    es: En reparación
+    en: Being repaired
+  porque:
+    es: Por ahí ha pasado, o no se llega.
+    en: It passed through it, or does not reach it.
+pistas:
+- es: Sigue los eventos uno a uno desde "Disponible".
+  en: Follow the events one by one from "Available".
+explicacion:
+  es: En un [[diagrama-de-estados|diagrama de estados]], cada evento lleva por su transición al estado
+    siguiente; la guarda entre corchetes decide entre las dos "devolver".
+  en: In a [[diagrama-de-estados|state diagram]], each event leads through its transition to the next
+    state; the guard in brackets decides between the two "return" ones.

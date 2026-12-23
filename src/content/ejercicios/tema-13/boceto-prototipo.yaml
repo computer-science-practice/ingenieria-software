@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- boceto-de-pantalla
+- prototipo
+enunciado:
+  es: ¿Qué tipo de prototipo es un boceto de pantalla?
+  en: What kind of prototype is a screen sketch?
+opciones:
+- texto:
+    es: Uno barato, rápido y fácil de tirar
+    en: A cheap, quick one, easy to throw away
+  correcta: true
+  porque:
+    es: Por eso se dibuja a mano.
+    en: That is why it is hand-drawn.
+- texto:
+    es: Uno que necesita al equipo de programación
+    en: One that needs the programming team
+  porque:
+    es: Cualquiera puede dibujarlo.
+    en: Anyone can draw it.
+- texto:
+    es: No es ningún tipo de prototipo
+    en: It is no kind of prototype
+  porque:
+    es: Sí lo es.
+    en: It is one.
+- texto:
+    es: Uno que se convierte en el programa final
+    en: One that becomes the final program
+  porque:
+    es: Es un dibujo para tirar.
+    en: It is a drawing to throw away.
+pistas:
+- es: Papel y lápiz.
+  en: Paper and pencil.
+explicacion:
+  es: 'Los [[boceto-de-pantalla|bocetos]] son una forma de los [[prototipo|prototipos]]: baratos, rápidos
+    y fáciles de tirar.'
+  en: '[[boceto-de-pantalla|Sketches]] are a form of [[prototipo|prototype]]: cheap, quick and easy to
+    throw away.'

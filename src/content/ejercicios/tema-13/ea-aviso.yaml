@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: '"Enviar el aviso", ¿es más bien un estado o una acción?'
+  en: '"Send the notice": is it rather a state or an action?'
+opciones:
+- texto:
+    es: Un estado
+    en: A state
+  porque:
+    es: Un estado es una situación en la que algo está.
+    en: A state is a situation something is in.
+- texto:
+    es: Una acción
+    en: An action
+  correcta: true
+  porque:
+    es: Se hace y termina.
+    en: It is done and ends.
+pistas:
+- es: ¿Algo se hace o algo está?
+  en: Is something done or is something so?
+explicacion:
+  es: En un [[diagrama-de-estados|diagrama de estados]], cada caja es una situación en la que algo está,
+    y se sale de ella cuando ocurre un evento; en uno de actividades, cada caja es algo que se hace.
+  en: In a [[diagrama-de-estados|state diagram]], each box is a situation something is in, left when an
+    event occurs; in an activity diagram, each box is something done.

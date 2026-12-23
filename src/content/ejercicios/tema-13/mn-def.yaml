@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mapa-navegacional
+enunciado:
+  es: En un mapa navegacional, ¿qué es cada estado?
+  en: In a navigation map, what is each state?
+opciones:
+- texto:
+    es: Un actor
+    en: An actor
+  porque:
+    es: Son pantallas.
+    en: They are screens.
+- texto:
+    es: Una pantalla
+    en: A screen
+  correcta: true
+  porque:
+    es: Y cada transición, un evento del usuario.
+    en: And each transition, a user event.
+- texto:
+    es: Una acción del sistema
+    en: A system action
+  porque:
+    es: Son pantallas.
+    en: They are screens.
+- texto:
+    es: Un caso de uso
+    en: A use case
+  porque:
+    es: Son pantallas.
+    en: They are screens.
+pistas:
+- es: Por dónde se navega.
+  en: What one navigates through.
+explicacion:
+  es: Un [[mapa-navegacional|mapa navegacional]] es un diagrama de estados simplificado en el que cada
+    estado es una pantalla y cada transición, un evento del usuario.
+  en: A [[mapa-navegacional|navigation map]] is a simplified state diagram where each state is a screen
+    and each transition a user event.

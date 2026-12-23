@@ -1,0 +1,108 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: Según el diagrama, ¿qué eventos llevan un pedido de "Pendiente de pago" a "Entregado"?
+  en: According to the diagram, which events take an order from "Awaiting payment" to "Delivered"?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pendiente:
+        texto: Pendiente de pago|Awaiting payment
+        en:
+        - 0
+        - 1
+      pagado:
+        texto: Pagado|Paid
+        en:
+        - 0
+        - 2
+      enviado:
+        texto: Enviado|Shipped
+        en:
+        - 0
+        - 3
+      entregado:
+        texto: Entregado|Delivered
+        en:
+        - 0
+        - 4
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 5
+      cancelado:
+        texto: Cancelado|Cancelled
+        en:
+        - 1
+        - 1
+      finc:
+        tipo: fin
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: inicio
+      a: pendiente
+      evento: hacer el pedido|place the order
+    - de: pendiente
+      a: pagado
+      evento: pagar|pay
+    - de: pagado
+      a: enviado
+      evento: enviar|ship
+    - de: enviado
+      a: entregado
+      evento: entregar|deliver
+    - - entregado
+      - fin
+    - de: pendiente
+      a: cancelado
+      evento: cancelar|cancel
+    - de: pagado
+      a: cancelado
+      evento: cancelar|cancel
+    - - cancelado
+      - finc
+opciones:
+- texto:
+    es: pagar, enviar
+    en: pay, ship
+  porque:
+    es: Se queda en "Enviado".
+    en: It stays in "Shipped".
+- texto:
+    es: pagar, entregar
+    en: pay, deliver
+  porque:
+    es: De "Pagado" no sale "entregar".
+    en: '"deliver" does not leave "Paid".'
+- texto:
+    es: enviar, pagar, entregar
+    en: ship, pay, deliver
+  porque:
+    es: De "Pendiente de pago" no sale "enviar".
+    en: '"ship" does not leave "Awaiting payment".'
+- texto:
+    es: pagar, enviar, entregar
+    en: pay, ship, deliver
+  correcta: true
+  porque:
+    es: Cada uno sale del estado en que está.
+    en: Each one leaves the state it is in.
+pistas:
+- es: Sigue las flechas desde "Pendiente de pago".
+  en: Follow the arrows from "Awaiting payment".
+explicacion:
+  es: En un [[diagrama-de-estados|diagrama de estados]], cada evento solo hace algo si sale una transición
+    suya del estado en que se está.
+  en: In a [[diagrama-de-estados|state diagram]], each event only does something if one of its transitions
+    leaves the current state.

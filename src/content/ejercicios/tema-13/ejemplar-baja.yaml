@@ -1,0 +1,86 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Verdadero o falso? Según el diagrama, un ejemplar prestado puede darse de baja sin pasar por "En
+    reparación".
+  en: True or false? According to the diagram, a copy on loan can be withdrawn without going through "Being
+    repaired".
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      disponible:
+        texto: Disponible|Available
+        en:
+        - 0
+        - 1
+      prestado:
+        texto: Prestado|On loan
+        en:
+        - 1
+        - 1
+      reparacion:
+        texto: En reparación|Being repaired
+        en:
+        - 1
+        - 2
+      baja:
+        texto: Dado de baja|Withdrawn
+        en:
+        - 1
+        - 3
+      fin:
+        tipo: fin
+        en:
+        - 1
+        - 4
+    flujos:
+    - - inicio
+      - disponible
+    - de: disponible
+      a: prestado
+      evento: prestar|lend
+    - de: prestado
+      a: disponible
+      evento: devolver [sin daños]|return [undamaged]
+    - de: prestado
+      a: reparacion
+      evento: devolver [dañado]|return [damaged]
+    - de: reparacion
+      a: disponible
+      evento: arreglar|fix
+      por: izquierda
+    - de: reparacion
+      a: baja
+      evento: no tiene arreglo|beyond repair
+    - - baja
+      - fin
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué flechas llegan a "Dado de baja"?
+  en: Which arrows reach "Withdrawn"?
+explicacion:
+  es: Solo se llega a "Dado de baja" desde "En reparación", con "no tiene arreglo". Un [[diagrama-de-estados|diagrama
+    de estados]] dice todos los caminos posibles.
+  en: '"Withdrawn" is reached only from "Being repaired", with "beyond repair". A [[diagrama-de-estados|state
+    diagram]] shows all possible paths.'

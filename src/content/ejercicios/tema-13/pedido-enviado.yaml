@@ -1,0 +1,96 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Verdadero o falso? Según el diagrama, un pedido ya enviado se puede cancelar.
+  en: True or false? According to the diagram, an order already shipped can be cancelled.
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pendiente:
+        texto: Pendiente de pago|Awaiting payment
+        en:
+        - 0
+        - 1
+      pagado:
+        texto: Pagado|Paid
+        en:
+        - 0
+        - 2
+      enviado:
+        texto: Enviado|Shipped
+        en:
+        - 0
+        - 3
+      entregado:
+        texto: Entregado|Delivered
+        en:
+        - 0
+        - 4
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 5
+      cancelado:
+        texto: Cancelado|Cancelled
+        en:
+        - 1
+        - 1
+      finc:
+        tipo: fin
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: inicio
+      a: pendiente
+      evento: hacer el pedido|place the order
+    - de: pendiente
+      a: pagado
+      evento: pagar|pay
+    - de: pagado
+      a: enviado
+      evento: enviar|ship
+    - de: enviado
+      a: entregado
+      evento: entregar|deliver
+    - - entregado
+      - fin
+    - de: pendiente
+      a: cancelado
+      evento: cancelar|cancel
+    - de: pagado
+      a: cancelado
+      evento: cancelar|cancel
+    - - cancelado
+      - finc
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué flechas salen de "Enviado"?
+  en: Which arrows leave "Shipped"?
+explicacion:
+  es: De "Enviado" solo sale "entregar". En un [[diagrama-de-estados|diagrama de estados]], se sale de
+    un estado solo por sus transiciones.
+  en: Only "deliver" leaves "Shipped". In a [[diagrama-de-estados|state diagram]], a state is left only
+    through its transitions.

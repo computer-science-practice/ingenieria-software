@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- operacion-del-sistema
+enunciado:
+  es: ¿Qué paso de un caso de uso es candidato a operación del sistema?
+  en: Which use case step is a candidate system operation?
+opciones:
+- texto:
+    es: El cliente da la dirección
+    en: The customer gives the address
+  correcta: true
+  porque:
+    es: El actor da algo al sistema.
+    en: The actor gives the system something.
+- texto:
+    es: El sistema muestra el resumen
+    en: The system shows the summary
+  porque:
+    es: Es la respuesta del sistema.
+    en: It is the system's response.
+- texto:
+    es: El repartidor llega a la casa del cliente
+    en: The courier arrives at the customer's house
+  porque:
+    es: No pasa por el sistema.
+    en: It does not go through the system.
+- texto:
+    es: El sistema calcula el precio
+    en: The system calculates the price
+  porque:
+    es: Es algo que hace el sistema.
+    en: It is something the system does.
+pistas:
+- es: ¿Quién da o pide algo a quién?
+  en: Who gives or asks for what?
+explicacion:
+  es: Cada paso en que el actor da algo al sistema o le pide algo es candidato a [[operacion-del-sistema|operación
+    del sistema]].
+  en: Each step where the actor gives the system something or asks it for something is a candidate [[operacion-del-sistema|system
+    operation]].

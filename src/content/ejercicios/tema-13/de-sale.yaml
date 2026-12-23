@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Cuándo sale algo de un estado?
+  en: When does something leave a state?
+opciones:
+- texto:
+    es: Siempre al cabo de un tiempo fijo, igual para todos
+    en: Always after a fixed time, the same for all
+  porque:
+    es: Depende del evento.
+    en: It depends on the event.
+- texto:
+    es: Cuando ocurre el evento de una transición
+    en: When a transition's event occurs
+  correcta: true
+  porque:
+    es: Puede estar ahí mucho tiempo.
+    en: It can stay there a long time.
+- texto:
+    es: Cuando termina lo que se hace dentro
+    en: When what is done inside ends
+  porque:
+    es: Eso es una acción.
+    en: That is an action.
+- texto:
+    es: 'Nunca: todos los estados son finales'
+    en: 'Never: all states are final'
+  porque:
+    es: Solo los finales lo son.
+    en: Only final ones are.
+pistas:
+- es: Una reserva puede estar confirmada una semana.
+  en: A booking can stay confirmed for a week.
+explicacion:
+  es: En un [[diagrama-de-estados|diagrama de estados]], se sale de un estado solo cuando ocurre un evento.
+  en: In a [[diagrama-de-estados|state diagram]], a state is left only when an event occurs.

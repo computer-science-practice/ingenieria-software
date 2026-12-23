@@ -1,0 +1,110 @@
+tipo: test
+dificultad: media
+conceptos:
+- mapa-navegacional
+enunciado:
+  es: Según el mapa, ¿qué dato da el usuario al pasar de "Catálogo" a "Ficha del libro"?
+  en: According to the map, what data does the user give when going from "Catalogue" to "Book page"?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      portada:
+        texto: Inicio|Home
+        en:
+        - 1
+        - 1
+      catalogo:
+        texto: Catálogo|Catalogue
+        en:
+        - 0
+        - 2
+      prestamos:
+        texto: Mis préstamos|My loans
+        en:
+        - 2
+        - 2
+      ficha:
+        texto: Ficha del libro|Book page
+        en:
+        - 0
+        - 3
+      hecha:
+        texto: Reserva hecha|Hold placed
+        en:
+        - 0
+        - 4
+      detalle:
+        texto: Detalle|Details
+        en:
+        - 2
+        - 3
+      renovado:
+        texto: Préstamo renovado|Loan renewed
+        en:
+        - 2
+        - 4
+    flujos:
+    - - inicio
+      - portada
+    - de: portada
+      a: catalogo
+      evento: buscar(título)|search(title)
+    - de: portada
+      a: prestamos
+      evento: verPrestamos()|seeLoans()
+    - de: catalogo
+      a: ficha
+      evento: elegirLibro(libro)|chooseBook(book)
+    - de: ficha
+      a: catalogo
+      evento: volver()|goBack()
+      por: izquierda
+    - de: ficha
+      a: hecha
+      evento: reservar()|placeHold()
+    - de: prestamos
+      a: detalle
+      evento: elegirPrestamo(p)|chooseLoan(l)
+    - de: detalle
+      a: renovado
+      evento: renovar()|renew()
+opciones:
+- texto:
+    es: El título que busca
+    en: The title they search for
+  porque:
+    es: Eso se da al salir de "Inicio".
+    en: That is given when leaving "Home".
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: El evento lleva un dato.
+    en: The event carries data.
+- texto:
+    es: El préstamo que renueva
+    en: The loan they renew
+  porque:
+    es: Es de otra rama del mapa.
+    en: It is from another branch of the map.
+- texto:
+    es: El libro que elige
+    en: The book they choose
+  correcta: true
+  porque:
+    es: Va entre paréntesis en el evento.
+    en: It is in brackets in the event.
+pistas:
+- es: Mira el evento de esa flecha.
+  en: Look at that arrow's event.
+explicacion:
+  es: En el [[mapa-navegacional|mapa navegacional]], cada transición lleva el evento del usuario con los
+    datos que aporta, entre paréntesis.
+  en: In the [[mapa-navegacional|navigation map]], each transition carries the user event with the data
+    it provides, in brackets.

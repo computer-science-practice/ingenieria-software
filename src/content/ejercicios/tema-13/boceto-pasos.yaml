@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- boceto-de-pantalla
+enunciado:
+  es: Un boceto de "Huecos libres" muestra las horas, pero no cómo seguir tras elegir una. ¿Qué le falta?
+  en: A "Free slots" sketch shows the times but not how to go on after choosing one. What is it missing?
+opciones:
+- texto:
+    es: 'Nada: el boceto solo muestra datos'
+    en: 'Nothing: a sketch only shows data'
+  porque:
+    es: También acciones y pasos.
+    en: Also actions and steps.
+- texto:
+    es: Las acciones y los pasos del caso de uso
+    en: The use case's actions and steps
+  correcta: true
+  porque:
+    es: Son parte del boceto.
+    en: They are part of the sketch.
+- texto:
+    es: El tipo de letra
+    en: The font
+  porque:
+    es: No le importa.
+    en: It does not matter.
+- texto:
+    es: Los colores de cada hora
+    en: The colour of each time
+  porque:
+    es: No le importan.
+    en: They do not matter.
+pistas:
+- es: Las cuatro cosas de un boceto.
+  en: The four things of a sketch.
+explicacion:
+  es: Un [[boceto-de-pantalla|boceto]] dice qué información hay, cómo se distribuye, qué acciones permite
+    y qué pasos se siguen para completar el caso de uso.
+  en: A [[boceto-de-pantalla|sketch]] says what information there is, how it is laid out, what actions
+    it allows and what steps complete the use case.

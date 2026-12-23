@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caso-de-uso-esencial-y-concreto
+enunciado:
+  es: ¿Este paso es de un caso de uso esencial o concreto? "El cliente pulsa el botón "Añadir a la cesta"."
+  en: Is this step from an essential or a concrete use case? "The customer clicks the "Add to basket"
+    button."
+opciones:
+- texto:
+    es: Concreto
+    en: Concrete
+  correcta: true
+  porque:
+    es: Habla de un botón.
+    en: It talks about a button.
+- texto:
+    es: Esencial
+    en: Essential
+  porque:
+    es: Uno esencial no dice nada de la interfaz.
+    en: An essential one says nothing about the interface.
+pistas:
+- es: ¿Dice si se pulsa, se escribe o se habla?
+  en: Does it say whether one clicks, types or speaks?
+explicacion:
+  es: Un [[caso-de-uso-esencial-y-concreto|caso de uso esencial]] no dice nada de la tecnología ni de
+    la interfaz; su versión concreta sí la tiene en cuenta.
+  en: An [[caso-de-uso-esencial-y-concreto|essential use case]] says nothing about technology or the interface;
+    its concrete version does take it into account.

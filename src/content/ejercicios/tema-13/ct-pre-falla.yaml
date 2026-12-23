@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: ¿Qué pasa si no se cumple una precondición de un contrato?
+  en: What happens if a contract precondition is not met?
+opciones:
+- texto:
+    es: El sistema rechaza la operación y no cambia nada
+    en: The system rejects the operation and changes nothing
+  correcta: true
+  porque:
+    es: Así se protege.
+    en: That protects it.
+- texto:
+    es: La operación se hace igual
+    en: The operation is done anyway
+  porque:
+    es: Se rechaza.
+    en: It is rejected.
+- texto:
+    es: El sistema se detiene
+    en: The system stops
+  porque:
+    es: Solo rechaza esa operación.
+    en: It only rejects that operation.
+- texto:
+    es: Se cumple solo la mitad de la postcondición
+    en: Only half the postcondition holds
+  porque:
+    es: No cambia nada.
+    en: Nothing changes.
+pistas:
+- es: ¿Quién debe cumplir la precondición?
+  en: Who must meet the precondition?
+explicacion:
+  es: Las precondiciones de un [[contrato-de-una-operacion|contrato]] las debe cumplir quien pide la operación;
+    si no se cumplen, el sistema la rechaza y no cambia nada.
+  en: A [[contrato-de-una-operacion|contract]]'s preconditions must be met by the requester; if not, the
+    system rejects it and changes nothing.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: 'Contrato de apuntarseAUnCurso(curso). Pre: el curso existe. Post: el socio está apuntado al curso.
+    ¿Qué precondición falta?'
+  en: 'Contract of enrolInCourse(course). Pre: the course exists. Post: the member is enrolled in the
+    course. Which precondition is missing?'
+opciones:
+- texto:
+    es: Que el socio esté apuntado al curso
+    en: That the member is enrolled in the course
+  porque:
+    es: Es la postcondición.
+    en: That is the postcondition.
+- texto:
+    es: Que quede alguna plaza y no esté ya apuntado
+    en: That a place is left and they are not already enrolled
+  correcta: true
+  porque:
+    es: Si no, no se puede cumplir la post.
+    en: Otherwise the post cannot hold.
+- texto:
+    es: 'Ninguna: está completo'
+    en: 'None: it is complete'
+  porque:
+    es: ¿Y si está lleno?
+    en: What if it is full?
+- texto:
+    es: Que el sistema guarde la inscripción
+    en: That the system stores the enrolment
+  porque:
+    es: Es un paso, no una condición.
+    en: It is a step, not a condition.
+pistas:
+- es: ¿Y si el curso está lleno?
+  en: What if the course is full?
+explicacion:
+  es: 'Las precondiciones de un [[contrato-de-una-operacion|contrato]] son lo que debe cumplirse para
+    poder garantizar la postcondición: aquí, que haya plaza y que no esté ya apuntado.'
+  en: 'A [[contrato-de-una-operacion|contract]]''s preconditions are what must hold to guarantee the postcondition:
+    here, a free place and not being enrolled already.'

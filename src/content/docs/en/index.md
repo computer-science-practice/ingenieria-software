@@ -54,7 +54,7 @@ order.
 
 11. [Use case diagrams](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. [Activity diagrams](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
-13. [Modelling the interface: screens, navigation and contracts](temario/tema-13/) · [summary](resumen/tema-13/)
+13. [Modelling the interface: screens, navigation and contracts](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/) · [exam](ejercicios/tema-13/examen/)
 
 ### Domain model
 

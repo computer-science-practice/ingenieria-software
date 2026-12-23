@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mapa-navegacional
+- contrato-de-una-operacion
+enunciado:
+  es: ¿Qué no dice un mapa navegacional?
+  en: What does a navigation map not say?
+opciones:
+- texto:
+    es: Qué hace exactamente el sistema en cada paso
+    en: What exactly the system does at each step
+  correcta: true
+  porque:
+    es: Para eso están los contratos.
+    en: That is what contracts are for.
+- texto:
+    es: Qué se puede hacer en cada pantalla
+    en: What can be done on each screen
+  porque:
+    es: Lo dicen sus flechas.
+    en: Its arrows say it.
+- texto:
+    es: Adónde lleva cada evento
+    en: Where each event leads
+  porque:
+    es: Lo dicen las flechas.
+    en: The arrows say it.
+- texto:
+    es: Qué datos da el usuario
+    en: What data the user gives
+  porque:
+    es: Van en los eventos.
+    en: They are in the events.
+pistas:
+- es: ¿Qué cambia dentro del sistema?
+  en: What changes inside the system?
+explicacion:
+  es: El [[mapa-navegacional|mapa]] dice qué se ve y cómo se navega; lo que hace el sistema en cada operación
+    lo dice su [[contrato-de-una-operacion|contrato]].
+  en: The [[mapa-navegacional|map]] says what is seen and how one navigates; what the system does in each
+    operation is said by its [[contrato-de-una-operacion|contract]].

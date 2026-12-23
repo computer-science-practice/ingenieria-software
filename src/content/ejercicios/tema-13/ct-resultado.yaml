@@ -1,0 +1,35 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: En el contrato de renovarPrestamo, ¿qué es esta línea? "El resultado es la nueva fecha de devolución."
+  en: In the renewLoan contract, what is this line? "The result is the new return date."
+opciones:
+- texto:
+    es: Una precondición
+    en: A precondition
+  porque:
+    es: Una precondición es lo que debe cumplir quien la pide.
+    en: A precondition is what the requester must meet.
+- texto:
+    es: La firma
+    en: The signature
+  porque:
+    es: La firma da el nombre, los datos y lo que devuelve.
+    en: The signature gives the name, data and result.
+- texto:
+    es: Una postcondición
+    en: A postcondition
+  correcta: true
+  porque:
+    es: Dice qué es cierto al terminar.
+    en: It says what is true at the end.
+pistas:
+- es: ¿Antes, después o el nombre?
+  en: Before, after or the name?
+explicacion:
+  es: Un [[contrato-de-una-operacion|contrato]] tiene la firma (nombre, datos y resultado), las precondiciones
+    (lo que debe cumplir quien la pide) y las postcondiciones (lo que será cierto después).
+  en: A [[contrato-de-una-operacion|contract]] has the signature (name, data and result), the preconditions
+    (what the requester must meet) and the postconditions (what will be true afterwards).

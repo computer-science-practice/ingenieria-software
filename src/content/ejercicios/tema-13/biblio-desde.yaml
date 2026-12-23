@@ -1,0 +1,123 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mapa-navegacional
+enunciado:
+  es: Según el mapa, ¿a qué pantallas se puede ir directamente desde "Ficha del libro"?
+  en: According to the map, which screens can be reached directly from "Book page"?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 1
+        - 0
+      portada:
+        texto: Inicio|Home
+        en:
+        - 1
+        - 1
+      catalogo:
+        texto: Catálogo|Catalogue
+        en:
+        - 0
+        - 2
+      prestamos:
+        texto: Mis préstamos|My loans
+        en:
+        - 2
+        - 2
+      ficha:
+        texto: Ficha del libro|Book page
+        en:
+        - 0
+        - 3
+      hecha:
+        texto: Reserva hecha|Hold placed
+        en:
+        - 0
+        - 4
+      detalle:
+        texto: Detalle|Details
+        en:
+        - 2
+        - 3
+      renovado:
+        texto: Préstamo renovado|Loan renewed
+        en:
+        - 2
+        - 4
+    flujos:
+    - - inicio
+      - portada
+    - de: portada
+      a: catalogo
+      evento: buscar(título)|search(title)
+    - de: portada
+      a: prestamos
+      evento: verPrestamos()|seeLoans()
+    - de: catalogo
+      a: ficha
+      evento: elegirLibro(libro)|chooseBook(book)
+    - de: ficha
+      a: catalogo
+      evento: volver()|goBack()
+      por: izquierda
+    - de: ficha
+      a: hecha
+      evento: reservar()|placeHold()
+    - de: prestamos
+      a: detalle
+      evento: elegirPrestamo(p)|chooseLoan(l)
+    - de: detalle
+      a: renovado
+      evento: renovar()|renew()
+opciones:
+- texto:
+    es: Inicio
+    en: Home
+  porque:
+    es: No se llega desde ahí.
+    en: It cannot be reached from there.
+- texto:
+    es: Mis préstamos
+    en: My loans
+  porque:
+    es: No se llega desde ahí.
+    en: It cannot be reached from there.
+- texto:
+    es: Reserva hecha
+    en: Hold placed
+  correcta: true
+  porque:
+    es: Una transición lleva de una a otra.
+    en: A transition leads from one to the other.
+- texto:
+    es: Préstamo renovado
+    en: Loan renewed
+  porque:
+    es: No se llega desde ahí.
+    en: It cannot be reached from there.
+- texto:
+    es: Catálogo
+    en: Catalogue
+  correcta: true
+  porque:
+    es: Una transición lleva de una a otra.
+    en: A transition leads from one to the other.
+- texto:
+    es: Detalle
+    en: Details
+  porque:
+    es: No se llega desde ahí.
+    en: It cannot be reached from there.
+pistas:
+- es: Mira las flechas que salen de esa pantalla.
+  en: Look at the arrows leaving that screen.
+explicacion:
+  es: En un [[mapa-navegacional|mapa navegacional]], cada transición es un evento del usuario que lleva
+    de una pantalla a otra.
+  en: In a [[mapa-navegacional|navigation map]], each transition is a user event leading from one screen
+    to another.

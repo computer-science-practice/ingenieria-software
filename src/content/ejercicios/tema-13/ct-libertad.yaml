@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: ¿Por qué una postcondición dice cómo queda todo y no los pasos?
+  en: Why does a postcondition say how things end up rather than the steps?
+opciones:
+- texto:
+    es: Porque los pasos son secretos
+    en: Because the steps are secret
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: Porque así es más corta
+    en: Because it is shorter that way
+  porque:
+    es: No siempre lo es.
+    en: It is not always.
+- texto:
+    es: Porque los pasos van en la precondición
+    en: Because the steps go in the precondition
+  porque:
+    es: La precondición es lo de antes.
+    en: The precondition is what holds before.
+- texto:
+    es: Para dejar libertad al diseño
+    en: To leave the design free
+  correcta: true
+  porque:
+    es: El cómo se decide después.
+    en: The how is decided later.
+pistas:
+- es: ¿Quién decide cómo se hace?
+  en: Who decides how it is done?
+explicacion:
+  es: 'La postcondición de un [[contrato-de-una-operacion|contrato]] dice cómo queda todo, no los pasos:
+    así deja libertad al diseño.'
+  en: 'A [[contrato-de-una-operacion|contract]]''s postcondition says how things end up, not the steps:
+    that leaves the design free.'

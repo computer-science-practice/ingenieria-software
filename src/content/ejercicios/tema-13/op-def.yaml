@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operacion-del-sistema
+enunciado:
+  es: ¿Qué es una operación del sistema?
+  en: What is a system operation?
+opciones:
+- texto:
+    es: Una de las pantallas de la aplicación
+    en: One of the application's screens
+  porque:
+    es: Las pantallas son los estados del mapa.
+    en: Screens are the map's states.
+- texto:
+    es: Un método de una clase del programa
+    en: A method of a program class
+  porque:
+    es: Es de diseño, no de análisis.
+    en: That is design, not analysis.
+- texto:
+    es: Una petición del actor al sistema, con sus datos
+    en: A request from the actor to the system, with its data
+  correcta: true
+  porque:
+    es: El sistema, como una caja negra.
+    en: The system as a black box.
+- texto:
+    es: Un paso que el sistema hace por dentro
+    en: A step the system does inside
+  porque:
+    es: El sistema se ve como caja negra.
+    en: The system is seen as a black box.
+pistas:
+- es: buscarFranjas(centro, deporte, día)
+  en: searchSlots(centre, sport, day)
+explicacion:
+  es: Una [[operacion-del-sistema|operación del sistema]] es una petición que el actor hace al sistema,
+    visto como una caja negra, con los datos que aporta.
+  en: A [[operacion-del-sistema|system operation]] is a request the actor makes to the system, seen as
+    a black box, with the data it provides.

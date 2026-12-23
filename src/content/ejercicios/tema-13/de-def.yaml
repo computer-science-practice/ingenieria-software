@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Qué muestra un diagrama de estados?
+  en: What does a state diagram show?
+opciones:
+- texto:
+    es: Qué casos de uso tiene el sistema
+    en: What use cases the system has
+  porque:
+    es: Eso es el de casos de uso.
+    en: That is the use case diagram.
+- texto:
+    es: Qué clases hay en el dominio y sus datos
+    en: What classes the domain has and their data
+  porque:
+    es: Eso es el de clases.
+    en: That is the class diagram.
+- texto:
+    es: Los estados de algo y cómo cambia de uno a otro
+    en: The states of something and how it changes
+  correcta: true
+  porque:
+    es: Con transiciones y eventos.
+    en: With transitions and events.
+- texto:
+    es: Los pasos de un proceso y quién hace cada uno
+    en: A process's steps and who does each one
+  porque:
+    es: Eso es el de actividades.
+    en: That is the activity diagram.
+pistas:
+- es: Confirmada, anulada, jugada…
+  en: Confirmed, cancelled, played…
+explicacion:
+  es: Un [[diagrama-de-estados|diagrama de estados]] muestra los estados por los que pasa algo y las transiciones
+    entre ellos.
+  en: A [[diagrama-de-estados|state diagram]] shows the states something goes through and the transitions
+    between them.

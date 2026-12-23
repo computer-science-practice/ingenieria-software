@@ -1,0 +1,87 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operacion-del-sistema
+- mapa-navegacional
+enunciado:
+  es: Según el mapa, ¿qué operación del sistema lleva a "Cita confirmada"?
+  en: According to the map, which system operation leads to "Appointment confirmed"?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      especialidad:
+        texto: Especialidades|Specialities
+        en:
+        - 0
+        - 1
+      huecos:
+        texto: Huecos libres|Free slots
+        en:
+        - 0
+        - 2
+      datos:
+        texto: Datos del paciente|Patient details
+        en:
+        - 0
+        - 3
+      cita:
+        texto: Cita confirmada|Appointment confirmed
+        en:
+        - 0
+        - 4
+    flujos:
+    - - inicio
+      - especialidad
+    - de: especialidad
+      a: huecos
+      evento: elegirEspecialidad(especialidad)|chooseSpeciality(speciality)
+    - de: huecos
+      a: datos
+      evento: elegirHueco(hueco)|chooseSlot(slot)
+    - de: datos
+      a: huecos
+      evento: volver()|goBack()
+      por: izquierda
+    - de: datos
+      a: cita
+      evento: confirmar(tarjetaSanitaria)|confirm(healthCard)
+opciones:
+- texto:
+    es: confirmar(tarjetaSanitaria)
+    en: confirm(healthCard)
+  correcta: true
+  porque:
+    es: Es el evento de esa flecha.
+    en: It is that arrow's event.
+- texto:
+    es: elegirHueco(hueco)
+    en: chooseSlot(slot)
+  porque:
+    es: Lleva a "Datos del paciente".
+    en: It leads to "Patient details".
+- texto:
+    es: La pantalla Datos del paciente
+    en: The Patient details screen
+  porque:
+    es: Es una pantalla.
+    en: It is a screen.
+- texto:
+    es: volver() desde los datos
+    en: goBack() from the details
+  porque:
+    es: Lleva a "Huecos libres".
+    en: It leads to "Free slots".
+pistas:
+- es: ¿Qué flecha llega a esa pantalla?
+  en: Which arrow reaches that screen?
+explicacion:
+  es: Cada evento del [[mapa-navegacional|mapa]] es una [[operacion-del-sistema|operación del sistema]],
+    con los datos que aporta el actor.
+  en: Each event in the [[mapa-navegacional|map]] is a [[operacion-del-sistema|system operation]], with
+    the data the actor provides.

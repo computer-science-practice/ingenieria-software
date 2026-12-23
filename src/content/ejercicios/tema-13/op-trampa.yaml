@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operacion-del-sistema
+enunciado:
+  es: En "Hacer un pedido", ¿cuál de estos pasos no da lugar a una operación del sistema?
+  en: In "Place an order", which of these steps does not give rise to a system operation?
+opciones:
+- texto:
+    es: El cliente confirma el pedido
+    en: The customer confirms the order
+  porque:
+    es: El actor pide algo.
+    en: The actor asks for something.
+- texto:
+    es: El cliente paga el pedido con su tarjeta
+    en: The customer pays for the order by card
+  porque:
+    es: El actor da sus datos.
+    en: The actor gives their details.
+- texto:
+    es: El cliente elige los productos que quiere
+    en: The customer chooses the products they want
+  porque:
+    es: El actor da algo.
+    en: The actor gives something.
+- texto:
+    es: El sistema mira si hay existencias
+    en: The system checks the stock
+  correcta: true
+  porque:
+    es: Lo hace el sistema por dentro.
+    en: The system does it internally.
+pistas:
+- es: ¿Quién empieza el paso?
+  en: Who starts the step?
+explicacion:
+  es: Son candidatos a [[operacion-del-sistema|operación del sistema]] los pasos en que el actor da algo
+    al sistema o le pide algo; lo que el sistema hace dentro forma parte de una operación.
+  en: Candidates for [[operacion-del-sistema|system operation]] are the steps where the actor gives the
+    system something or asks for something; what the system does inside is part of an operation.

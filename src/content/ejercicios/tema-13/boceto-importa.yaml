@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- boceto-de-pantalla
+enunciado:
+  es: ¿Qué importa en un boceto de pantalla?
+  en: What matters in a screen sketch?
+opciones:
+- texto:
+    es: El control exacto que tendrá cada dato
+    en: The exact control each item will have
+  porque:
+    es: No se decide aún.
+    en: It is not decided yet.
+- texto:
+    es: El código que hay detrás de la pantalla
+    en: The code behind the screen
+  porque:
+    es: Es un dibujo.
+    en: It is a drawing.
+- texto:
+    es: Los colores y los tipos de letra
+    en: The colours and fonts
+  porque:
+    es: No le importan.
+    en: It does not care about them.
+- texto:
+    es: Qué datos se muestran y dónde
+    en: What data is shown and where
+  correcta: true
+  porque:
+    es: Y qué acciones y pasos hay.
+    en: And which actions and steps there are.
+pistas:
+- es: Un dibujo a mano.
+  en: A hand drawing.
+explicacion:
+  es: Un [[boceto-de-pantalla|boceto]] muestra qué información hay, cómo se distribuye, qué acciones permite
+    y qué pasos se siguen; no le importan colores ni letras.
+  en: A [[boceto-de-pantalla|sketch]] shows what information there is, how it is laid out, what actions
+    it allows and what steps are followed; colours and fonts do not matter.

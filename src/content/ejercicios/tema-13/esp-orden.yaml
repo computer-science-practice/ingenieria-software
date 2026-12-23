@@ -1,0 +1,37 @@
+tipo: test
+dificultad: alta
+conceptos:
+- especialistas-de-la-interfaz
+enunciado:
+  es: ¿Qué especialista hace esto? Pregunta a los monitores en qué orden pasan lista, apuntan las incidencias
+    y cierran la sesión.
+  en: Which specialist does this? Asks the instructors in which order they take attendance, note incidents
+    and close the session.
+opciones:
+- texto:
+    es: Usabilidad
+    en: Usability
+  porque:
+    es: El de usabilidad observa con método cómo se usa.
+    en: The usability one observes methodically how it is used.
+- texto:
+    es: Arquitectura de la información
+    en: Information architecture
+  porque:
+    es: El arquitecto de la información organiza los contenidos.
+    en: The information architect organises the content.
+- texto:
+    es: Interacción
+    en: Interaction
+  correcta: true
+  porque:
+    es: Estudia cómo hacen sus tareas.
+    en: It studies how they do their tasks.
+pistas:
+- es: ¿Estudia tareas, observa a gente o coloca contenidos?
+  en: Does it study tasks, observe people or place content?
+explicacion:
+  es: 'Intervienen tres [[especialistas-de-la-interfaz|especialistas]]: el de interacción (las tareas),
+    el de usabilidad (observar cómo se usa) y el arquitecto de la información (organizar los contenidos).'
+  en: 'Three [[especialistas-de-la-interfaz|specialists]] take part: interaction (the tasks), usability
+    (observing use) and the information architect (organising content).'

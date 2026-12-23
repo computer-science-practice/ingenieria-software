@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- mapa-navegacional
+- especialistas-de-la-interfaz
+enunciado:
+  es: ¿Para qué usa el arquitecto de la información un mapa navegacional?
+  en: What does the information architect use a navigation map for?
+opciones:
+- texto:
+    es: Para ver que nada importante queda a demasiados pasos
+    en: To check nothing important is too many steps away
+  correcta: true
+  porque:
+    es: De un vistazo.
+    en: At a glance.
+- texto:
+    es: Para medir cuánto tarda la gente
+    en: To measure how long people take
+  porque:
+    es: Eso es usabilidad.
+    en: That is usability.
+- texto:
+    es: Para escribir los contratos
+    en: To write the contracts
+  porque:
+    es: Eso sale de las operaciones.
+    en: That comes from the operations.
+- texto:
+    es: Para decidir los colores de cada pantalla
+    en: To decide each screen's colours
+  porque:
+    es: No lo dice el mapa.
+    en: The map does not say it.
+pistas:
+- es: ¿A cuántos toques está "Mis reservas"?
+  en: How many taps away is "My bookings"?
+explicacion:
+  es: El [[mapa-navegacional|mapa navegacional]] es un resumen compacto de la interacción, y el [[especialistas-de-la-interfaz|arquitecto
+    de la información]] lo usa para comprobar que nada importante queda lejos.
+  en: The [[mapa-navegacional|navigation map]] is a compact summary of interaction, and the [[especialistas-de-la-interfaz|information
+    architect]] uses it to check nothing important is far away.

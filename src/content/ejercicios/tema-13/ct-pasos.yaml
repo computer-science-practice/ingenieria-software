@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: ¿Cuál es la mejor postcondición de anularPedido(pedido)?
+  en: Which is the best postcondition for cancelOrder(order)?
+opciones:
+- texto:
+    es: El sistema busca el pedido y cambia su estado
+    en: The system finds the order and changes its state
+  porque:
+    es: Son pasos, no el resultado.
+    en: These are steps, not the result.
+- texto:
+    es: Se llama a la pasarela para devolver el dinero
+    en: The gateway is called to refund the money
+  porque:
+    es: Es un paso del diseño.
+    en: It is a design step.
+- texto:
+    es: El pedido está anulado y se ha devuelto el importe
+    en: The order is cancelled and the amount has been refunded
+  correcta: true
+  porque:
+    es: Dice cómo queda todo.
+    en: It says how everything ends up.
+- texto:
+    es: El pedido existe y es del cliente
+    en: The order exists and is the customer's
+  porque:
+    es: Es una precondición.
+    en: It is a precondition.
+pistas:
+- es: ¿Cómo queda todo al final?
+  en: How is everything at the end?
+explicacion:
+  es: La postcondición de un [[contrato-de-una-operacion|contrato]] dice cómo queda todo al final, no
+    los pasos para conseguirlo.
+  en: A [[contrato-de-una-operacion|contract]]'s postcondition says how everything ends up, not the steps
+    to get there.

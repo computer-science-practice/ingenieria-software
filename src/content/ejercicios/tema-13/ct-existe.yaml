@@ -1,0 +1,36 @@
+tipo: test
+dificultad: baja
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: En el contrato de renovarPrestamo, ¿qué es esta línea? "El préstamo existe y es del socio que lo
+    pide."
+  en: In the renewLoan contract, what is this line? "The loan exists and belongs to the member asking."
+opciones:
+- texto:
+    es: Una postcondición
+    en: A postcondition
+  porque:
+    es: Una postcondición dice cómo queda todo después.
+    en: A postcondition says how things are afterwards.
+- texto:
+    es: La firma
+    en: The signature
+  porque:
+    es: La firma da el nombre, los datos y lo que devuelve.
+    en: The signature gives the name, data and result.
+- texto:
+    es: Una precondición
+    en: A precondition
+  correcta: true
+  porque:
+    es: Tiene que ser cierto antes.
+    en: It must be true beforehand.
+pistas:
+- es: ¿Antes, después o el nombre?
+  en: Before, after or the name?
+explicacion:
+  es: Un [[contrato-de-una-operacion|contrato]] tiene la firma (nombre, datos y resultado), las precondiciones
+    (lo que debe cumplir quien la pide) y las postcondiciones (lo que será cierto después).
+  en: A [[contrato-de-una-operacion|contract]] has the signature (name, data and result), the preconditions
+    (what the requester must meet) and the postconditions (what will be true afterwards).

@@ -1,0 +1,108 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Qué tipo de diagrama es este?
+  en: What kind of diagram is this?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      pendiente:
+        texto: Pendiente de pago|Awaiting payment
+        en:
+        - 0
+        - 1
+      pagado:
+        texto: Pagado|Paid
+        en:
+        - 0
+        - 2
+      enviado:
+        texto: Enviado|Shipped
+        en:
+        - 0
+        - 3
+      entregado:
+        texto: Entregado|Delivered
+        en:
+        - 0
+        - 4
+      fin:
+        tipo: fin
+        en:
+        - 0
+        - 5
+      cancelado:
+        texto: Cancelado|Cancelled
+        en:
+        - 1
+        - 1
+      finc:
+        tipo: fin
+        en:
+        - 1
+        - 3
+    flujos:
+    - de: inicio
+      a: pendiente
+      evento: hacer el pedido|place the order
+    - de: pendiente
+      a: pagado
+      evento: pagar|pay
+    - de: pagado
+      a: enviado
+      evento: enviar|ship
+    - de: enviado
+      a: entregado
+      evento: entregar|deliver
+    - - entregado
+      - fin
+    - de: pendiente
+      a: cancelado
+      evento: cancelar|cancel
+    - de: pagado
+      a: cancelado
+      evento: cancelar|cancel
+    - - cancelado
+      - finc
+opciones:
+- texto:
+    es: De clases
+    en: Class diagram
+  porque:
+    es: Tendría clases y asociaciones.
+    en: It would have classes and associations.
+- texto:
+    es: De estados
+    en: State diagram
+  correcta: true
+  porque:
+    es: Cada caja es una situación en la que está el pedido.
+    en: Each box is a situation the order is in.
+- texto:
+    es: De actividades
+    en: Activity diagram
+  porque:
+    es: Sus cajas serían cosas que se hacen.
+    en: Its boxes would be things done.
+- texto:
+    es: De casos de uso
+    en: Use case diagram
+  porque:
+    es: Tendría actores y elipses.
+    en: It would have actors and ellipses.
+pistas:
+- es: ¿Las cajas son cosas que se hacen o situaciones?
+  en: Are the boxes things done or situations?
+explicacion:
+  es: Un [[diagrama-de-estados|diagrama de estados]] muestra los estados por los que pasa algo y las transiciones
+    entre ellos, cada una con el evento que la provoca.
+  en: A [[diagrama-de-estados|state diagram]] shows the states something goes through and the transitions
+    between them, each with the event causing it.

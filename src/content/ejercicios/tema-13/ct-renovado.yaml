@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: En el contrato de renovarPrestamo, ¿qué es esta línea? "El préstamo consta como renovado una vez
+    más."
+  en: In the renewLoan contract, what is this line? "The loan is recorded as renewed once more."
+opciones:
+- texto:
+    es: Una precondición
+    en: A precondition
+  porque:
+    es: Una precondición es lo que debe cumplir quien la pide.
+    en: A precondition is what the requester must meet.
+- texto:
+    es: La firma
+    en: The signature
+  porque:
+    es: La firma da el nombre, los datos y lo que devuelve.
+    en: The signature gives the name, data and result.
+- texto:
+    es: Una postcondición
+    en: A postcondition
+  correcta: true
+  porque:
+    es: Es el estado en que queda.
+    en: It is the state it ends up in.
+pistas:
+- es: ¿Antes, después o el nombre?
+  en: Before, after or the name?
+explicacion:
+  es: Un [[contrato-de-una-operacion|contrato]] tiene la firma (nombre, datos y resultado), las precondiciones
+    (lo que debe cumplir quien la pide) y las postcondiciones (lo que será cierto después).
+  en: A [[contrato-de-una-operacion|contract]] has the signature (name, data and result), the preconditions
+    (what the requester must meet) and the postconditions (what will be true afterwards).

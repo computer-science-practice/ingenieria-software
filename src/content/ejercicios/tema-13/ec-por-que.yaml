@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- caso-de-uso-esencial-y-concreto
+enunciado:
+  es: ¿Por qué conviene escribir primero el caso de uso esencial?
+  en: Why is it best to write the essential use case first?
+opciones:
+- texto:
+    es: No cambia si cambia la interfaz
+    en: It does not change if the interface changes
+  correcta: true
+  porque:
+    es: Vale para cualquier interfaz.
+    en: It works for any interface.
+- texto:
+    es: Porque ya trae las pantallas
+    en: Because it already has the screens
+  porque:
+    es: No habla de pantallas.
+    en: It does not talk about screens.
+- texto:
+    es: Porque lo pide la usabilidad
+    en: Because usability requires it
+  porque:
+    es: No es por eso.
+    en: That is not why.
+- texto:
+    es: Porque es más largo y detallado
+    en: Because it is longer and more detailed
+  porque:
+    es: Es el que menos detalle tiene.
+    en: It has the least detail.
+pistas:
+- es: ¿Y si mañana se añade un asistente de voz?
+  en: What if a voice assistant is added tomorrow?
+explicacion:
+  es: 'El [[caso-de-uso-esencial-y-concreto|caso esencial]] se centra en los objetivos y no depende de
+    la interfaz: si se añade otra, sigue igual.'
+  en: 'The [[caso-de-uso-esencial-y-concreto|essential case]] focuses on goals and does not depend on
+    the interface: if another is added, it stays the same.'

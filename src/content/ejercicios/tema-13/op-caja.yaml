@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- operacion-del-sistema
+enunciado:
+  es: En una operación del sistema, ¿cómo se ve el sistema?
+  en: In a system operation, how is the system seen?
+opciones:
+- texto:
+    es: Como un conjunto de clases
+    en: As a set of classes
+  porque:
+    es: No se mira por dentro.
+    en: It is not looked at inside.
+- texto:
+    es: Como una base de datos
+    en: As a database
+  porque:
+    es: No se mira por dentro.
+    en: It is not looked at inside.
+- texto:
+    es: Como una caja negra
+    en: As a black box
+  correcta: true
+  porque:
+    es: Solo importa qué se pide.
+    en: Only what is requested matters.
+- texto:
+    es: Como un actor más
+    en: As one more actor
+  porque:
+    es: El actor es quien pide.
+    en: The actor is who asks.
+pistas:
+- es: ¿Importa cómo lo hace por dentro?
+  en: Does how it works inside matter?
+explicacion:
+  es: Una [[operacion-del-sistema|operación del sistema]] es una petición del actor al sistema, visto
+    como una caja negra.
+  en: A [[operacion-del-sistema|system operation]] is a request from the actor to the system, seen as
+    a black box.

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Qué diferencia una caja de un diagrama de estados de una de actividades?
+  en: What distinguishes a box in a state diagram from one in an activity diagram?
+opciones:
+- texto:
+    es: Las acciones no tienen ninguna flecha de salida
+    en: Actions have no outgoing arrow at all
+  porque:
+    es: Sí las tienen.
+    en: They do.
+- texto:
+    es: 'Ninguna: los dos son el mismo dibujo con otro nombre'
+    en: 'None: both are the same drawing under another name'
+  porque:
+    es: Se parecen, pero no son iguales.
+    en: They look alike but differ.
+- texto:
+    es: Un estado siempre dura menos que una acción
+    en: A state always lasts less than an action
+  porque:
+    es: Puede durar semanas.
+    en: It can last weeks.
+- texto:
+    es: Del estado se sale con un evento; de la acción, al acabar
+    en: A state is left on an event; an action, on ending
+  correcta: true
+  porque:
+    es: Situación frente a tarea.
+    en: Situation versus task.
+pistas:
+- es: ¿Algo está o algo se hace?
+  en: Is something so, or is something done?
+explicacion:
+  es: En el de actividades, cada caja es algo que se hace, y se pasa a la siguiente al terminar; en el
+    [[diagrama-de-estados|de estados]], es una situación, y se sale cuando ocurre un evento.
+  en: In the activity diagram, each box is something done, moving on when it ends; in the [[diagrama-de-estados|state
+    diagram]], it is a situation, left when an event occurs.

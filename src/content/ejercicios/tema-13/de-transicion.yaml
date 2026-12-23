@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diagrama-de-estados
+enunciado:
+  es: ¿Qué lleva la flecha de una transición?
+  en: What does a transition arrow carry?
+opciones:
+- texto:
+    es: El nombre del estado siguiente
+    en: The next state's name
+  porque:
+    es: Ese va en la caja.
+    en: That goes in the box.
+- texto:
+    es: El tiempo que dura
+    en: How long it lasts
+  porque:
+    es: No es eso.
+    en: It is not that.
+- texto:
+    es: El nombre de quien la hace
+    en: The name of who does it
+  porque:
+    es: Eso lo dirían los carriles.
+    en: Swimlanes would say that.
+- texto:
+    es: El evento que la provoca
+    en: The event causing it
+  correcta: true
+  porque:
+    es: Y, si hace falta, una guarda.
+    en: And a guard if needed.
+pistas:
+- es: ¿Qué tiene que pasar para cambiar de estado?
+  en: What must happen to change state?
+explicacion:
+  es: Cada transición de un [[diagrama-de-estados|diagrama de estados]] es una flecha con el evento que
+    la provoca y, si hace falta, una guarda entre corchetes.
+  en: Each transition in a [[diagrama-de-estados|state diagram]] is an arrow with the event causing it
+    and, if needed, a guard in brackets.

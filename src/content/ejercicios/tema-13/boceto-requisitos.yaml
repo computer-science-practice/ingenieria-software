@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- boceto-de-pantalla
+enunciado:
+  es: Al dibujar el boceto de "Mis pedidos", alguien pregunta por qué unos envíos cuestan más que otros.
+    ¿Qué ha pasado?
+  en: While drawing the "My orders" sketch, someone asks why some deliveries cost more than others. What
+    has happened?
+opciones:
+- texto:
+    es: El boceto está mal dibujado
+    en: The sketch is badly drawn
+  porque:
+    es: Ha hecho su trabajo.
+    en: It has done its job.
+- texto:
+    es: Hay que decidir los colores de los precios
+    en: Price colours must be decided
+  porque:
+    es: No es cosa del boceto.
+    en: It is not the sketch's business.
+- texto:
+    es: Es un problema de usabilidad
+    en: It is a usability problem
+  porque:
+    es: Es un requisito.
+    en: It is a requirement.
+- texto:
+    es: El boceto ha sacado un requisito que nadie había dicho
+    en: The sketch has brought out a requirement nobody had mentioned
+  correcta: true
+  porque:
+    es: Hay tarifas de envío que guardar.
+    en: There are delivery rates to store.
+pistas:
+- es: ¿Qué tendría que guardar el sistema?
+  en: What would the system have to store?
+explicacion:
+  es: Al dibujar un [[boceto-de-pantalla|boceto]] salen requisitos que nadie había mencionado.
+  en: Drawing a [[boceto-de-pantalla|sketch]] brings out requirements nobody had mentioned.

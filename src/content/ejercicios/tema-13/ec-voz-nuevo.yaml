@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- caso-de-uso-esencial-y-concreto
+enunciado:
+  es: Se añade a la aplicación un asistente de voz. ¿Qué hay que escribir de nuevo?
+  en: A voice assistant is added to the app. What must be written anew?
+opciones:
+- texto:
+    es: Un caso concreto para la voz; el esencial no cambia
+    en: A concrete case for voice; the essential one stays
+  correcta: true
+  porque:
+    es: El esencial vale para todas.
+    en: The essential works for all.
+- texto:
+    es: El caso concreto de la aplicación
+    en: The app's concrete case
+  porque:
+    es: La aplicación no cambia.
+    en: The app does not change.
+- texto:
+    es: 'Nada: el concreto de la aplicación sirve'
+    en: 'Nothing: the app''s concrete case works'
+  porque:
+    es: Habla de pantallas.
+    en: It talks about screens.
+- texto:
+    es: El caso esencial
+    en: The essential case
+  porque:
+    es: No depende de la interfaz.
+    en: It does not depend on the interface.
+pistas:
+- es: ¿Cuál depende de la interfaz?
+  en: Which one depends on the interface?
+explicacion:
+  es: El [[caso-de-uso-esencial-y-concreto|caso esencial]] no depende de la interfaz; cada interfaz nueva
+    necesita su caso concreto.
+  en: The [[caso-de-uso-esencial-y-concreto|essential case]] does not depend on the interface; each new
+    interface needs its concrete case.

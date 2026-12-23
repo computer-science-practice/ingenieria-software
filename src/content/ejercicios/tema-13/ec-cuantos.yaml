@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- caso-de-uso-esencial-y-concreto
+enunciado:
+  es: Un caso de uso esencial se va a ofrecer en una aplicación, en una web y por teléfono. ¿Cuántos casos
+    concretos salen de él?
+  en: An essential use case is to be offered in an app, on a website and by phone. How many concrete cases
+    come from it?
+opciones:
+- texto:
+    es: Uno, el mismo para todas
+    en: One, the same for all
+  porque:
+    es: Cada interfaz tiene el suyo.
+    en: Each interface has its own.
+- texto:
+    es: 'Ninguno: el esencial basta'
+    en: 'None: the essential is enough'
+  porque:
+    es: Para diseñar cada interfaz hace falta.
+    en: Each interface needs one to be designed.
+- texto:
+    es: Tres, uno por interfaz
+    en: Three, one per interface
+  correcta: true
+  porque:
+    es: Tantos como interfaces.
+    en: As many as interfaces.
+- texto:
+    es: 'Dos: uno con pantallas y otro sin ellas'
+    en: 'Two: one with screens, one without'
+  porque:
+    es: La web y la aplicación también difieren.
+    en: The website and the app differ too.
+pistas:
+- es: ¿De qué depende un caso concreto?
+  en: What does a concrete case depend on?
+explicacion:
+  es: De un mismo [[caso-de-uso-esencial-y-concreto|caso esencial]] salen tantos concretos como interfaces
+    haya.
+  en: From one [[caso-de-uso-esencial-y-concreto|essential case]] come as many concrete ones as there
+    are interfaces.

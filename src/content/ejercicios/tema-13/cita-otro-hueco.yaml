@@ -1,0 +1,89 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mapa-navegacional
+- operacion-del-sistema
+enunciado:
+  es: En "Datos del paciente", el usuario ve que ha elegido mal el hueco. Según el mapa, ¿qué eventos
+    le llevan a confirmar una cita en otro hueco?
+  en: On "Patient details", the user sees they chose the wrong slot. According to the map, which events
+    take them to confirm an appointment in another slot?
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      especialidad:
+        texto: Especialidades|Specialities
+        en:
+        - 0
+        - 1
+      huecos:
+        texto: Huecos libres|Free slots
+        en:
+        - 0
+        - 2
+      datos:
+        texto: Datos del paciente|Patient details
+        en:
+        - 0
+        - 3
+      cita:
+        texto: Cita confirmada|Appointment confirmed
+        en:
+        - 0
+        - 4
+    flujos:
+    - - inicio
+      - especialidad
+    - de: especialidad
+      a: huecos
+      evento: elegirEspecialidad(especialidad)|chooseSpeciality(speciality)
+    - de: huecos
+      a: datos
+      evento: elegirHueco(hueco)|chooseSlot(slot)
+    - de: datos
+      a: huecos
+      evento: volver()|goBack()
+      por: izquierda
+    - de: datos
+      a: cita
+      evento: confirmar(tarjetaSanitaria)|confirm(healthCard)
+opciones:
+- texto:
+    es: volver(), confirmar(tarjetaSanitaria)
+    en: goBack(), confirm(healthCard)
+  porque:
+    es: En "Huecos libres" no se confirma.
+    en: One does not confirm on "Free slots".
+- texto:
+    es: volver(), elegirHueco(hueco), confirmar(tarjetaSanitaria)
+    en: goBack(), chooseSlot(slot), confirm(healthCard)
+  correcta: true
+  porque:
+    es: Vuelve, elige otro y confirma.
+    en: Back, choose another, confirm.
+- texto:
+    es: elegirHueco(hueco), confirmar(tarjetaSanitaria)
+    en: chooseSlot(slot), confirm(healthCard)
+  porque:
+    es: Desde los datos no se elige hueco.
+    en: A slot is not chosen from the details.
+- texto:
+    es: volver(), elegirEspecialidad(especialidad), elegirHueco(hueco)
+    en: goBack(), chooseSpeciality(speciality), chooseSlot(slot)
+  porque:
+    es: Desde "Huecos libres" no se vuelve a las especialidades.
+    en: '"Free slots" does not lead back to specialities.'
+pistas:
+- es: Sigue las flechas desde "Datos del paciente".
+  en: Follow the arrows from "Patient details".
+explicacion:
+  es: Cada evento del [[mapa-navegacional|mapa navegacional]] solo vale en la pantalla de la que sale
+    su flecha, y cada uno es una [[operacion-del-sistema|operación del sistema]].
+  en: Each event in the [[mapa-navegacional|navigation map]] only works on the screen its arrow leaves,
+    and each is a [[operacion-del-sistema|system operation]].

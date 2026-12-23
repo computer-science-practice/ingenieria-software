@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- contrato-de-una-operacion
+enunciado:
+  es: '¿Qué dice la postcondición de contarPrestamosDelDia(biblioteca, día): número?'
+  en: 'What does the postcondition of countLoansOfTheDay(library, day): number say?'
+opciones:
+- texto:
+    es: El número de préstamos de ese día
+    en: The number of loans that day
+  correcta: true
+  porque:
+    es: Devuelve un número.
+    en: It returns a number.
+- texto:
+    es: Que los préstamos de ese día se han borrado
+    en: That that day's loans have been deleted
+  porque:
+    es: No cambia nada.
+    en: It changes nothing.
+- texto:
+    es: Que la biblioteca existe en el sistema
+    en: That the library exists in the system
+  porque:
+    es: Eso es una precondición.
+    en: That is a precondition.
+- texto:
+    es: Los pasos que se siguen para contar
+    en: The steps followed to count
+  porque:
+    es: Dice cómo queda, no cómo se hace.
+    en: It says how things end up, not how.
+pistas:
+- es: ¿Qué es cierto al terminar?
+  en: What is true at the end?
+explicacion:
+  es: Cuando la operación devuelve algo, la postcondición del [[contrato-de-una-operacion|contrato]] dice
+    qué es el resultado.
+  en: When the operation returns something, the [[contrato-de-una-operacion|contract]]'s postcondition
+    says what the result is.

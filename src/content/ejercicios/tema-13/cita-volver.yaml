@@ -1,0 +1,76 @@
+tipo: test
+dificultad: media
+conceptos:
+- mapa-navegacional
+enunciado:
+  es: ¿Verdadero o falso? Según el mapa, desde "Datos del paciente" se puede volver a "Especialidades"
+    con un solo evento.
+  en: True or false? According to the map, from "Patient details" one can go back to "Specialities" with
+    a single event.
+figura:
+  diagrama:
+    tipo: estados
+    nodos:
+      inicio:
+        tipo: inicio
+        en:
+        - 0
+        - 0
+      especialidad:
+        texto: Especialidades|Specialities
+        en:
+        - 0
+        - 1
+      huecos:
+        texto: Huecos libres|Free slots
+        en:
+        - 0
+        - 2
+      datos:
+        texto: Datos del paciente|Patient details
+        en:
+        - 0
+        - 3
+      cita:
+        texto: Cita confirmada|Appointment confirmed
+        en:
+        - 0
+        - 4
+    flujos:
+    - - inicio
+      - especialidad
+    - de: especialidad
+      a: huecos
+      evento: elegirEspecialidad(especialidad)|chooseSpeciality(speciality)
+    - de: huecos
+      a: datos
+      evento: elegirHueco(hueco)|chooseSlot(slot)
+    - de: datos
+      a: huecos
+      evento: volver()|goBack()
+      por: izquierda
+    - de: datos
+      a: cita
+      evento: confirmar(tarjetaSanitaria)|confirm(healthCard)
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Adónde lleva volver()?
+  en: Where does goBack() lead?
+explicacion:
+  es: 'volver() lleva a "Huecos libres", y de ahí no sale ninguna flecha a "Especialidades": el [[mapa-navegacional|mapa
+    navegacional]] dice qué se puede hacer en cada pantalla y adónde lleva.'
+  en: 'goBack() leads to "Free slots", and no arrow leaves it for "Specialities": the [[mapa-navegacional|navigation
+    map]] says what can be done on each screen and where it leads.'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- caso-de-uso-esencial-y-concreto
+enunciado:
+  es: ¿Este paso es de un caso de uso esencial o concreto? "El sistema comunica el total al cliente."
+  en: Is this step from an essential or a concrete use case? "The system tells the customer the total."
+opciones:
+- texto:
+    es: Concreto
+    en: Concrete
+  porque:
+    es: Uno concreto dice cómo se hace con la interfaz.
+    en: A concrete one says how it is done with the interface.
+- texto:
+    es: Esencial
+    en: Essential
+  correcta: true
+  porque:
+    es: No dice por dónde.
+    en: It does not say through what.
+pistas:
+- es: ¿Dice si se pulsa, se escribe o se habla?
+  en: Does it say whether one clicks, types or speaks?
+explicacion:
+  es: Un [[caso-de-uso-esencial-y-concreto|caso de uso esencial]] no dice nada de la tecnología ni de
+    la interfaz; su versión concreta sí la tiene en cuenta.
+  en: An [[caso-de-uso-esencial-y-concreto|essential use case]] says nothing about technology or the interface;
+    its concrete version does take it into account.
